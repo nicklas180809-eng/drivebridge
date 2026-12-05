@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DriveBridge</title>
+<style>
+  :root { --bg:#0f1218; --card:#181c25; --text:#e8ebf1; --muted:#9aa3b2; --accent:#6c8cff; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f5f7fb; --card:#ffffff; --text:#151a23; --muted:#5b6474; --accent:#3b5bdb; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 16px; }
+  .card { background:var(--card); border-radius:16px; padding:28px; }
+  h1 { margin:0 0 4px; font-size:32px; }
+  p.sub { color:var(--muted); margin:0 0 24px; }
+  ul { padding-left:20px; }
+  a { color:var(--accent); }
+  footer { color:var(--muted); font-size:14px; margin-top:24px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>DriveBridge</h1>
+    <p class="sub">Google Drive als Laufwerk im Windows-Explorer – privat, ohne Werbung.</p>
+    <p>DriveBridge ist eine private Windows-Anwendung für den persönlichen Gebrauch. Sie bindet eigene Google-Drive-Konten als Laufwerk im Windows-Explorer ein (auf Basis von <a href="https://rclone.org">rclone</a> und <a href="https://winfsp.dev">WinFsp</a>).</p>
+    <ul>
+      <li>Läuft ausschließlich lokal auf dem eigenen PC.</li>
+      <li>Anmeldung direkt bei Google (OAuth 2.0) – DriveBridge sieht kein Passwort.</li>
+      <li>Daten werden nur zwischen dem PC und Google übertragen, nie an Dritte.</li>
+    </ul>
+    <p><a href="datenschutz.html">Datenschutzerklärung</a></p>
+  </div>
+  <footer>DriveBridge steht in keiner Verbindung zu Google LLC. Google Drive ist eine Marke von Google LLC.</footer>
+</main>
+</body>
+</html>

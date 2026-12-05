@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DriveBridge – Datenschutz</title>
+<style>
+  :root { --bg:#0f1218; --card:#181c25; --text:#e8ebf1; --muted:#9aa3b2; --accent:#6c8cff; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f5f7fb; --card:#ffffff; --text:#151a23; --muted:#5b6474; --accent:#3b5bdb; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 16px; }
+  .card { background:var(--card); border-radius:16px; padding:28px; }
+  h1 { margin:0 0 16px; font-size:28px; }
+  h2 { font-size:18px; margin:24px 0 6px; }
+  a { color:var(--accent); }
+  p, li { color:var(--text); }
+  .muted { color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Datenschutzerklärung</h1>
+    <p>DriveBridge ist eine private Desktop-Anwendung für den persönlichen Gebrauch. Sie wird nicht öffentlich angeboten und hat keine eigenen Server.</p>
+
+    <h2>Welche Daten verarbeitet werden</h2>
+    <p>Nach der Anmeldung mit einem Google-Konto greift DriveBridge über die Google-Drive-API auf die Dateien dieses Kontos zu, um sie als Laufwerk im Windows-Explorer anzuzeigen, zu lesen und zu speichern. Zusätzlich werden E-Mail-Adresse und Name des Kontos gelesen, um das Laufwerk zu beschriften.</p>
+
+    <h2>Wo die Daten bleiben</h2>
+    <ul>
+      <li>Alle Daten werden ausschließlich zwischen dem eigenen PC und Google übertragen.</li>
+      <li>Es gibt keine Server des Entwicklers; es werden keine Daten an Dritte weitergegeben, verkauft oder für Werbung verwendet.</li>
+      <li>Anmelde-Tokens werden lokal verschlüsselt gespeichert (Windows-Datenschutz-API, nur für das eigene Windows-Benutzerkonto lesbar).</li>
+    </ul>
+
+    <h2>Zugriff widerrufen</h2>
+    <p>Beim Entfernen eines Laufwerks in DriveBridge wird der Zugriff bei Google widerrufen. Er kann jederzeit auch unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> entzogen werden.</p>
+
+    <h2>Google-API-Richtlinie</h2>
+    <p>Die Nutzung von Informationen aus Google-APIs hält sich an die <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+
+    <p class="muted"><a href="index.html">← Zur Startseite</a></p>
+  </div>
+</main>
+</body>
+</html>
