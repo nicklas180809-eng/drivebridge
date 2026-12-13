@@ -1,0 +1,59 @@
+{
+  "name": "glp1-tracker",
+  "one_liner": "Der werbefreie, DSGVO-konforme deutsche Begleiter für GLP-1-Therapien: Injektionen, Nebenwirkungen und Gewicht einfach erfassen und als PDF-Bericht zum Arztgespräch mitnehmen.",
+  "scores": {
+    "problem_severity": {"score": 5, "reasoning": "Nutzer müssen Dosen, Injektionsstellen, Nebenwirkungen (laut EMA sehr häufig: Übelkeit, Durchfall, Verstopfung usw.) im Blick behalten, aber das ist ein Komfort-Problem, kein akuter Schmerz. Gratis-Alternativen (MyTherapy von Lilly empfohlen, Shotlee, Glippy) decken den Basisfall ab; Papier/Notizen-App funktionieren notfalls. Kein Beleg für starken Leidensdruck."},
+    "demand_de": {"score": 5, "reasoning": "Hohe Bekanntheit (YouGov: 63 % kennen Abnehmspritzen, über 4 Mio. Haushalte nutzen/erwägen es; Haushalte, nicht Nutzer) und zahlungsbereite Selbstzahler-Gruppe. Aber keine belegten Verordnungs-, Nutzer-, Download- oder Suchvolumenzahlen für DE; Recherche selbst nennt Größenordnung offen. Dass mehrere DE-Store-Einträge (Glapp, Glippy) existieren, deutet auf Nachfrage hin, ist aber nur indirekt. Mögliche Kassenerstattung nur diskutiert, nicht beschlossen."},
+    "competition_gap": {"score": 4, "reasoning": "Lücke schmaler als in der Shortlist angenommen: Glapp (DE-Listing, 9,99 €/Monat, Medikamentenspiegel, Nebenwirkungen), Glippy, Shotlee (DE-Seite, gratis) und MyTherapy (von Lilly in DE empfohlen) bedienen den Basisfall bereits; dazu DiGAs (Oviva, zanadio) und Hersteller-Apps. Shotsy/MeAgain/Pep in DE nicht belegt lokalisiert. Differenzierung (Arztbericht-Format, DSGVO-Klarheit, werbefrei) ist nur Einschätzung, nicht belegt. Viele billige Klone."},
+    "monetization": {"score": 6, "reasoning": "Zahlungsbereitschaft plausibel (Medikament 170–490 €/Monat, Abo 5–10 € = 2–5 % davon). Belege: Shotsy laut Drittschätzungen 300–350k $/Monat (unverifiziert), MeAgain ca. 500k $; Glapp verlangt in DE 9,99 €/Monat bzw. 44,99 €/Jahr. Aber US-Zahlen übertragen sich nicht auf DE; Paywall auf Kernfunktion wird kritisiert; Konkurrenz mit Gratis-Apps und Einmalkauf (1,99 €) drückt Preise. Affiliate-Erlöse wegen HWG praktisch ausgeschlossen."},
+    "vibe_codability": {"score": 8, "reasoning": "Standard-Stack (Expo, Supabase, RevenueCat), Kernfunktionen sind CRUD-Logs plus PDF-Export; Recherche schätzt 3–4 Wochen mit KI-Coding. Ohne HealthKit-Sync und mit einfacher Kurve in 2 Wochen für einen engen MVP realistisch, DSGVO-Löschung/Export und Datenschutzkonzept kosten zusätzlich Zeit. Abzug, weil die 2-Wochen-Marke nur mit Beschränkung erreichbar ist und rechtliche Prüfung vor Launch nötig ist."},
+    "organic_growth": {"score": 4, "reasoning": "Hohes Themeninteresse (Spate: +124 % Suchinteresse), aber alle Kanäle sind beschränkt: HWG verbietet Arzneimittelnamen in Werbung, Store-Keywords wie 'GLP-1 Tracker' sind umkämpft, SEO bei YMYL-Themen schwer, Reddit/Facebook ohne Belege für DE-Communities. Founder-led TikTok/Instagram ohne Produktnennung ist die einzige plausible Idee (Shotsy-Vorbild), nicht für DE belegt. Kein Hinweis auf Viralität oder Empfehlungsschleifen."},
+    "regulatory_ease": {"score": 3, "reasoning": "Mehrere Hürden: DSGVO Art. 9 (ausdrückliche Einwilligung, DSFA regelmäßig nötig, AVVs), MDR-Abgrenzung (Medikamentenspiegel-Kurve kann als therapieentscheidend gewertet werden, Regel 11 Klasse IIa), HWG (§§ 9, 10, 11; Gerichtsurteile 2025/2026 gegen Abnehmspritzen-Werbung), App-Store-Regel 5.1.3. Mit Disclaimer und ohne Dosisempfehlung beherrschbar, aber rechtliche Prüfung vor Launch nötig; Aufwand für Solo-Gründer hoch."},
+    "timing": {"score": 6, "reasoning": "Kategorie wächst stark, Wegovy-Tablette seit 01.09.2026 in DE verfügbar, Kassenerstattung für schwere Adipositas wird diskutiert (Upside, nicht beschlossen). Aber Markt füllt sich bereits (Glapp, Glippy, Shotlee, viele Klone mit neuen Store-Einträgen), Early-Mover-Vorteil in DE schon teilweise weg. Ungewiss, ob Erstattung/DiGA-Welle eher hilft oder große Anbieter bevorzugt."}
+  },
+  "german_competitors": [
+    "Glapp – direkter DE-Konkurrent, 9,99 €/Monat bzw. 44,99 €/Jahr, Medikamentenspiegel, Nebenwirkungen, Vorratsverfolgung; Bewertungen/Downloads unbekannt",
+    "Glippy – DE-Store, privater Tracker, gratis mit In-App-Käufen; schwächer im Funktionsumfang laut Listing",
+    "MyTherapy – etablierte Begleit-App, von Lilly für Mounjaro in DE empfohlen; gratis, breiter Fokus",
+    "Shotlee – Mounjaro-Tracker mit deutscher Seite, laut Anbieter kostenlos",
+    "Oviva Direkt / zanadio (DiGAs) – Kassenleistung auf Rezept, anderer Ansatz (Coaching), kein direkter Tracker-Ersatz",
+    "Shotsy, MeAgain, Pep – US-Vorbilder, DE-Lokalisierung nicht belegt; könnten jederzeit nachziehen"
+  ],
+  "pricing_hypothesis": "6,99 €/Monat oder 49,99 €/Jahr mit Probemonat, Freemium (Dosis-/Gewichts-/Injektionslog gratis; Premium: Medikamentenspiegel, Erinnerungen, PDF-Arztbericht). Optional Einmalkauf ca. 99 €. Anker: Glapp 9,99 €/Monat, Shotsy 9,99 $. Deutsche Store-Preise nicht geprüft.",
+  "revenue_potential": "Sehr unsicher, konservative Annahme: 12 Monate ohne Werbebudget, 15.000 Gesamt-Downloads (Annahme, nicht belegt), 3 % Conversion = 450 zahlende Nutzer x ca. 40 € Netto/Jahr (nach Store-Gebühr, Mix aus Monats-/Jahresabo) = ca. 1.500 €/Monat bzw. 18.000 €/Jahr. Optimistisch (40.000 Downloads, 4 %) ca. 5.000 €/Monat. Pessimistisch (3.000 Downloads) unter 300 €/Monat. US-Shotsy-Zahlen (300k $/Monat, Drittschätzung bei >30.000 Downloads/Monat) lassen sich nicht auf DE übertragen; es gibt keinen DE-Downloadbeleg.",
+  "mvp_scope": [
+    "Dosis-Log mit Erinnerung und Injektionsstellen-Rotation (ohne Dosisempfehlung)",
+    "Nebenwirkungs-Tagebuch mit Schweregrad und Verlauf",
+    "Gewichts- und Protein-Tracking mit Verlaufsgrafik",
+    "PDF-Arztbericht-Export (Dosen, Nebenwirkungen, Gewicht)",
+    "DSGVO-Basics: Einwilligung, Datenexport und -löschung, EU-Hosting",
+    "Freemium-Paywall via RevenueCat; Medikamentenspiegel-Kurve erst nach MVP"
+  ],
+  "tech_stack": "Expo (React Native) für iOS/Android, Supabase (Region Frankfurt) für Auth/DB mit RLS, RevenueCat für Abos, serverlose PDF-Erzeugung (z. B. Edge Function) oder clientseitig; kein HealthKit/Health Connect im MVP; lokale Verschlüsselung optional/Local-first erwägen.",
+  "growth_channels": [
+    "Founder-led Kurzvideos auf TikTok/Instagram ohne Nennung von Arzneimittelnamen und ohne Heilversprechen",
+    "App-Store-Optimierung mit deutschen Keywords wie 'Abnehm-Tagebuch' und 'Injektionstagebuch' (Wettbewerb unklar)",
+    "SEO-Ratgeber zu Nebenwirkungen, Protein und Arztgespräch ohne Dosisangaben",
+    "Ehrliche Teilnahme in deutschen Foren/Facebook-Gruppen (Existenz und Werbeverbote nicht belegt)",
+    "Product-Hunt/Indie-Hacker-DE für erste Nutzer (nicht belegt, nur Einschätzung)"
+  ],
+  "kill_risks": [
+    "Medikamentenspiegel-Kurve wird als Medizinprodukt (MDR Regel 11, mind. Klasse IIa) gewertet; ohne Kurve fehlt das Kernargument",
+    "HWG-Abmahnungen: Arzneimittelnamen in Store-Texten, Keywords oder Creator-Content; Gerichte (LG München I 2025, LG Berlin 2026) gehen aktiv gegen Abnehmspritzen-Werbung vor",
+    "DSGVO Art. 9 Aufwand (DSFA, AVVs, Einwilligung) und Haftung bei Datenpanne für Solo-Gründer",
+    "Etablierte Gratis-Konkurrenz (MyTherapy mit Lilly-Empfehlung, Shotlee) und Glapp mit gleichem Konzept; keine belegte Lücke",
+    "US-Apps (Shotsy, MeAgain) lokalisieren auf Deutsch; Preisdruck durch Klone und Einmalkauf-Apps",
+    "Ohne Werbebudget und mit eingeschränkten Kanälen bleibt die Reichweite unklar; Store-Keywords umkämpft",
+    "Abhängigkeit vom Selbstzahler-Markt: Lieferengpässe, Preisverfall oder Kassenerstattung (Nutzer wechseln zu DiGA/Kassen-Angeboten) verschieben die Zielgruppe"
+  ],
+  "open_questions": [
+    "Wie viele Nutzer/Downloads erreichen Glapp, Glippy, MyTherapy, Shotlee in DE (Store-Rankings, Bewertungen)?",
+    "Wie hoch ist das Suchvolumen für Begriffe wie 'GLP-1 Tracker', 'Abnehmspritze Tagebuch' (Google Trends, ASO-Tools)?",
+    "Wie bewertet ein Anwalt die Spiegelkurve und das Nebenwirkungs-Tagebuch nach MDR und HWG?",
+    "Zahlen DE-Nutzer tatsächlich ca. 7 €/Monat für einen Tracker, wenn MyTherapy und Shotlee gratis sind (Smoke-Test/Landingpage mit Warteliste)?",
+    "Welche DE-Communities (Facebook-Gruppen, Foren, gutefrage) existieren und erlauben App-Hinweise?",
+    "Wie entwickelt sich die Kassenerstattung (G-BA), und was bedeutet sie für Nutzerzahl und Wettbewerb?",
+    "Wie schneiden Glapp und Glippy in DE bei Bewertungen ab und was kritisieren Nutzer konkret?"
+  ],
+  "confidence": "niedrig"
+}

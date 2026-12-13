@@ -1,0 +1,57 @@
+{
+  "name": "pflegekreis",
+  "verdict": "pivot",
+  "strongest_counterargument": "Der Kern des Produkts (Angehörige einladen, Aufgaben und Termine teilen, Checklisten) gibt es in Deutschland schon mehrfach kostenlos: von Nui Care als DAK Pflege-App (laut DAK auch für Nicht-DAK-Versicherte), als AOK-Pflege-App samt KI-Pflegegradassistent (AOK Bayern, Nov. 2026) und als ADAC Pflege-Assistent, dazu gratis von fabel (Aufgaben an Familie, Freunde und Helfer verteilen). Ein Indie-Abo für 5–7 €/Monat konkurriert also mit gleichwertigen Gratis-Apps mit Kassen-Vertrieb, und die Scorecard rechnet selbst nur mit unter 500 € Umsatz im Monat.",
+  "verified_claims": [
+    "Nui Care steckt hinter der DAK Pflege-App, die laut DAK auch für Versicherte anderer Kassen kostenlos ist, hinter der AOK(-Bayern)-Pflege-App und hinter dem ADAC Pflege-Assistenten (für ADAC-Mitglieder kostenlos). Die Einschätzung competition_gap 3 ist eher noch zu hoch.",
+    "fabel (Hamburg, 1,3 Mio. EUR Pre-Seed, Jan. 2025) ist kostenlos im iOS App Store, verteilt Aufgaben an Familie, Freunde und Helfer, hat Medikamentenerinnerungen und richtet sich ausdrücklich auch an Krankenkassen und Arbeitgeber (B2B2C). Damit ist der B2B-Hebel aus der Scorecard ebenfalls besetzt.",
+    "Das DiPA-Verzeichnis ist weiterhin leer: Laut DiPAV-Änderungsverordnung (Referentenentwurf, Stand 19.06.2026) und DAK (07/2026) ist noch keine DiPA gelistet. Für 2026/27 gibt es also keinen Erlösweg über Pflegekassen-Erstattung.",
+    "Entlastungsbetrag 131 EUR/Monat, kein eigener Antrag nötig, verfällt monatsweise bzw. wird übertragen. Das bestätigt, dass Inhalte gepflegt werden müssen und dass es ein reales 'Geld liegt liegen'-Problem gibt.",
+    "Hinweis zum Vorgehen: Mehr als 7 Suchen waren nicht möglich (Suchbudget erschöpft). Die Pivot-Nische (Widerspruchs-Dienste) ist deshalb nicht direkt auf Konkurrenz geprüft."
+  ],
+  "refuted_claims": [
+    "Annahme 'Nui Care nur für Versicherte von AOK Bayern, DAK und ADAC': falsch. Die DAK-Variante ist kassenunabhängig kostenlos, ein Vertriebsnachteil von Nui durch Kassenbindung besteht also kaum.",
+    "Die verbleibende Lücke 'freie, kassenunabhängige App mit tieferen Pflegegrad-Abläufen' ist weitgehend geschlossen: Die DAK-App ist kassenunabhängig, und die AOK Bayern hat einen kostenlosen KI-Pflegegradassistenten von Nui gestartet.",
+    "fabel 'nur iOS, Funktionsumfang nicht verifiziert': Der Funktionsumfang ist jetzt belegt (Aufgaben, Medikamente, Familie/Helfer-Team, gratis) und deckt den MVP-Kern von pflegekreis ab."
+  ],
+  "overlooked_competitors": [
+    "AOK Bayern KI-Pflegegradassistent (Nui) – kostenlose Pflegegrad-Selbsteinschätzung, also genau die 'Bürokratie'-Funktion",
+    "ADAC Pflege-Assistent (Nui) – mit Marktplatz für Dienstleister, Reichweite über rund 21 Mio. ADAC-Mitglieder",
+    "edith.care (Edithcare GmbH) – digitale Pflegeassistenz für Angehörige und Pflegekassen; aktueller Status unklar",
+    "ich pflege (iOS) – weitere Angehörigen-App im App Store",
+    "pflegetipp, box4pflege – Apps für Pflegehilfsmittel-Anträge (Pflegebox, 42 EUR/Monat), automatischer Antrag an die Pflegekasse, durch Hersteller finanziert und für Nutzer gratis",
+    "pme Familienservice und andere Eldercare-Dienstleister (Portal 'Mein Familienservice', vom Arbeitgeber bezahlte Pflegeberatung), dazu betriebliche Pflegelotsen und PflegeGuides (Hessen). Das besetzt den B2B-Arbeitgeberkanal",
+    "Kostenlose Pflegeberatung nach § 7a SGB XI (compass für Privatversicherte, Pflegestützpunkte mit eigenen Checklisten, z. B. Nürnberg) – menschliche Gratis-Alternative für die Bürokratie",
+    "Status quo: WhatsApp-Gruppe plus geteilter Google-Kalender oder Notion – kostenlos, schon installiert, auch für 70-Jährige vertraut. Der eigentliche Gegner ist die Gewohnheit, nicht eine App"
+  ],
+  "score_adjustments": [
+    "competition_gap: 3 -> 2, weil Nui (DAK, kassenunabhängig gratis), die AOK mit KI-Pflegegradassistent, ADAC und fabel (gratis) den MVP-Kern komplett abdecken und eine 'freie, kassenunabhängige' Lücke nicht besteht",
+    "monetization: 3 -> 2, weil alle direkten Wettbewerber gratis sind, DiPA-Erstattung bis mindestens 2027 ausfällt (Verzeichnis leer) und Arbeitgeber-Budgets bereits an pme, Pflegelotsen und fabel-B2B gehen",
+    "organic_growth: 5 -> 4, weil Kassen und ADAC Millionen Mitglieder direkt ansprechen und der Einladungseffekt auf 2–5 Personen pro Familie begrenzt ist",
+    "demand_de: 5 bleibt, weil die Nachfrage nach dem Problem besteht, die nach einer weiteren App aber nicht belegt ist",
+    "vibe_codability: 7 bleibt, weil die Prüfung das nicht widerlegt"
+  ],
+  "pivot_suggestion": "Weg von der Koordinations-App, hin zum 'Pflegegeld-Rückholer': ein schmales Web-Tool ohne App, ohne Konto und ohne Familien-Netzwerkeffekt. Erstens ein Widerspruchs-Assistent bei abgelehntem oder zu niedrigem Pflegegrad: Frist 1 Monat, Gutachten-Punkte durchgehen, fertiges Schreiben als PDF. Zweitens ein Rechner für nicht abgerufene Leistungen: Entlastungsbetrag 131 EUR/Monat mit Übertrag, Verhinderungs- und Kurzzeitpflege, Pflegehilfsmittel 42 EUR, mit Musterschreiben. Das ist ein akuter, terminierter Schmerz mit einem klaren Euro-Gegenwert, und dafür zahlen Menschen eher einmalig (z. B. 29–49 EUR pro Widerspruchspaket) als monatlich für eine Koordinations-App. Die Kassen-Apps haben hier einen Interessenkonflikt: Die Kasse ist der Widerspruchsgegner. Risiken: Rechtsdienstleistungsgesetz (keine Einzelfall-Rechtsberatung, nur Vorlagen und Selbsthilfe), dazu bestehende Widerspruchs-Dienste und Pflegeberater, die wegen des Suchbudgets nicht geprüft wurden.",
+  "first_validation_step": "Eine Landingpage bauen ('Pflegegrad abgelehnt oder zu niedrig? Widerspruch in 15 Minuten, Frist 1 Monat'), mit 'Jetzt für 29 EUR vorbestellen' (Stripe-Payment-Link oder Fake-Door mit E-Mail-Erfassung) und einem kostenlosen Leistungs-Check als Lead-Magnet. Dafür 7 Tage lang Google Ads auf 'Pflegegrad Widerspruch' und 'Pflegegrad abgelehnt' schalten (100–150 EUR) und zusätzlich mit Erlaubnis der Moderatoren in 2–3 Facebook-Gruppen für pflegende Angehörige posten. Erfolgskriterium: mindestens 3 % Klicks auf 'Vorbestellen' bzw. mindestens 5 echte Zahlungen. Parallel dazu 10 Angehörige fragen, ob sie für die Koordinations-App überhaupt etwas zahlen würden, als Kontrollgruppe gegen die ursprüngliche Idee.",
+  "sources": [
+    "https://www.dak.de/dak/leistungen/dak-apps/dak-pflege-app-der-mobile-helfer-fuer-den-alltag_13026",
+    "https://apps.apple.com/de/app/dak-pflege-app/id6503693968",
+    "https://www.aok.de/pp/bayern/pm/ki-fuer-die-pflege-aok-bayern-startet-neue-digitale-angebote/",
+    "https://www.aok.de/pk/bayern/nui-ki-pflegegradassistent/",
+    "https://www.adac.de/services/apps/pflegeassistent/faq/",
+    "https://www.munich-startup.de/103531/nui-care-und-adac-starten-digitalen-pflege-assistenten/",
+    "https://apps.apple.com/de/app/fabel/id1637888434",
+    "https://www.startbase.de/news/fabel-sichert-13-millionen-euro-pre-seed/",
+    "https://www.hamburg-startups.net/fabel-for-a-better-everyday-life",
+    "https://apps.apple.com/de/app/ich-pflege/id1634026149",
+    "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Gesetze_und_Verordnungen/GuV/D/1_DiPAV-AendVO_RefE_final.pdf",
+    "https://www.dak.de/dak/leistungen/pflege/digitale-pflegeanwendungen_93544",
+    "https://www.verbraucherzentrale.de/node/13449",
+    "https://www.t-online.de/gesundheit/id_85823302/antrag-zu-pflegeleistungen-abgelehnt-das-ist-zu-tun.html",
+    "https://apps.apple.com/de/app/pflegetipp/id6745246386",
+    "https://www.startbase.de/organization/edith-care/",
+    "https://www.deutsche-startups.de/2021/12/08/careship-exit-insolvenz/",
+    "https://www.redeker.de/en/pme-family-service",
+    "https://pflegestuetzpunkt.nuernberg.de/wp-content/uploads/2026/03/Checkliste-Antrag-Pflegegrad.pdf"
+  ]
+}
