@@ -47,7 +47,57 @@ wo es darauf ankommt.
 Ideen mit zu niedriger Bau-, Wachstums- oder Regulierungsnote bekommen eine **K.-o.-Warnung** und
 gehen nicht zuerst ins Red Team. Gewichte, Märkte und Schwellen stehen in `scout/config.py`.
 
-## Installation
+## Variante A: Mit deinem Claude-Abo (Pro/Max) – empfohlen
+
+Diese Variante läuft in **Claude Code** und verbraucht dein Abo-Kontingent statt API-Guthaben.
+Ein Haupt-Agent steuert die Pipeline, die Unteragenten in `.claude/agents/` erledigen die Suchen:
+
+| Unteragent | Modell | Aufgabe |
+|---|---|---|
+| `scout` | Haiku | Stufe 1: Märkte durchsuchen |
+| `dimension-researcher` | Haiku | Stufe 3: je ein Blickwinkel pro Idee |
+| `analyst` | Sonnet | Stufe 4: Scorecard |
+| `red-team` | wie Hauptsitzung | Stufe 5: Gegenprüfung mit Websuche |
+
+Shortlist (Stufe 2) und Endbericht (Stufe 6) schreibt die Hauptsitzung selbst.
+
+```bash
+npm install -g @anthropic-ai/claude-code   # falls noch nicht installiert
+cd app-scout
+claude                                      # einmalig mit dem Claude-Konto anmelden
+```
+
+In Claude Code dann:
+
+```
+/app-scout                         # Standardlauf: 6 Scouts, 6 Ideen, 3 Finalisten
+/app-scout schnell                 # kleiner Testlauf
+/app-scout groß Fokus: Finanzen & Verträge
+/app-scout weiter                  # unterbrochenen Lauf fortsetzen
+```
+
+**Kontingent:** Das Pro-Kontingent wird in 5-Stunden-Fenstern und zusätzlich wöchentlich
+begrenzt. Ein Standardlauf startet rund 40 Unteragenten mit Websuche. Ob er in ein Fenster
+passt, hängt vom Rechercheumfang ab. Fang deshalb mit `schnell` an. Ist das Kontingent
+erschöpft, liegt jedes fertige Teilergebnis schon als Datei vor; im nächsten Fenster setzt
+`/app-scout weiter` genau dort fort. Mit `/usage` siehst du, wie viel noch übrig ist.
+
+Ohne Interaktion, z. B. per Cronjob einmal täglich:
+
+```bash
+cd app-scout && claude -p "/app-scout weiter"
+```
+
+`.claude/settings.json` erlaubt dafür Websuche, Webseitenabrufe, Dateien in `runs/` und das
+Bewertungsskript ohne Rückfrage.
+
+## Variante B: Über die Claude API (separat abgerechnet)
+
+Die Python-Version in `scout/` ruft die Claude API direkt auf. Sie ist schneller und stärker
+parallelisiert, wird aber **nicht** über das Pro-Abo abgerechnet, sondern über API-Guthaben
+in der Claude Console.
+
+## Installation (Variante B)
 
 ```bash
 cd app-scout
@@ -62,7 +112,7 @@ ant auth login                      # Browser-Anmeldung über die Claude Console
 export ANTHROPIC_API_KEY=sk-ant-…   # oder ein API-Key aus console.anthropic.com
 ```
 
-## Benutzung
+## Benutzung (Variante B)
 
 ```bash
 # Erst kostenlos testen, ob alles läuft (keine API-Aufrufe)
