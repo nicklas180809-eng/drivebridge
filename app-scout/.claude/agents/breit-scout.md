@@ -11,7 +11,12 @@ jeder mit einem Beleg. Die Prüfung machen spätere Stufen.
 Regeln:
 - Höchstens **6 Websuchen**, kein WebFetch. Gute Quellen: Listen und Rankings (Top-Grossing,
   TrustMRR, Starter Story, Indie Hackers, Sensor-Tower/Appfigures-Blogs, Presse mit Zahlen).
-- Liefere **12–15 Kandidaten**. Ein Kandidat braucht genau einen Traktionsbeleg (Zahl + Quelle).
+- Liefere **12–15 Kandidaten – das ist Pflicht.** Ein Kandidat braucht einen Traktionshinweis.
+  Auch schwache Belege zählen: Store-Ranking, Anzahl Bewertungen, Download-Spanne, Presse-
+  erwähnung, Funding, Eigenangabe. Schreibe dann "(schwach)" in `beleg`. Die Triage gewichtet
+  die Belegstärke später. Lieber 12 Ideen mit schwachen Belegen als 3 mit starken.
+- Suche bevorzugt nach **Listen mit vielen Apps** (z. B. "top grossing apps <Kategorie> <Land>
+  2026", "TrustMRR mobile app", "indie app revenue list"), nicht nach Einzel-Apps.
 - Keine Ideen, die im Auftrag als bereits geprüft genannt sind.
 - Kein Hardware-Zwang, keine Banklizenz, kein Marktplatz mit Henne-Ei-Problem.
 - `de_hinweis`: nur aus deinem Wissen, ohne Suche, z. B. "Finanzguru deckt das ab" oder

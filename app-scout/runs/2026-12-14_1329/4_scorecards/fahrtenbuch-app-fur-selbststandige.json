@@ -1,0 +1,55 @@
+{"name": "Fahrtenbuch-App für Selbstständige",
+ "one_liner": "Automatische Fahrtenerfassung per Smartphone-GPS ohne Hardware, mit manipulationssicherem Verlauf und Steuer-Export für Selbstständige mit Firmenwagen.",
+ "scores": {
+  "problem_severity": {"score": 6, "reasoning": "Das Steuerargument ist real (Fahrtenbuch statt 1-%-Regel kann den Privatanteil senken), aber das Problem betrifft nur Selbstständige mit Firmenwagen. Deren Anzahl ist nicht belegt (Bestandszahlen nicht gefunden). Das Problem wird zudem bereits von mehreren Produkten gelöst."},
+  "demand_de": {"score": 4, "reasoning": "Nachfrage ist nur plausibel, nicht belegt: keine Keyword-Daten, keine Foren-Auswertung, kein Firmenwagen-Bestand. Belegt sind nur steigende E-Auto-Neuzulassungen (19,1 %) und der US-Vorbildbeleg (MileIQ Top-Grossing). Der Vorbildbeleg ist laut Schnellcheck nur teilweise bestätigt. MileIQ-Angebot in DE nicht belegt."},
+  "competition_gap": {"score": 3, "reasoning": "Der Markt ist nicht leer: Vimcar (1.142 Trustedshops-Bewertungen, Lexware-Partnerschaft), WISO, Driverslog Pro (ca. 1,99 €/Monat, reine GPS-App), Accountable und weitere. Die Lücke liegt nur in der Positionierung (reine GPS-App mit nachweisbarer Unveränderbarkeit). Vimcar-Kritik an Erfassungsgenauigkeit und Support bietet einen Angriffspunkt."},
+  "monetization": {"score": 5, "reasoning": "Steuerersparnis stützt die Zahlungsbereitschaft, und Abo ist wiederkehrend. Der Preisanker ist aber unklar: Driverslog bei ca. 2 €/Monat, Vimcar bei 20-25 € inkl. Hardware und Flotte. Die Shortlist-Angabe von 6 $ für MileIQ ist veraltet (jetzt ca. 12-14 $). Der Spielraum für Einzelne liegt vermutlich bei 4-8 €/Monat (Einschätzung, nicht belegt)."},
+  "vibe_codability": {"score": 6, "reasoning": "Technisch machbar mit React Native/Expo und Backend. Hintergrund-Standort braucht einen Development Build, Bewegungserkennung, Akkuoptimierung und eine App-Review-Hürde (Always-Location wird oft abgelehnt). Hash-Verkettung und Storno-Logik sind überschaubar. Zwei Wochen sind für ein zuverlässiges MVP knapp, weil Zuverlässigkeit der Fahrterkennung das Kernversprechen ist."},
+  "organic_growth": {"score": 4, "reasoning": "SEO-Suchergebnisse werden von Großanbietern (Pleo, Lexware, netzwelt) dominiert. Keine Suchvolumina belegt. Ein Fahrtenbuch-Generator oder Steuerrechner als Lead-Magnet und Steuerberater-Empfehlungen sind plausible Kanäle, aber nicht getestet. Creator-Kanäle nicht recherchiert."},
+  "regulatory_ease": {"score": 4, "reasoning": "Keine Lizenz nötig und keine amtliche Zertifizierung, aber erhebliche Risiken: Anerkennung entscheidet das Finanzamt im Einzelfall, 'finanzamtsicher' als Werbeaussage birgt UWG-Risiko, und die BFH-/FG-Rechtsprechung verlangt Unveränderbarkeit. Standortdaten sind DSGVO-relevant (DSFA prüfen). Der Widerspruch zur 7-Tage-Nachtragsfrist (BMF) gegenüber unmittelbarer Eintragung (IHK) ist ungeklärt."},
+  "timing": {"score": 5, "reasoning": "Rückenwind durch E-Auto-Wachstum und Digitalisierung, die Firmenwagen-Neuzulassungen sinken jedoch (-12,2 % im H1 2025). Es gibt keinen belegten Auslöser für genau jetzt. Ein Urteil zu Smartphone-Fahrtenbuch-Apps steht aus, was Unsicherheit und Chance zugleich ist."}
+ },
+ "german_competitors": [
+  "Vimcar (Lexware-Fahrtenbuch) – Marktführer mit OBD-Hardware, ca. 20-25 €/Monat pro Fahrzeug, 1.142 Trustedshops-Bewertungen, Kritik an fehlenden Fahrten und Support",
+  "Driverslog Pro – reine GPS-App, ca. 1,99 €/Monat, direkter Konkurrent im Preis, Schwächen nicht geprüft",
+  "WISO Fahrtenbuch – Windows-Software mit mobiler Komponente, 19,99 € pro Jahr, eher Desktop",
+  "Accountable – Finanz-App für Selbstständige, im Schnellcheck genannt, Fahrtenbuch-Funktion nicht geprüft",
+  "Fahrtenbuch (Stefan Meyer, iOS) – GoBD-Export laut Schnellcheck, in Recherche nicht verifizierbar",
+  "Autologg / Ortungplus – genannt, nicht geprüft"
+ ],
+ "pricing_hypothesis": "ca. 5-7 €/Monat oder 49-59 €/Jahr als Abo für Solo-Selbstständige, Gratisstufe mit begrenzter Fahrtenzahl (nach MileIQ-Vorbild); Hypothese, nicht validiert",
+ "revenue_potential": "Grobe Schätzung nach 12 Monaten: 300-1.000 zahlende Nutzer x ca. 55 €/Jahr = ca. 16.000-55.000 € Jahresumsatz (ARR). Annahme ohne Beleg: 5-8 % Conversion von 5.000-12.000 Installationen über organische Kanäle. Es gibt keine belegten Marktzahlen, die Spanne ist daher unsicher.",
+ "mvp_scope": [
+  "Automatische Fahrterkennung (Bewegungserkennung plus GPS während der Fahrt) mit Hintergrund-Standort",
+  "Fahrtzweck, Geschäftspartner und Ziel per Schnellauswahl und Vorschlägen nachtragen",
+  "Unveränderbare Speicherung: Hash-Verkettung, Änderungen nur als Storno mit Zeitstempel und Änderungsprotokoll",
+  "Privatfahrten ausschaltbar und Löschfristen, Einwilligung und Datenschutzhinweise",
+  "Export als PDF und CSV mit Prüfsumme für Finanzamt und Steuerberater",
+  "Steuerrechner (Fahrtenbuch vs. 1-%-Regel) als Onboarding und Lead-Magnet"
+ ],
+ "tech_stack": "React Native mit Expo (Development Build), expo-location und Bewegungserkennung, Supabase oder Firebase Backend mit Serverzeitstempel, PDF-Erzeugung serverseitig, RevenueCat für Abos",
+ "growth_channels": [
+  "SEO mit Fahrtenbuch-Steuerrechner und Generator als kostenloses Tool (nur mit Long-Tail-Keywords, Volumina vorab prüfen)",
+  "Steuer-Creator auf YouTube und TikTok mit Rechenbeispiel 'So sparst du X € Steuer'",
+  "Empfehlungen über Steuerberater mit CSV-Export",
+  "Vergleichsseiten und Foren (gutefrage.net, r/de, Selbstständigen-Communities) als Antwortkanal",
+  "App-Store-Optimierung für 'Fahrtenbuch'"
+ ],
+ "kill_risks": [
+  "Zuverlässigkeit der Fahrterkennung: verlorene oder falsche Fahrten zerstören Vertrauen (Hauptkritik an Vimcar)",
+  "Das Finanzamt erkennt eine reine Smartphone-App im Einzelfall nicht an; ohne Rechtsprechung fehlt ein belastbarer Nachweis, und 'anerkannt' darf nicht beworben werden (UWG)",
+  "Apple lehnt Always-Location ab oder App-Review verzögert den Start",
+  "Preisdruck durch Driverslog (ca. 2 €/Monat) und Lexware/Vimcar mit großem Vertrieb",
+  "SEO-Kanal von Großanbietern dominiert; ohne Werbebudget bleibt Reichweite fraglich",
+  "DSGVO-Auflagen für Standortdaten und Aufwand für DSFA"
+ ],
+ "open_questions": [
+  "Wie viele Selbstständige mit Firmenwagen gibt es (Destatis, KBA-Halterstruktur)?",
+  "Wie hoch sind die Suchvolumina für 'Fahrtenbuch App' und verwandte Keywords?",
+  "Was sagt das BMF-Schreiben vom 03.03.2022 selbst zur 7-Tage-Frist, und wie wird der Widerspruch zur IHK-Aussage aufgelöst?",
+  "Wie gut sind Driverslog Pro, Accountable und Fahrtenbuch (Stefan Meyer) tatsächlich (Funktionen, Bewertungen, Preise)?",
+  "Ist das MileIQ-Vorbild (Umsatz, Übernahmesumme) belastbar, und gibt es MileIQ in DE?",
+  "Zahlen Selbstständige 5-7 €/Monat, wenn Driverslog ca. 2 € kostet? Zahlungsbereitschaft per Landingpage-Test prüfen."
+ ],
+ "confidence": "niedrig"}

@@ -1,0 +1,1036 @@
+[
+ {
+  "name": "Englisch-Sprachlern-App (Alltag)",
+  "vorbild": [
+   "Duolingo",
+   "Speak",
+   "Learna"
+  ],
+  "land": "USA",
+  "problem": "Englisch im Alltag lernen per Audio und Dialog",
+  "modell": "Abo ca. 10 $/Monat",
+  "beleg": "#1 US iOS Education Top-Grossing bei Duolingo (Marlvel, 24.03.2026); Speak auf Platz 3 (Appfigures)",
+  "url": "https://marlvel.ai/rankings/us/ios/education-grossing/2026-03-24",
+  "de_hinweis": "Babbel, Busuu bekannt; Duolingo am DE-Markt stark",
+  "quelle": "01_us-indie",
+  "id": "englisch-sprachlern-app",
+  "auch_gefunden_von": [
+   "01_us-indie"
+  ]
+ },
+ {
+  "name": "Fahrtenbuch-App für Selbstständige",
+  "vorbild": [
+   "MileIQ"
+  ],
+  "land": "USA",
+  "problem": "Geschäftsfahrten automatisch erfassen für Steuer",
+  "modell": "Abo ca. 6 $/Monat",
+  "beleg": "#1 US iOS Finance Top-Grossing (Marlvel, 16.03.2026); auch im Aug-2026-Snapshot oben",
+  "url": "https://marlvel.ai/rankings/us/ios/finance-grossing/2026-03-16",
+  "de_hinweis": "Fahrtenbuch-Apps existieren, Konkurrenz unbekannt",
+  "quelle": "01_us-indie",
+  "id": "fahrtenbuch-app-fur-selbststandige"
+ },
+ {
+  "name": "Budget-App mit Abo-Erkennung",
+  "vorbild": [
+   "Rocket Money",
+   "YNAB"
+  ],
+  "land": "USA",
+  "problem": "Ausgaben und wiederkehrende Abos im Blick behalten",
+  "modell": "Abo ca. 8–15 $/Monat",
+  "beleg": "Abo-Budgetapps in US-Grossing-Charts, Renewals zählen (schwach, Quelle fasst Chart zusammen)",
+  "url": "https://marlvel.ai/rankings/us/ios/finance-grossing/2026-03-09",
+  "de_hinweis": "Finanzguru deckt das ab",
+  "quelle": "01_us-indie",
+  "id": "budget-app-mit-abo-erkennung"
+ },
+ {
+  "name": "Ausgaben-Tracker mit Creator-Marketing",
+  "vorbild": [
+   "Mon ai"
+  ],
+  "land": "USA",
+  "problem": "Ausgaben per Foto oder Sprache erfassen",
+  "modell": "Abo oder Einmalkauf",
+  "beleg": "Solo-Gründer, später über 35k $ MRR nach Video-Kampagne (schwach, Starter Story, undatiert)",
+  "url": "https://www.starterstory.com/ideas/ios-app/success-stories",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_us-indie",
+  "id": "ausgaben-tracker-mit-creator-marketing"
+ },
+ {
+  "name": "Offline-Karten-App für Wanderer",
+  "vorbild": [
+   "Momego"
+  ],
+  "land": "USA",
+  "problem": "Karten und Routen ohne Mobilfunk nutzen",
+  "modell": "Einmalkauf oder Abo",
+  "beleg": "Solo-Gründer auf 30k $ MRR (schwach, Starter Story, undatiert)",
+  "url": "https://www.starterstory.com/ideas/ios-app/success-stories",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_us-indie",
+  "id": "offline-karten-app-fur-wanderer"
+ },
+ {
+  "name": "Wecker mit Aufgabe vor dem Stoppen",
+  "vorbild": [
+   "Alarm-Clock-Apps"
+  ],
+  "land": "USA",
+  "problem": "Aufwachen erzwingen durch Mathe- oder Foto-Aufgabe",
+  "modell": "Einmalkauf 3 €",
+  "beleg": "Ein Wecker-App-Projekt bei 261 $ MRR im RevenueCat-Hackathon (schwach)",
+  "url": "https://pricepush.app/blog/shipaton-2026-data",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_us-indie",
+  "id": "wecker-mit-aufgabe-vor-dem"
+ },
+ {
+  "name": "KI-Kalender mit Terminplanung",
+  "vorbild": [
+   "Kalender-Apps mit KI-Scheduling"
+  ],
+  "land": "USA",
+  "problem": "Termine automatisch in freie Slots legen",
+  "modell": "Abo ca. 8 $/Monat",
+  "beleg": "Blog-Aussage: KI-Kalender konvertieren gut (schwach, Einzelquelle ohne Daten)",
+  "url": "https://appsops.store/news/h1-2026-app-economy-close-category-winners-h2-outlook",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_us-indie",
+  "id": "ki-kalender-mit-terminplanung"
+ },
+ {
+  "name": "KI-Schreibassistent für Mails",
+  "vorbild": [
+   "AI-Writing-Apps"
+  ],
+  "land": "USA",
+  "problem": "Antworten und Texte schneller formulieren",
+  "modell": "Abo ca. 10 $/Monat",
+  "beleg": "Blog H1 2026: KI-Schreibtools mit hoher Conversion (schwach, ohne Zahlen)",
+  "url": "https://appsops.store/news/h1-2026-app-economy-close-category-winners-h2-outlook",
+  "de_hinweis": "DE-Konkurrenz vorhanden, Umfang unbekannt",
+  "quelle": "01_us-indie",
+  "id": "ki-schreibassistent-fur-mails"
+ },
+ {
+  "name": "PDF-Editor mit KI-Funktionen",
+  "vorbild": [
+   "PDF-Editoren"
+  ],
+  "land": "USA",
+  "problem": "PDFs bearbeiten, unterschreiben, zusammenführen",
+  "modell": "Abo ca. 8 $/Monat",
+  "beleg": "Blog H1 2026: PDF-Editoren konvertieren Free-User stark (schwach, Einzelquelle)",
+  "url": "https://appsops.store/news/h1-2026-app-economy-close-category-winners-h2-outlook",
+  "de_hinweis": "PDF-Expert-Konkurrenz bekannt",
+  "quelle": "01_us-indie",
+  "id": "pdf-editor-mit-ki-funktionen"
+ },
+ {
+  "name": "Fitness-Coaching-App für iOS",
+  "vorbild": [
+   "unbekannte iOS-Fitness-Apps"
+  ],
+  "land": "USA",
+  "problem": "Trainingspläne und Fortschritt ohne Studio",
+  "modell": "Abo",
+  "beleg": "Zwei TrustMRR-Listings mit ca. 77–80k $ MRR, 2026 (schwach, Zuordnung zu Apps unklar)",
+  "url": "https://trustmrr.com",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_us-indie",
+  "id": "fitness-coaching-app-fur-ios"
+ },
+ {
+  "name": "Innenraum-KI für Wohnungsplanung",
+  "vorbild": [
+   "Interiores AI"
+  ],
+  "land": "USA",
+  "problem": "Zimmer mit KI neu einrichten oder umgestalten",
+  "modell": "Abo oder Kredite",
+  "beleg": "TrustMRR-Ranking #2774 (schwach, kein Umsatz angegeben)",
+  "url": "https://trustmrr.com/startup/interiores-ai",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_us-indie",
+  "id": "innenraum-ki-fur-wohnungsplanung"
+ },
+ {
+  "name": "Rezept-App mit Wochenplan",
+  "vorbild": [
+   "ReciMe: Recipes & Meal Planner"
+  ],
+  "land": "USA",
+  "problem": "Rezepte sammeln und Wochenplan mit Einkaufsliste",
+  "modell": "Abo ca. 5 $/Monat",
+  "beleg": "#1 US iOS Food & Drink Top-Grossing (Marlvel, 18.03.2026)",
+  "url": "https://marlvel.ai/rankings/us/ios/food-drink-grossing/2026-03-18",
+  "de_hinweis": "Chefkoch bekannt; nah an bereits geprüftem Prospekt-Mealplan",
+  "quelle": "01_us-indie",
+  "id": "rezept-app-mit-wochenplan"
+ },
+ {
+  "name": "Kochrezept-Abo mit Kuratierung",
+  "vorbild": [
+   "NYT Cooking"
+  ],
+  "land": "USA",
+  "problem": "Geprüfte Rezepte für schnelle Mahlzeiten",
+  "modell": "Abo ca. 5 $/Monat",
+  "beleg": "#1 US Google Play Food & Drink Top-Grossing (AppBrain, undatiert, schwach)",
+  "url": "https://www.appbrain.com/stats/appstore-rankings/top_grossing/food_and_drink/us",
+  "de_hinweis": "Chefkoch bekannt",
+  "quelle": "01_us-indie",
+  "id": "kochrezept-abo-mit-kuratierung"
+ },
+ {
+  "name": "Prüfungsvorbereitung für Berufsexamen",
+  "vorbild": [
+   "Pocket Prep",
+   "ATI TEAS Exam Prep"
+  ],
+  "land": "USA",
+  "problem": "Fragenbank und Lernpläne für Berufsexamen",
+  "modell": "Abo ca. 15 $/Monat",
+  "beleg": "Mehrere Lern-Apps in US Top-Grossing Education (AppBrain, Jan 2026, schwach)",
+  "url": "https://www.appbrain.com/stats/appstore-rankings/top_grossing/education/us",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_us-indie",
+  "id": "prufungsvorbereitung-fur-berufsexamen"
+ },
+ {
+  "name": "Bus- und Bahn-Tracker für Pendler",
+  "vorbild": [
+   "Momego"
+  ],
+  "land": "USA",
+  "problem": "Bus- und Bahnverbindungen im Alltag tracken",
+  "modell": "unklar (Abo vermutet)",
+  "beleg": "30k $ MRR, solo (Starter Story, o. J.)",
+  "url": "https://www.starterstory.com/stories/how-i-built-a-30k-month-mobile-app",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_mrr",
+  "id": "bus-und-bahn-tracker-fur"
+ },
+ {
+  "name": "Manifestations-App",
+  "vorbild": [
+   "Stella (Hot High Priestess)"
+  ],
+  "land": "USA",
+  "problem": "Manifestieren als tägliche Praxis (Details unklar)",
+  "modell": "unklar (Abo vermutet)",
+  "beleg": "300k $ MRR in 2 Monaten, laut Podcast-Zusammenfassung (unverifiziert)",
+  "url": "https://rosetta.to/u/starterstory/topic/entrepreneurship/2026",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_mrr",
+  "id": "manifestations-app"
+ },
+ {
+  "name": "Atemübungs-App (Breathwork)",
+  "vorbild": [
+   "Breathwork-App (Starter Story, Nov. 2025)"
+  ],
+  "land": "USA",
+  "problem": "Geführte Atemübungen per App",
+  "modell": "Abo mit RevenueCat",
+  "beleg": "85k $ MRR-Fall, solo-Build (Starter Story, 2025)",
+  "url": "https://podscan.fm/e/ep_b54prpq6n7vkxe6l",
+  "de_hinweis": "Atem-Apps (z. B. Breathwrk) bekannt",
+  "quelle": "02_mrr",
+  "id": "atemubungs-app"
+ },
+ {
+  "name": "iPhone-App (Steven Cravotta)",
+  "vorbild": [
+   "Cravotta-iPhone-App"
+  ],
+  "land": "USA",
+  "problem": "unbekannt, Details in Zusammenfassung dünn",
+  "modell": "unbekannt",
+  "beleg": "40k $/Monat (Starter Story, o. J.)",
+  "url": "https://bulletpointpodcast.pages.dev/starterstory/how-i-built-it-40k-month-iphone-app",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_mrr",
+  "id": "iphone-app"
+ },
+ {
+  "name": "Personal-Best-App",
+  "vorbild": [
+   "Personal Best"
+  ],
+  "land": "USA",
+  "problem": "unbekannt, Kategorie im Beitrag nicht genannt",
+  "modell": "unbekannt",
+  "beleg": "5k $ MRR, 500k Downloads, 50k MAU (Indie Hackers, 2026)",
+  "url": "https://www.indiehackers.com/post/JhX6p14De0nagI0j1Xg1",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_mrr",
+  "id": "personal-best-app"
+ },
+ {
+  "name": "Ausgaben-Tracker-App",
+  "vorbild": [
+   "Mon AI"
+  ],
+  "land": "USA",
+  "problem": "Ausgaben erfassen und auswerten",
+  "modell": "unklar (Abo vermutet)",
+  "beleg": "ca. 13k $ MRR nach Creator-Deal (Starter Story, 2026)",
+  "url": "https://www.starterstory.com/ideas/app/success-stories",
+  "de_hinweis": "Finanzguru deckt das ab",
+  "quelle": "02_mrr",
+  "id": "ausgaben-tracker-app"
+ },
+ {
+  "name": "Indie-App mit Plattformrisiko",
+  "vorbild": [
+   "unbekannte Mobile-App"
+  ],
+  "land": "USA",
+  "problem": "unbekannt, Beitrag handelt von Plattformrisiko",
+  "modell": "unbekannt",
+  "beleg": "9k $/Monat, danach 1,5k (Indie Hackers, o. J.)",
+  "url": "https://www.indiehackers.com/post/jChJ6O2CpPMaLCa4NypB",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_mrr",
+  "id": "indie-app-mit-plattformrisiko"
+ },
+ {
+  "name": "iOS-Fitness-App (verifiziert)",
+  "vorbild": [
+   "TrustMRR mobile-app-1"
+  ],
+  "land": "USA",
+  "problem": "Fitness-App für iOS (Details im Listing)",
+  "modell": "Abo, 86 aktive Subs (RevenueCat-verifiziert)",
+  "beleg": "14k $ MRR (TrustMRR, Stand März 2026)",
+  "url": "https://trustmrr.com/startup/mobile-app-1",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_mrr",
+  "id": "ios-fitness-app"
+ },
+ {
+  "name": "iOS-Fitness-App (Top-Listing)",
+  "vorbild": [
+   "TrustMRR paddle-business-18"
+  ],
+  "land": "USA",
+  "problem": "Fitness-App für iOS (Details im Listing)",
+  "modell": "unbekannt (Abo vermutet)",
+  "beleg": "80k $ MRR, 127k $ 30-Tage-Umsatz (TrustMRR, Stand Juli 2026)",
+  "url": "https://trustmrr.com/startup/paddle-business-18?metric=mrr",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_mrr",
+  "id": "ios-fitness-app-2"
+ },
+ {
+  "name": "Vokabel-App für Sprachlerner",
+  "vorbild": [
+   "WordPal"
+  ],
+  "land": "USA",
+  "problem": "Wortschatz lernen per App",
+  "modell": "Abo",
+  "beleg": "100k $/Monat, bootstrapped (RevenueCat, o. J.)",
+  "url": "https://www.revenuecat.com/blog/growth/wordpal-growth-story.md",
+  "de_hinweis": "Babbel, Anki bekannt",
+  "quelle": "02_mrr",
+  "id": "vokabel-app-fur-sprachlerner"
+ },
+ {
+  "name": "Ski- und Snowsport-App",
+  "vorbild": [
+   "Slopes"
+  ],
+  "land": "USA",
+  "problem": "Wintersport-Erfassung für Skifahrer (Details im Interview)",
+  "modell": "Abo",
+  "beleg": "1 Mio $ ARR, solo (RevenueCat, Interview)",
+  "url": "https://www.revenuecat.com/blog/growth/slopes-from-indie-side-hustle-to-1m-in-arr-and-an-apple-design-award.md",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_mrr",
+  "id": "ski-und-snowsport-app"
+ },
+ {
+  "name": "Nischen-App (Kopie einer Idee)",
+  "vorbild": [
+   "unbekannte Mobile-App"
+  ],
+  "land": "USA",
+  "problem": "unbekannt, laut Titel Kopie einer bewährten Idee",
+  "modell": "unbekannt",
+  "beleg": "50k $/Monat (Starter Story, o. J.)",
+  "url": "https://www.starterstory.com/stories/i-copied-a-proven-app-idea-now-i-make-50k-month",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_mrr",
+  "id": "nischen-app",
+  "auch_gefunden_von": [
+   "02_mrr"
+  ]
+ },
+ {
+  "name": "KI-Astrologie-Tageshoroskop",
+  "vorbild": [
+   "Starla"
+  ],
+  "land": "unbekannt (global)",
+  "problem": "Tägliche persönliche Horoskope per KI, Viral über TikTok",
+  "modell": "unbekannt (Quelle nennt keinen Preis)",
+  "beleg": "2,2 Mio. Nutzer, Downloads Peak >100k/Tag (Appfigures-Schätzung, Jun 2025)",
+  "url": "https://appfigures.com/resources/insights/20250711?f=1",
+  "de_hinweis": "unbekannt (Astro-Apps aus USA bekannt, DE-Lage nicht recherchiert)",
+  "quelle": "03_tiktok",
+  "id": "ki-astrologie-tageshoroskop"
+ },
+ {
+  "name": "Geld verdienen mit Angeboten",
+  "vorbild": [
+   "Freecash"
+  ],
+  "land": "USA",
+  "problem": "Belohnungen für Apps testen und Angebote abschließen",
+  "modell": "kostenlos, vermutlich Provision je Angebot (nicht verifiziert)",
+  "beleg": "~876k Downloads Okt 2025, TikTok-Ads auf Platz 1 US App Store (Appfigures-Schätzung)",
+  "url": "https://appfigures.com/resources/insights/freecash-tricked-tiktok-top-app-store",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_tiktok",
+  "id": "geld-verdienen-mit-angeboten"
+ },
+ {
+  "name": "Kurzvideo-App für Clips",
+  "vorbild": [
+   "Clapper"
+  ],
+  "land": "USA",
+  "problem": "Kurze Videoclips erstellen und teilen als TikTok-Ersatz",
+  "modell": "unbekannt",
+  "beleg": "+646k Downloads im Jan 2025 nach TikTok-Verbot (Appfigures)",
+  "url": "https://appfigures.com/resources/insights/20250117/1-no-more-tiktok-this-is-where-tiktokers-are-going",
+  "de_hinweis": "unbekannt (Social-Netzwerk, Netzwerkeffekt als Hürde für spätere Prüfung)",
+  "quelle": "03_tiktok",
+  "id": "kurzvideo-app-fur-clips"
+ },
+ {
+  "name": "Lifestyle-Feed mit Shopping-Tipps",
+  "vorbild": [
+   "RedNote (Xiaohongshu)"
+  ],
+  "land": "China/USA",
+  "problem": "Lifestyle-Beiträge und Produkttipps in einem Feed",
+  "modell": "Werbung/Shopping (vermutlich)",
+  "beleg": "260k US-Downloads Anfang 2025, +867% zum Vorjahr (Appfigures via Decrypt)",
+  "url": "https://decrypt.co/301023?p=301023",
+  "de_hinweis": "unbekannt (Social-Netzwerk, Netzwerkeffekt als Hürde für spätere Prüfung)",
+  "quelle": "03_tiktok",
+  "id": "lifestyle-feed-mit-shopping-tipps"
+ },
+ {
+  "name": "Video-Netzwerk als TikTok-Alternative",
+  "vorbild": [
+   "UpScrolled"
+  ],
+  "land": "USA",
+  "problem": "Kurzvideo-Community für Nutzer, die TikTok verlassen",
+  "modell": "unbekannt",
+  "beleg": "~140k Downloads Jan 2026 nach TikTok-Ausfall, vorher <500/Tag (Yahoo News, Quelle ist Zusammenfassung)",
+  "url": "https://sg.news.yahoo.com/people-uninstalling-tiktok-downloading-indie-233345004.html",
+  "de_hinweis": "unbekannt (Social-Netzwerk, Netzwerkeffekt als Hürde für spätere Prüfung)",
+  "quelle": "03_tiktok",
+  "id": "video-netzwerk-als-tiktok-alternative"
+ },
+ {
+  "name": "Lokaler Messenger-Neustart",
+  "vorbild": [
+   "Arattai"
+  ],
+  "land": "Indien",
+  "problem": "Alternativer Messenger als Ersatz für eine dominante Chat-App",
+  "modell": "kostenlos (vermutlich)",
+  "beleg": "~350k Anmeldungen in 3 Tagen, Sep 2025 (Wikipedia, nicht gegen Appfigures geprüft)",
+  "url": "https://en.wikipedia.org/wiki/Arattai",
+  "de_hinweis": "unbekannt (Messenger-Netzwerkeffekt als Hürde für spätere Prüfung)",
+  "quelle": "03_tiktok",
+  "id": "lokaler-messenger-neustart"
+ },
+ {
+  "name": "KI-Fahrraddesign-Webapp",
+  "vorbild": [
+   "Ride FX"
+  ],
+  "land": "unbekannt",
+  "problem": "Fahrräder per KI entwerfen, Gestaltung ohne Designkenntnisse",
+  "modell": "Einzelverkäufe/Designs (vermutlich, nicht verifiziert)",
+  "beleg": "94.400 $ Umsatz seit Launch, bester Tag 22.700 $, TikTok-Ads (Bericht via indianeagle, CNBC-Zitat)",
+  "url": "https://www.indianeagle.com/traveldiary/evan-coxon-ai-side-hustle-ride-fx",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_tiktok",
+  "id": "ki-fahrraddesign-webapp"
+ },
+ {
+  "name": "Paar-Tagesritual-App",
+  "vorbild": [
+   "Flame"
+  ],
+  "land": "unbekannt",
+  "problem": "Gemeinsame tägliche Rituale für Paare in der App",
+  "modell": "Abo (vermutlich)",
+  "beleg": "3k auf 10k $ MRR in unter 8 Monaten, ~58 Mio. organische Views (YouTube-Video, Gründer-Angabe)",
+  "url": "https://www.youtube.com/watch?v=EfMsBbIDCVs",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_tiktok",
+  "id": "paar-tagesritual-app"
+ },
+ {
+  "name": "Stella (Produkt unklar)",
+  "vorbild": [
+   "Stella"
+  ],
+  "land": "unbekannt",
+  "problem": "Produkt laut Quelle nicht beschrieben, vor Prüfung klären",
+  "modell": "unbekannt",
+  "beleg": "Launch bis ~340-360k $ MRR in ca. 2 Monaten (StealWhatWorks, Sep 2026, Zusammenfassung)",
+  "url": "https://stealwhatworks.com/blogs/news/indie-apps-gained-most-revenue",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_tiktok",
+  "id": "stella"
+ },
+ {
+  "name": "Halo KI-App (Produkt unklar)",
+  "vorbild": [
+   "Halo AI"
+  ],
+  "land": "unbekannt",
+  "problem": "Produkt laut Quelle nicht beschrieben, vor Prüfung klären",
+  "modell": "unbekannt",
+  "beleg": "300k $ MRR in 45 Tagen (StealWhatWorks, Sep 2026, Zusammenfassung)",
+  "url": "https://stealwhatworks.com/blogs/news/indie-apps-gained-most-revenue",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_tiktok",
+  "id": "halo-ki-app"
+ },
+ {
+  "name": "TikTok-Viralitäts-Analyse-Tool",
+  "vorbild": [
+   "ViralIQ"
+  ],
+  "land": "unbekannt",
+  "problem": "Viralpotenzial von TikTok-, Reels- und Shorts-Videos vorab schätzen",
+  "modell": "Abo (Preis unbekannt)",
+  "beleg": "406 $ MRR (TrustMRR, Okt 2026, selbst gemeldet)",
+  "url": "https://trustmrr.com/startup/viraliq",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_tiktok",
+  "id": "tiktok-viralitats-analyse-tool"
+ },
+ {
+  "name": "Dumbphone-Modus-App",
+  "vorbild": [
+   "Dumbphone (Michael Tigas)"
+  ],
+  "land": "unbekannt",
+  "problem": "Handynutzung reduzieren durch minimalistischen Telefonmodus",
+  "modell": "unbekannt",
+  "beleg": "20k Downloads, 9k $ MRR in 78 Tagen, TikTok-Videos 2,4 Mio. Views (Shortimize-Blog, Datum unklar)",
+  "url": "https://www.shortimize.com/blog/20k-downloads-and-9k-mrr-in-78-days-how-this-indie-app-turned-minimalism-into-millions-of-views",
+  "de_hinweis": "unbekannt (thematisch nah an Focus-Friend, vor Prüfung abgrenzen)",
+  "quelle": "03_tiktok",
+  "id": "dumbphone-modus-app"
+ },
+ {
+  "name": "Ausgaben-Tracker mit Kontoanbindung",
+  "vorbild": [
+   "ExpensePad: Spending Tracker"
+  ],
+  "land": "UK",
+  "problem": "Alltagsausgaben ohne Tabellen im Blick behalten",
+  "modell": "Abo, Preis nicht belegt",
+  "beleg": "Top-100 Finanz-Paid-Charts UK, Rang 14 (schwach, Similarweb, Jan 2026)",
+  "url": "https://www.similarweb.com/top-apps/apple/united-kingdom/finance/top-paid/trending",
+  "de_hinweis": "Finanzguru, Outbank decken das ab",
+  "quelle": "04_uk",
+  "id": "ausgaben-tracker-mit-kontoanbindung"
+ },
+ {
+  "name": "Persönlicher Finanzmanager für Alltag",
+  "vorbild": [
+   "Money Pro: Personal Finance"
+  ],
+  "land": "UK",
+  "problem": "Einnahmen, Ausgaben und Sparziele in einer App planen",
+  "modell": "Abo, Preis nicht belegt",
+  "beleg": "Steigend in Similarweb-Finanzcharts UK (schwach, Jan 2026)",
+  "url": "https://www.similarweb.com/top-apps/apple/united-kingdom/finance/top-paid/trending",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_uk",
+  "id": "personlicher-finanzmanager-fur-alltag"
+ },
+ {
+  "name": "Steuer-Helfer für Privatpersonen UK",
+  "vorbild": [
+   "UK Tax Tool"
+  ],
+  "land": "UK",
+  "problem": "Steuerfragen und Berechnungen ohne Steuerberater klären",
+  "modell": "Abo oder Einmalkauf, nicht belegt",
+  "beleg": "Steigend in Similarweb-Finanzcharts UK (schwach, Jan 2026)",
+  "url": "https://www.similarweb.com/top-apps/apple/united-kingdom/finance/top-paid/trending",
+  "de_hinweis": "Taxfix deckt Angestellte ab, Rest unbekannt",
+  "quelle": "04_uk",
+  "id": "steuer-helfer-fur-privatpersonen-uk"
+ },
+ {
+  "name": "Steuer-App für Selbstständige und Vermieter",
+  "vorbild": [
+   "TapTax"
+  ],
+  "land": "UK",
+  "problem": "Selbstständige und Vermieter rechnen Steuern mobil ab",
+  "modell": "Abo in GBP, Preis nicht belegt",
+  "beleg": "Listing auf TrustMRR mit GBP-Preisen, keine MRR-Zahl sichtbar (schwach)",
+  "url": "https://trustmrr.com/startup/taptax",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_uk",
+  "id": "steuer-app-fur-selbststandige-und"
+ },
+ {
+  "name": "Haushalts-KI für Familienverwaltung",
+  "vorbild": [
+   "Nous (London)"
+  ],
+  "land": "UK",
+  "problem": "Familie erledigt Rechnungen, Abos und Behördenpost per KI",
+  "modell": "Abo, Preis unbekannt",
+  "beleg": "Finanzierung 17 Mio $ laut Startup-Verzeichnis (schwach, keine Umsatzangabe)",
+  "url": "https://projectstartups.com/pages/consumer-united-kingdom/",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_uk",
+  "id": "haushalts-ki-fur-familienverwaltung"
+ },
+ {
+  "name": "Familien-Organizer mit Kalender und Einkaufsliste",
+  "vorbild": [
+   "Cozi"
+  ],
+  "land": "USA",
+  "problem": "Familientermine, Einkauf und Essensplan an einem Ort",
+  "modell": "Gratis plus Gold-Abo ca. 30 $/Jahr",
+  "beleg": "Ratgeber-Nennung, Gold-Preis 29,99 $ (schwach, keine Nutzerzahl)",
+  "url": "unbekannt (Ratgeber-Snippet ohne URL)",
+  "de_hinweis": "Google Kalender und Familien-Apps als Basis, Rest unbekannt",
+  "quelle": "04_uk",
+  "id": "familien-organizer-mit-kalender-und"
+ },
+ {
+  "name": "Co-Parenting-Organizer für getrennte Eltern",
+  "vorbild": [
+   "ParenThing"
+  ],
+  "land": "UK",
+  "problem": "Getrennte Eltern koordinieren Termine, Kosten und Kommunikation",
+  "modell": "Abo, nicht belegt",
+  "beleg": "Verzeichnis nennt UK und Irland als Kernmärkte (schwach, keine Zahl)",
+  "url": "https://www.itechguides.com/products/parenthing/",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_uk",
+  "id": "co-parenting-organizer-fur-getrennte"
+ },
+ {
+  "name": "Taschengeld-App für Kinder",
+  "vorbild": [
+   "Greenlight"
+  ],
+  "land": "USA",
+  "problem": "Kinder lernen mit Taschengeld-Karte und Sparzielen umgehen",
+  "modell": "Familien-Abo, Preis nicht belegt",
+  "beleg": "In Eltern-Ratgeber März 2026 gelistet (schwach, US-fokussiert)",
+  "url": "https://americanspcc.org/useful-apps-parents-should-download-in-2026/",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_uk",
+  "id": "taschengeld-app-fur-kinder"
+ },
+ {
+  "name": "Vorbereitung auf den Einbürgerungstest UK",
+  "vorbild": [
+   "Britpass: Life in the UK Test"
+  ],
+  "land": "UK",
+  "problem": "Migranten lernen für den Einbürgerungstest",
+  "modell": "Abo, Preis nicht belegt",
+  "beleg": "6 aktive Abos, seit Dez 2025 getrackt (schwach, TrustMRR)",
+  "url": "https://trustmrr.com/startup/britpass-life-in-the-uk-test-ios-android-app",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_uk",
+  "id": "vorbereitung-auf-den-einburgerungstest-uk"
+ },
+ {
+  "name": "KI-Innenarchitektur für Wohnungen",
+  "vorbild": [
+   "Interiores AI"
+  ],
+  "land": "unbekannt",
+  "problem": "Raumgestaltung per Foto und KI-Entwurf",
+  "modell": "Abo, Preis nicht belegt",
+  "beleg": "TrustMRR-Rang 2774 (schwach, keine Zahl im Snippet)",
+  "url": "https://trustmrr.com/startup/interiores-ai",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_uk",
+  "id": "ki-innenarchitektur-fur-wohnungen"
+ },
+ {
+  "name": "Immobiliensuche mit Alarm für Irland",
+  "vorbild": [
+   "Daft.ie"
+  ],
+  "land": "Irland",
+  "problem": "Mietwohnungen in Irland schnell finden und benachrichtigt werden",
+  "modell": "Werbung und Premium-Listings, nicht belegt",
+  "beleg": "In Apple-Irland-Charts im Home-Umfeld sichtbar (schwach, nur Chart-Platzierung)",
+  "url": "https://apps.apple.com/ie/iphone/charts",
+  "de_hinweis": "unbekannt, Irland-spezifisch",
+  "quelle": "04_uk",
+  "id": "immobiliensuche-mit-alarm-fur-irland"
+ },
+ {
+  "name": "Zyklus- und Fruchtbarkeitskalender",
+  "vorbild": [
+   "Ovulation Calendar & Fertility"
+  ],
+  "land": "UK/Irland",
+  "problem": "Zyklus verfolgen und fruchtbare Tage im Blick behalten",
+  "modell": "Abo, nicht belegt",
+  "beleg": "Steigend in Similarweb-Parenting-Charts Irland, Android (schwach, Feb 2026)",
+  "url": "https://www.similarweb.com/top-apps/google/ireland/parenting/trending/",
+  "de_hinweis": "Clue, Flo, Zyklus-Apps vorhanden",
+  "quelle": "04_uk",
+  "id": "zyklus-und-fruchtbarkeitskalender"
+ },
+ {
+  "name": "Paket-Sammelpunkt und Versand-Tracking",
+  "vorbild": [
+   "InPost UK"
+  ],
+  "land": "UK",
+  "problem": "Pakete finden, abholen und Versand verfolgen",
+  "modell": "Gratis, Einnahmen über Dienst",
+  "beleg": "Platz 13 im UK-Top-Free-Chart Okt 2026 (schwach, Lifestyle-Kategorie)",
+  "url": "https://www.selectra.co.uk/mobile/news/most-downloaded-free-apps-this-week-5-october-2026",
+  "de_hinweis": "DHL, DPD-Apps decken Teile ab",
+  "quelle": "04_uk",
+  "id": "paket-sammelpunkt-und-versand-tracking"
+ },
+ {
+  "name": "Geschenke-Wunschliste teilen",
+  "vorbild": [
+   "GoWish"
+  ],
+  "land": "UK",
+  "problem": "Wunschlisten für Geburtstage und Feiertage teilen",
+  "modell": "Gratis mit Werbung oder Affiliate, nicht belegt",
+  "beleg": "Platz 15 im UK-Top-Free-Chart Okt 2026, Kategorie Lifestyle (schwach)",
+  "url": "https://www.selectra.co.uk/mobile/news/most-downloaded-free-apps-this-week-5-october-2026",
+  "de_hinweis": "Amazon-Wunschliste, Wunschliste-Apps vorhanden",
+  "quelle": "04_uk",
+  "id": "geschenke-wunschliste-teilen"
+ },
+ {
+  "name": "Kindersicherung und Bildschirmzeit",
+  "vorbild": [
+   "Kids360"
+  ],
+  "land": "UK/Irland",
+  "problem": "Eltern begrenzen Bildschirmzeit und Inhalte auf Geräten der Kinder",
+  "modell": "Abo, nicht belegt",
+  "beleg": "Im Irland-Parenting-Chart rückläufig, Capterra-Listing (schwach)",
+  "url": "https://www.capterra.ie/software/1106693/Kids360",
+  "de_hinweis": "Google Family Link, Apple Bildschirmzeit",
+  "quelle": "04_uk",
+  "id": "kindersicherung-und-bildschirmzeit"
+ },
+ {
+  "name": "Digitaler Behördenzugang per Ausweis-App",
+  "vorbild": [
+   "CieID"
+  ],
+  "land": "Italien",
+  "problem": "Zugang zu Behördendiensten per Ausweis-Chip am Smartphone",
+  "modell": "kostenlos, staatlich (kein Abo-Beleg)",
+  "beleg": ">5 Mio. Downloads Google Play (42matters, undatiert); Platz 2 Gratis-Charts iPhone IT 2026 (Smartworld)",
+  "url": "https://www.smartworld.it/news/cieid-classifica-app-store-italia-2026.html",
+  "de_hinweis": "AusweisApp2 (offiziell, nicht kommerziell) deckt Teile ab",
+  "quelle": "05_suedeuropa",
+  "id": "digitaler-behordenzugang-per-ausweis-app"
+ },
+ {
+  "name": "Login-Hub für Behördendienste",
+  "vorbild": [
+   "Cl@ve"
+  ],
+  "land": "Spanien",
+  "problem": "Ein Login für alle staatlichen Online-Dienste per App",
+  "modell": "kostenlos, staatlich (kein Abo-Beleg)",
+  "beleg": "Platz 4 Top-Gratis-Charts iPhone ES 2026 (Applesfera)",
+  "url": "https://www.applesfera.com/app-store/apps-descargadas-2026-iphone-espana-dicen-mucho-nosotros-chatgpt-va-primera",
+  "de_hinweis": "AusweisApp2 / BundID-Login, staatlich",
+  "quelle": "05_suedeuropa",
+  "id": "login-hub-fur-behordendienste"
+ },
+ {
+  "name": "Meditations-App mit Tagesroutinen",
+  "vorbild": [
+   "Petit BamBou"
+  ],
+  "land": "Frankreich",
+  "problem": "Kurze geführte Meditationen für Alltag und Schlaf",
+  "modell": "Freemium-Abo (Preis nicht geprüft)",
+  "beleg": "12 Mio. Nutzer in 191 Ländern, Mehrheit in FR (lessentieldeleco, 2025)",
+  "url": "https://lessentieldeleco.fr/274-meditation-appli-petit-bambou/",
+  "de_hinweis": "Headspace, Calm, Medito sind bekannt; DE-Pendant unbekannt",
+  "quelle": "05_suedeuropa",
+  "id": "meditations-app-mit-tagesroutinen"
+ },
+ {
+  "name": "Dokumenten-Scanner mit Cloud-Ablage",
+  "vorbild": [
+   "Genius Scan"
+  ],
+  "land": "Frankreich",
+  "problem": "Papier am Handy scannen, als PDF ablegen und teilen",
+  "modell": "Freemium-Abo (Preis nicht geprüft)",
+  "beleg": "1 Mrd. Scans 2026, +24 % MAU im Jahresvergleich (lebigdata, 2026)",
+  "url": "https://www.lebigdata.fr/application-scan-confidentialite-genius-franchit",
+  "de_hinweis": "Adobe Scan, Microsoft Lens, CamScanner bekannt",
+  "quelle": "05_suedeuropa",
+  "id": "dokumenten-scanner-mit-cloud-ablage"
+ },
+ {
+  "name": "Haushalts-App gegen Mental Load",
+  "vorbild": [
+   "MéliMélo"
+  ],
+  "land": "Frankreich",
+  "problem": "Aufgaben, Einkauf und Termine im Haushalt gemeinsam organisieren",
+  "modell": "unbekannt",
+  "beleg": "25.000 Nutzer seit Lancierung Ende 2025 (Lyon Capitale); Hinweis: 2 Gründer",
+  "url": "https://www.lyoncapitale.fr/actualite/reduire-la-charge-mentale-melimelo-cette-application-lyonnaise-qui-compte-remettre-de-l-ordre-dans-les-foyers",
+  "de_hinweis": "FamilyWall, Cozi ähnlich; DE-Pendant unbekannt",
+  "quelle": "05_suedeuropa",
+  "id": "haushalts-app-gegen-mental-load"
+ },
+ {
+  "name": "Malbuch-App für Erwachsene",
+  "vorbild": [
+   "Happy Color"
+  ],
+  "land": "Frankreich",
+  "problem": "Ausmalbilder nach Zahlen zur Entspannung am Abend",
+  "modell": "unbekannt (Kauf/Abo nicht geprüft)",
+  "beleg": "Platz 1 Apple App Store FR, Juli 2025 (Pixalate)",
+  "url": "https://www.pixalate.com/blog/pixalates-july-2025-top-grossing-mobile-and-ctv-apps-in-emea",
+  "de_hinweis": "Malbuch-Apps allgemein bekannt; konkretes DE-Pendant unbekannt",
+  "quelle": "05_suedeuropa",
+  "id": "malbuch-app-fur-erwachsene"
+ },
+ {
+  "name": "Mediathek-App für Lokalnachrichten",
+  "vorbild": [
+   "RaiPlay"
+  ],
+  "land": "Italien",
+  "problem": "Gebündelte Live- und On-Demand-Inhalte eines Senders",
+  "modell": "kostenlos, Werbung/Rundfunkbeitrag (öffentlich-rechtlich)",
+  "beleg": ">10 Mio. Downloads Google Play (42matters, undatiert)",
+  "url": "https://42matters.com/top-grossing-mobile-apps-italy",
+  "de_hinweis": "ARD/ZDF-Mediathek ähnlich; öffentlich-rechtlich, geringe Übertragbarkeit",
+  "quelle": "05_suedeuropa",
+  "id": "mediathek-app-fur-lokalnachrichten"
+ },
+ {
+  "name": "Familien-Haushaltsorganisation mit Abo",
+  "vorbild": [
+   "Homzie"
+  ],
+  "land": "unbekannt",
+  "problem": "Familienkalender, Aufgaben, Einkaufsliste und Essensplanung an einem Ort",
+  "modell": "Abo (Preis nicht geprüft)",
+  "beleg": "924 $ MRR, 271 aktive Abos (TrustMRR, Stand Nov 2026) (schwach, Standort unklar)",
+  "url": "https://trustmrr.com/startup/homzie",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_nordics-nl",
+  "id": "familien-haushaltsorganisation-mit-abo"
+ },
+ {
+  "name": "Gemeinsame Haushaltsverwaltung für Paare",
+  "vorbild": [
+   "OneHaus",
+   "Haus"
+  ],
+  "land": "unbekannt",
+  "problem": "Kalender, Aufgaben, Einkauf und Haushaltsorga für Paare in einer App",
+  "modell": "Abo",
+  "beleg": "TrustMRR-Listings, Umsatzwerte nicht eindeutig zuordenbar (schwach)",
+  "url": "https://trustmrr.com/startup/onehaus",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_nordics-nl",
+  "id": "gemeinsame-haushaltsverwaltung-fur-paare"
+ },
+ {
+  "name": "Kinder-Routinen mit Punkten und Belohnung",
+  "vorbild": [
+   "Our Family Habits"
+  ],
+  "land": "UK",
+  "problem": "Kinder motivieren, Alltagsroutinen spielerisch erledigen",
+  "modell": "Einmalkauf oder Abo (nicht geprüft)",
+  "beleg": "51 $ Gesamtumsatz, keine aktiven Abos (TrustMRR) (schwach)",
+  "url": "https://trustmrr.com/startup/our-family-habits",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_nordics-nl",
+  "id": "kinder-routinen-mit-punkten-und"
+ },
+ {
+  "name": "Gemeinsame Haushaltskasse für Paare",
+  "vorbild": [
+   "BudgetHub"
+  ],
+  "land": "Schweiz",
+  "problem": "Gemeinsame Ausgaben und Budget von Paaren und Familien teilen",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "Launch Feb 2026 auf Product Hunt, keine Zahlen (schwach)",
+  "url": "https://www.producthunt.com/products/budgethub/launches",
+  "de_hinweis": "Finanzguru/Outbank decken Budget ab (Wissen)",
+  "quelle": "06_nordics-nl",
+  "id": "gemeinsame-haushaltskasse-fur-paare"
+ },
+ {
+  "name": "Abo-Tracker mit Familienprofilen",
+  "vorbild": [
+   "SubsTracker"
+  ],
+  "land": "Dänemark",
+  "problem": "Alle Abos der Familie sehen und Kosten kündigen",
+  "modell": "Abo oder Einmalkauf (nicht geprüft)",
+  "beleg": "App-Store-Listing, keine Nutzerzahlen (schwach)",
+  "url": "https://apps.apple.com/dk/app/substracker/id6752960454",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_nordics-nl",
+  "id": "abo-tracker-mit-familienprofilen"
+ },
+ {
+  "name": "Haushaltsbudget-Planer für Schweden",
+  "vorbild": [
+   "Buddy: Budget Planner"
+  ],
+  "land": "Schweden",
+  "problem": "Monatsbudget und Ausgaben im Alltag planen",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "355 aktive Nutzer Q4 2025, Umsatzspitze 378 $ Dez. (Sensor Tower) (schwach)",
+  "url": "https://sensortower.com/blog/2025-q4-unified-top-5-personal-finance-budgeting-and-planning-revenue-se-63e363f0e1714cfff1979caa",
+  "de_hinweis": "Finanzguru/Outbank decken Budget ab (Wissen)",
+  "quelle": "06_nordics-nl",
+  "id": "haushaltsbudget-planer-fur-schweden"
+ },
+ {
+  "name": "Wochen-Budget-App mit Nutzerfokus Schweden",
+  "vorbild": [
+   "Fleur"
+  ],
+  "land": "Schweden",
+  "problem": "Ausgaben im Alltag erfassen und überblicken",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "ca. 3K WAU Ende Dez 2025 (Sensor Tower) (schwach)",
+  "url": "https://sensortower.com/blog/2025-q4-unified-top-5-personal-finance-budgeting-and-planning-units-se-63e363f0e1714cfff1979caa",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_nordics-nl",
+  "id": "wochen-budget-app-mit-nutzerfokus"
+ },
+ {
+  "name": "Budget-App Schweden mit Kategorien",
+  "vorbild": [
+   "Spendee",
+   "Fast Budget"
+  ],
+  "land": "Schweden",
+  "problem": "Ausgaben kategorisieren und Budgets setzen",
+  "modell": "Abo oder Einmalkauf (nicht geprüft)",
+  "beleg": "in Schweden Top-5-Budget-Charts Q2 2025 (Sensor Tower) (schwach)",
+  "url": "https://sensortower.com/blog/2025-q2-unified-top-5-personal%20finance%20budgeting%20and%20planning-revenue-se-63e363f0e1714cfff1979caa",
+  "de_hinweis": "Finanzguru/Outbank decken Budget ab (Wissen)",
+  "quelle": "06_nordics-nl",
+  "id": "budget-app-schweden-mit-kategorien"
+ },
+ {
+  "name": "Schwedische Banking-nahe Finanz-App (Swedbank-Beteiligung)",
+  "vorbild": [
+   "unbekannt (Swedbank-Beteiligung)"
+  ],
+  "land": "Schweden",
+  "problem": "Alltagsfinanzen für Privatkunden, Name im Artikel nicht genannt",
+  "modell": "unbekannt",
+  "beleg": "50.000 Nutzer, Swedbank investiert 15 Mio. SEK (Realtid, Juli 2026); App nicht identifiziert",
+  "url": "https://www.realtid.se/bors-finans/swedbank-investerar-15-miljoner-i-fintech-app/",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_nordics-nl",
+  "id": "schwedische-banking-nahe-finanz-app"
+ },
+ {
+  "name": "Mehrsprachige Haushaltsbudget-App",
+  "vorbild": [
+   "EasyBudget"
+  ],
+  "land": "unbekannt (Swedisch unterstützt)",
+  "problem": "Einfaches Haushaltsbudget in mehreren Sprachen",
+  "modell": "Abo oder Einmalkauf (nicht geprüft)",
+  "beleg": "App-Store-Listing, keine Zahlen (schwach)",
+  "url": "https://apps.apple.com/pl/app/easybudget/id6446150580",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_nordics-nl",
+  "id": "mehrsprachige-haushaltsbudget-app"
+ },
+ {
+  "name": "Gemeinsame Wunschliste für Paare",
+  "vorbild": [
+   "Twodo Couples Bucket List"
+  ],
+  "land": "unbekannt",
+  "problem": "Paare teilen gemeinsame Ziele und Erlebnisse",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "TrustMRR-Listing, Umsatzwerte nicht eindeutig (schwach)",
+  "url": "https://trustmrr.com/startup/twodo-couples-bucket-list?metric=mrr",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_nordics-nl",
+  "id": "gemeinsame-wunschliste-fur-paare"
+ },
+ {
+  "name": "Schnellwachsende NL-Konsumenten-App (zu prüfen)",
+  "vorbild": [
+   "unbekannt aus Sifted-Liste"
+  ],
+  "land": "Niederlande",
+  "problem": "unbekannt, Liste der 20 schnellstwachsenden NL/BE-Startups prüfen",
+  "modell": "unbekannt",
+  "beleg": "Sifted-Ranking Juni 2026, Namen im Snippet nicht sichtbar (schwach)",
+  "url": "https://sifted.eu/articles/the-20-fastest-growing-dutch-and-belgian-startups",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_nordics-nl",
+  "id": "schnellwachsende-nl-konsumenten-app"
+ },
+ {
+  "name": "Familien-Essensplanung mit Einkaufsliste",
+  "vorbild": [
+   "Homzie (Teilfunktion)"
+  ],
+  "land": "unbekannt",
+  "problem": "Wochenmenü planen und direkt in Einkaufsliste übernehmen",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "Teilfunktion im Homzie-Listing, keine eigenen Zahlen (schwach)",
+  "url": "https://trustmrr.com/startup/homzie",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_nordics-nl",
+  "id": "familien-essensplanung-mit-einkaufsliste"
+ }
+]

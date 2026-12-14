@@ -1,0 +1,62 @@
+[
+ {
+  "id": "dumbphone-modus-app",
+  "de_konkurrenz": [
+   "Dumb Phone Modus | Unplugger (DE-Store, gratis mit In-App-Käufen)",
+   "detoxi (Krankenkassen-Angebot, je nach Kasse bis 100 % erstattet)"
+  ],
+  "de_konkurrenz_staerke": 3,
+  "beleg_bestaetigt": "nein",
+  "nachfrage_signal": 2,
+  "luecke": "Keine klare Lücke: gratis deutsche Apps und Kassenangebot decken Bildschirmzeit-Reduktion ab.",
+  "urteil": "stop",
+  "grund": "Gratis deutsche Konkurrenz und Kassenangebot vorhanden; Vorbild-Traktion nicht bestätigt.",
+  "quellen": [
+   "https://apps.apple.com/at/app/dumb-phone-modus-unplugger/id6745948986",
+   "https://www.tk.de/techniker/gesundheit-foerdern/digitale-gesundheit/gesundheits-apps/detoxi-health-app-2201158",
+   "https://apps.apple.com/de/app/detoxi-digital-wellbeing/id6473611641",
+   "https://t3n.de/news/ohne-instagram-und-tiktok-diese-dumbphones-helfen-dir-fokussiert-zu-bleiben-1743543/"
+  ]
+ },
+ {
+  "id": "innenraum-ki-fur-wohnungsplanung",
+  "de_konkurrenz": [
+   "Home AI (4,4 / 3.015 Bew., DE-Store)",
+   "Arch - Zimmer Einrichten (4,4 / 1.570 Bew., DE-Store)",
+   "DecAI, Planner 5D, Homestyler (gratis mit In-App-Käufen)"
+  ],
+  "de_konkurrenz_staerke": 3,
+  "beleg_bestaetigt": "nein",
+  "nachfrage_signal": 2,
+  "luecke": "Keine klare Lücke: viele deutschsprachige Foto-Raumgestalter im Store, teils gratis.",
+  "urteil": "stop",
+  "grund": "Mehrere gut bewertete deutsche Apps; Vorbild-Umsatz nicht belegt.",
+  "quellen": [
+   "https://apps.apple.com/DE/app/id6502747597",
+   "https://apps.apple.com/DE/app/id6446172225",
+   "https://www.zdfheute.de/ratgeber/kuenstliche-intelligenz-raumgestaltung-inneneinrichtung-100.html",
+   "https://similarlabs.com/de/p/interior-ai",
+   "https://hackceleration.com/de/labs/trends/ki-innenarchitektur"
+  ]
+ },
+ {
+  "id": "atemubungs-app",
+  "de_konkurrenz": [
+   "Calma (kostenlos, DE-Store)",
+   "Breath Timer (kostenlos, keine Abos)",
+   "AtemFlow Studio (Basis gratis, 19 €/Monat oder 150 €/Jahr)"
+  ],
+  "de_konkurrenz_staerke": 3,
+  "beleg_bestaetigt": "teilweise",
+  "nachfrage_signal": 1,
+  "luecke": "Keine klare Lücke: kostenlose deutsche Atem-Apps vorhanden; Kassenangebote meist nur für Erkrankte.",
+  "urteil": "stop",
+  "grund": "Gratis-Apps und Kassenangebote vorhanden; Vorbild-Zahlen nur Herstellerangabe.",
+  "quellen": [
+   "https://apps.apple.com/de/app/atemflow-studio/id6467029838",
+   "https://apps.apple.com/us/app/-/id6741214692",
+   "https://bulletpointpodcast.pages.dev/starterstory/our-mobile-app-made-85k-in-8-months",
+   "https://trustmrr.com/startup/breathwork-breathing-exercise"
+  ]
+ }
+]
