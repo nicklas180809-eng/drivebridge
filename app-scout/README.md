@@ -91,6 +91,47 @@ cd app-scout && claude -p "/app-scout weiter"
 `.claude/settings.json` erlaubt dafür Websuche, Webseitenabrufe, Dateien in `runs/` und das
 Bewertungsskript ohne Rückfrage.
 
+### Ideen-Trichter: `/app-trichter` (viele Ideen, wenig Kontingent)
+
+Statt wenige Ideen gründlich zu prüfen, deckt der Trichter **sehr viele Ideen** ab und gibt
+teure Recherche nur für die besten aus:
+
+```
+Breitensuche     12 breit-scouts (Haiku, ≤6 Suchen) ............. ~150 Ideen in Kurzform
+  ↓ Skript       Dubletten + Archiv raus (0 Tokens) ............. ~110 neue
+Triage           3 triage-Agenten à 40 Ideen, OHNE Websuche ...... Score 1–5 + K.-o.-Flags
+  ↓ Skript       Top 15 auswählen (0 Tokens)
+Schnellcheck     5 schnellcheck-Agenten à 3 Ideen, 2 Suchen/Idee . DE-Konkurrenz? Beleg echt?
+  ↓ Skript       Top 3 → Shortlist (0 Tokens)
+Tiefenrecherche  2 Agenten pro Idee (Markt / Business) .......... 6 Berichte
+Scorecards + Red Team (wie /app-scout)  →  BERICHT.md  →  Archiv
+```
+
+```
+/app-trichter                      # Standard: ~150 Ideen → 15 → 3 → 2 Red Team
+/app-trichter schnell              # ~80 Ideen, gut zum Ausprobieren
+/app-trichter groß Fokus: TikTok-Apps
+/app-trichter weiter
+```
+
+Warum das Tokens spart:
+- **Pakete statt Einzelaufträge.** Jeder Agent-Start kostet Grundlast. Ein Triage-Agent
+  bewertet 40 Ideen auf einmal, ein Schnellcheck-Agent 3.
+- **Sortieren im Skript.** `scripts/trichter.py` führt zusammen, entfernt Dubletten, berechnet
+  Scores und schneidet ab. Das kostet keine KI.
+- **Kein Rohdaten-Lesen im Haupt-Agenten.** Er sieht nur die kurze Skriptausgabe, und
+  Unteragenten antworten mit einer Zeile.
+- **Websuche gestaffelt:** in der Triage 0 Suchen, im Schnellcheck 2 pro Idee, in der
+  Tiefenrecherche ≤6 pro Agent.
+- **Ideen-Archiv** (`runs/ideen_archiv.jsonl`): Jede geprüfte Idee landet dort und wird in
+  späteren Läufen automatisch übersprungen. Die 97 Ideen der ersten drei Läufe sind schon drin.
+
+Standard: ca. 32 Agent-Starts für ~150 Ideen. `/app-scout` braucht ca. 39 für 6 Ideen.
+
+Zwischenstand prüfen: `python3 scripts/trichter.py status runs/<ordner>`.
+Tipp: Für Läufe ohne Rückfrage `"Bash(python3 scripts/trichter.py:*)"` in
+`.claude/settings.json` unter `allow` ergänzen.
+
 ## Variante B: Über die Claude API (separat abgerechnet)
 
 Die Python-Version in `scout/` ruft die Claude API direkt auf. Sie ist schneller und stärker
