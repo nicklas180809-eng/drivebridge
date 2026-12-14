@@ -1,0 +1,48 @@
+{"name": "pornofrei",
+ "verdict": "pivot",
+ "strongest_counterargument": "Die Idee braucht genau einen Kanal, TikTok, und genau dort ist nichts belegt: Es fehlen deutsche Creator, Hashtag-Daten und Belege für Quittrs angeblichen TikTok-Weg. Das Thema ist schambesetzt und sexualbezogen, deshalb drohen Drosselung und Shadowban ('adult content'), und Ads sind ausgeschlossen. Gleichzeitig ist der App-Markt mit Dutzenden austauschbaren englischen Streak-Klonen gesättigt (CURE, STOPPA, Delust, Quit Gooning, No Nut, BRAQ …), von denen mindestens einer laut Suchtreffer schon eine deutsche Oberfläche hat. Ein Solo-Gründer ohne Budget hat damit weder einen Verteilungsvorteil noch einen Produktvorteil.",
+ "verified_claims": [
+  "Quittr wächst nach eigenen Angaben stark (laut Dazed fast 2 Mio. Downloads seit Aug. 2024, Saisonspitze Dez.–Feb.). Die Kategorie hat also international echte Nachfrage.",
+  "Es gibt keine deutsch gebaute kommerzielle Ausstiegs-App mit nennenswerter Sichtbarkeit; die Suche 'Pornosucht stoppen App' liefert fast nur englische Apps und Eltern-Filter (FamiSafe, Covenant Eyes).",
+  "Für deutschsprachige NoFap- oder Pornosucht-Creator auf TikTok gibt es weiterhin keinen Beleg. Die Scorecard schätzt organic_growth mit 4 also eher vorsichtig, und das zu Recht.",
+  "Adult content zählt laut gängigen TikTok-Ratgebern (Shopify, Hootsuite) zu den häufigen Shadowban-Gründen. Das Drosselungsrisiko ist plausibel, für Recovery-Inhalte aber nicht spezifisch belegt.",
+  "Quittr-Lokalisierung auf Deutsch: weiterhin weder bestätigt noch widerlegt (UNGEPRÜFT, weil apps.apple.com im Netzwerk dieser Session blockiert ist)."
+ ],
+ "refuted_claims": [
+  "'Englische Vorbilder haben keine belegte deutsche Oberfläche': Laut Suchzusammenfassung erscheint Quit Porn° (Michael Tigas) im Schweizer App Store mit deutscher Oberfläche, STOPPA verkauft Pro-Tarife in Euro, und CURE hat eine deutsche Drittseite (mwm.ai/de). Das Ergebnis stammt aus Suchauszügen; der Store selbst konnte nicht geöffnet werden. Die Recherche widerspricht sich hier selbst (dort hieß es: nur Englisch im DE-Store).",
+  "'Einzige deutschsprachige App ist LoS': Store-Snippets nennen mindestens eine weitere deutsch betitelte App ('Pornosucht stoppen') sowie 'Sucht besiegen Timer'. Die Lücke ist kleiner als behauptet (Details ungeprüft).",
+  "Implizit: 'Deutsch als Sprache ist ein Burggraben.' Die Kategorie besteht aus Dutzenden vibe-codeten Klonen mit identischem Feature-Set (Streak, Panic-Button, Atemübung, Widgets, Blocker). Lokalisierung kostet jeden dieser Wettbewerber einen Nachmittag mit KI-Übersetzung."
+ ],
+ "overlooked_competitors": [
+  "CURE: Quit Porn Addiction (iOS, laut Drittseite ca. 50k Downloads, 4,8 Sterne, deutsche Drittseite mwm.ai/de)",
+  "STOPPA – Quit Porn Now (Euro-Preise im CH-Store)",
+  "Quit Porn° (Michael Tigas), laut Suchauszug mit deutscher Oberfläche im CH-Store (ungeprüft)",
+  "'Pornosucht stoppen' (deutsch betitelte App in den 'ähnliche Apps' von Quit Porn°, ungeprüft)",
+  "Delust, Quit Gooning, Quit PMO: StopBro, Quit Corn, No Nut, BRAQ, NoFap.io (kostenlos, mit Streak-Freeze), Manhood, Porn Addiction Calendar: Klonflut mit identischem Feature-Set",
+  "Eltern- und Filter-Apps als Ersatzlösung: FamiSafe (mit deutschen Ratgeberseiten zu Pornosucht), Covenant Eyes, techlockdown.com (deutsche SEO-Artikel 'Porno aufgeben')"
+ ],
+ "score_adjustments": [
+  "competition_gap: 7 -> 4, weil mindestens eine englische App laut Suchauszug bereits deutsche Oberfläche hat, Dutzende Klone in Euro verkaufen und deutsche Lokalisierung für jeden Wettbewerber trivial ist",
+  "organic_growth: 4 -> 3, weil der Gründer nur TikTok hat, dort aber kein einziger deutscher Creator und kein Quittr-TikTok-Beleg auftaucht und das Thema Shadowban-anfällig ist (adult content)",
+  "demand_de: bleibt 4, weil weiterhin kein deutscher Nachfragebeleg vorliegt; das sozai.app-Transkript mit '750.000 Betroffenen' ist nur eine weitere ungeprüfte Schätzung"
+ ],
+ "pivot_suggestion": "Thema breiter und TikTok-tauglicher fassen: 'Dopamin-Reset' für junge deutsche Männer als Dach-App (Doomscrolling, Gaming, Pornos, Sportwetten, Nikotin-Pouches) mit Streak, Panic-Button und Tagebuch. Pornos bleiben als diskretes Modul in der App, werden auf TikTok aber nicht beworben. Content wie 'Tag 30 Dopamin-Detox' ist ohne Shadowban-Risiko postbar und erreicht eine größere, weniger schambesetzte Zielgruppe. Art. 9 DSGVO betrifft dann nur ein optionales Modul (lokal speichern). Alternative mit weniger Risiko: B2B2C-Partnerschaft mit Suchtberatung und Krankenkasse als Überbrückung der 2–4 Monate Wartezeit. Die passt aber nicht zum Solo- und TikTok-Profil.",
+ "first_validation_step": "7 Tage lang 2 neue deutsche TikTok-Accounts (A: 'ohne Pornos / NoFap', B: 'Dopamin-Reset für Männer') bespielen, je 2–3 Faceless-Slideshows pro Tag ohne explizite Begriffe in Bild und Thumbnail. Bio-Link auf eine Tally- oder Carrd-Warteliste mit sichtbarem Preis (4,99 €/Monat, 39,99 €/Jahr). Gemessen werden Views pro Post, FYP-Anteil oder Shadowban-Signale und Wartelisten-Eintragungen. Kill-Kriterium: unter 1.000 Median-Views oder unter 50 Eintragungen über beide Accounts. Zusätzlich 30 Minuten manuelle Prüfung im deutschen App Store: Sprachen-Feld bei Quittr, Quit Porn°, CURE und STOPPA ansehen und 'Pornosucht' als Suchbegriff testen.",
+ "sources": [
+  "https://www.dazeddigital.com/life-culture/article/70018/1/quitting-porn-addiction-self-improvement-young-men-quittr-app",
+  "https://apps.apple.com/ch/app/quit-porn/id6450371042",
+  "https://apps.apple.com/us/app/id6754204934",
+  "https://mwm.ai/de/apps/cure-quit-porn-addiction/6742135839",
+  "https://apps.apple.com/us/app/-/id6742135839",
+  "https://apps.apple.com/app/id6748623735",
+  "https://apps.apple.com/us/app/id6758883662",
+  "https://play.google.com/store/apps/details?id=com.nonut",
+  "https://play.google.com/store/apps/details?id=com.arin.app",
+  "https://famisafe.wondershare.com/de/block/how-to-stop-porn-addiction-with-parental-control-app.html",
+  "https://www.techlockdown.com/de/artikel/Porno-aufgeben",
+  "https://www.similarweb.com/de/app/google/com.quittrapp.quittr_mobile_application_2/germany",
+  "https://www.shopify.com/blog/tiktok-shadow-ban",
+  "https://blog.hootsuite.com/tiktok-shadowban",
+  "https://scalar.usc.edu/works/seggsed/shadowban-tiktok.1",
+  "https://sozai.app/transcript/men-systematically-made-addicted/"
+ ]}

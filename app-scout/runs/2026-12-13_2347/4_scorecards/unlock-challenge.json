@@ -1,0 +1,60 @@
+{"name": "unlock-challenge",
+ "one_liner": "Die deutsche App, die TikTok und Instagram erst öffnet, wenn du 10 Liegestütze gemacht, eine Seite gelesen oder 5 Vokabeln gelernt hast.",
+ "scores": {
+  "problem_severity": {"score": 7, "reasoning": "Problem stark belegt: DAK 2024/2026 rund jeder vierte 10-17-Jährige mit riskanter oder pathologischer Social-Media-Nutzung, JIM 2025: 68 % fällt Zeitregulierung schwer. Aber Zahlen stammen aus Pressematerial, und die Zielgruppe der Challenge-Sperre (zahlungsfähige Erwachsene und junge Erwachsene) ist nur indirekt belegt."},
+  "demand_de": {"score": 5, "reasoning": "Allgemeiner Wunsch nach weniger Handyzeit belegt (Bitkom Digital Detox über ein Drittel, Deloitte 84 % der 18-24-Jährigen laut Sekundärquelle). Spezifische Nachfrage nach Challenge-Sperren in DE schwach belegt: keine Suchvolumen, keine DE-Presse zur Kategorie, keine DE-Bewertungszahlen."},
+  "competition_gap": {"score": 5, "reasoning": "Im EN-Store dicht besetzt (mindestens 7 Push-up-Klone, Quiz-/Mathe-Sperren, Pushscroll mit rund 17.900 Reviews, Unrot). Opal, one sec, Clearspace und PrayLock sind im DE-Store. In 8 Suchen keine DE-Lokalisierung mit Liegestütze/Lesen/Vokabeln gefunden, aber das ist kein Marktbeweis und Sprache ist ein schwacher Burggraben, da große Apps leicht lokalisieren."},
+  "monetization": {"score": 6, "reasoning": "Vorbilder zeigen Zahlungsbereitschaft (Pushscroll 29,99 $/Jahr, Unrot 40-50k $/Monat und Opal laut Drittschätzungen, Prayer Lock ca. 20k $/Monat Selbstangabe), alles ungeprüft und widersprüchlich. Reviews kritisieren Preis und Pflicht-Abo, Churn bei Blocker-Apps ist hoch und nicht beziffert. DE-Preise sind nur abgeleitet."},
+  "vibe_codability": {"score": 6, "reasoning": "Kamera-Zählung (MediaPipe/Vision) und Wrapper für Screen Time (expo-app-blocker, react-native-device-activity) existieren, iOS-MVP in 3-6 Wochen geschätzt. Bremse: Family-Controls-Entitlement mit unklarer Wartezeit von Wochen bis über einen Monat, Dev-Build statt Expo Go, Android über AccessibilityService riskant. Über der 2-Wochen-Marke."},
+  "organic_growth": {"score": 5, "reasoning": "Der Hook (Zwang vor TikTok, Challenge-Videos) ist plausibel, aber nicht belegt. Das Vorbild Prayer Lock wuchs laut Growth-Seite vor allem über bezahlte TikTok-Ads (Spark Ads, ca. 4 $ pro Trial), nicht organisch. Kein SEO-Hebel erkennbar, App-Store-Suche konkurrenzstark."},
+  "regulatory_ease": {"score": 5, "reasoning": "Keine Lizenz nötig, aber: Kameranutzung und Datenschutz (DSGVO, Videodaten lokal verarbeiten), starke Jugend-Zielgruppe (Jugendschutz, Einwilligung Minderjähriger), Apple-Entitlement-Freigabe und verschärfte Google-Accessibility-Richtlinien sind echte Plattformhürden."},
+  "timing": {"score": 6, "reasoning": "Brainrot und Dopamine-Detox sind in DE-Medien angekommen, DAK-Zahlen 2026 halten das Thema präsent, Kategorie wächst im EN-Store sichtbar (viele neue Klone 2025/26). Gleichzeitig deutet die Klon-Dichte auf ein bereits überfülltes Fenster hin; DE-Trendgröße nicht belegt."}
+ },
+ "german_competitors": [
+  "one sec – DE-Store, 30 Sprachen, Atem-Pause statt Aufgabe, günstig (ca. 2,49 €/Monat), starker Etablierter, könnte Aufgaben ergänzen",
+  "Opal – DE-Store vorhanden, Premium-Preis, großer Anbieter mit Funding, keine Challenge-Mechanik belegt",
+  "Clearspace – DE-Store, Pause-/Blocker-Ansatz, Preisangaben widersprüchlich",
+  "PrayLock – Bible Focus – DE-Store, Gebet als Entsperr-Aufgabe, nur religiöse Nische, Beweis dass das Prinzip auf Deutsch geht",
+  "Ascent – DE-Store, Pause mit Reflexion, keine körperliche Aufgabe",
+  "Stop Scroll, LOCK-IN, Social Limits – DE-Treffer ohne Aufgaben-Mechanik, geringe Überschneidung",
+  "Pushscroll / Unrot – EN-Store, DE-Sprache nicht bestätigt, direkte Konzept-Konkurrenz mit starken Bewertungen, könnten jederzeit lokalisieren"
+ ],
+ "pricing_hypothesis": "3,99-4,99 €/Monat oder 29,99-39,99 €/Jahr, optional Lifetime 39-49 €; Freemium-Kern (eine gesperrte App, eine Aufgabe) mit Abo für mehr Apps und Aufgaben, deutlich unter Pushscroll/Unrot (15-30 $/Monat), da Reviews den Preis kritisieren",
+ "revenue_potential": "Grobe Schätzung, ungeprüft: 12 Monate nach Launch ca. 1.000-3.000 zahlende Abonnenten bei durchschnittlich ca. 30 €/Jahr Nettoertrag nach Store-Gebühr = rund 2.000-7.000 €/Monat Run-Rate. Herleitung: Vorbilder (Pushscroll 10-25k $/Monat, Prayer Lock 20k $/Monat) haben US-Reichweite und Paid-Ads, DE-Markt ist kleiner und ohne Werbebudget nur organisch erreichbar; Faktor 5-10 unter den Vorbildern angesetzt. Obergrenze deutlich höher, falls ein Video viral geht.",
+ "mvp_scope": [
+  "Sperre für 1-3 ausgewählte Apps (TikTok, Instagram) per iOS Screen Time API",
+  "Challenge Liegestütze mit Kamera-Zählung (on-device Pose-Erkennung)",
+  "Challenge Vokabeln oder Lesen (5 Vokabeln / 1 Seite) mit deutschem Inhalt",
+  "Entsperrfenster nach Challenge (z. B. 15 Minuten) mit Timer",
+  "Streak und einfache Statistik (gesparte Zeit)",
+  "Onboarding mit Paywall (Wochen-/Jahresabo, Test-Trial)",
+  "Notausgang mit Reibung (verhindert Frust-Deinstallation)"
+ ],
+ "tech_stack": "iOS zuerst: Swift/SwiftUI oder Expo mit Dev Build plus Wrapper (expo-app-blocker oder react-native-device-activity) für FamilyControls/ManagedSettings/DeviceActivity; Apple Vision oder MediaPipe BlazePose für die Zählung; RevenueCat für Abos; Android erst später (UsageStatsManager statt AccessibilityService prüfen)",
+ "growth_channels": [
+  "Eigener TikTok-Faceless-Account mit Bildschirmaufnahme und Text-Overlay (Reaktions-, Ausreden- und Tag-X-Videos, 2-3 Formate testen)",
+  "Selbstversuch-/Challenge-Content mit echten Liegestütz-Videos (30 Tage ohne Scrollen)",
+  "Instagram Reels und YouTube Shorts als Zweitverwertung derselben Clips",
+  "App-Store-SEO mit deutschen Keywords (Liegestütze, Handysucht, Bildschirmzeit, Sperre)",
+  "Kleine UGC-Creator in DE (ca. 50-150 € pro Video) als bezahlte Ergänzung",
+  "Reddit (r/de, r/digitalminimalism) und Product Hunt DE-Community"
+ ],
+ "kill_risks": [
+  "Apple Family-Controls-Entitlement verzögert oder abgelehnt, MVP nicht auslieferbar",
+  "Hohe Deinstallationsrate: Sperre nervt, Nutzer löschen die App (Hauptrisiko laut Monetarisierungs-Recherche, Churn nicht beziffert)",
+  "Pushscroll, Unrot oder Opal lokalisieren auf Deutsch, Sprache als einziger Burggraben verschwindet",
+  "Organisches Wachstum bleibt aus: Vorbild Prayer Lock wuchs über bezahlte Ads, ohne Werbebudget kein Nachweis",
+  "Jugendschutz und Datenschutz bei Kamera und minderjährigen Nutzern, App-Review-Auflagen",
+  "Zählgenauigkeit der Kamera mangelhaft führt zu 1-Sterne-Reviews (bei Pushscroll belegt: 69 % negative Reviews laut JustUseApp)",
+  "TikTok-Formate und Reichweite für App-Promo-Content schwanken, Plattformregeln für App-Werbung"
+ ],
+ "open_questions": [
+  "Gibt es im DE-Store tatsächlich keine Challenge-Sperre mit Liegestütze, Lesen oder Vokabeln (gezielte Store-Suche nötig)?",
+  "Sind Pushscroll und Unrot auf Deutsch verfügbar, und wie ranken sie in DE?",
+  "Wie lange dauert die Freigabe des Family-Controls-Entitlements aktuell?",
+  "Funktioniert das Format 'Diese App zwingt mich ...' organisch auf TikTok, oder trägt nur Paid?",
+  "Stimmen die Prayer-Lock-Zahlen (20k $/Monat, 58k Downloads) und welcher Anteil kam organisch?",
+  "Wie hoch ist die Zahlungsbereitschaft in DE und welche Retention haben Screen-Time-Apps nach 30 Tagen?",
+  "Welche Zielgruppe zahlt: Erwachsene mit Selbstkontrolle-Wunsch oder Jugendliche (Eltern)?"
+ ],
+ "confidence": "niedrig"}

@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Freundes-Fokus (Accountability-Lernen zu zweit)",
+    "original_apps": ["Focus Friend (Hank Green)"],
+    "origin_markets": ["USA"],
+    "problem": "Menschen schaffen konzentriertes Arbeiten und Lernen allein nicht durchzuhalten und brauchen soziale Verbindlichkeit durch Freunde, die gleichzeitig fokussiert sind.",
+    "target_group": "Studierende, Lernende und Berufstätige ab ca. 18 Jahren, die im Homeoffice oder beim Lernen Ablenkung haben",
+    "business_model": "Freemium mit Pro-Abo; Store-Preise DE laut Suchtreffer 1,99 EUR/Monat bzw. 17,99 EUR/Jahr",
+    "traction_evidence": "Appfigures-Schätzung laut Suchtreffer: ca. 800.000 $ Nettoumsatz aus ca. 1,9 Mio. Geräten, Viral-Peak Sommer 2025 durch TikTok/Social-Promotion. Laut Appfigures-Bericht vom 05.09.2025 war die App Anfang September 2025 nicht mehr in den kombinierten Top-Charts. Hinweis: Quellenzuordnung der Zahl nur aus Suchsnippet, nicht im Volltext geprüft.",
+    "why_not_in_de": "DE-Check: Im deutschen App Store gibt es die App mit EUR-Preisen, die Beschreibung war in der Suche aber auf Englisch; keine deutsche Lokalisierung bestätigt. Keine deutschsprachige Alternative gefunden (nicht umfassend geprüft). Keine deutschsprachigen TikTok-Inhalte zur Suche durchsucht. Verdict: Lücke wahrscheinlich, Retention nach Hype unklar.",
+    "tiktok_angle": "Duett-/Split-Video: 'Mein Freund und ich lernen 2 Stunden ohne Handy, wer bricht zuerst ab?' plus Streak-Ergebnis am Ende; zweites Format: Reaktionsvideo auf den Freundes-Streak-Verlust",
+    "sources": [
+      "https://apps.apple.com/DE/app/id6742278016",
+      "https://appfigures.com/resources/insights/20250905",
+      "https://www.revenuecat.com/blog/growth/bria-sullivan-focus-friend-launched-podcast-2026.md"
+    ]
+  },
+  {
+    "name": "Rizz-Coach (KI-Flirt-Openers und Profil-Bio)",
+    "original_apps": ["Rizz / RizzGPT (Rizz GPT Pro)"],
+    "origin_markets": ["USA"],
+    "problem": "Menschen wissen auf Dating-Apps nicht, was sie schreiben sollen, und wollen schnell passende Openers und Profiltexte ohne peinliche Standardsätze.",
+    "target_group": "Singles 18-30 Jahre, Dating-App-Nutzer (Tinder, Bumble, Hinge)",
+    "business_model": "Wöchentliches, monatliches und jährliches Abo (laut TrustMRR-Listing 'Rizz GPT Pro')",
+    "traction_evidence": "Starter Story schätzt Umsatz von ca. 500.000 $/Monat (Stand Dez. 2024, zwei Gründer, profitabel; Schätzung aus öffentlichen Quellen). TrustMRR-Snapshots widersprechen sich: einmal MRR 68k, später MRR 22k bei 30-Tage-Umsatz 18k; Zuordnung zu Rizz nicht eindeutig bestätigt.",
+    "why_not_in_de": "DE-Check: Keine starke deutschsprachige Dating-Coach-App gefunden. Vorhanden sind kostenlose deutsche Web-Tools (TinderProfile.ai mit deutscher Seite, Somake, Predis.ai, free.ai) und LoveGenius mit deutschen Seiten. Lücke für eine deutschsprachige, App-basierte Lösung plausibel, aber hoher Druck durch kostenlose Web-Tools (Commodity-Risiko). Deutsche Begriffe wie 'Flirt-Coach' statt 'Rizz' prüfen. Deutschsprachige TikTok-Inhalte zu dem Thema nicht geprüft.",
+    "tiktok_angle": "Hook: 'Ich lasse eine KI meinen Tinder-Chat schreiben, 1 Woche Test'; Screen-Recording mit vorher/nachher-Openers, Reaktion des Matches als Pointe",
+    "sources": [
+      "https://www.starterstory.com/rizz-breakdown",
+      "https://trustmrr.com/startup/ai-dating-assistant-1",
+      "https://tinderprofile.ai/de/bio-generator/",
+      "https://similarlabs.com/de/p/lovegenius"
+    ]
+  },
+  {
+    "name": "Paar-Widgets und Beziehungs-Counter",
+    "original_apps": ["Paired: Couples & Relationship"],
+    "origin_markets": ["unverifiziert (Entwickler Better Half Limited, Sitz nicht geprüft)"],
+    "problem": "Paare wollen ihre Beziehung gemeinsam tracken (Jahrestage, Fragen, Nachrichten) und das sichtbar auf dem Homescreen haben, ohne eigene App-Gewohnheit zu entwickeln.",
+    "target_group": "Paare 18-35 Jahre, Fernbeziehungen und Paare im Zusammenzug",
+    "business_model": "Freemium mit Abo (Preise nicht geprüft)",
+    "traction_evidence": "Screensdesign-Schätzung (undatiert): ca. 200.000 $/Monat Umsatz und ca. 55.000 Installs/Monat; Store-Angabe 8 Mio. Downloads (undatiert). Keine offiziellen 2025/2026-Zahlen gefunden.",
+    "why_not_in_de": "DE-Check: Lokalisierung von Paired nicht geprüft. Deutschsprachige Konkurrenz gefunden: 'Couple Joy - Beziehungs-App' (deutscher App-Store-Eintrag mit Paar-Widgets, Stimmungs-Sharing, Distanz-Tracker) und 'Between' (in einem deutschen Artikel empfohlen). Grenzfall: Couple Joy könnte eine starke DE-Alternative sein, Downloadstärke und Bewertungen prüfen, bevor man weitergeht.",
+    "tiktok_angle": "Format 'Wir testen Couple-Widgets' im Split-Screen; Hook 'Wie lange seid ihr schon zusammen? Unser Widget sagt es euch' mit Live-Counter-Reveal",
+    "sources": [
+      "https://screensdesign.com/discover/apps/paired-couples-relationship/",
+      "https://apps.apple.com/app/id1469609343",
+      "https://apps.apple.com/DE/app/id1624758651",
+      "https://widget-club.com/de/article/recommend-apps-couple"
+    ]
+  },
+  {
+    "name": "Paar-Beziehungstracker (Lovewick-Typ)",
+    "original_apps": ["Lovewick: Relationship Tracker"],
+    "origin_markets": ["unverifiziert (Store-Listing auf Englisch)"],
+    "problem": "Paare wollen Meilensteine, gemeinsame Erinnerungen und Stimmung in einer geteilten App festhalten.",
+    "target_group": "Paare, Fernbeziehungen, Frischverliebte",
+    "business_model": "Abo: Lovewick Plus (laut Listing 9,99 USD/Monat, 14,99 USD/Quartal oder 29,99 USD/Jahr)",
+    "traction_evidence": "AppGoblin-Schätzung (undatiert): Android ca. 263.600 Installs, 397 Bewertungen, 4.200 MAU, Umsatz unter 10.000 $/Monat. iOS-Daten widersprüchlich (ca. 96.700 Installs, nur ca. 24 MAU laut Schätzung). Schwache Umsatzbelege.",
+    "why_not_in_de": "DE-Check: Keine deutsche Lokalisierung gefunden (nur Stichprobe, Store-Sprache nicht vollständig geprüft). Deutschsprachige Paar-Apps existieren (Couple Joy, Between). Umsatz ist schwach, daher nur mit klarem Widget- oder Erinnerungs-Fokus als Idee tragfähig.",
+    "tiktok_angle": "'Unser Beziehungs-Countdown auf dem Homescreen': Paar zeigt gemeinsame Erinnerungs-Timeline, Schnitt auf den Tag-1-Moment",
+    "sources": [
+      "https://appgoblin.info/apps/com.lovewick.app",
+      "https://apps.apple.com/app/apple-store/id1516199115"
+    ]
+  },
+  {
+    "name": "Freunde-Habit-Streak (Gruppen-Accountability)",
+    "original_apps": ["CoHabit"],
+    "origin_markets": ["unverifiziert"],
+    "problem": "Gewohnheiten werden allein schnell aufgegeben; soziale Verbindlichkeit in kleinen Freundeskreisen soll Streaks halten.",
+    "target_group": "Kleine Freundesgruppen 18-30 Jahre, Fitness- und Lerngewohnheiten",
+    "business_model": "Abo, Umsatz verifiziert über RevenueCat laut TrustMRR-Listing",
+    "traction_evidence": "TrustMRR-Listing (letzte Aktualisierung laut Listing 04.11.2026), Umsatzzahlen im Suchergebnis nicht sichtbar. Kein TikTok-Viralfall gefunden. Schwacher Beleg.",
+    "why_not_in_de": "DE-Check nicht durchgeführt (Suchbudget erschöpft). Idee bleibt Beobachtung; vor Weiterverfolgung Umsatz und deutsche Lokalisierung prüfen.",
+    "tiktok_angle": "Gruppen-Challenge 'Wer bricht seinen Streak zuerst?' mit täglichem Check-in-Video der Freundesgruppe",
+    "sources": [
+      "https://trustmrr.com/startup/cohabit"
+    ]
+  },
+  {
+    "name": "KI-Astrologie mit Freunde-Teilen (Starla-Typ)",
+    "original_apps": ["Starla (AI-Astrologie)"],
+    "origin_markets": ["USA (überwiegend laut Appfigures-Schätzung)"],
+    "problem": "Nutzer wollen täglich personalisierte Horoskop-Deutungen mit KI und diese mit Freunden teilen.",
+    "target_group": "Gen Z, 16-30 Jahre, Astrologie-affin",
+    "business_model": "Abo, laut Bericht ca. 14,99 $/Monat",
+    "traction_evidence": "Appfigures Intelligence-Schätzung (Bericht vom 11.07.2025): ca. 2,2 Mio. Nutzer und ca. 2,5 Mio. $ Umsatz vor Store-Gebühren seit Anfang Juni 2025, TikTok-getrieben. Laut Bericht geringe Nachhaltigkeit nach dem Hype.",
+    "why_not_in_de": "DE-Check: Starke deutschsprachige Konkurrenz vorhanden: AstroStar (mit Standorten DE/AT/CH, Premium), BILD der FRAU Horoskop (Medienmarke), AstroBot (DE-Store). Verwerfen-Empfehlung laut Regel 'starke DE-App existiert', Grenzfall nur, falls ein klarer Nischenwinkel gefunden wird.",
+    "tiktok_angle": "Format 'KI liest mein Horoskop, Freunde raten meine Antwort': Split-Screen Deutung vs. echter Charakter",
+    "sources": [
+      "https://appfigures.com/resources/insights/20250711",
+      "https://apps.apple.com/us/app/id1091541294",
+      "https://apps.apple.com/us/app/-/id1279212567",
+      "https://apps.apple.com/ch/app/astrobot-orakel-ja-nein/id1077399299"
+    ]
+  }
+]

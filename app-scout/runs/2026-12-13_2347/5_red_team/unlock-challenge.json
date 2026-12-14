@@ -1,0 +1,55 @@
+{"name": "unlock-challenge",
+ "verdict": "pivot",
+ "strongest_counterargument": "Das Konzept ist zur Massenware geworden: Allein die Suchen in dieser Runde zeigen mehr als 15 Push-up-Sperr-Apps (FitBlok, SweatLock, PushUp Lock/RepLock, Replock, BlockIt, Forge, UNLK, Pushup Debt, mehrere 'Push Up Time'-Klone). Fuer Vokabeln gibt es auf Deutsch schon one sec + Lengo ('Lerne Vokabeln, um Social Media freizuschalten'), fuer Lesen und Liegestuetze MeBeMe. Ein Solo-Gruender ohne Budget hat damit weder einen Produkt- noch einen Sprach-Burggraben und kaempft im Store gegen einen Vorreiter, der sein TikTok-Fenster bereits genutzt hat.",
+ "verified_claims": [
+  "Pushscroll ist im Store nur auf Englisch gelistet (US-Listing: Sprache Englisch), Anbieter Pushscroll GmbH; Abo-Pflicht, US-Preise 14,99 $/Monat, Jahr 24,99-59,99 $.",
+  "Die Push-up-Kategorie ist im EN-Store dicht besetzt; die Scorecard hat die Klon-Dichte eher unterschaetzt (mind. 7 genannt, tatsaechlich mehr als 15).",
+  "Fuer das Family-Controls-Entitlement gibt es keine offizielle Frist; Forenberichte 2026 reichen von unter 24 h bis mehr als 3 Wochen, haengende Antraege sind haeufig.",
+  "Das Prinzip funktioniert technisch ueber die Screen-Time-API ohne VPN (RepLock und andere beschreiben genau das).",
+  "Mehrere Apps nutzen Lernaufgaben als Entsperrbedingung (LocknLearn, SpacedCards AI, LingoLock, SpanLab)."
+ ],
+ "refuted_claims": [
+  "'Keine App nutzt Vokabeln oder Lesen als Entsperr-Bedingung' (Konkurrenzbericht): falsch. one sec bietet eine offizielle Lengo-Integration fuer Vokabeltraining vor Social Media (deutsch berichtet von iphone-ticker), MeBeMe schlaegt 'zwei Seiten lesen, vier Liegestuetze' als Aufgabe vor (iphone-ticker, Juli 2026), dazu LocknLearn, SpacedCards AI, LingoLock (EN).",
+  "'Das Entitlement verzoegert das MVP um Wochen bis ueber einen Monat' ist zu pessimistisch: Fuer das Haupt-Bundle berichten mehrere Entwickler eine Freigabe in etwa 1 Tag; Extensions haengen oefter, die Freigabe gilt aber laut Forenantwort fuer alle Bundle-IDs des Teams. Risiko bleibt, ist aber kein Showstopper (Forenberichte, ungeprueft).",
+  "'Vorbild wuchs vor allem ueber Paid' (Prayer Lock) gilt nicht fuer den direkten Vorlaeufer: Pushscroll wuchs laut Gruender-Podcasts organisch ueber TikTok (Fake-Demo mit ca. 80.000 Views vor dem Bau, 30k $/Monat in 4 Monaten). Das stuetzt den TikTok-Kanal grundsaetzlich, aber eben fuer den Ersten mit dem Hook, nicht fuer den 16. Klon. Zahlen sind Selbstangaben."
+ ],
+ "overlooked_competitors": [
+  "one sec + Lengo – deutschsprachig, Vokabeltraining vor dem Oeffnen von Social Media, etablierte Marke; deckt die Vokabel-Variante bereits ab",
+  "MeBeMe – neue iPhone-App (Juli 2026, deutsch berichtet), Aufgaben wie zwei Seiten lesen oder vier Liegestuetze statt Scrollen",
+  "Steppin – laut t3n entsperrt Profile erst nach Bewegung (Details ungeprueft)",
+  "FitBlok, SweatLock, PushUp Lock (RepLock), Replock, BlockIt, Forge, UNLK, PushUp Time (mehrere), ScrollFit – weitere Bewegungs-Sperren, DE-Sprache ungeprueft",
+  "LocknLearn, SpacedCards AI, LingoLock, SpanLab, App Blocker Vocabulary Builder – Lern-Sperren (EN)",
+  "Apple Bildschirmzeit und Google Digital Wellbeing – kostenlose Bordmittel als Basisalternative"
+ ],
+ "score_adjustments": [
+  "competition_gap: 5 -> 3, weil auch die Vokabel- und Lese-Variante auf Deutsch existiert (one sec + Lengo, MeBeMe) und die Push-up-Klone mehr als doppelt so zahlreich sind wie angenommen",
+  "vibe_codability: 6 -> 7, weil das Entitlement fuer das Haupt-Bundle oft in Tagen statt Wochen kommt und fertige Wrapper existieren",
+  "organic_growth: 5 -> 4, weil Pushscroll zwar zeigt, dass organisches TikTok in der Kategorie funktioniert, der Neuheitseffekt des Hooks aber verbraucht ist; deutschsprachiger Content bleibt der einzige Hebel",
+  "timing: 6 -> 4, weil das Fenster mit 15+ Klonen 2025/26 und deutschen Nachahmern (MeBeMe) bereits geschlossen wirkt"
+ ],
+ "pivot_suggestion": "Nicht 'noch ein Liegestuetz-Blocker', sondern eine enge DE-Nische, die globale Klone nicht bedienen: Schulvokabel-Sperre nach deutschen Lehrbuechern (z. B. Lektionen von Green Line, Access, Découvertes; bei Lizenzfragen eigene oder gemeinfreie Listen) fuer Schueler der Klassen 5-10. Bezahlt wird von Eltern (Family Controls ist genau fuer Eltern-Kind-Geraete gedacht), vermarktet per TikTok im Schueler-POV ('Meine Mutter hat mir diese App installiert ...'). Liegestuetze nur als Zusatz-Feature. Ungeprueft: Lizenzlage der Lehrbuch-Vokabeln, Zahlungsbereitschaft der Eltern, Jugendschutz-/DSGVO-Auflagen bei unter 16-Jaehrigen.",
+ "first_validation_step": "Wie Pushscroll vor dem Bau: 3 deutschsprachige Fake-Demo-Videos auf TikTok posten (Screen-Recording plus Text-Overlay, z. B. 'Diese App laesst mich erst auf TikTok, wenn ich meine Englisch-Vokabeln kann'), Link in Bio auf eine Warteliste (Tally/Carrd). Erfolg in 7 Tagen: mindestens ein Video ueber 20.000 Views und mindestens 200 Eintragungen; darunter ist der Hook auf Deutsch nicht stark genug. Kosten: 0 Euro, ca. 1 Tag Arbeit.",
+ "sources": [
+  "https://www.iphone-ticker.de/one-sec-und-lengo-vokabeln-lernen-statt-social-media-225399/",
+  "https://www.iphone-ticker.de/kostenlose-iphone-app-will-euch-vom-doomscrolling-loesen-282102/",
+  "https://apps.apple.com/DE/app/id1532875441",
+  "https://apps.apple.com/us/app/pushscroll-exercise-to-scroll/id6741765734",
+  "https://mwm.ai/de/apps/pushscroll-screen-time-control/6741765734",
+  "https://apps.apple.com/app/id6760193521",
+  "https://apps.apple.com/app/id6758044661",
+  "https://apps.apple.com/app/id6761766907",
+  "https://apps.apple.com/us/app/-/id6759039678",
+  "https://apps.apple.com/us/app/id6757078968",
+  "https://apps.apple.com/app/id6770519138",
+  "https://apps.apple.com/app/id6758767576",
+  "https://apps.apple.com/us/app/locknlearn-focus-study/id6746131935",
+  "https://apps.apple.com/vc/app/app-blocker-spacedcards-ai/id6741184646",
+  "https://apps.apple.com/us/app/id6759390422",
+  "https://t3n.de/news/?p=1668219",
+  "https://developer.apple.com/forums/thread/809190",
+  "https://developer.apple.com/forums/thread/812332",
+  "https://developer.apple.com/forums/thread/818553",
+  "https://developer.apple.com/forums/thread/826427",
+  "https://superwall.com/blog/our-app-makes-usd30k-month-profit-using-this-simple-strategy-copy-us",
+  "https://rosetta.to/u/starterstory/how-we-grew-our-app-to-30k-month"
+ ]}
