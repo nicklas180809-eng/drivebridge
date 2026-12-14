@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Wochenplan aus Prospekt-Angeboten (Meal-Prep)",
+    "original_apps": ["Mealime", "marktguru", "kaufDA"],
+    "origin_markets": ["USA (Mealime)", "Deutschland (marktguru, kaufDA als Prospekt-Apps)"],
+    "problem": "Wer auf Angebote achtet, muss Prospekte von Lidl, Aldi und Rewe durchsehen und passende Rezepte selbst zusammenstellen.",
+    "target_group": "Preisbewusste Haushalte, Singles, Paare und Familien in Deutschland",
+    "business_model": "Freemium; Abo für Wochenpläne, Einkaufsliste und Prospekt-Abgleich",
+    "traction_evidence": "Mealime: Google Play 1M+ Downloads; AppBrain schätzt 2,4 Mio. Android-Downloads (Schätzung); Eigenangabe über 5 Mio. Nutzer im App Store. kaufDA: App Store 10 Mio.+ Downloads (Stand Abruf 2026-12-14). marktguru: über 750.000 Downloads laut Angabe des Vermarkters PULS 4 (Werbeangabe, nicht unabhängig geprüft).",
+    "why_not_in_de": "Die Prospekt-Apps zeigen Angebote an, nach der Recherche aber keinen Rezept- oder Wochenplan-Generator aus diesen Angeboten. Mealime ist englischsprachig; ob es Prospekte deutscher Händler einbindet, wurde nicht geprüft. Bring! wurde nicht geprüft. Risiko: marktguru oder kaufDA könnten eine Rezeptfunktion ergänzen.",
+    "sources": [
+      "https://apps.apple.com/gb/app/mealime-meal-plans-recipes/id1079999103",
+      "https://play.google.com/store/apps/details?id=com.mealime&hl=en_US&gl=US",
+      "https://www.appbrain.com/app/mealime-meal-plans-recipes/com.mealime",
+      "https://apps.apple.com/de/app/kaufda-prospekte-angebote/id365527345",
+      "https://www.prosiebensat1puls4.com/a/marktguru-at/",
+      "https://www.appstoretracker.com/app/marktguru-prospekte-and-angebote-1064025602"
+    ]
+  },
+  {
+    "name": "Putzplan-Gamification für Hausgemeinschaft und WG (Treppenhaus-Turnus)",
+    "original_apps": ["Sweepy", "Tody"],
+    "origin_markets": ["International (Herkunftsland laut Store-Listings nicht geprüft)"],
+    "problem": "Putzpläne in WG und Mehrparteienhaus scheitern an fairer Verteilung und Verbindlichkeit; die Hausordnung verlangt oft einen Treppenhaus-Reinigungsturnus.",
+    "target_group": "WGs, Mehrparteienhäuser, Familien mit Haushaltsaufgaben",
+    "business_model": "Freemium; Abo für Hausgemeinschaften und Mehrpersonen-Pläne",
+    "traction_evidence": "Sweepy: laut eigener Website und Google-Play-Listing 1M+ Android-Downloads; Leaderboard und Tagesplan pro Person. Tody: Google-Play-Listing 1M+ Downloads. Die Angaben zu Nutzerzahlen aus Vergleichsseiten (tidied.app, adhdcleaning.app) sind nicht unabhängig belegt.",
+    "why_not_in_de": "In den Suchergebnissen fand sich keine deutschsprachige Lösung für Treppenhaus-Turnus oder Hausordnung. Die Prüfung war nicht vollständig: keine gezielte Suche nach deutschen Putzplan-Apps. Der Burggraben (Hausordnung, Mietrecht) ist damit noch nicht belegt.",
+    "sources": [
+      "https://sweepy.com/",
+      "https://play.google.com/store/apps/details?id=app.sweepy.sweepy&hl=en_GB",
+      "https://play.google.com/store/apps/details/Tody_Smarter_Cleaning?id=com.looploop.tody",
+      "https://www.tidied.app/blog/sweepy-app-review"
+    ]
+  },
+  {
+    "name": "Umzugs-Checkliste mit Ummeldungs-Fristen",
+    "original_apps": ["Umzugspilot"],
+    "origin_markets": ["Deutschland"],
+    "problem": "Nach dem Umzug müssen Ummeldung, Wohnungsgeberbestätigung und weitere Stellen in festen Fristen erledigt werden; viele Menschen vergessen Fristen.",
+    "target_group": "Umziehende in Deutschland, besonders Erstmieter und Studierende",
+    "business_model": "Freemium; Premium-Tarif mit Zusatzfunktionen",
+    "traction_evidence": "BELEG FEHLT (schwach): Keine Download- oder Bewertungszahlen gefunden. Nachgewiesen ist nur die Existenz der Android-App Umzugspilot mit kostenlosem Tarif und Premium-Version.",
+    "why_not_in_de": "Umzugspilot deckt eine Ummeldungs-Checkliste mit Fristen bereits ab. Seine Bewertungen sind unbekannt, daher nicht als starke Konkurrenz gewertet, aber auch nicht ausgeschlossen. Fristen laut mehreren Ratgebern: Ummeldung binnen zwei Wochen nach Einzug (§ 17 BMG), Wohnungsgeberbestätigung nach § 19 BMG, Bußgeld bis 1.000 € (Ratgeberangabe).",
+    "sources": [
+      "https://play.google.com/store/apps/details?id=de.appkern.moverpilot&hl=de",
+      "https://www.umzug-ganzeinfach.de/ratgeber_artikel/ummelden/",
+      "https://imowell.de/verschiedenes/20260521-ummeldung-beim-b%C3%BCrgeramt-kosten-fristen-und-typische-fehler-2026/"
+    ]
+  },
+  {
+    "name": "Rezept aus Kühlschrank-Foto",
+    "original_apps": ["Supercook"],
+    "origin_markets": ["Unbekannt (Herkunft nicht geprüft)"],
+    "problem": "Wer Zutaten im Kühlschrank hat, weiß oft nicht, was sich daraus kochen lässt, und wirft Lebensmittel weg.",
+    "target_group": "Alltagsköche, Studierende, Haushalte mit Lebensmittelverschwendung",
+    "business_model": "Freemium; Abo für erweiterte Rezepte und Foto-Erkennung",
+    "traction_evidence": "BELEG FEHLT (schwach): Keine Nutzer- oder Download-Zahlen für Supercook gefunden. Der Suchbudget-Rahmen reichte nicht für eine eigene Recherche.",
+    "why_not_in_de": "Deutsche Kühlschrank-Rezept-Apps wurden nicht gesucht. Die Foto-Erkennung ist nicht als deutsche Besonderheit erkennbar. Ein möglicher Ansatzpunkt wären Sortimente deutscher Discounter, das ist aber unbelegt.",
+    "sources": [
+      "https://apps.apple.com/gb/app/mealime-meal-plans-recipes/id1079999103"
+    ]
+  },
+  {
+    "name": "Retouren-Erinnerung mit Frist-Warnung",
+    "original_apps": ["ReturnTrack", "Orderlyst"],
+    "origin_markets": ["Deutschland/Österreich (App Store)"],
+    "problem": "Rückgabefristen laufen unbemerkt ab; Erstattungen bleiben offen.",
+    "target_group": "Online-Shopper in Deutschland",
+    "business_model": "Gratis mit In-App-Käufen (ReturnTrack); Freemium (Orderlyst)",
+    "traction_evidence": "BELEG FEHLT (schwach): Keine Download-Zahlen gefunden. Store-Seiten nennen keine Nutzerzahlen; die Angabe \"über 150 € pro Jahr\" verlorener Retouren ist eine Werbeaussage.",
+    "why_not_in_de": "Mit ReturnTrack und Orderlyst gibt es bereits deutsche Store-Apps mit Frist-Erinnerungen. Bewertungen wurden nicht geprüft; daher nicht ausgeschlossen, aber stark konkurrierend. Kein internationales Vorbild mit belegtem Erfolg gefunden.",
+    "sources": [
+      "https://apps.apple.com/de/app/returntrack-retouren-tracker/id6754392016",
+      "https://www.orderlyst.app/de"
+    ]
+  }
+]

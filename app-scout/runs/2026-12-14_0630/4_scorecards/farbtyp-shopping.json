@@ -1,0 +1,58 @@
+{"name": "farbtyp-shopping",
+ "one_liner": "Selfie-Farbtyp-Analyse auf Deutsch, die direkt passende Teile von Vinted, Zalando und About You sowie dm-/Rossmann-Make-up in der eigenen Farbpalette zeigt.",
+ "scores": {
+  "problem_severity": {"score": 4, "reasoning": "Das Problem ist ein Wohlfühl- und Styling-Thema, kein fundamentales. Die Häufigkeit ist plausibel: Händler wie Breuninger und C&A bieten Farbtyp-Ratgeber an, und Vor-Ort-Beratung kostet 50 bis 350 Euro. Ein konkreter Schmerz (Fehlkäufe, Retouren) ist nicht belegt."},
+  "demand_de": {"score": 4, "reasoning": "Belegt sind nur indirekte Signale: Ratgeber-Dichte, Händler-Farbtyp-Seiten, Vinted-Wachstum (DE-GMV ca. 842 Mio. USD, nur Schätzung). Trendgröße in DE, Suchvolumen, deutsche TikTok-Creator und Medienberichte 2024 bis 2026 fehlen. Die Zahl '>17 Mio. Nutzer' für Colorwise ist nicht belegt, 600 Mio. Views für Hashtags sind nicht sauber zuzuordnen."},
+  "competition_gap": {"score": 5, "reasoning": "Die bekannten Farb-Apps (My Best Colors, Dressika, Season Palette) haben im DE-Store überwiegend keine deutsche Oberfläche. Das ist eine Lücke, aber nur eine Vermutung. YouCam bietet einen DE-Farbtyp-Test, Breuninger und C&A bieten Web-Tests, Zalando hat einen KI-Assistenten (Farbberatung dort nicht gefunden). Eine Verbindung aus Farbanalyse und Shop-Feed wurde bei keinem Wettbewerber gefunden, aber nicht systematisch geprüft (Palette Hunt, Your Best Colors, Vinted- und About-You-Features offen)."},
+  "monetization": {"score": 4, "reasoning": "Preisanker der Apps: Einmalkauf 9,99 bis 14,99 Euro. Abos bringen in der Kategorie wenig: Season Palette unter 10.000 $/Monat laut Schätzung, bei ca. 322 MAU. Affiliate: Zalando-DE-Programm nicht eindeutig belegt, About You DE nicht gefunden, dm nicht, Vinted kein Programm. Nur Douglas (ca. 10 %) und Lounge by Zalando (12 % Neukunde) sind über Awin belegt. Die Rechnung 5 bis 10 % bei 40 Euro Warenkorb ergibt 2 bis 4 Euro pro Bestellung, ungeprüft."},
+  "vibe_codability": {"score": 6, "reasoning": "Ein Expo-MVP mit LLM-Vision für Selfie-Analyse und Palettenanzeige ist in 2 bis 6 Wochen machbar. Engpass sind die Produktfeeds. Es gibt keinen belegten Zalando-/About-You-Feed und für Vinted nur eine Pro-API für Business-Accounts. Scraping ohne Vereinbarung ist riskant. Die Reproduzierbarkeit der Analyse bei wechselndem Licht ist schwach, Selfie-Ergebnisse schwanken laut iMore-Test."},
+  "organic_growth": {"score": 6, "reasoning": "Vorher-Nachher-Formate und das Thema Farbtyp sind auf TikTok sichtbar und für Solo-Gründer ohne Budget gut zu bespielen. Belege für DE sind aber dünn: keine deutschen Creator, kein Follower-Wachstum der Vorbilder gefunden. Die Zahl von über 600 Mio. Views ist nicht sauber zugeordnet. SEO-Potenzial für 'Farbtyp bestimmen' ist plausibel, aber mit Ratgeber-Seiten großer Händler besetzt."},
+  "regulatory_ease": {"score": 4, "reasoning": "Gesichtsbilder sind biometrische Daten (DSGVO Art. 4 Nr. 14, Art. 9 bei eindeutiger Identifizierung). Mobilsicher warnt vor ähnlichen Apps. Verarbeitung auf dem Gerät ohne Serverspeicherung senkt das Risiko deutlich, Einwilligung und Löschung müssen von Anfang an eingeplant werden. Hinzu kommen Vinted-Nutzungsbedingungen und Affiliate-Bedingungen. Keine Lizenzpflicht."},
+  "timing": {"score": 5, "reasoning": "Positive Signale: Color-Analysis-Trend auf TikTok, starkes Vinted-Wachstum (Umsatz über 1 Mrd. Euro, plus 38 %), 88 % prüfen Vinted vor dem Neukauf (plattformweit). Dagegen: Zalando baut einen KI-Assistenten in allen Märkten aus, und der Trend kann bereits seinen Höhepunkt haben. Eine Trendkurve für DE fehlt."}
+ },
+ "german_competitors": [
+  "My Best Colors / Colorwise (colorwise.me) – nur englischer Store-Eintrag, Einmalkauf 9,99 bis 14,99 EUR, Größe unbelegt; Hauptvorbild, aber kein DE-Shopping",
+  "Dressika – KI-Selfie-Analyse, 12 Typen, Paletten für Kleidung/Make-up, deutsche Oberfläche nicht gefunden",
+  "Season Palette – Abo, laut Schätzung klein (unter 10.000 $/Monat), DE-Verfügbarkeit ungeprüft",
+  "YouCam Makeup (Perfect Corp) – KI-Farbtyp-Test mit deutschem Ratgeber, Datenschutz kritisiert, kein Shopping nach Palette",
+  "Breuninger / C&A – kostenlose Web-Farbtyp-Tests als Händler-Content, kein App-Produkt",
+  "Zalando KI-Assistent – Outfit- und Größenberatung in allen Märkten, Farbberatung nicht gefunden; größtes Plattformrisiko",
+  "Vor-Ort-Farbberater und VHS-Kurse – 50 bis 350 EUR, VHS-Tageskurs 125 EUR; Preisanker, keine Software-Konkurrenz"
+ ],
+ "pricing_hypothesis": "Einmalkauf 9,99 EUR für die volle Analyse und Palette (Benchmark der Vorbilder 9,99 bis 14,99 EUR), dazu Affiliate-Provision auf Shopping-Klicks (ca. 5 bis 10 %). Kein Abo als Kern, da in der Kategorie schwach belegt. Allenfalls optional 2,99 bis 3,99 EUR/Monat für laufend aktualisierte Shopping-Feeds, ungeprüft.",
+ "revenue_potential": "Vorsichtige Schätzung nach 12 Monaten: 300 bis 1.500 Euro/Monat. Herleitung: Season Palette liegt laut Schätzung unter 10.000 $/Monat (ca. 2.100 $ in 30 Tagen laut TrustMRR, Zuordnung unbestätigt) und ist schon ein größeres Vorbild. Bei 100 bis 300 Käufen/Monat à 9,99 Euro (ca. 1.000 bis 3.000 Euro brutto, nach Store-Gebühr 15 bis 30 % weniger) plus Affiliate von 2 bis 4 Euro pro Bestellung bei wenigen Bestellungen. Nutzerzahlen und Conversion sind nicht belegt, daher breite Spanne.",
+ "mvp_scope": [
+  "Selfie-Upload mit Lichthinweisen und Analyse per LLM-Vision (Verarbeitung ohne Speicherung des Fotos)",
+  "Farbtyp-Ergebnis mit 12 Typen, deutscher Erklärung und teilbarer Palettenkarte für TikTok",
+  "Kuratierte Palette mit Farbcodes (Kleidung, Make-up, Haar)",
+  "Shopping-Ansicht: Links zu Zalando, About You, Vinted-Suchen in passenden Farben (zunächst Such-Deep-Links statt Feed)",
+  "Make-up-Empfehlungen für dm/Rossmann-Töne per manuell gepflegter Liste",
+  "Einmalkauf für volle Paletten über In-App-Kauf, Einwilligung und Löschfunktion"
+ ],
+ "tech_stack": "Expo/React Native, Backend per Supabase oder serverlose Funktionen, LLM-Vision-API für die Analyse, Deep-Links und Awin-Tracking-Links, RevenueCat für In-App-Käufe. Foto-Verarbeitung möglichst ohne Serverspeicherung, EU-Hosting.",
+ "growth_channels": [
+  "TikTok: deutsche Vorher-Nachher-Videos zur Farbtyp-Analyse mit teilbarer Ergebniskarte",
+  "TikTok/Instagram Reels: 'Was zieht ein Wintertyp bei Vinted an' als Serie mit Suchlinks",
+  "SEO: Ratgeberseiten zu 'Farbtyp bestimmen', 'Wintertyp/Sommertyp Make-up dm' (Wettbewerb durch Breuninger und C&A)",
+  "Teilen der Ergebnis-Palette als Bild (Watermark) durch Nutzer",
+  "Kooperation mit kleinen deutschen Beauty- und Second-Hand-Creatorn über Affiliate-Anteil"
+ ],
+ "kill_risks": [
+  "Zugang zu Produktfeeds und Affiliate: Zalando-DE und About You DE nicht belegt, Vinted ohne Programm; ohne Shopping bleibt nur eine englische Farb-App mit deutschem Anstrich",
+  "Genauigkeit: Selfie-Ergebnisse schwanken je nach Licht und Kamera, Nutzer erhalten verschiedene Typen und bewerten schlecht",
+  "DSGVO und biometrische Daten: Einwilligung, Löschung, Drittanbieter-Verarbeitung; Abmahnungs- und Imagerisiko",
+  "Vinted-Nutzungsbedingungen verbieten möglicherweise Scraping; ohne Vereinbarung keine stabile Anbindung",
+  "Zalando oder About You bauen Farbberatung in ihre KI-Assistenten ein",
+  "Trend könnte abflauen; Abo-Kategorie bringt wenig Umsatz, Preisanker liegt bei 10 bis 15 Euro",
+  "Bewertung der Vorbilder (Nutzerzahl, Umsatz) unbelegt, Marktgröße könnte kleiner sein als angenommen"
+ ],
+ "open_questions": [
+  "Suchvolumen für 'Farbtyp bestimmen', 'Wintertyp', 'Sommertyp' in DE (Google Trends)?",
+  "Gibt es deutsche TikTok-Creator mit Farbanalyse und wie groß ist die Reichweite?",
+  "Welche Feeds und Affiliate-Konditionen bieten Zalando DE, About You DE, Douglas, dm und Rossmann tatsächlich (Partnerportal, Awin)?",
+  "Erlaubt Vinted Deep-Links oder Affiliate-Nutzung, und erlaubt es Pro-API-Zugang für Dritte?",
+  "Wie groß sind Colorwise/My Best Colors wirklich, und hat Colorwise eine deutsche Version?",
+  "Wie genau und reproduzierbar ist die LLM-Vision-Analyse im Vergleich zu Farbberatern?",
+  "Bringt Zalando oder Breuninger eine eigene Farbtyp-Funktion in der App?"
+ ],
+ "confidence": "niedrig"}
