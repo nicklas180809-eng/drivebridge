@@ -1,0 +1,44 @@
+[
+ {
+  "id": "gewahrleistung-vs-garantie-assistent",
+  "name": "Gewährleistung-vs-Garantie-Assistent",
+  "vorbild": [
+   "Consumentenbond"
+  ],
+  "land": "Niederlande",
+  "problem": "Unterscheidet Garantie und Gewährleistung, erstellt Mängelbrief",
+  "modell": "Gratis mit Premium",
+  "beleg": "Consumentenbond-App 100k+ Downloads (Google Play, 2026)",
+  "de_anker": "2 Jahre Gewährleistung, Beweislastumkehr im ersten Jahr",
+  "de_hinweis": "Verbraucherzentrale-Ratgeber; App unbekannt",
+  "triage_grund": "Starke Store-Zahlen, aber Verbraucherzentrale-Ratgeber sind gratis."
+ },
+ {
+  "id": "ehrenamtsstunden-nachweis-mit-pauschalen-check",
+  "name": "Ehrenamtsstunden-Nachweis mit Pauschalen-Check",
+  "vorbild": [
+   "Better Impact"
+  ],
+  "land": "USA",
+  "problem": "Ehrenamtsstunden erfassen und gegen Ehrenamts- oder Übungsleiterpauschale prüfen",
+  "modell": "Abo pro Organisation",
+  "beleg": "Anbieter-Eigenangabe zu Stundenerfassung, keine Zahlen (schwach)",
+  "de_anker": "Ehrenamtspauschale 840 € und Übungsleiterpauschale 3.300 € pro Jahr, Grenzen prüfen",
+  "de_hinweis": "unbekannt; Lohnsteuer-Tools wie Finanzamt-Rechner decken Teile ab",
+  "triage_grund": "Pauschalen 840 € und 3.300 € sind DE-spezifisch; Vorbild schwach."
+ },
+ {
+  "id": "sammelklage-teilnahme-check",
+  "name": "Sammelklage-Teilnahme-Check",
+  "vorbild": [
+   "Stichting Consumer Justice (Apple-Verfahren)"
+  ],
+  "land": "Niederlande",
+  "problem": "Prüft Teilnahmeberechtigung an Verbandsklagen und sammelt Belege",
+  "modell": "Gratis, Erfolgsprovision",
+  "beleg": "Consumer Justice: Apple-Verfahren zugelassen, Teilnahme per Web-Formular (Presse 2025/2026) (schwach)",
+  "de_anker": "Musterfeststellungs- und Verbandsklagen mit Anmeldung im Klageregister",
+  "de_hinweis": "Klageregister/Verbraucherzentrale (aus Wissen)",
+  "triage_grund": "Klageregister ist frei zugänglich; Vorbild mit Presseberichten belegt."
+ }
+]

@@ -94,7 +94,8 @@ STOPWORDS = set("""app apps fur mit und oder der die das den dem des ein eine ei
 ohne nach ueber uber sich ihre ihren seine nutzer menschen leute wollen brauchen haben fehlt fehlen einfach schnell
 besser taglich digital digitale digitaler deutsch deutsche deutschen deutschland online mobile tool tools plattform
 helfen hilft helfer keine kein nicht viele mehr wenig werden wird sind ist alle eigene eigenen tracker tracking scan
-scanner privat listing trustmrr verifiziert schwach top""".split())
+scanner privat listing trustmrr verifiziert schwach top
+trainer check checker rechner planer planner assistent generator erinnerung organizer manager""".split())
 SYNONYME = {"coparent": "umgang", "horosk": "astrol", "sternz": "astrol", "workou": "fitnes", "traini": "fitnes",
             "medita": "achtsa", "journa": "tagebu", "habit": "gewohn", "habits": "gewohn"}
 KW_MIN_TREFFER, KW_MIN_ANTEIL = 3, 0.4
