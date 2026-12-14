@@ -1,0 +1,1143 @@
+[
+ {
+  "name": "Elterngeld-Antragsassistent mit Rechner",
+  "vorbild": [
+   "UK Benefits Calculator"
+  ],
+  "land": "UK",
+  "problem": "Elterngeld-Anspruch berechnen und Antrag korrekt ausfüllen",
+  "modell": "Abo z. B. 3 €/Monat",
+  "beleg": "(schwach) App-Store-Listing mit wenigen Bewertungen (appgoblin.info)",
+  "url": "https://apps.apple.com/app/id6759676995",
+  "de_anker": "Elterngeldantrag, 20+ Seiten",
+  "de_hinweis": "offizieller Elterngeldrechner des Bundes; sonst unbekannt",
+  "quelle": "01_behoerden",
+  "id": "elterngeld-antragsassistent-mit-rechner",
+  "auch_gefunden_von": [
+   "06_pflege-kasse"
+  ]
+ },
+ {
+  "name": "Wohngeld-Check mit Nachweisliste",
+  "vorbild": [
+   "Universal Credit 2025 Guide"
+  ],
+  "land": "UK",
+  "problem": "Wohngeld-Anspruch prüfen und Einkommensnachweise je Person sammeln",
+  "modell": "Einmalkauf oder Abo 3 €/Monat",
+  "beleg": "(schwach) App-Store-Listing, wenige Bewertungen; Hinweis: nicht regierungsverbunden",
+  "url": "https://apps.apple.com/us/app/id6747298292",
+  "de_anker": "Wohngeldantrag, Einkommensnachweise für jedes Haushaltsmitglied",
+  "de_hinweis": "offizieller Wohngeldrechner; sonst unbekannt",
+  "quelle": "01_behoerden",
+  "id": "wohngeld-check-mit-nachweisliste"
+ },
+ {
+  "name": "Kindergeld-Wegweiser mit Empfehlungsprüfung",
+  "vorbild": [
+   "Entitledto"
+  ],
+  "land": "UK",
+  "problem": "Kindergeld-Ansprüche finden und vergessene Leistungen aufdecken",
+  "modell": "kostenlos, Premium-Abo",
+  "beleg": "(schwach) von Which? als empfohlenes Tool genannt; keine Nutzerzahlen",
+  "url": "https://www.which.co.uk/money/tax/tax-credits-and-benefits/universal-credit/what-is-universal-credit-a76KO3e51tc2",
+  "de_anker": "Kindergeld, Antrag auf Formular KG1 und Nachweise",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "kindergeld-wegweiser-mit-empfehlungsprufung"
+ },
+ {
+  "name": "Kinderzuschlag-Screener",
+  "vorbild": [
+   "Maryland Unified Benefits Screener"
+  ],
+  "land": "USA",
+  "problem": "Kinderzuschlag-Anspruch vorab prüfen, Bürokratie vermeiden",
+  "modell": "Freemium, Abo z. B. 5 €/Monat",
+  "beleg": "(schwach) staatliches Screening-Tool; 65 % fanden One Application leicht (Umfrage über 3.600 Kunden)",
+  "url": "https://governor.maryland.gov/performance/strategic-highlights/modernizing-benefits-access",
+  "de_anker": "Kinderzuschlag, Wechselwirkung mit Wohngeld und Bürgergeld",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "kinderzuschlag-screener"
+ },
+ {
+  "name": "Mietänderungs-Meldung für Wohngeld",
+  "vorbild": [
+   "Toeslagen App (Belastingdienst)"
+  ],
+  "land": "NL",
+  "problem": "Mietänderung dem Amt melden, ohne Formular und Fristenstress",
+  "modell": "kostenlos, optional Abo",
+  "beleg": "(schwach) offizielle App; seit 2025 Mietänderung meldbar; Store-Bewertungen sehr klein",
+  "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/app-toeslagen/content/wat-kan-de-app-toeslagen",
+  "de_anker": "Wohngeld, Mietänderung muss dem Amt gemeldet werden",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "mietanderungs-meldung-fur-wohngeld"
+ },
+ {
+  "name": "Unterhaltsvorschuss-Fristen-Tracker",
+  "vorbild": [],
+  "land": "-",
+  "problem": "Fristen und Mitwirkungspflichten beim Unterhaltsvorschuss im Blick behalten",
+  "modell": "Abo z. B. 2 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Unterhaltsvorschuss, Antrag beim Jugendamt, Mitwirkungspflicht gegenüber Unterhaltspflichtigem",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "unterhaltsvorschuss-fristen-tracker"
+ },
+ {
+  "name": "BAföG-Antragsassistent mit Checkliste",
+  "vorbild": [
+   "Caf - Mon Compte"
+  ],
+  "land": "FR",
+  "problem": "BAföG-Formblätter und Nachweise verteilt auf viele Stellen",
+  "modell": "Freemium, Abo z. B. 4 €/Monat",
+  "beleg": "(schwach) kostenlose Behörden-App mit Antragsbezug; keine Nutzerzahlen gefunden",
+  "url": "https://caf.fr/allocataires/caf-de-loire-atlantique/actualites-departementales/appli-mobile-caf-quelles-demarches-en-ligne",
+  "de_anker": "BAföG-Antrag mit mehreren Formblättern und Einkommensnachweisen",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "bafog-antragsassistent-mit-checkliste"
+ },
+ {
+  "name": "Dokumenten-Sammler für Behördenanträge",
+  "vorbild": [
+   "DokuTrak"
+  ],
+  "land": "unbekannt",
+  "problem": "Nachweise per Link einsammeln und automatisch prüfen lassen",
+  "modell": "Abo z. B. 9 €/Monat",
+  "beleg": "(schwach) TrustMRR-Listung, MRR 0,00 $",
+  "url": "https://trustmrr.com/startup/dokutrak.md",
+  "de_anker": "Antrag verlangt Kopien in bestimmter Form (Wohngeld, BAföG)",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "dokumenten-sammler-fur-behordenantrage"
+ },
+ {
+  "name": "Jobcenter-Termin- und Mitwirkungs-Erinnerer",
+  "vorbild": [
+   "Your Texas Benefits"
+  ],
+  "land": "USA",
+  "problem": "Meldetermine und Mitwirkungspflichten beim Jobcenter verpassen",
+  "modell": "kostenlos oder Abo 2 €/Monat",
+  "beleg": "(schwach) offizielle Staats-App mit Fallstatus und Dokumenten-Upload; keine Nutzerzahlen",
+  "url": "https://apps.apple.com/us/app/id931986739",
+  "de_anker": "Bürgergeld, Mitwirkungspflicht und Meldetermine",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "jobcenter-termin-und-mitwirkungs-erinnerer"
+ },
+ {
+  "name": "Einkommensmeldung-Assistent für Wohngeld",
+  "vorbild": [
+   "Express Plus Centrelink"
+  ],
+  "land": "AU",
+  "problem": "Jährliche Einkommensnachweise sammeln und fristgerecht einreichen",
+  "modell": "Abo z. B. 4 €/Monat",
+  "beleg": "(schwach) offizielle App; Einkommensmeldung in fünf Sprachen; keine Zahlen",
+  "url": "https://www.servicesaustralia.gov.au/express-plus-centrelink-mobile-app",
+  "de_anker": "Wohngeld, Bewilligungszeitraum mit jährlichem Einkommensnachweis",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "einkommensmeldung-assistent-fur-wohngeld"
+ },
+ {
+  "name": "Bescheid-Übersetzer für Amtsdeutsch",
+  "vorbild": [
+   "Healthy Together"
+  ],
+  "land": "USA",
+  "problem": "Behördenbescheide für Menschen mit Sprachbarriere verständlich machen",
+  "modell": "Abo z. B. 5 €/Monat",
+  "beleg": "(schwach) Store-Listing einer Mehrprogramm-App; keine Nutzerzahlen gefunden",
+  "url": "https://apps.apple.com/app/id1507570835",
+  "de_anker": "Bescheide in Amtsdeutsch, Widerspruchsfrist von einem Monat",
+  "de_hinweis": "allgemeine Übersetzer decken Sprache ab, nicht Fristen",
+  "quelle": "01_behoerden",
+  "id": "bescheid-ubersetzer-fur-amtsdeutsch"
+ },
+ {
+  "name": "Widerspruchsfristen-Rechner",
+  "vorbild": [],
+  "land": "-",
+  "problem": "Widerspruchsfrist nach Bescheid unbemerkt verstrichen",
+  "modell": "Einmalkauf z. B. 4,99 €",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Widerspruchsfrist von einem Monat nach Bekanntgabe (§ 70 VwGO)",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "widerspruchsfristen-rechner"
+ },
+ {
+  "name": "Vermieterbescheinigungs-Vorlagen für Wohngeld",
+  "vorbild": [],
+  "land": "-",
+  "problem": "Mietbescheinigung korrekt vom Vermieter ausfüllen lassen",
+  "modell": "Einmalkauf z. B. 2,99 €",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Wohngeldantrag mit Vermieterbescheinigung",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "vermieterbescheinigungs-vorlagen-fur-wohngeld"
+ },
+ {
+  "name": "Kindergeld-Auslandsbezug-Check",
+  "vorbild": [],
+  "land": "-",
+  "problem": "Auslandsbezug bei Kindergeld (EU-Kinder, Wohnsitz) unklar",
+  "modell": "Abo z. B. 3 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Kindergeld, Auslandsbezug und Antragsformular",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_behoerden",
+  "id": "kindergeld-auslandsbezug-check"
+ },
+ {
+  "name": "Grundsteuer-Einspruch-Helfer",
+  "vorbild": [
+   "Ownwell",
+   "AppealFile"
+  ],
+  "land": "USA",
+  "problem": "Grundsteuerbescheid prüfen, Einspruchsfrist und Belege in einer Checkliste",
+  "modell": "Abo oder Einmalgebühr, Einspruch als Vorlage",
+  "beleg": "Ownwell 50 Mio $ Series B, 74 Mio $ gesamt (Inman, Feb 2026)",
+  "url": "https://news.inman.com/2026/02/25/ownwell-raises-50m-to-grow-its-property-tax-appeal-fintech/",
+  "de_anker": "Grundsteuer-Feststellungsbescheid nach Reform, Einspruchsfrist 1 Monat",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "grundsteuer-einspruch-helfer"
+ },
+ {
+  "name": "Betriebskosten-Abrechnungs-Checker",
+  "vorbild": [
+   "Trim"
+  ],
+  "land": "USA",
+  "problem": "Nebenkostenabrechnung Zeile für Zeile auf Umlagefehler prüfen",
+  "modell": "Einmalgebühr 9-19 € pro Abrechnung",
+  "beleg": "(schwach) Trim: über 8 Mio $ Ersparnis, Eigenangabe (FinanceBuzz, 2026)",
+  "url": "https://financebuzz.com/save-money-with-trim",
+  "de_anker": "Betriebskostenabrechnung, Einwendungsfrist 12 Monate nach Ende des Abrechnungszeitraums",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "betriebskosten-abrechnungs-checker"
+ },
+ {
+  "name": "Heizkosten-Verteilschlüssel-Rechner",
+  "vorbild": [
+   "Trim"
+  ],
+  "land": "USA",
+  "problem": "Heizkostenanteil nach Verbrauch und Fläche nachrechnen, Vorauszahlung anpassen",
+  "modell": "Abo 4 €/Monat",
+  "beleg": "(schwach) Trim: über 8 Mio $ Ersparnis, Eigenangabe (FinanceBuzz, 2026)",
+  "url": "https://financebuzz.com/save-money-with-trim",
+  "de_anker": "Heizkostenverordnung, Verteilung 50-70 % nach Verbrauch",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "heizkosten-verteilschlussel-rechner",
+  "auch_gefunden_von": [
+   "03_mieten-wohnen"
+  ]
+ },
+ {
+  "name": "Rundfunkbeitrag-Befreiungs-Assistent",
+  "vorbild": [],
+  "land": "keins",
+  "problem": "Befreiung oder Ermäßigung beim Rundfunkbeitrag prüfen und Antrag vorbereiten",
+  "modell": "Kostenlos, Abo für Antragshilfe 3 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.rundfunkbeitrag.de",
+  "de_anker": "Rundfunkbeitrag, Befreiung bei BAföG, Wohngeld oder Grundsicherung, Nachweis jährlich",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "rundfunkbeitrag-befreiungs-assistent"
+ },
+ {
+  "name": "Azubi-Lohnsteuer-Erstattung",
+  "vorbild": [
+   "Rebate My Tax"
+  ],
+  "land": "UK",
+  "problem": "Lohnsteuer-Erstattung für Azubis über Pauschalen und Fahrtkosten berechnen",
+  "modell": "Erfolgsprovision 20 % der Erstattung",
+  "beleg": "(schwach) ca. 2,7k Installs, ca. 309 MAU (AppGoblin)",
+  "url": "https://appgoblin.info/apps/com.rebatemytax",
+  "de_anker": "Ausbildungsvergütung, Werbungskosten-Pauschale 1.230 € und Fahrtkosten Berufsschule",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "azubi-lohnsteuer-erstattung"
+ },
+ {
+  "name": "Studi-Steuererklärung Erststudium",
+  "vorbild": [
+   "Max Refunds (TaxFox)"
+  ],
+  "land": "Australien",
+  "problem": "Studienkosten, Erststudium und Werbungskosten für Studis sortieren",
+  "modell": "Erfolgsprovision am Erstattungsbetrag",
+  "beleg": "(schwach) ca. unter 10k $ Monatsumsatz (AppGoblin, Nov 2025)",
+  "url": "https://appgoblin.info/apps/app.taxfox.taxfoxapp",
+  "de_anker": "Erststudium ohne Ausbildungsdienstverhältnis, Kosten nur als Sonderausgaben",
+  "de_hinweis": "Taxfox und Steuer-Apps, DE-Steuer-Apps allgemein, unbekannt speziell",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "studi-steuererklarung-erststudium"
+ },
+ {
+  "name": "Handwerkerbonus-Tracker",
+  "vorbild": [
+   "TurboTax"
+  ],
+  "land": "USA",
+  "problem": "Handwerkerrechnungen sammeln und den Lohnanteil für die Steuerermäßigung markieren",
+  "modell": "Abo 3 €/Monat, saisonal",
+  "beleg": "(schwach) TurboTax verliert nach Frist 90 % Downloads in 72 h (MWM, Apr 2026)",
+  "url": "https://mwm.ai/articles/turbotax-app-store-rankings-fall-190-spots-following-april-2026-tax-deadline",
+  "de_anker": "Handwerkerleistungen §35a EStG, 20 % auf den Lohnanteil bis 1.200 €",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "handwerkerbonus-tracker"
+ },
+ {
+  "name": "Rentner-Steuer-Checker",
+  "vorbild": [
+   "TaxMate AU"
+  ],
+  "land": "Australien",
+  "problem": "Rentenbesteuerung und Krankenversicherungsbeiträge für die Anlage R prüfen",
+  "modell": "Einmalkauf 9 €",
+  "beleg": "(schwach) App-Store-Listing, keine Zahlen verfügbar",
+  "url": "https://apps.apple.com/app/id6759518839",
+  "de_anker": "Anlage R, Rentenfreibetrag und Basiskranken­versicherung",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "rentner-steuer-checker"
+ },
+ {
+  "name": "Azubi-Werbungskosten-Assistent",
+  "vorbild": [
+   "Tax App Australia"
+  ],
+  "land": "Australien",
+  "problem": "Arbeitsmittel, Berufskleidung und Fachliteratur für Azubis erfassen",
+  "modell": "Erfolgsprovision am Erstattungsbetrag",
+  "beleg": "(schwach) ca. 5k Installs, ca. 1,3k MAU (AppGoblin)",
+  "url": "https://appgoblin.info/apps/com.taxappptyltd.taxapp",
+  "de_anker": "Werbungskosten-Pauschale 1.230 € und Belegpflicht für Mehraufwand",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "azubi-werbungskosten-assistent"
+ },
+ {
+  "name": "Einspruchsfrist-Wächter Steuerbescheid",
+  "vorbild": [
+   "TaxSauce"
+  ],
+  "land": "UK",
+  "problem": "Einkommensteuerbescheid auf Fristen prüfen und Einspruchsvorlage erzeugen",
+  "modell": "Einmalgebühr pro Bescheid",
+  "beleg": "(schwach) Trustpilot-Bewertungen in UK und AU (Trustpilot)",
+  "url": "https://www.trustpilot.com/review/taxsauce.com",
+  "de_anker": "Einspruch gegen Steuerbescheid, Frist 1 Monat nach Bekanntgabe",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "einspruchsfrist-wachter-steuerbescheid"
+ },
+ {
+  "name": "Behörden-Antragsstatus-Monitor",
+  "vorbild": [
+   "Toeslagen-App (Belastingdienst)"
+  ],
+  "land": "Niederlande",
+  "problem": "Status laufender Anträge und Fristen bei Behörden an einer Stelle sehen",
+  "modell": "Kostenlos, Pro-Version 4 €/Monat",
+  "beleg": "ca. 100.000 wöchentliche Nutzer, über 1 Mio aktive Nutzer 2025 (Tweede Kamer, Juli 2026)",
+  "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/app-toeslagen/content/wat-kan-de-app-toeslagen",
+  "de_anker": "Elterngeld, Wohngeld und Kindergeld, Antragsstand meist über Post",
+  "de_hinweis": "ELSTER und Behörden-Portale, Eigenlösung vorhanden",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "behorden-antragsstatus-monitor"
+ },
+ {
+  "name": "Nebenkosten-Widerspruchsfrist-Erinnerer",
+  "vorbild": [
+   "AppealFile"
+  ],
+  "land": "USA",
+  "problem": "Widerspruchs- und Zahlungsfristen für Nebenkosten und Steuerbescheide erinnern",
+  "modell": "Kostenlos, In-App-Käufe",
+  "beleg": "(schwach) kostenlose iPhone-App mit In-App-Käufen (App Store)",
+  "url": "https://apps.apple.com/app/id6776096614",
+  "de_anker": "Widerspruchsfrist Nebenkostenabrechnung 12 Monate, Einwendung schriftlich",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_nebenkosten-steuer",
+  "id": "nebenkosten-widerspruchsfrist-erinnerer"
+ },
+ {
+  "name": "Mieterhöhungs-Check nach Mietspiegel",
+  "vorbild": [
+   "TenantCloud"
+  ],
+  "land": "USA",
+  "problem": "Prüft, ob Mieterhöhung über Kappungsgrenze oder Mietspiegel liegt",
+  "modell": "Freemium, Abo ca. 5 €/Monat (Annahme)",
+  "beleg": "(schwach) TenantCloud-Ratgeber zu Mieterhöhungen 2026, keine App-Zahlen",
+  "url": "https://www.tenantcloud.com/rent-collection/average-rent-increase-per-year",
+  "de_anker": "Mieterhöhung §558 BGB, Kappungsgrenze 20 % in 3 Jahren (15 % in angespannten Märkten)",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "mieterhohungs-check-nach-mietspiegel"
+ },
+ {
+  "name": "Mietpreisbremsen-Rügecheck",
+  "vorbild": [],
+  "land": "NL",
+  "problem": "Prüft Miete gegen Vergleichsmiete plus 10 % und erstellt Rügeschreiben",
+  "modell": "Einmalzahlung 9 €",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.rijksoverheid.nl/onderwerpen/huurverhoging",
+  "de_anker": "Mietpreisbremse §556d BGB, Rüge nach §556g BGB mit Ausnahmen Neubau und Modernisierung",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "mietpreisbremsen-rugecheck"
+ },
+ {
+  "name": "Kautionsfristen-Tracker mit Rückforderung",
+  "vorbild": [
+   "Let Proof"
+  ],
+  "land": "UK",
+  "problem": "Erinnert an Kautionsabrechnung und hilft beim Einfordern von Abzügen",
+  "modell": "Abo 4 €/Monat (Annahme)",
+  "beleg": "(schwach) App-Store-Listing vorhanden, keine Bewertungszahl sichtbar",
+  "url": "https://apps.apple.com/us/app/let-proof/id6758402955",
+  "de_anker": "Kaution max. drei Nettokaltmieten §551 BGB, getrenntes Konto, Abrechnung nach Auszug",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "kautionsfristen-tracker-mit-ruckforderung"
+ },
+ {
+  "name": "Mängelanzeige-Generator mit Fotos",
+  "vorbild": [
+   "TenantDesk"
+  ],
+  "land": "USA",
+  "problem": "Erstellt datierte Mängelanzeige mit Fotos und Fristsetzung",
+  "modell": "Freemium, Einmalkauf oder Abo (Annahme)",
+  "beleg": "(schwach) App-Store-Listing mit Zeitstempel-Fotos, keine Zahlen",
+  "url": "https://apps.apple.com/app/id6762469956",
+  "de_anker": "Mängelanzeige an Vermieter, Minderung §536 BGB, Fristsetzung zur Mängelbeseitigung",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "mangelanzeige-generator-mit-fotos"
+ },
+ {
+  "name": "Wohnungsübergabeprotokoll mit Fotos",
+  "vorbild": [
+   "MoveProof"
+  ],
+  "land": "USA",
+  "problem": "Führt Raum für Raum durch Übergabe und erstellt PDF-Protokoll",
+  "modell": "Freemium mit In-App-Käufen",
+  "beleg": "(schwach) App-Store-Listing mit In-App-Käufen, keine Zahlen",
+  "url": "https://apps.apple.com/ua/app/moveproof/id6765483835",
+  "de_anker": "Wohnungsübergabeprotokoll bei Ein- und Auszug, Schönheitsreparatur-Klauseln",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "wohnungsubergabeprotokoll-mit-fotos"
+ },
+ {
+  "name": "Gegenseitig unterschriebenes Übergabeprotokoll",
+  "vorbild": [
+   "Tenant Trace"
+  ],
+  "land": "USA",
+  "problem": "Vermieter und Mieter unterschreiben Protokoll per Apple-ID",
+  "modell": "Freemium, Pro-Abo (Annahme)",
+  "beleg": "(schwach) App-Store-Listing, iPhone-only, keine Zahlen",
+  "url": "https://apps.apple.com/app/id6764883731",
+  "de_anker": "Übergabeprotokoll als Beweis bei Kautionsstreit, unterschriftsfähige Form",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "gegenseitig-unterschriebenes-ubergabeprotokoll"
+ },
+ {
+  "name": "Schufa-Auskunft verständlich erklärt",
+  "vorbild": [
+   "Credit Karma"
+  ],
+  "land": "USA",
+  "problem": "Erklärt Score-Faktoren und zeigt Schritte zur Verbesserung",
+  "modell": "Kostenlos mit Werbung (Annahme)",
+  "beleg": "(schwach) Eigenwissen, nicht im Suchergebnis belegt",
+  "url": "https://www.creditkarma.com",
+  "de_anker": "Kostenlose Schufa-Selbstauskunft nach Art. 15 DSGVO, Score-Einordnung",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "schufa-auskunft-verstandlich-erklart"
+ },
+ {
+  "name": "Bewerbungsmappe für Wohnungssuche",
+  "vorbild": [],
+  "land": "UK",
+  "problem": "Stellt Unterlagen für Wohnungsbewerbung zusammen und verschickt sie",
+  "modell": "Abo 3 €/Monat (Annahme)",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.gov.uk/tenancy-deposit-protection",
+  "de_anker": "Mieterselbstauskunft plus Schufa, Einkommensnachweis, Mietschuldenfreiheit",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "bewerbungsmappe-fur-wohnungssuche"
+ },
+ {
+  "name": "Mietspiegel-Abfrage nach PLZ",
+  "vorbild": [
+   "Zillow Rentals"
+  ],
+  "land": "USA",
+  "problem": "Zeigt ortsübliche Miete pro Wohnung und Vergleich",
+  "modell": "Werbefinanziert (Annahme)",
+  "beleg": "(schwach) Zillow-Mietdaten in Presseberichten 2026, keine App-Zahlen",
+  "url": "https://www.costar.com/article/757126900/us-apartment-rents-continue-to-increase-in-february-rising-for-third-straight-month",
+  "de_anker": "Qualifizierter Mietspiegel §558d BGB, ortsübliche Vergleichsmiete",
+  "de_hinweis": "Mietspiegel-Portale, unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "mietspiegel-abfrage-nach-plz"
+ },
+ {
+  "name": "Nebenkostenabrechnung-Prüfer",
+  "vorbild": [],
+  "land": "NL",
+  "problem": "Prüft Nebenkostenabrechnung auf Fristen und Umlageschlüssel",
+  "modell": "Einmalzahlung 15 € (Annahme)",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.rijksoverheid.nl/onderwerpen/huurverhoging",
+  "de_anker": "Nebenkostenabrechnung-Frist 12 Monate §556 Abs. 3 BGB, Umlageschlüssel",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "nebenkostenabrechnung-prufer"
+ },
+ {
+  "name": "WG-Kostenrechner mit Kaution",
+  "vorbild": [
+   "Splitwise"
+  ],
+  "land": "USA",
+  "problem": "Teilt Miete, Nebenkosten und Kaution in der WG fair auf",
+  "modell": "Freemium, Pro-Abo (Annahme)",
+  "beleg": "(schwach) Eigenwissen, nicht im Suchergebnis belegt",
+  "url": "https://www.splitwise.com",
+  "de_anker": "WG-Mietvertrag mit Gesamtschuldnerhaftung, Kautionsaufteilung, Internetvertrag",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "wg-kostenrechner-mit-kaution"
+ },
+ {
+  "name": "Kündigungs- und Sonderfristen-Kalender",
+  "vorbild": [
+   "August"
+  ],
+  "land": "UK",
+  "problem": "Erinnert an Kündigungs- und Widerspruchsfristen im Mietverhältnis",
+  "modell": "Kostenlos für Mieter (Annahme)",
+  "beleg": "(schwach) August-Ratgeber listet App unter Top-6, keine Zahl",
+  "url": "https://www.augustapp.com/blog/the-6-best-tenant-apps-in-the-uk",
+  "de_anker": "Mieter-Kündigungsfrist §573c BGB, Widerspruch gegen Mieterhöhung binnen zwei Monaten",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "kundigungs-und-sonderfristen-kalender"
+ },
+ {
+  "name": "Schimmel-Mängel-Assistent",
+  "vorbild": [],
+  "land": "UK",
+  "problem": "Führt durch Schimmel-Dokumentation und Mietminderung",
+  "modell": "Abo 4 €/Monat (Annahme)",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://england.shelter.org.uk/housing_advice/tenancy_deposits/?a=1515628",
+  "de_anker": "Schimmel als Mangel, Mietminderung §536 BGB, Beweisführung gegen Lüftungsargument",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "schimmel-mangel-assistent"
+ },
+ {
+  "name": "Staffel- und Indexmiete-Prüfer",
+  "vorbild": [
+   "RentFlow"
+  ],
+  "land": "Kanada",
+  "problem": "Prüft Mieterhöhungsklauseln gegen gesetzliche Grenzen",
+  "modell": "Kostenlos, Web-Rechner (Annahme)",
+  "beleg": "(schwach) Web-Rechner mit Mietrecht-Übersicht, keine App-Zahlen",
+  "url": "https://coinsayfasi.github.io/rentflow/rent-increase-laws/canada/",
+  "de_anker": "Staffelmiete und Indexmiete §557a und §557b BGB, Klauselprüfung",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "staffel-und-indexmiete-prufer"
+ },
+ {
+  "name": "Mietminderungs-Rechner",
+  "vorbild": [
+   "Get Renters Rights"
+  ],
+  "land": "UK",
+  "problem": "Berechnet angemessene Mietminderung nach Mangelart und Dauer",
+  "modell": "Kostenlos, Web-Tool (Annahme)",
+  "beleg": "(schwach) Product-Hunt-Listing, keine Zahlen",
+  "url": "https://www.producthunt.com/p/get-renters-rights",
+  "de_anker": "Mietminderung §536 BGB nach Dauer und Schwere des Mangels",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_mieten-wohnen",
+  "id": "mietminderungs-rechner"
+ },
+ {
+  "name": "Übertritt-Fristen-Checkliste Gymnasium",
+  "vorbild": [
+   "RevisePal"
+  ],
+  "land": "UK",
+  "problem": "Eltern kennen Übertrittsregeln, Empfehlungen und Anmeldefristen je Bundesland nicht",
+  "modell": "Freemium, ca. 4 €/Monat",
+  "beleg": "(schwach) Eigenangabe 'UK's most popular GCSE App', App-Store-Listing",
+  "url": "https://apps.apple.com/gb/app/revisepal/id1552378023",
+  "de_anker": "Grundschulempfehlung plus Anmeldefristen, je Bundesland verschieden (4. oder 6. Klasse)",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "ubertritt-fristen-checkliste-gymnasium"
+ },
+ {
+  "name": "Zentralabi-Fachplaner Oberstufe",
+  "vorbild": [
+   "Study Shorts GCSE & A-LEVEL"
+  ],
+  "land": "UK",
+  "problem": "Oberstufler verlieren den Überblick über Abi-Fächer, Prüfungstermine und Lernpläne",
+  "modell": "Abo, ca. 5 €/Monat",
+  "beleg": "(schwach) App-Store-Listing, keine Nutzerzahl",
+  "url": "https://apps.apple.com/sb/app/id6754336745",
+  "de_anker": "Zentralabitur mit Landesvorgaben, unterschiedliche Fächer und Termine je Land",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "zentralabi-fachplaner-oberstufe"
+ },
+ {
+  "name": "VERA-Vorbereitung 3. und 8. Klasse",
+  "vorbild": [
+   "Adapt - Revision & Assessment"
+  ],
+  "land": "UK",
+  "problem": "Eltern wissen nicht, was Lernstandserhebungen verlangen und wie der Ergebnisbrief zu lesen ist",
+  "modell": "Abo oder Einmalkauf",
+  "beleg": "(schwach) App-Store-Listing, Revision-und-Assessment-Kategorie",
+  "url": "https://apps.apple.com/app/id1478246042",
+  "de_anker": "VERA-3 und VERA-8 mit Ergebnisbrief und Förderempfehlung",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "vera-vorbereitung-3-und-8"
+ },
+ {
+  "name": "Multi-Schul-Eltern-Dashboard",
+  "vorbild": [
+   "Sentral for Parents"
+  ],
+  "land": "Australien",
+  "problem": "Eltern mit mehreren Kindern an verschiedenen Schulen loggen sich in viele Portale ein",
+  "modell": "Kostenlos für Eltern, Schulen zahlen",
+  "beleg": "(schwach) ACT: 24.405 registrierte Eltern im Parent Portal (Regierungsmitteilung Dez 2024)",
+  "url": "https://www.act.gov.au/our-canberra/latest-news/2024/december/parent-portal-app-now-available",
+  "de_anker": "Mehrere Kinder an verschiedenen Schulen, je eigenes Schulportal und Login",
+  "de_hinweis": "Schulmanager Online deckt Teile ab (Wissen, nicht geprüft)",
+  "quelle": "04_schule",
+  "id": "multi-schul-eltern-dashboard"
+ },
+ {
+  "name": "Materialliste und Schulbedarf-Checker",
+  "vorbild": [
+   "ClassDojo"
+  ],
+  "land": "USA",
+  "problem": "Eltern suchen Materiallisten pro Klasse und vergessen Pflichtbedarf",
+  "modell": "Freemium, Schulen-Lizenz",
+  "beleg": "(schwach) ClassDojo Umsatz ca. 7,8 Mio $ 2023, Appfigures-Schätzung",
+  "url": "https://analytics.appfigures.com/resources/insights/20230908?f=5",
+  "de_anker": "Materialliste zum Schulranzen, Schulbedarf je Klassenstufe und Schulart",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "materialliste-und-schulbedarf-checker"
+ },
+ {
+  "name": "Elternbrief-Erinnerer mit Rücklauf",
+  "vorbild": [
+   "Remind: School Communication"
+  ],
+  "land": "USA",
+  "problem": "Papier-Elternbriefe und Rücklaufzettel gehen verloren, Fristen werden verpasst",
+  "modell": "Kostenlos für Eltern, Schul-Abo",
+  "beleg": "(schwach) Platzierung in Appfigures-Top-Liste Education USA, ohne Umsatzzahl",
+  "url": "https://app.appfigures.com/top-apps/ios-app-store/united-states/iphone/education",
+  "de_anker": "Elternbriefe auf Papier mit Rücklaufzettel und Zahlungsfrist",
+  "de_hinweis": "Schulmanager (Wissen, nicht geprüft)",
+  "quelle": "04_schule",
+  "id": "elternbrief-erinnerer-mit-rucklauf"
+ },
+ {
+  "name": "Ganztag und Ferienbetreuung buchen",
+  "vorbild": [
+   "brightwheel: Childcare App"
+  ],
+  "land": "USA",
+  "problem": "Ganztags- und Ferienbetreuungs-Anmeldung läuft über Formulare, Fristen und Wartelisten",
+  "modell": "Kita- und Schul-Lizenz, Eltern kostenlos",
+  "beleg": "(schwach) Platzierung in Appfigures-Top-Liste Education USA, ohne Umsatzzahl",
+  "url": "https://app.appfigures.com/top-apps/ios-app-store/united-states/iphone/education",
+  "de_anker": "Ganztag und Ferienbetreuung mit Anmeldefristen und Kommunen-Antrag",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "ganztag-und-ferienbetreuung-buchen"
+ },
+ {
+  "name": "Hausaufgaben-Übersicht für Eltern",
+  "vorbild": [
+   "Seesaw"
+  ],
+  "land": "Australien",
+  "problem": "Eltern erfahren Hausaufgaben nur zufällig vom Kind oder aus Nachrichten",
+  "modell": "Schul-Lizenz, Familien-Abo",
+  "beleg": "(schwach) Platzierung in Appfigures-Charts Education Australien, ohne Umsatzzahl",
+  "url": "https://app.appfigures.com/top-apps/ios-app-store/australia/iphone/education",
+  "de_anker": "Hausaufgaben im Schulplaner, Fächerwechsel mit Stundenplan",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "hausaufgaben-ubersicht-fur-eltern"
+ },
+ {
+  "name": "Noten-Erklärer für Eltern",
+  "vorbild": [
+   "Magister Ouder"
+  ],
+  "land": "Niederlande",
+  "problem": "Eltern verstehen Noten, Gewichtung und Zeugnisregeln nicht und sehen Noten zu spät",
+  "modell": "Abo für Eltern, Schul-Lizenz",
+  "beleg": "(schwach) Zeist-Experiment: Schule pausiert Notenzugang für Eltern (undatierter Bericht, NOS)",
+  "url": "https://nos.nl/l/2543235",
+  "de_anker": "Notensystem 1 bis 6, Zeugnisregeln und Versetzungsgefährdung je Land",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "noten-erklarer-fur-eltern"
+ },
+ {
+  "name": "Schulabsenz-Entschuldigung digital",
+  "vorbild": [
+   "Sentral / Compass Absences"
+  ],
+  "land": "Australien",
+  "problem": "Eltern entschuldigen Fehlzeiten per Telefon oder Zettel, Fristen sind unklar",
+  "modell": "Schul-Lizenz, Eltern kostenlos",
+  "beleg": "(schwach) Compass Eigenangabe 'Australia's most used', Nutzerzahlen widersprüchlich",
+  "url": "https://www.compass.education/sa-discover",
+  "de_anker": "Schulpflicht: Entschuldigung innerhalb von 1 bis 3 Tagen, je Schule anders",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "schulabsenz-entschuldigung-digital"
+ },
+ {
+  "name": "Schulbrief-Übersetzer für Eltern",
+  "vorbild": [
+   "Flyt Foresatt"
+  ],
+  "land": "Norwegen",
+  "problem": "Elternbriefe und Pflichtinfos sind für Eltern mit Sprachbarriere schwer verständlich",
+  "modell": "Kommunen-Lizenz, Eltern kostenlos",
+  "beleg": "(schwach) Visma-Flyt-App vereint Schule, SFO und Barnehage, keine Nutzerzahl",
+  "url": "https://visma.com/public-sector/school",
+  "de_anker": "Elternbriefe auf Deutsch, Pflichtinfos zu Anmeldung und Schulwechsel",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "schulbrief-ubersetzer-fur-eltern"
+ },
+ {
+  "name": "Oberstufen-Kurswahl-Planer",
+  "vorbild": [
+   "SimpleStudy"
+  ],
+  "land": "UK",
+  "problem": "Schüler und Eltern planen Kurswahl und Belegverpflichtungen ohne Übersicht",
+  "modell": "Freemium, Abo",
+  "beleg": "(schwach) App-Store-Listing, Zielmarkt UK/Irland/Südafrika, keine Nutzerzahl",
+  "url": "https://apps.apple.com/app/id6463741735",
+  "de_anker": "Kurswahl und Fächerkombinationen in der gymnasialen Oberstufe",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "oberstufen-kurswahl-planer"
+ },
+ {
+  "name": "BuT-Schulbedarf-Antrag Helfer",
+  "vorbild": [],
+  "land": "UK",
+  "problem": "Eltern wissen nicht, welche Nachweise und Fristen der Schulbedarfs-Zuschuss verlangt",
+  "modell": "Kostenlos, Kommunen-Partner",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Bildungs- und Teilhabe-Antrag Schulbedarf mit Nachweisen und Fristen",
+  "de_hinweis": "unbekannt",
+  "quelle": "04_schule",
+  "id": "but-schulbedarf-antrag-helfer"
+ },
+ {
+  "name": "Staplerschein-Prüfungstrainer",
+  "vorbild": [],
+  "land": "USA",
+  "problem": "Fahrer lernen Prüfungsfragen und Sicherheitsregeln für den Gabelstaplerschein",
+  "modell": "Einmalkauf oder Abo",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Staplerschein nach DGUV-Grundsatz 308-001, Anbieter-Prüfung je Betrieb",
+  "de_hinweis": "unbekannt",
+  "quelle": "05_ausbildung",
+  "id": "staplerschein-prufungstrainer"
+ },
+ {
+  "name": "Jägerprüfungs-Trainer je Bundesland",
+  "vorbild": [],
+  "land": "USA",
+  "problem": "Jagdschein-Prüfungsfragen nach Bundesland, mit Übungsmodus",
+  "modell": "Abo 3 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Jägerprüfung mit Länder-Unterschieden, 16 Bundesländer mit eigenen Fragenkatalogen",
+  "de_hinweis": "unbekannt",
+  "quelle": "05_ausbildung",
+  "id": "jagerprufungs-trainer-je-bundesland"
+ },
+ {
+  "name": "Elektroniker-Gesellenprüfung Teil 1 Trainer",
+  "vorbild": [
+   "NEC Journeyman Electrician"
+  ],
+  "land": "USA",
+  "problem": "Gesellen lernen Fachtheorie-Fragen mit Lösungsweg für die Abschlussprüfung",
+  "modell": "Abo 9,99 $/Monat (Listing)",
+  "beleg": "(schwach) App-Store-Listing mit Bewertungen, Ranking unbekannt, https://apps.apple.com/app/id6503954644",
+  "url": "https://apps.apple.com/app/id6503954644",
+  "de_anker": "Gesellenprüfung Elektroniker Teil 1 Fachtheorie, Kammer-Prüfung vor dem Prüfungsausschuss",
+  "de_hinweis": "unbekannt",
+  "quelle": "05_ausbildung",
+  "id": "elektroniker-gesellenprufung-teil-1-trainer"
+ },
+ {
+  "name": "Zwischenprüfung Elektro Übungsapp",
+  "vorbild": [
+   "Electrician Practice Test 2026"
+  ],
+  "land": "USA",
+  "problem": "Auszubildende üben Zwischenprüfungs-Fragen und Tests am Handy",
+  "modell": "Freemium, In-App-Käufe",
+  "beleg": "(schwach) App-Store-Listing, Download-Zahl unbekannt, https://apps.apple.com/us/app/electrician-practice-test-2026/id6479842245",
+  "url": "https://apps.apple.com/us/app/electrician-practice-test-2026/id6479842245",
+  "de_anker": "Zwischenprüfung nach dem 1. Ausbildungsjahr, IHK-Terminplan und Prüfungsanforderungen",
+  "de_hinweis": "unbekannt",
+  "quelle": "05_ausbildung",
+  "id": "zwischenprufung-elektro-ubungsapp"
+ },
+ {
+  "name": "Elektro Gesellenprüfung Teil 2 Arbeitsauftrag",
+  "vorbild": [
+   "Canadian Electrical Exam Prep"
+  ],
+  "land": "Kanada",
+  "problem": "Prüflinge trainieren Praxisaufgaben und Schaltpläne für den praktischen Prüfungsteil",
+  "modell": "In-App-Käufe, Abo",
+  "beleg": "(schwach) App-Store-Listing (CA) mit 2.500 Fragen, Kanada-Store, https://apps.apple.com/ca/app/id1527031584",
+  "url": "https://apps.apple.com/ca/app/id1527031584",
+  "de_anker": "Gesellenprüfung Teil 2 mit betrieblichem Arbeitsauftrag und Fachgespräch, 2 Std. Praxis",
+  "de_hinweis": "unbekannt",
+  "quelle": "05_ausbildung",
+  "id": "elektro-gesellenprufung-teil-2-arbeitsauftrag"
+ },
+ {
+  "name": "Industriemechaniker-Gesellenprüfung Trainer",
+  "vorbild": [
+   "Red Seal Millwright Exam Prep"
+  ],
+  "land": "Kanada",
+  "problem": "Gesellen üben Prüfungsfragen zu Mechanik und Werkzeug für die Abschlussprüfung",
+  "modell": "Einmalkauf",
+  "beleg": "(schwach) App-Store-Listing, Publisher ohne Bestätigung, https://apps.apple.com/us/app/id6761266732",
+  "url": "https://apps.apple.com/us/app/id6761266732",
+  "de_anker": "Gesellenprüfung Industriemechaniker, Prüfungsfragen zu Teilen 1 und 2 nach Ausbildungsordnung",
+  "de_hinweis": "unbekannt",
+  "quelle": "05_ausbildung",
+  "id": "industriemechaniker-gesellenprufung-trainer",
+  "auch_gefunden_von": [
+   "05_ausbildung"
+  ]
+ },
+ {
+  "name": "Meisterprüfung Bau Handlungsfelder-Trainer",
+  "vorbild": [
+   "General Contractor Exam 2026"
+  ],
+  "land": "USA",
+  "problem": "Meisterschüler üben Fragen zu Kalkulation, Recht und Bauleitung",
+  "modell": "Abo 15 €/Monat",
+  "beleg": "(schwach) App-Store-Listing mit Bewertungen, keine Umsatzzahl, https://apps.apple.com/app/id6547831931",
+  "url": "https://apps.apple.com/app/id6547831931",
+  "de_anker": "Meisterprüfung Bau mit 4 Teilen (Recht, Betriebswirtschaft, Technik, Berufsausbildung)",
+  "de_hinweis": "unbekannt",
+  "quelle": "05_ausbildung",
+  "id": "meisterprufung-bau-handlungsfelder-trainer"
+ },
+ {
+  "name": "Baustellen-Sicherheitsunterweisung Nachweis",
+  "vorbild": [
+   "CSCS Card Test Prep UK 2026"
+  ],
+  "land": "UK",
+  "problem": "Bauarbeiter lernen Sicherheitsfragen und erhalten einen Nachweis fürs Handy",
+  "modell": "wöchentl./monatl. Abo",
+  "beleg": "(schwach) mehrere UK-Listings, keine Zahlen, https://apps.apple.com/app/id6776231631",
+  "url": "https://apps.apple.com/app/id6776231631",
+  "de_anker": "Jährliche Sicherheitsunterweisung Baustelle mit Unterschrift, BG-Bau-Vorgaben",
+  "de_hinweis": "unbekannt",
+  "quelle": "05_ausbildung",
+  "id": "baustellen-sicherheitsunterweisung-nachweis"
+ },
+ {
+  "name": "IHK-Fachwirt Prüfungstrainer",
+  "vorbild": [
+   "Oncourse AI"
+  ],
+  "land": "USA",
+  "problem": "Fachwirt-Teilnehmer üben schriftliche Fallaufgaben mit KI-Feedback",
+  "modell": "Abo, Preis unbekannt",
+  "beleg": "3.592 $ MRR, 409 Abos (TrustMRR, Scraping, 2026, Bereich Medizin-Prüfungen)",
+  "url": "https://trustmrr.com/startup/oncourse-ai",
+  "de_anker": "IHK-Fachwirt-Prüfung mit schriftlichem Teil, Fallaufgaben und mündlicher Prüfung",
+  "de_hinweis": "unbekannt",
+  "quelle": "05_ausbildung",
+  "id": "ihk-fachwirt-prufungstrainer"
+ },
+ {
+  "name": "Berufsschul-Klausurtrainer Lernfelder",
+  "vorbild": [
+   "Study Guide Maker"
+  ],
+  "land": "USA",
+  "problem": "Schüler erzeugen Übungsklausuren aus Lehrplan-PDFs und Vorlesungsfolien",
+  "modell": "Abo, Preis unbekannt",
+  "beleg": "98 $ MRR, 14 Abos (TrustMRR, schwach, Scraping)",
+  "url": "https://trustmrr.com/startup/study-guide-maker",
+  "de_anker": "Berufsschule mit Lernfeld-Lehrplan je Bundesland, Klausuren in jedem Halbjahr",
+  "de_hinweis": "unbekannt",
+  "quelle": "05_ausbildung",
+  "id": "berufsschul-klausurtrainer-lernfelder"
+ },
+ {
+  "name": "Pflegegrad-Antrag-Begleiter",
+  "vorbild": [
+   "one care portal"
+  ],
+  "land": "USA",
+  "problem": "Pflegeantrag, Unterlagen und Fristen für Begutachtung strukturiert durchführen",
+  "modell": "unbekannt, vermutlich Abo",
+  "beleg": "TrustMRR-Profil, 1,3–1,8 k $/Monat 2026 (schwach, Daten widersprüchlich)",
+  "url": "https://trustmrr.com/startup/one-care-portal",
+  "de_anker": "Pflegegrad-Antrag, mehrseitige Formulare, MD-Begutachtung-Termin",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "pflegegrad-antrag-begleiter"
+ },
+ {
+  "name": "Entlastungsbetrag-Tracker",
+  "vorbild": [
+   "CareVault"
+  ],
+  "land": "Australien",
+  "problem": "Monatliche Entlastungsbeträge und Leistungsbudgets im Blick behalten",
+  "modell": "unbekannt",
+  "beleg": "App-Store-Listing, kein Rang belegt (schwach)",
+  "url": "https://apps.apple.com/us/app/-/id1617782543",
+  "de_anker": "Entlastungsbetrag 131 €/Monat, Verfall am Jahresende, Erstattungsantrag",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "entlastungsbetrag-tracker"
+ },
+ {
+  "name": "Pflegehilfsmittel-Budget-Tracker",
+  "vorbild": [
+   "Plan Tracker Portal"
+  ],
+  "land": "Australien",
+  "problem": "Budget für Pflegehilfsmittel und Eigenanteile je Kalendermonat nachhalten",
+  "modell": "unbekannt",
+  "beleg": "App-Store-Listing, kein Rang belegt (schwach)",
+  "url": "https://apps.apple.com/app/id6444391742",
+  "de_anker": "Pflegehilfsmittel-Pauschale 42 €/Monat, Zuzahlung 10 % je Produkt",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "pflegehilfsmittel-budget-tracker"
+ },
+ {
+  "name": "Kassen-Widerspruch-Generator",
+  "vorbild": [
+   "Claimable"
+  ],
+  "land": "USA",
+  "problem": "Widerspruch gegen abgelehnte Leistung automatisch formulieren und versenden",
+  "modell": "Pauschale 39,95 $ pro Widerspruch",
+  "beleg": "Anbieter-Angabe 39,95 $/Widerspruch, Umsatz unbekannt (schwach)",
+  "url": "https://hitconsultant.net/2024/10/03/claimable-launches-ai-powered-appeals-platform",
+  "de_anker": "Widerspruchsfrist 1 Monat nach Krankenkassen-Bescheid, Begründungspflicht",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "kassen-widerspruch-generator"
+ },
+ {
+  "name": "MD-Gutachten-Widerspruch-Assistent",
+  "vorbild": [
+   "Dearbh"
+  ],
+  "land": "USA",
+  "problem": "Widerspruch gegen Gutachten-Ablehnung mit Belegen vorbereiten",
+  "modell": "unbekannt, Wartelisten-Modell",
+  "beleg": "Warteliste 50 Anmeldungen, Vorumsatz (schwach)",
+  "url": "https://wefunder.com/dearbh",
+  "de_anker": "MD-Gutachten nach Kassenablehnung, Einwand mit Befundunterlagen",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "md-gutachten-widerspruch-assistent"
+ },
+ {
+  "name": "Genehmigungsvorbehalt-Antrag-Assistent",
+  "vorbild": [
+   "Amperos Health"
+  ],
+  "land": "USA",
+  "problem": "Antrag mit Genehmigungsvorbehalt und Ablehnungsgründe strukturiert einreichen",
+  "modell": "B2B, unbekannt",
+  "beleg": "16 Mio $ Finanzierung, HIT Consultant 04/2026 (schwach, B2B)",
+  "url": "https://hitconsultant.net/?p=95910",
+  "de_anker": "Genehmigungsvorbehalt bei Hilfsmitteln und Reha, Kassen-Ablehnungsschreiben",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "genehmigungsvorbehalt-antrag-assistent"
+ },
+ {
+  "name": "Kassenwechsel-Rechner mit Sonderkündigung",
+  "vorbild": [
+   "Zorgwijzer"
+  ],
+  "land": "Niederlande",
+  "problem": "Krankenkassen-Zusatzbeiträge vergleichen und Wechselfristen prüfen",
+  "modell": "unbekannt, Vergleichsportal",
+  "beleg": "Vergleichsportal, Nutzerzahlen unbekannt (schwach)",
+  "url": "https://www.zorgwijzer.nl/",
+  "de_anker": "Zusatzbeitrag-Erhöhung mit Sonderkündigungsrecht, Kündigungsfrist 2 Monate",
+  "de_hinweis": "Check24, Verivox (Krankenkassen-Vergleich)",
+  "quelle": "06_pflege-kasse",
+  "id": "kassenwechsel-rechner-mit-sonderkundigung"
+ },
+ {
+  "name": "Zuzahlungs-Belastungsgrenze-Tracker",
+  "vorbild": [
+   "Consumentenbond Zorgkostenvergelijker"
+  ],
+  "land": "Niederlande",
+  "problem": "Eigenanteile sammeln und Erreichen der Belastungsgrenze melden",
+  "modell": "kostenlos, Verbraucherschutz",
+  "beleg": "Kostenloses Tool, Nutzerzahlen unbekannt (schwach)",
+  "url": "https://www.consumentenbond.nl/acties/wat-kost-mijn-zorg/zorgkostenvergelijker",
+  "de_anker": "Zuzahlung 10 %, Belastungsgrenze 2 % bzw. 1 % für chronisch Kranke",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "zuzahlungs-belastungsgrenze-tracker"
+ },
+ {
+  "name": "Kassen-Bonus-Vergleich",
+  "vorbild": [
+   "Vitality"
+  ],
+  "land": "UK",
+  "problem": "Bonusprogramme der Krankenkassen vergleichen und Nachweise sammeln",
+  "modell": "unbekannt",
+  "beleg": "Eigenwissen, keine Suchquelle (schwach)",
+  "url": "https://www.vitality.co.uk",
+  "de_anker": "Kassen-Bonusprogramme mit Nachweispflicht (Vorsorge, Kurse)",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "kassen-bonus-vergleich"
+ },
+ {
+  "name": "Pflegegrad-Begutachtungs-Vorbereiter",
+  "vorbild": [
+   "Better Off Calculator (Policy in Practice)"
+  ],
+  "land": "UK",
+  "problem": "Leistungsansprüche vor Begutachtung durchrechnen und Unterlagen sammeln",
+  "modell": "B2B für Wohnungsgesellschaften",
+  "beleg": "5.400 Fälle bei einem Housing-Provider, 3,5 Mio £ Ansprüche (Fallstudie)",
+  "url": "https://policyinpractice.co.uk/blog/how-two-housing-providers-boosted-tenants-incomes-by-over-5-million/",
+  "de_anker": "Pflegegrad-Begutachtung mit Fragenkatalog, Pflegegeld-Anspruch",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "pflegegrad-begutachtungs-vorbereiter"
+ },
+ {
+  "name": "Pflegedienst-Dokumentation und Abrechnung",
+  "vorbild": [
+   "Mycarehub"
+  ],
+  "land": "Australien",
+  "problem": "Einsätze, Dokumente und Leistungsnachweise für Pflegekräfte erfassen",
+  "modell": "unbekannt",
+  "beleg": "Store-Rang #2,1 Mio gesamt, chrome-stats 07/2026 (schwach)",
+  "url": "https://chrome-stats.com/d/id6747789571",
+  "de_anker": "Leistungsnachweise nach SGB XI, Abrechnung mit Pflegekasse",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "pflegedienst-dokumentation-und-abrechnung"
+ },
+ {
+  "name": "Pflegehilfsmittel-Bestell-Assistent",
+  "vorbild": [
+   "Intelligen Carer App"
+  ],
+  "land": "Australien",
+  "problem": "Hilfsmittel-Bestellung und Kassenfreigabe in einem Schritt auslösen",
+  "modell": "unbekannt",
+  "beleg": "Kein Rang gefunden (schwach)",
+  "url": "https://apps.apple.com/ca/app/intelligen/id6747391429",
+  "de_anker": "Pflegehilfsmittel nur über Vertragspartner, Kassen-Genehmigung",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "pflegehilfsmittel-bestell-assistent"
+ },
+ {
+  "name": "Familien-Pflege-Koordination",
+  "vorbild": [
+   "My Day My Way"
+  ],
+  "land": "Australien",
+  "problem": "Pflegeaufgaben in der Familie und mit Diensten abstimmen",
+  "modell": "unbekannt",
+  "beleg": "Gesamtrang #1,46 Mio, chrome-stats 08/2026 (schwach)",
+  "url": "https://chrome-stats.com/d/id6450425879",
+  "de_anker": "Pflegeteilung zwischen Angehörigen, Verhinderungspflege-Vertretung",
+  "de_hinweis": "unbekannt",
+  "quelle": "06_pflege-kasse",
+  "id": "familien-pflege-koordination"
+ }
+]

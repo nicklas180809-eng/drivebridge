@@ -89,10 +89,38 @@ def vorbilder(c: dict) -> list[str]:
     return [v] if isinstance(v, str) else list(v)
 
 
+# Schlagwort-Abgleich: erkennt umbenannte Dubletten ("Co-Parenting-Organizer" ≈ "Umgangsplaner – Co-Parenting …")
+STOPWORDS = set("""app apps fur mit und oder der die das den dem des ein eine einer eines einen auf aus bei von zum zur
+ohne nach ueber uber sich ihre ihren seine nutzer menschen leute wollen brauchen haben fehlt fehlen einfach schnell
+besser taglich digital digitale digitaler deutsch deutsche deutschen deutschland online mobile tool tools plattform
+helfen hilft helfer keine kein nicht viele mehr wenig werden wird sind ist alle eigene eigenen tracker tracking scan
+scanner privat listing trustmrr verifiziert schwach top""".split())
+SYNONYME = {"coparent": "umgang", "horosk": "astrol", "sternz": "astrol", "workou": "fitnes", "traini": "fitnes",
+            "medita": "achtsa", "journa": "tagebu", "habit": "gewohn", "habits": "gewohn"}
+KW_MIN_TREFFER, KW_MIN_ANTEIL = 3, 0.4
+
+
+def stichworte(c: dict) -> set[str]:
+    txt = " ".join([c.get("name", ""), " ".join(vorbilder(c)), c.get("problem", "")])
+    txt = unicodedata.normalize("NFKD", txt.lower()).replace("ß", "ss").replace("co-parent", "coparent")
+    txt = "".join(ch for ch in txt if not unicodedata.combining(ch))
+    out = set()
+    for w in re.findall(r"[a-z0-9]+", txt):
+        if len(w) >= 4 and w not in STOPWORDS:
+            out.add(SYNONYME.get(w[:6], w[:6]))
+    return out
+
+
 def is_duplicate(c: dict, others: list[dict]) -> dict | None:
     name = norm(c.get("name", ""))
     vb = {norm(x) for x in vorbilder(c) if x}
+    kw = stichworte(c)
     for o in others:
+        kwo = stichworte(o)
+        if kw and kwo:
+            treffer = len(kw & kwo)
+            if treffer >= KW_MIN_TREFFER and treffer / min(len(kw), len(kwo)) >= KW_MIN_ANTEIL:
+                return o
         if SequenceMatcher(None, name, norm(o.get("name", ""))).ratio() >= SIMILARITY:
             return o
         # gleiche Vorbild-App + ähnliches Problem → Dublette
@@ -145,7 +173,7 @@ def cmd_merge(run: Path, batch: int) -> int:
     out = run / "2_triage_aufgaben"
     for old in out.glob("*.json"):
         old.unlink()
-    felder = ("id", "name", "vorbild", "land", "problem", "modell", "beleg", "de_hinweis")
+    felder = ("id", "name", "vorbild", "land", "problem", "modell", "beleg", "de_anker", "de_hinweis")
     for i in range(0, len(kandidaten), batch):
         paket = [{k: c.get(k) for k in felder if c.get(k)} for c in kandidaten[i:i + batch]]
         write_json(out / f"paket_{i // batch + 1:02d}.json", paket)
@@ -207,7 +235,7 @@ def cmd_triage(run: Path, top: int, batch: int) -> int:
     out = run / "3_check_aufgaben"
     for old in out.glob("*.json"):
         old.unlink()
-    felder = ("id", "name", "vorbild", "land", "problem", "modell", "beleg", "de_hinweis")
+    felder = ("id", "name", "vorbild", "land", "problem", "modell", "beleg", "de_anker", "de_hinweis")
     for i in range(0, len(weiter), batch):
         paket = []
         for r in weiter[i:i + batch]:

@@ -1,0 +1,46 @@
+{"name": "IHK-Fachwirt Prüfungstrainer",
+ "verdict": "pivot",
+ "strongest_counterargument": "Das Kernfeature (Freitext-Antwort gegen Musterlösung bewerten lassen) bekommt jeder Prüfling heute kostenlos mit ChatGPT/Claude plus Rahmenplan-Auszug. Ohne echte IHK-Aufgaben (urheberrechtlich geschützt, offiziell über DIHK-Shop/'IHK Lernen mobil') und ohne validierte Bewertungsqualität bleibt als Burggraben nur selbst geschriebener Aufgaben-Content für eine Zielgruppe, die das Produkt einmal für 3-6 Monate nutzt.",
+ "verified_claims": [
+  "Kein gefundener DE-Fachwirt-Trainer (TestHelden, Quizacademy-Apps 'Wirtschaftsfachwirt Trainer'/'Handelsfachwirt Trainer', Easy Quizzz) bewirbt KI-Bewertung eigener Freitextantworten; die Lücke hält einer weiteren Suche stand",
+  "PractiPrep bewirbt nur einen KI-Lernassistenten, der Lösungswege erklärt (3.500+ Aufgaben), keine nachweisbare Bewertung freier Antworten; App-Sprache laut Store nur Englisch",
+  "Situationsaufgaben sind fester Prüfungsbestandteil (Wirtschaftsfachwirt: zwei schriftliche Situationsaufgaben plus situationsbezogenes Fachgespräch), der Use Case ist also real",
+  "Studie Uni Duisburg-Essen: KI-Korrektur offener Antworten stimmt weitgehend mit Menschen überein, zeigt aber Schwächen bei stark kontextabhängigen Aufgaben mit Urteilsanforderung, also genau beim Fachwirt-Situationsaufgaben-Typ"
+ ],
+ "refuted_claims": [
+  "'Lücke im Markt' ist nur eine Lücke bei Spezialanbietern: Generische LLMs (ChatGPT/Claude/Gemini) leisten Freitext-Feedback bereits gratis, Lehrgangsanbieter wie WBS Training werben selbst mit 'Lernen mit KI'; die Zahlungsbereitschaft für einen Aufschlag ist dadurch fraglich",
+  "Organisches Wachstum über Communities: auch gezielte Suche fand keine sichtbaren Fachwirt-Lerngruppen (Facebook/WhatsApp/YouTube) mit Reichweite; Treffer sind ausschließlich Lehrgangsanbieter (WBS, IHK-Akademien), die den Zugang zu Lernenden kontrollieren und Peer-Lernen selbst anbieten",
+  "Umsatzschätzung 1.000-3.000 €/Monat nach 12 Monaten ist zu optimistisch: bei ca. 23.000 Fachwirt-Prüflingen/Jahr, einmaliger Nutzung und Einmalpreisen von 29-69 € im Markt sind für einen Solo-Gründer B2C realistisch eher 300-1.000 €/Monat",
+  "Oncourse AI als Vorbild ist nicht übertragbar (US-Medizinmarkt mit Hunderttausenden Prüflingen, unverifizierte Selbstangabe)"
+ ],
+ "overlooked_competitors": [
+  "ChatGPT/Claude/Gemini mit eigenem Prompt (kostenlos bzw. bereits bezahltes Abo) – der eigentliche Ersatz",
+  "'IHK Lernen mobil' – offizielle App mit Original-IHK-Prüfungen, von Lehrgangsanbietern beworben",
+  "DIHK-Bildungs-Shop (dihk-bildung.shop) – Original-Prüfungsaufgaben mit Lösungshinweisen; Hoheit über Bewertungsschema",
+  "Easy Quizzz (easy-quizzz.com) – Wirtschaftsfachwirt-Quiz, offline",
+  "Fachwirt Gesundheit Soziales (iOS-App) – weiterer Einzel-Trainer",
+  "IHK-Akademien und WBS Training – Live-Online-Lehrgänge mit Dozenten-Korrektur und eigener KI-Lernkommunikation; könnten KI-Feedback jederzeit integrieren"
+ ],
+ "score_adjustments": [
+  "competition_gap: 5 -> 4, weil generische LLMs die Kernfunktion kostenlos abdecken und offizielle Original-Aufgaben (IHK Lernen mobil, DIHK-Shop) den Content-Vorteil der Konkurrenz sichern",
+  "organic_growth: 4 -> 3, weil auch gezielte Suche keine Communities mit Reichweite fand; der Zugang läuft über Lehrgangsanbieter",
+  "monetization: 5 -> 4, weil Einmalnutzung, Marktpreise 29-69 € und Gratis-LLMs den Preis-Aufschlag für KI-Feedback drücken",
+  "vibe_codability: 8 -> 7, weil Bewertungsqualität bei kontextreichen Situationsaufgaben laut Duisburg-Essen-Forschung schwierig ist und fachliche Validierung (Prüfer/Dozent) zwingend wird"
+ ],
+ "pivot_suggestion": "B2B statt B2C: KI-Korrekturassistent für Dozenten und kleine Lehrgangsanbieter (Fachwirt, Bilanzbuchhalter, Betriebswirt), die Situationsaufgaben ihrer Teilnehmer korrigieren müssen. KI erstellt Feedback-Entwurf nach Bewertungsschema, Dozent prüft und gibt frei (passt auch zur IHK-Linie 'keine Bewertung ohne menschliche Kontrolle'). Preis pro Kurs/Teilnehmer (z. B. 5-10 € pro Teilnehmer und Lehrgang), Vertrieb direkt an Bildungsträger, die das über förderfähige Lehrgangsgebühren refinanzieren. Ein breiterer B2C-Ansatz über alle Aufstiegsprüfungen (AEVO, Meister III/IV) lohnt nur bedingt: AEVO ist schriftlich Multiple Choice und hat starke Billig-Konkurrenz (TestHelden-Bundles), Bilanzbuchhalter/Betriebswirt sind klein (ca. 1.600 Bilanzbuchhalter-Prüflinge 2025). Breite erhöht den Content-Aufwand linear, löst aber das Kanal-Problem nicht.",
+ "first_validation_step": "Eine Landingpage mit einer kostenlosen Beispiel-Situationsaufgabe plus KI-Feedback bauen. 15 Fachwirt-Dozenten bzw. Lehrgangsleiter (IHK-Akademien, WBS, freie Dozenten über LinkedIn/XING) anschreiben und 10 echte anonymisierte Teilnehmerantworten von ihnen bewerten lassen. Erfolgskriterium nach 7 Tagen: mindestens 3 Dozenten finden das Feedback brauchbar und 1 Bildungsträger fragt einen Pilot an. Parallel zeigen, ob ChatGPT mit Standard-Prompt gleich gut bewertet; falls ja, ist B2C tot.",
+ "sources": [
+  "https://apps.apple.com/us/app/practiprep/id6757763222",
+  "https://apps.apple.com/us/app/id6745185088",
+  "https://apps.apple.com/de/app/wirtschaftsfachwirt-trainer/id1541141610",
+  "https://apps.apple.com/de/app/fachwirt-gesundheit-soziales/id1618918676",
+  "https://www.easy-quizzz.com/de/ihk-pruefung/wirtschaftsfachwirt/",
+  "https://testhelden.com/produkt/handelsfachwirt-pruefungsvorbereitung/",
+  "https://www.uni-due.de/biwi/vet/ki-labor/aiassistedgrading.php",
+  "https://www.ihk.de/blueprint/servlet/resource/blob/7008502/e51658be9a0a7ee0dd6770af05ba7612/handreichung-zur-verwendung-von-ki-ihk-md-data.pdf",
+  "https://www.ihk.de/blueprint/servlet/resource/blob/7038066/78b0af3a472c89ef5d83cc463093668e/ihk-pruefungspraxis-e-letter-1-26-data.pdf",
+  "https://www.wbstraining.de/ratgeber/artikel/lernen-mit-ki/",
+  "https://www.ihk.de/cottbus/aus-und-weiterbildung/pruefungen/weiterbildungspruefungen/gepruefte-r-wirtschaftsfachwirt-in-6224478",
+  "https://www.ihk.de/duesseldorf/seminare-und-lehrgaenge/veranstaltungsarten2/vorbereitungskurse/gepr-wirtschaftsfachwirt-ihk--7101700",
+  "https://www.wbstraining.de/kurse/aufstiegsfortbildung/wirtschaftsfachwirt/"
+ ]}

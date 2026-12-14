@@ -1,7 +1,7 @@
 ---
 name: app-trichter
 description: Ideen-Trichter. Sammelt sehr viele App-Ideen breit ein, sortiert sie billig vor (Skript + Triage ohne Websuche), prüft nur die besten kurz nach und recherchiert erst dann wenige Finalisten tief. Spart Kontingent gegenüber /app-scout.
-argument-hint: "[schnell | groß | weiter] [Fokus: Thema]"
+argument-hint: "[schnell | groß | weiter] [ausland] [Fokus: Thema]"
 disable-model-invocation: true
 ---
 
@@ -46,8 +46,42 @@ Zum Vergleich: `/app-scout` Standard braucht ≈ 39 Agent-Starts für nur 6 Idee
 
 ## Stufe 1 – Breitensuche (Unteragent `breit-scout`)
 
-Nimm die ersten N Missionen. Mit Fokus gib jedem Scout den Fokus mit, behalte aber die
-Missions-Perspektive bei.
+**Standard ist die Richtung „DE zuerst“** (Liste A). Bisherige Läufe zeigen: Was im Ausland
+läuft, hat in DE fast immer schon einen Klon. Sprache allein ist kein Burggraben. Echte Lücken
+entstehen an deutschen Eigenheiten (Behörden, Gesetze, Lehrpläne, Kassen, Händler, Regeln).
+Deshalb startet der Scout bei einer deutschen Eigenheit und sucht im Ausland eine App, die das
+entsprechende lokale Problem mit belegtem Erfolg löst. Liste B (Ausland zuerst) gilt nur, wenn
+der Nutzer `ausland` als Argument angibt.
+
+Nimm die ersten N Missionen der gewählten Liste. Mit Fokus gib jedem Scout den Fokus mit,
+behalte aber die Missions-Perspektive bei. Gib jedem Scout die Richtung mit („Richtung: DE
+zuerst“ oder „Richtung: Ausland zuerst“).
+
+### Liste A – DE zuerst (Standard)
+
+1. Behördenanträge: Elterngeld, Kindergeld, Wohngeld, BAföG, Bürgergeld (Auslandspendants:
+   Benefit-/Formular-Apps in UK, USA, NL, FR)
+2. Nebenkosten, Grundsteuer, Rundfunkbeitrag, Steuer für Azubis/Studis/Rentner
+3. Mietrecht & Wohnen: Mieterhöhung, Mängel, Kaution, Übergabeprotokoll, WG
+4. Schule nach Bundesland-Lehrplan: Übertritt, Abitur, Vokabeln, Hausaufgaben, Elternbriefe
+5. Ausbildung, IHK-/HWK-Prüfungen, Meister, Berufsschule
+6. Pflege & Krankenkasse: Pflegegrad, Entlastungsbetrag, Bonusprogramme, Kassenleistungen
+7. Verträge, Kündigung, Anbieterwechsel (Strom, Handy, Fitnessstudio, Versicherung)
+8. Pfand, Mülltrennung, Sperrmüll, Abfuhrkalender, Reparieren
+9. Vereine & Ehrenamt (über 600.000 Vereine): Mitglieder, Beiträge, Dienste, Kasse
+10. Kleingarten, Garten, Balkon (Vereinsregeln, Gartenkalender)
+11. Deutsche Händler & Prospekte: Discounter, Drogerien, Payback, Bonusheft
+12. Bahn & ÖPNV: Deutschlandticket, Fahrgastrechte, Verspätung, Pendlerpauschale
+13. Arbeit: Minijob, Werkstudent, Arbeitszeit, Urlaubsanspruch, Elternzeit, Kündigungsschutz
+14. Selbstständige: Kleinunternehmer, E-Rechnungspflicht 2025–2028, KSK, Umsatzsteuer
+15. Vorsorge: Vollmacht, Patientenverfügung, Testament, Erbe, Nachlass
+16. Lebensereignisse mit Behördengängen: Umzug/Ummeldung, Hochzeit, Geburt, Todesfall
+17. Hunde & Haustiere: Hundesteuer, Sachkunde, Leinenpflicht, Haftpflicht
+18. Auto: HU/TÜV, Bußgeld, Reifen, Parkregeln, Fahrzeugpapiere
+19. Energie: Balkonkraftwerk, Heizungsgesetz, Förderung, Zählerstände
+20. Zuwanderer: Einbürgerungstest, Deutsch B1/B2, Anerkennung, Ausländerbehörde
+
+### Liste B – Ausland zuerst (Argument `ausland`)
 
 1. US Top-Grossing Lifestyle, Health & Fitness, Productivity (Indie-Apps < 50 Mitarbeiter)
 2. TrustMRR / Indie Hackers / Starter Story: Mobile-Apps mit > 5k $ MRR

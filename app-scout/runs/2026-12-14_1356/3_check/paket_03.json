@@ -1,0 +1,56 @@
+[
+ {
+  "id": "entlastungsbetrag-tracker",
+  "de_konkurrenz": ["BARMER-App Pflegekompass (kostenlos, kein Entlastungs-Tracker)"],
+  "de_konkurrenz_staerke": 1,
+  "beleg_bestaetigt": "nein",
+  "nachfrage_signal": 1,
+  "luecke": "Kein deutscher Tracker für Entlastungsbetrag-Budget mit Erstattungsnachweis gefunden.",
+  "urteil": "weiter",
+  "grund": "Keine dedizierte DE-App gefunden; Vorbild-Traktion nicht belegt.",
+  "quellen": [
+    "https://gesund.bund.de/entlastungsbetrag",
+    "https://www.pflege.de/pflegekasse-pflegerecht/pflegeleistungen/zusaetzliche-betreuungsleistungen-entlastungsleistungen-entlastungsbetrag/",
+    "https://www.softwareadvice.com.au/software/517444/Care-Vault"
+  ]
+ },
+ {
+  "id": "pflegehilfsmittel-budget-tracker",
+  "de_konkurrenz": [
+    "Box4Pflege (kostenlos, Bestell-App)",
+    "pflegetipp (kostenlos, Bestell-App)"
+  ],
+  "de_konkurrenz_staerke": 2,
+  "beleg_bestaetigt": "teilweise",
+  "nachfrage_signal": 1,
+  "luecke": "Kein DE-Tracker für monatliches 42-€-Pflegehilfsmittel-Budget und Zuzahlungen; Bestell-Apps decken nur Bestellung ab.",
+  "urteil": "weiter",
+  "grund": "Kostenlose Bestell-Apps decken Budget teils ab; Tracker-Lücke bleibt, Zahlungswille gering.",
+  "quellen": [
+    "https://apps.apple.com/de/app/box4pflege/id6752692151",
+    "https://pflege-helfer24.de/digital-pflege/digitale-haushaltsbuecher-fuer-pflegekosten-finanzen-im-blick-behalten",
+    "https://www.pflege.de/pflegekasse-pflegefinanzierung/zuzahlung-aufzahlung/",
+    "https://apps.apple.com/app/id6444391742"
+  ]
+ },
+ {
+  "id": "grundsteuer-einspruch-helfer",
+  "de_konkurrenz": [
+    "WISO Grundsteuer (Software, Preis unbekannt)",
+    "ImmobilienScout24 Grundsteuerwert-Check (gratis)",
+    "Haus & Grund Musterbriefe (Verband)"
+  ],
+  "de_konkurrenz_staerke": 3,
+  "beleg_bestaetigt": "ja",
+  "nachfrage_signal": 2,
+  "luecke": "Gratis-Prüfer und Vorlagen vorhanden; Lücke nur bei Frist-Checkliste mit Belegen.",
+  "urteil": "stop",
+  "grund": "Gratis-Angebote (IS24-Checker, Haus & Grund-Musterbriefe) decken Kern ab.",
+  "quellen": [
+    "https://www.buhl.de/steuer/ratgeber/grundsteuer-einspruch/",
+    "https://www.immobilienscout24.de/lp/grundsteuerbescheid-widersprechen/",
+    "https://www.inman.com/2026/02/25/ownwell-raises-50m-to-grow-its-property-tax-appeal-fintech/",
+    "https://www.hausundgrund.de/verein/meldorf/aktuelles/themenueberblick/einspruch-gegen-grundsteuerbescheid"
+  ]
+ }
+]
