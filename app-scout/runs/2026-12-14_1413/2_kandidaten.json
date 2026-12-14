@@ -1,0 +1,917 @@
+[
+ {
+  "name": "Schichtzeit-Tracker mit Zuschlagsregeln",
+  "vorbild": [
+   "Punch: Shift Tracker"
+  ],
+  "land": "USA/AU/UK (15 Länder)",
+  "problem": "Schichten, Zuschläge und Überstunden je Land korrekt erfassen und exportieren",
+  "modell": "Abo ab 1,99 €/Monat",
+  "beleg": "in 15 Ländern gelistet, Store-Listing 2026 (schwach)",
+  "url": "https://apps.apple.com/us/app/id6763332821",
+  "de_anker": "Arbeitszeiterfassungspflicht des Arbeitgebers (BAG 2022), Erfassung ist Pflicht",
+  "de_hinweis": "Zeiterfassungs-Tools wie Clockify; kostenlos: Gewerkschaften und Verbraucherzentrale",
+  "quelle": "13_arbeit",
+  "id": "schichtzeit-tracker-mit-zuschlagsregeln"
+ },
+ {
+  "name": "Überstunden-Beleg-App für Gerichte",
+  "vorbild": [
+   "ShiftPal"
+  ],
+  "land": "UK/USA",
+  "problem": "Überstunden belegbar dokumentieren, bevor Ansprüche verjähren",
+  "modell": "Freemium, Abo in-app",
+  "beleg": "Store-Listing mit GBP/USD/EUR, keine Nutzerzahl (schwach)",
+  "url": "https://apps.apple.com/us/app/shiftpal-app/id6757287002",
+  "de_anker": "Überstunden-Verjährung 3 Jahre nach Ende des Kalenderjahrs, oft ohne Nachweis verloren",
+  "de_hinweis": "unbekannt",
+  "quelle": "13_arbeit",
+  "id": "uberstunden-beleg-app-fur-gerichte"
+ },
+ {
+  "name": "Schichtplan- und Tarif-Zuschlagsrechner",
+  "vorbild": [
+   "MyRoster"
+  ],
+  "land": "AU",
+  "problem": "Zuschläge und Überstunden nach Tarifvertrag prüfen und Abrechnung kontrollieren",
+  "modell": "Abo, Preis nicht verifiziert",
+  "beleg": "Store-Listing AU mit Award-Prüfung und Steuertabellen 2026-27 (schwach)",
+  "url": "https://apps.apple.com/au/app/id6745118804",
+  "de_anker": "Tarifliche Zuschläge und Arbeitszeitkonto, je nach Tarifvertrag unterschiedlich",
+  "de_hinweis": "Tarifinfos kostenlos bei Gewerkschaften; DGB-Rechtsschutz",
+  "quelle": "13_arbeit",
+  "id": "schichtplan-und-tarif-zuschlagsrechner"
+ },
+ {
+  "name": "Abfindungs-Rechner nach Kündigung",
+  "vorbild": [
+   "US-Severance-Rechner-Seiten (Eigenangabe, keine URL verifiziert)"
+  ],
+  "land": "USA",
+  "problem": "Abfindungshöhe und Steuerwirkung vor Unterschrift berechnen",
+  "modell": "einmalig 5-15 Euro oder Einmalzahlung",
+  "beleg": "Vorbild aus Wissen, keine Zahl verifiziert (schwach)",
+  "url": "",
+  "de_anker": "Abfindung nach KSchG-Faustformel 0,5 Monatsgehälter pro Beschäftigungsjahr, verhandelbar",
+  "de_hinweis": "Gewerkschaften und Fachanwalt Arbeitsrecht; Erstberatung teils kostenlos",
+  "quelle": "13_arbeit",
+  "id": "abfindungs-rechner-nach-kundigung",
+  "auch_gefunden_von": [
+   "13_arbeit"
+  ]
+ },
+ {
+  "name": "Kündigungsklage-Fristenrechner",
+  "vorbild": [],
+  "land": "UK",
+  "problem": "3-Wochen-Klagefrist ab Zugang der Kündigung berechnen und Fristen erinnern",
+  "modell": "Abo 4,99 Euro/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "3-Wochen-Frist für Kündigungsschutzklage nach Paragraf 4 KSchG, sonst Kündigung wirksam",
+  "de_hinweis": "Gewerkschaften, Rechtsschutzversicherung; Arbeitsgericht-Beratung kostenlos",
+  "quelle": "13_arbeit",
+  "id": "kundigungsklage-fristenrechner"
+ },
+ {
+  "name": "Arbeitszeugnis-Übersetzer",
+  "vorbild": [],
+  "land": "USA",
+  "problem": "Zeugnis-Code entschlüsseln und Noten-Skala klar einordnen",
+  "modell": "einmalig 4,99 Euro",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Arbeitszeugnis mit verklausulierter Formulierung wie stets zu unserer vollen Zufriedenheit",
+  "de_hinweis": "Zeugnis-Check-Dienste (kostenpflichtig); kostenlos: Gewerkschaften und Arbeitnehmerberatung",
+  "quelle": "13_arbeit",
+  "id": "arbeitszeugnis-ubersetzer"
+ },
+ {
+  "name": "Bewerbungsassistent nach DE-Standard",
+  "vorbild": [
+   "Teal (USA)",
+   "Rezi (USA)"
+  ],
+  "land": "USA",
+  "problem": "Lebenslauf und Anschreiben nach deutschen Konventionen erstellen",
+  "modell": "Abo ca. 10-30 Euro/Monat",
+  "beleg": "Eigenangabe, keine verifizierte Zahl (schwach)",
+  "url": "",
+  "de_anker": "Deutscher Lebenslauf mit Foto, tabellarisch, und Anschreiben mit Geburtsdatum",
+  "de_hinweis": "kostenlos: Bewerbungsberatung der Arbeitsagentur und Jobcenter",
+  "quelle": "13_arbeit",
+  "id": "bewerbungsassistent-nach-de-standard"
+ },
+ {
+  "name": "ATS-Lebenslauf-Scanner für DE-Stellen",
+  "vorbild": [
+   "Jobscan (USA)"
+  ],
+  "land": "USA",
+  "problem": "Prüfen, ob Lebenslauf die Schlüsselwörter der Stellenanzeige enthält",
+  "modell": "Abo ca. 50 Euro/Jahr",
+  "beleg": "Eigenangabe, keine verifizierte Zahl (schwach)",
+  "url": "",
+  "de_anker": "Bewerbung mit Anlagen, Papierform oder PDF-Upload bei Stellenportalen",
+  "de_hinweis": "kostenlos: Arbeitsagentur-Bewerbungsberatung",
+  "quelle": "13_arbeit",
+  "id": "ats-lebenslauf-scanner-fur-de"
+ },
+ {
+  "name": "Lohnabrechnungs-Erklärer",
+  "vorbild": [],
+  "land": "UK",
+  "problem": "Brutto, Abzüge und Steuerklasse auf der Lohnabrechnung verständlich erklären",
+  "modell": "einmalig 2,99 Euro",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Lohnabrechnung mit Abkürzungen wie SV-Beiträge, Lohnsteuer, Solidaritätszuschlag",
+  "de_hinweis": "Lohnsteuerhilfeverein; kostenlos: Verbraucherzentrale-Beratung",
+  "quelle": "13_arbeit",
+  "id": "lohnabrechnungs-erklarer"
+ },
+ {
+  "name": "Elternzeit-Antrag-Assistent mit Fristen",
+  "vorbild": [
+   "Benefits: UK Child Benefits"
+  ],
+  "land": "UK",
+  "problem": "Elternzeit- und Elterngeldanträge mit 7-Wochen-Frist fristgerecht stellen",
+  "modell": "Abo oder Einmalzahlung, Preis nicht verifiziert",
+  "beleg": "Store-Listing, keine Nutzerzahl (schwach)",
+  "url": "https://apps.apple.com/ec/app/id6761343669",
+  "de_anker": "Elternzeitantrag spätestens 7 Wochen vor Beginn, Antragsformular oft 20 plus Seiten",
+  "de_hinweis": "familienportal.de Elterngeldrechner (kostenlos, BMFSFJ); Elterngeldstelle berät",
+  "quelle": "13_arbeit",
+  "id": "elternzeit-antrag-assistent-mit-fristen",
+  "auch_gefunden_von": [
+   "16_lebensereignisse"
+  ]
+ },
+ {
+  "name": "Widerspruchs-Fristen-Assistent Jobcenter",
+  "vorbild": [
+   "UK Benefits Calculator"
+  ],
+  "land": "UK",
+  "problem": "Bescheid auf Widerspruchsfrist von einem Monat prüfen und Schreiben erzeugen",
+  "modell": "Einmalzahlung 9,99 Euro, Preis nicht verifiziert",
+  "beleg": "Store-Listing, keine Nutzerzahl (schwach)",
+  "url": "https://apps.apple.com/app/id6759676995",
+  "de_anker": "Widerspruchsfrist von einem Monat nach Bescheid bei Arbeitslosengeld II und ALG I",
+  "de_hinweis": "Sozialverband VdK und Erwerbslosenberatung (kostenlos); Jobcenter-Widerspruch ist gebührenfrei",
+  "quelle": "13_arbeit",
+  "id": "widerspruchs-fristen-assistent-jobcenter"
+ },
+ {
+  "name": "Teilzeit-Antrag nach Paragraf 8 TzBfG",
+  "vorbild": [
+   "Toeslagen-App (NL, Belastingdienst)"
+  ],
+  "land": "NL",
+  "problem": "Teilzeitwunsch rechtssicher formulieren und Dreimonatsfrist überwachen",
+  "modell": "einmalig 9,99 Euro",
+  "beleg": "staatliche App, keine Nutzerzahl gefunden (schwach)",
+  "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/app-toeslagen/content/wat-kan-de-app-toeslagen",
+  "de_anker": "Teilzeit-Antrag ist 3 Monate vor Beginn schriftlich zu stellen, Arbeitgeber hat Ablehnungsgründe",
+  "de_hinweis": "Gewerkschaften und Arbeitsrecht-Ratgeber (kostenlos)",
+  "quelle": "13_arbeit",
+  "id": "teilzeit-antrag-nach-paragraf-8"
+ },
+ {
+  "name": "UVA-Assistent für Kleinunternehmer",
+  "vorbild": [
+   "ANNA Money",
+   "Coconut"
+  ],
+  "land": "UK",
+  "problem": "Umsatzsteuer-Voranmeldung digital, Fristen, Vorsteuer-Check",
+  "modell": "Abo, Preis zu prüfen",
+  "beleg": "HMRC-anerkannt, in Vergleichslisten 2026 (schwach)",
+  "url": "https://anna.money/blog/guides/best-software-for-making-tax-digital-for-vat/",
+  "de_anker": "Umsatzsteuer-Voranmeldung über ELSTER, monatlich oder quartalsweise",
+  "de_hinweis": "ELSTER kostenlos (Finanzamt); lexoffice und sevDesk bieten UVA-Export",
+  "quelle": "14_selbststaendige",
+  "id": "uva-assistent-fur-kleinunternehmer"
+ },
+ {
+  "name": "E-Rechnung-Umstellung für Kleinbetriebe",
+  "vorbild": [
+   "Fatture in Cloud"
+  ],
+  "land": "Italien",
+  "problem": "Rechnungen als E-Rechnung erstellen, validieren und versenden",
+  "modell": "Abo, Preis zu prüfen",
+  "beleg": "Factura (CH) ca. 7,4k $ MRR (TrustMRR, 2026)",
+  "url": "https://trustmrr.com/startup/factura?metric=mrr",
+  "de_anker": "E-Rechnungspflicht im B2B, Versandpflicht ab 2027/2028 je nach Umsatz",
+  "de_hinweis": "lexoffice, sevDesk, Debitoor; kostenlose Infos von IHKs und Verbänden",
+  "quelle": "14_selbststaendige",
+  "id": "e-rechnung-umstellung-fur-kleinbetriebe"
+ },
+ {
+  "name": "Kleinunternehmer-Grenzen-Tracker",
+  "vorbild": [
+   "Urssaf-App (offiziell)"
+  ],
+  "land": "Frankreich",
+  "problem": "Umsatz gegen 25.000/100.000 € Grenze tracken, Warnung vor Umsatzsteuerpflicht",
+  "modell": "Gratis-App, Freemium oder Abo",
+  "beleg": "offizielle Urssaf-App mit Umsatzerfassung (schwach)",
+  "url": "https://apps.apple.com/FR/app/id1367434630",
+  "de_anker": "Kleinunternehmerregelung: 25.000 € Vorjahresumsatz, 100.000 € laufendes Jahr",
+  "de_hinweis": "kostenlose Rechner von IHKs und Steuerberater-Portalen; kaum Bezahl-Apps bekannt",
+  "quelle": "14_selbststaendige",
+  "id": "kleinunternehmer-grenzen-tracker"
+ },
+ {
+  "name": "Gewerbeanmeldung in einem Durchgang",
+  "vorbild": [
+   "Doola"
+  ],
+  "land": "USA",
+  "problem": "Gewerbe anmelden, Fragebogen zur steuerlichen Erfassung vorbereiten",
+  "modell": "Einmalgebühr oder Abo",
+  "beleg": "(schwach) Eigenangabe, Gründungsdienst stark beworben, keine Zahl geprüft",
+  "url": "https://www.doola.com",
+  "de_anker": "Gewerbeanmeldung bei der Gemeinde, Gebühr je nach Kommune",
+  "de_hinweis": "kostenlose IHK-Gründungsberatung und Gründerportale; Gründungsberater kostenpflichtig",
+  "quelle": "14_selbststaendige",
+  "id": "gewerbeanmeldung-in-einem-durchgang"
+ },
+ {
+  "name": "Nebengewerbe-Check neben Angestelltenjob",
+  "vorbild": [],
+  "land": "-",
+  "problem": "Prüft Nebentätigkeit: Gewerbeanmeldung, Arbeitgeber-Anzeige, Steuerpflicht",
+  "modell": "Abo",
+  "beleg": "kein Vorbild gefunden",
+  "url": "-",
+  "de_anker": "Nebenjob-Gewerbe: Anmeldung, Nebentätigkeitsanzeige beim Arbeitgeber, Steuerpflicht",
+  "de_hinweis": "kostenlose Gründungsberatung der IHK; Steuerberater",
+  "quelle": "14_selbststaendige",
+  "id": "nebengewerbe-check-neben-angestelltenjob"
+ },
+ {
+  "name": "Kassenbuch mit TSE-Prüfung",
+  "vorbild": [],
+  "land": "-",
+  "problem": "Tägliche Kassen-Eingaben, TSE-Pflicht, Kassennachschau-Bereitschaft",
+  "modell": "Abo, Preis zu prüfen",
+  "beleg": "kein Vorbild gefunden",
+  "url": "-",
+  "de_anker": "Kassenbuchführung und TSE-Pflicht für elektronische Kassen",
+  "de_hinweis": "Kassensysteme mit TSE, lexoffice/sevDesk-Kassenbuch; kostenlose Excel-Kassenbuchvorlagen",
+  "quelle": "14_selbststaendige",
+  "id": "kassenbuch-mit-tse-prufung"
+ },
+ {
+  "name": "Impressum und Datenschutz für Mini-Shops",
+  "vorbild": [
+   "iubenda"
+  ],
+  "land": "Italien",
+  "problem": "Impressum, Datenschutz und AGB für Websites aktuell halten",
+  "modell": "Abo, Preis zu prüfen",
+  "beleg": "(schwach) Eigenangabe, auf vielen Shops verbreitet",
+  "url": "https://www.iubenda.com",
+  "de_anker": "Impressumspflicht nach DDG §5 und DSGVO-Datenschutzerklärung",
+  "de_hinweis": "e-recht24 und IT-Recht Kanzlei (kostenpflichtig); e-recht24 bietet auch kostenlosen Generator",
+  "quelle": "14_selbststaendige",
+  "id": "impressum-und-datenschutz-fur-mini",
+  "auch_gefunden_von": [
+   "14_selbststaendige"
+  ]
+ },
+ {
+  "name": "EÜR-Rechner für Freiberufler",
+  "vorbild": [
+   "Wave"
+  ],
+  "land": "USA",
+  "problem": "Einnahmen-Überschuss-Rechnung, Anlage EÜR, Belege zuordnen",
+  "modell": "Freemium, Abo",
+  "beleg": "(schwach) Eigenangabe, viele Nutzer, keine Zahl geprüft",
+  "url": "https://www.waveapps.com",
+  "de_anker": "Anlage EÜR zur Einkommensteuer für Freiberufler und Kleinunternehmer",
+  "de_hinweis": "ELSTER kostenlos; lexoffice, sevDesk, Buhl; Steuerberater",
+  "quelle": "14_selbststaendige",
+  "id": "eur-rechner-fur-freiberufler"
+ },
+ {
+  "name": "Krankenkassen-Mindestbeitrag Selbstständige",
+  "vorbild": [],
+  "land": "-",
+  "problem": "Berechnet Kranken- und Pflegebeitrag auf Mindestbemessungsgrundlage",
+  "modell": "Abo",
+  "beleg": "kein Vorbild gefunden",
+  "url": "-",
+  "de_anker": "Selbstständige zahlen freiwillige GKV-Beiträge auf Mindesteinkommen",
+  "de_hinweis": "kostenlose Beratung der Verbraucherzentralen und Krankenkassen; Vergleichsportale",
+  "quelle": "14_selbststaendige",
+  "id": "krankenkassen-mindestbeitrag-selbststandige"
+ },
+ {
+  "name": "Rechnungsvorlage mit Pflichtangaben",
+  "vorbild": [
+   "FreshBooks"
+  ],
+  "land": "Kanada",
+  "problem": "Rechnung mit §14-UStG-Angaben und Kleinunternehmer-Hinweis automatisch",
+  "modell": "Abo, Preis zu prüfen",
+  "beleg": "(schwach) Eigenangabe, bekannt im Freelancer-Segment",
+  "url": "https://www.freshbooks.com",
+  "de_anker": "Pflichtangaben nach §14 UStG und Kleinunternehmer-Hinweis nach §19 UStG",
+  "de_hinweis": "lexoffice, sevDesk, Billomat; kostenlose Rechnungsvorlagen der IHKs",
+  "quelle": "14_selbststaendige",
+  "id": "rechnungsvorlage-mit-pflichtangaben"
+ },
+ {
+  "name": "Einkommensteuer-Vorauszahlungs-Planer",
+  "vorbild": [],
+  "land": "-",
+  "problem": "Quartalsweise Vorauszahlung berechnen und mit Bescheid abgleichen",
+  "modell": "Abo",
+  "beleg": "kein Vorbild gefunden",
+  "url": "-",
+  "de_anker": "Vierteljährliche ESt-Vorauszahlungen nach Bescheid des Finanzamts",
+  "de_hinweis": "Steuerberater; kostenlose Excel-Rechner; Finanzamt-Bescheid selbst",
+  "quelle": "14_selbststaendige",
+  "id": "einkommensteuer-vorauszahlungs-planer"
+ },
+ {
+  "name": "Todesfall: Konten und Verträge melden",
+  "vorbild": [
+   "Settld (UK)",
+   "Grace (NL)",
+   "Australian Death Notification Service"
+  ],
+  "land": "UK",
+  "problem": "Konten, Verträge und Abos nach Todesfall einzeln melden und kündigen",
+  "modell": "Abo oder Gebühr je Meldung; Kernmeldung bei Settld kostenlos",
+  "beleg": "Settld 1.400+ Firmen (Eigenangabe, schwach); Grace 1.200+ Organisationen (Eigenangabe, schwach)",
+  "url": "https://www.settld.care/",
+  "de_anker": "Rund 1 Mio. Todesfälle pro Jahr; Bank, Versicherer und Anbieter einzeln benachrichtigen",
+  "de_hinweis": "unbekannt; kostenlos: Verbraucherzentrale-Ratgeber, Bankauskunft",
+  "quelle": "15_vorsorge",
+  "id": "todesfall-konten-und-vertrage-melden"
+ },
+ {
+  "name": "Vorsorgevollmacht mit Registrierung",
+  "vorbild": [
+   "Trust & Will (US)"
+  ],
+  "land": "USA",
+  "problem": "Vollmacht erstellen, beglaubigen lassen und im Register hinterlegen",
+  "modell": "Abo oder Pauschale je Dokumentenpaket",
+  "beleg": "Über 1 Mio. Nutzer (Eigenangabe); Inc. 5000 2026 Platz 1.119; Umsatz widersprüchlich (schwach)",
+  "url": "https://finance.yahoo.com/small-business/articles/trust-ranks-2026-inc-5000-170400429.html",
+  "de_anker": "Vorsorgevollmacht, Notar-Beglaubigung, Zentrales Vorsorgeregister",
+  "de_hinweis": "Notare und Anwälte kostenpflichtig; kostenlos: Betreuungsvereine, Verbraucherzentrale-Vorlagen",
+  "quelle": "15_vorsorge",
+  "id": "vorsorgevollmacht-mit-registrierung"
+ },
+ {
+  "name": "Testament online erstellen und hinterlegen",
+  "vorbild": [
+   "Farewill (UK)"
+  ],
+  "land": "UK",
+  "problem": "Testament erstellen, prüfen und rechtssicher verwahren lassen",
+  "modell": "Pauschale je Testament",
+  "beleg": "Online-Testament seit 2015; Nutzerzahl nicht gefunden (schwach)",
+  "url": "https://farewill.com/wills/online-wills-terms",
+  "de_anker": "Berliner Testament, Hinterlegung beim Nachlassgericht, Änderung nach Scheidung",
+  "de_hinweis": "Notar kostenpflichtig nach Geschäftswert; kostenlos: Nachlassgericht-Auskunft, Verbraucherzentrale-Mustertexte",
+  "quelle": "15_vorsorge",
+  "id": "testament-online-erstellen-und-hinterlegen"
+ },
+ {
+  "name": "Erbschein-Antrag mit Festpreis",
+  "vorbild": [
+   "Farewill Probate (UK)"
+  ],
+  "land": "UK",
+  "problem": "Antrag und Unterlagen für den Erbnachweis selbst ordnen",
+  "modell": "Festpreis ab 895 £ (Grant Only)",
+  "beleg": "Probate-Angebot ab 895 £ (Eigenangabe, schwach)",
+  "url": "https://farewill.com/apply-for-probate",
+  "de_anker": "Erbschein beim Nachlassgericht, Gebühren nach Nachlasswert",
+  "de_hinweis": "Rechtsanwälte und Notare kostenpflichtig; kostenlos: Auskunft des Nachlassgerichts",
+  "quelle": "15_vorsorge",
+  "id": "erbschein-antrag-mit-festpreis"
+ },
+ {
+  "name": "Erbschaftsteuer-Freibeträge und Steuerklasse prüfen",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Freibetrag je Erbe und Steuerklasse berechnen, Fristen beachten",
+  "modell": "Rechner-Abo oder Einmalgebühr",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.gesetze-im-internet.de/erbstg_1974/__16.html",
+  "de_anker": "Freibeträge von 20.000 bis 500.000 Euro je Erbe, Steuerklassen I bis III",
+  "de_hinweis": "Steuerberater kostenpflichtig; kostenlos: Erbschaftsteuerstelle des Finanzamts",
+  "quelle": "15_vorsorge",
+  "id": "erbschaftsteuer-freibetrage-und-steuerklasse-prufen"
+ },
+ {
+  "name": "Digitale Konten und Abos nach Tod kündigen",
+  "vorbild": [
+   "Empathy (US)"
+  ],
+  "land": "USA",
+  "problem": "Streaming-, Cloud- und Online-Konten finden, sichern und schließen",
+  "modell": "Abo für Nachlassverwaltung",
+  "beleg": "162 Mio. $ Finanzierung (Schätzung, schwach); Zugang oft über Arbeitgeber",
+  "url": "https://www.adamsstreetpartners.com/insights/why-we-invested-in-empathy/",
+  "de_anker": "Abos und Accounts Vertrag für Vertrag kündigen, auch Apple- und Google-Abos",
+  "de_hinweis": "unbekannt; kostenlos: Verbraucherzentrale-Ratgeber, Kündigungsfunktionen der Anbieter",
+  "quelle": "15_vorsorge",
+  "id": "digitale-konten-und-abos-nach"
+ },
+ {
+  "name": "Rente und Krankenkasse nach Todesfall melden",
+  "vorbild": [
+   "Tell Us Once (UK, staatlich)"
+  ],
+  "land": "UK",
+  "problem": "Behörden und Rentenversicherung nach Todesfall in einem Schritt informieren",
+  "modell": "Kostenlos im Original (staatlich)",
+  "beleg": "Staatlicher Dienst, Nutzerzahl unbekannt (schwach)",
+  "url": "https://the-probate-network.co.uk/articles/tell-us-once-free-probate-services-for-executors/",
+  "de_anker": "Witwen- oder Witwerrente beantragen, Krankenkasse und Rentenversicherung informieren",
+  "de_hinweis": "unbekannt; kostenlos: Deutsche Rentenversicherung, Krankenkassen-Beratung",
+  "quelle": "15_vorsorge",
+  "id": "rente-und-krankenkasse-nach-todesfall"
+ },
+ {
+  "name": "Bestattungskosten und Friedhofsregeln vergleichen",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Bestatter-Angebote, Friedhofsgebühren und Ruhezeiten je Kommune vergleichen",
+  "modell": "Vergleichs-Abo oder Provision",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.verbraucherzentrale.de",
+  "de_anker": "Bestattungskosten oft mehrere Tausend Euro; Ruhezeiten und Gebühren je Gemeinde",
+  "de_hinweis": "Bestatter-Vergleichsportale kostenpflichtig; kostenlos: Friedhofsverwaltung der Kommune, Sozialamt bei Kostenübernahme",
+  "quelle": "15_vorsorge",
+  "id": "bestattungskosten-und-friedhofsregeln-vergleichen"
+ },
+ {
+  "name": "Wohnung nach Todesfall auflösen",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Mietvertrag kündigen, Wohnung räumen, Entrümpelung organisieren",
+  "modell": "Checkliste im Abo oder Vermittlungsprovision",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.gesetze-im-internet.de/bgb/__564.html",
+  "de_anker": "Erben kündigen Mietverträge mit 3 Monaten Frist (§ 564 BGB)",
+  "de_hinweis": "Entrümpler kostenpflichtig; kostenlos: Mieterverein (für Mitglieder), Mietrechtsberatung",
+  "quelle": "15_vorsorge",
+  "id": "wohnung-nach-todesfall-auflosen"
+ },
+ {
+  "name": "Bankkonto nach Todesfall freigeben lassen",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Konto bleibt bis Erbnachweis gesperrt, Vorschuss und Freigabe organisieren",
+  "modell": "Beratungspaket oder Dienst-Abo",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.verbraucherzentrale.de",
+  "de_anker": "Konto nach Tod gesperrt bis Erbschein oder Vorlage; Vorschüsse je nach Bank",
+  "de_hinweis": "Anwälte kostenpflichtig; kostenlos: Bankberatung, Verbraucherzentrale",
+  "quelle": "15_vorsorge",
+  "id": "bankkonto-nach-todesfall-freigeben-lassen"
+ },
+ {
+  "name": "Versicherungen und Kfz nach Todesfall umstellen",
+  "vorbild": [
+   "Empathy (US)"
+  ],
+  "land": "USA",
+  "problem": "Versicherungen prüfen, kündigen oder umschreiben, Kfz abmelden",
+  "modell": "Abo oder kostenlos über Versicherer",
+  "beleg": "Primerica-Partnerschaft ab 2027 (Eigenangabe, schwach)",
+  "url": "https://signalnewsbinghamton.com/press-releases/160965/primerica-partners-with-empathy-to-help-its-representatives-stand-by-families-after-a-loss",
+  "de_anker": "Kfz-Abmeldung, Haftpflicht- und Hausratversicherung nach Todesfall",
+  "de_hinweis": "unbekannt; kostenlos: Versicherer-Hotlines, Verbraucherzentrale",
+  "quelle": "15_vorsorge",
+  "id": "versicherungen-und-kfz-nach-todesfall"
+ },
+ {
+  "name": "Patientenverfügung mit Behandlungsszenarien",
+  "vorbild": [
+   "Trust & Will (US)"
+  ],
+  "land": "USA",
+  "problem": "Behandlungswünsche in Szenarien festlegen und regelmäßig aktualisieren",
+  "modell": "Abo oder Pauschale je Dokument",
+  "beleg": "Trust & Will über 1 Mio. Nutzer (Eigenangabe, schwach für dieses Produkt)",
+  "url": "https://finance.yahoo.com/small-business/articles/trust-ranks-2026-inc-5000-170400429.html",
+  "de_anker": "Patientenverfügung, Beratung durch Notar oder Arzt, Bezug zur Vorsorgevollmacht",
+  "de_hinweis": "Notare kostenpflichtig; kostenlos: Hospizdienste, Betreuungsvereine, Hausarzt",
+  "quelle": "15_vorsorge",
+  "id": "patientenverfugung-mit-behandlungsszenarien"
+ },
+ {
+  "name": "Ummeldungs-Checkliste für alle Stellen",
+  "vorbild": [
+   "Updater",
+   "MyMove"
+  ],
+  "land": "USA",
+  "problem": "Adressänderung bei Bank, Versicherung, Rentenversicherung und Finanzamt einzeln nachholen",
+  "modell": "Updater gratis mit Werbung; Dienst-Abo offen",
+  "beleg": "MyMove: 24 Mio. USPS-Adressänderungen pro Jahr (USPS-Angabe, Suchergebnis 2026); Updater 8 Mio. $ Finanzierung (TechCrunch, 2014)",
+  "url": "https://techcrunch.com/2014/04/08/updater-the-dashboard-for-your-move-packs-up-8-million-in-funding",
+  "de_anker": "Ummeldung binnen 2 Wochen, danach Adressänderung bei 15+ Stellen einzeln",
+  "de_hinweis": "Kostenlos: Online-Ummeldung der Kommune, Verbraucherzentrale-Checklisten. Kostenpflichtig: Post-Nachsendeauftrag",
+  "quelle": "16_lebensereignisse",
+  "id": "ummeldungs-checkliste-fur-alle-stellen"
+ },
+ {
+  "name": "Namensänderung nach Heirat, alle Stellen",
+  "vorbild": [
+   "MissNowMrs"
+  ],
+  "land": "USA",
+  "problem": "Nach Standesamt-Urkunde Namen in Ausweis, Bank, Versicherung und Arbeitgeber einzeln ändern",
+  "modell": "Vendor-Service, Preis nicht geprüft",
+  "beleg": "(schwach) Eigenangabe im Marktplatz-Listing, keine Nutzerzahlen",
+  "url": "https://www.theknot.com/marketplace/missnowmrscom-washington-dc-251537",
+  "de_anker": "Namensänderung nach Heirat: Standesamt-Urkunde, dann Personalausweis, Reisepass, Konten, Versicherungen",
+  "de_hinweis": "Kostenlos: Standesamt und Bürgeramt beraten, offizielle Ratgeber. Gebühren für neue Ausweise fallen trotzdem an",
+  "quelle": "16_lebensereignisse",
+  "id": "namensanderung-nach-heirat-alle-stellen"
+ },
+ {
+  "name": "Steuerklassenwahl nach Heirat",
+  "vorbild": [],
+  "land": "DE",
+  "problem": "Wahl zwischen III/V und IV/IV mit Faktor; falsche Wahl kostet monatlich Netto-Lohn",
+  "modell": "Rechner-Abo oder Einmalkauf",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.bmf-steuerrechner.de",
+  "de_anker": "Steuerklassenwahl: Ehepaare wählen III/V oder IV/IV mit Faktor, Antrag beim Finanzamt",
+  "de_hinweis": "Kostenlos: BMF-Lohnsteuerrechner, Lohnsteuerhilfevereine (mit Mitgliedschaft). Kostenpflichtig: Steuerberater, Taxfix",
+  "quelle": "16_lebensereignisse",
+  "id": "steuerklassenwahl-nach-heirat"
+ },
+ {
+  "name": "Hauskauf: KfW-Antrag vor Vertrag prüfen",
+  "vorbild": [],
+  "land": "DE",
+  "problem": "KfW-Förderantrag muss vor dem Kaufvertrag liegen; Grunderwerbsteuer je Bundesland",
+  "modell": "Rechner-Abo oder Checkliste-Kauf",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.kfw.de",
+  "de_anker": "KfW-Förderung grundsätzlich nur mit Antrag vor Vertragsabschluss; Grunderwerbsteuer 3,5 bis 6,5 % je Land",
+  "de_hinweis": "Kostenlos: Verbraucherzentrale-Energieberatung (teils kostenlos), KfW-Infoseiten. Kostenpflichtig: Finanzierungsberater, Notar",
+  "quelle": "16_lebensereignisse",
+  "id": "hauskauf-kfw-antrag-vor-vertrag"
+ },
+ {
+  "name": "Bürgeramt-Termin-Alarm",
+  "vorbild": [
+   "Amtify"
+  ],
+  "land": "DE",
+  "problem": "Bürgeramt-Termine für Anmeldung und Ausweis sind knapp; Termine erscheinen kurzfristig (Berlin)",
+  "modell": "Abo für SMS- und E-Mail-Alarme",
+  "beleg": "(schwach) kommerzieller Alarm-Dienst, keine Nutzerzahlen; Vorbild ist deutsch, kein Auslandsvorbild",
+  "url": "https://amtify-docs.pages.dev/blog/how-amtify-is-revolutionizing-b%C3%BCrgeramt-appointments",
+  "de_anker": "Bürgeramt-Termine nur online buchbar, Wartezeiten je nach Stadt",
+  "de_hinweis": "Kostenlos: Terminbuchung der Stadt (berlin.de), Open-Source-Terminbots auf GitHub. Kostenpflichtig: Amtify",
+  "quelle": "16_lebensereignisse",
+  "id": "burgeramt-termin-alarm",
+  "auch_gefunden_von": [
+   "20_zuwanderer"
+  ]
+ },
+ {
+  "name": "Kfz-Ummeldung nach Umzug",
+  "vorbild": [],
+  "land": "DE",
+  "problem": "Fahrzeug bei neuer Zulassungsstelle ummelden, Termine knapp, Versicherung umstellen",
+  "modell": "Zulassungsdienst-Abo oder Einmalgebühr",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.bmv.bund.de",
+  "de_anker": "Fahrzeug-Ummeldung bei neuer Zulassungsstelle nach Umzug, neue Zulassungsbescheinigung",
+  "de_hinweis": "Kostenlos: Online-Termin der Zulassungsstelle. Kostenpflichtig: Zulassungsdienste, die den Gang übernehmen",
+  "quelle": "16_lebensereignisse",
+  "id": "kfz-ummeldung-nach-umzug"
+ },
+ {
+  "name": "Zuzug-Checkliste für Neuankömmlinge",
+  "vorbild": [],
+  "land": "DE",
+  "problem": "Anmeldung, Steuer-ID, Krankenkasse und Bankkonto in richtiger Reihenfolge ohne Behördenkenntnis",
+  "modell": "Relocation-Abo oder Einmalpaket",
+  "beleg": "kein Vorbild gefunden; Zuzugszahlen aus dem Ausland im sechsstelligen Bereich pro Jahr (Schätzung, nicht geprüft)",
+  "url": "https://www.destatis.de",
+  "de_anker": "Anmeldung beim Bürgeramt, danach Steuer-ID vom Bundeszentralamt für Steuern, Krankenkassenwahl",
+  "de_hinweis": "Kostenlos: Migrationsberatung von Caritas und Diakonie, städtische Willkommensportale. Kostenpflichtig: Relocation-Agenturen",
+  "quelle": "16_lebensereignisse",
+  "id": "zuzug-checkliste-fur-neuankommlinge",
+  "auch_gefunden_von": [
+   "20_zuwanderer"
+  ]
+ },
+ {
+  "name": "GOT-Kostenrechner für Tierarztrechnungen",
+  "vorbild": [
+   "ukcalculator.com Pet-Cost-Rechner"
+  ],
+  "land": "UK",
+  "problem": "Hunde-/Katzenhalter kennen GOT-Preise und Behandlungskosten vorab nicht und erleben Kostenschock",
+  "modell": "Abo 4,99 €/Monat oder Einmalkauf",
+  "beleg": "Konsultation im Schnitt £61,99 (+6 %, ManyPets-Umfrage Jan 2026); CMA: Tierarztpreise +63 % 2016–2023 (schwach)",
+  "url": "https://manypets.com/us/blog/vet-visit-cost/",
+  "de_anker": "GOT 2022: Gebührenfaktor 1–3,5 je Leistung, Rechnungen nach Operation oft 500–2.000 €",
+  "de_hinweis": "Tierärztliche Preislisten der Landestierärztekammern kostenlos; Verbraucherzentralen erklären GOT. Kostenlose Hilfe ist Konkurrenz.",
+  "quelle": "17_haustiere",
+  "id": "got-kostenrechner-fur-tierarztrechnungen"
+ },
+ {
+  "name": "Tierkranken-OP-Versicherung: Wartezeit- und Tarifcheck",
+  "vorbild": [
+   "Lassie (UK, Start 2026)"
+  ],
+  "land": "UK",
+  "problem": "Halter wissen nicht, welcher OP-Tarif Wartezeiten, Leistungsgrenzen und Vorerkrankungs-Ausschlüsse hat",
+  "modell": "Abo 5 €/Monat oder Provision je Abschluss",
+  "beleg": "Lassie kündigt UK-Launch Juli 2026 mit KI-Schadenabwicklung an (schwach)",
+  "url": "https://www.comparethemarket.com/pet-insurance/",
+  "de_anker": "Tierkrankenversicherung: Wartezeiten bis 8 Monate, Gesundheitsfragen beim Abschluss, Beitragserhöhung mit Alter",
+  "de_hinweis": "Check24, Verivox, Tarifcheck vergleichen Tarife kostenlos; Verbraucherzentralen geben kostenlose Beratung.",
+  "quelle": "17_haustiere",
+  "id": "tierkranken-op-versicherung-wartezeit-und"
+ },
+ {
+  "name": "Erstattungsassistent für Tierarztrechnungen",
+  "vorbild": [
+   "Fetch Pet Health (AU)"
+  ],
+  "land": "Australien",
+  "problem": "Halter reichen Tierarztrechnungen einzeln bei der Versicherung ein und warten Wochen auf Erstattung",
+  "modell": "Abo 9 €/Monat inkl. Einreichung",
+  "beleg": "Fetch: Direktabrechnung mit Tierarzt, Claims über App (schwach, Google-Play-Listing)",
+  "url": "https://play.google.com/store/apps/details?id=com.fetch.prod",
+  "de_anker": "Erstattungsantrag Tierkrankenversicherung: Rechnung nach GOT, Einzelpositionen, Fristen für Einreichung",
+  "de_hinweis": "Versicherer haben eigene Apps mit Schadenmeldung; kostenlos.",
+  "quelle": "17_haustiere",
+  "id": "erstattungsassistent-fur-tierarztrechnungen"
+ },
+ {
+  "name": "Hundesteuer- und Anmeldefristen-Rechner",
+  "vorbild": [],
+  "land": "kein Vorbild",
+  "problem": "Welpen- und Zweithund-Halter vergessen Anmeldefrist und zahlen Steuer je Kommune unterschiedlich",
+  "modell": "Einmalkauf 4,99 € oder Abo 2 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.stuttgart.de/rathaus/finanzen/steuern-und-abgaben/hundesteuer",
+  "de_anker": "Hundesteuer je Gemeinde: München 100 €, Hamburg 90 €, Hannover 150/276 € (1./2. Hund), Anmeldung innerhalb 2 Wochen",
+  "de_hinweis": "Städte bieten eigene Online-Anmeldung und Rechner kostenlos; Gebühren 32 € online in Hamburg.",
+  "quelle": "17_haustiere",
+  "id": "hundesteuer-und-anmeldefristen-rechner"
+ },
+ {
+  "name": "Hundehaftpflicht-Pflicht-Checker nach Bundesland",
+  "vorbild": [],
+  "land": "kein Vorbild",
+  "problem": "Halter wissen nicht, ob Hundehaftpflicht in ihrer Kommune Pflicht ist und welche Mindestdeckung gilt",
+  "modell": "Einmalkauf 2,99 € oder Abo 1 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.verivox.de/tierhalterhaftpflicht/themen/hundesteuer/",
+  "de_anker": "Hundehaftpflicht-Pflicht in mehreren Bundesländern, Deckungssumme 1–10 Mio. €, Tarife ab ~50 €/Jahr",
+  "de_hinweis": "Verivox, Tarifcheck, Allianz-Rechner vergleichen kostenlos; Verbraucherzentralen informieren kostenlos.",
+  "quelle": "17_haustiere",
+  "id": "hundehaftpflicht-pflicht-checker-nach-bundesland"
+ },
+ {
+  "name": "Leinen- und Maulkorbpflicht-Atlas je Kommune",
+  "vorbild": [],
+  "land": "kein Vorbild",
+  "problem": "Halter kennen Leinen- und Maulkorbregeln ihrer Stadt nicht und zahlen Bußgelder",
+  "modell": "Abo 1,99 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://stadt.muenchen.de/service/muenchen/1074315/",
+  "de_anker": "Landeshundegesetze: Leinenpflicht in Parks, Kampfhund-Listen, Maulkorbpflicht je Stadtgebiet",
+  "de_hinweis": "Städtische Ordnungsämter und Landesportale kostenlos; Bußgeldkataloge online.",
+  "quelle": "17_haustiere",
+  "id": "leinen-und-maulkorbpflicht-atlas-je"
+ },
+ {
+  "name": "Urlaub mit Hund: Gebühren- und Größenfilter",
+  "vorbild": [
+   "BringFido"
+  ],
+  "land": "USA",
+  "problem": "Hundehalter finden Unterkünfte nicht, die Hundegröße und Zusatzgebühren ehrlich ausweisen",
+  "modell": "Provision je Buchung, Premium 3 €/Monat",
+  "beleg": "BringFido: App-Store-Filter für Größe, Zusatzgebühr, Anzahl Hunde (schwach, keine Nutzerzahl)",
+  "url": "https://apps.apple.com/app/bringfido/id682820712",
+  "de_anker": "Hunde in Deutschland: Ferienhäuser verlangen Hundezuschlag, Strand- und Nationalparkverbote je Bundesland",
+  "de_hinweis": "Booking.com, Vrbo und Hotels.com haben Haustierfilter kostenlos; Hundeportale mit Gratis-Listen.",
+  "quelle": "17_haustiere",
+  "id": "urlaub-mit-hund-gebuhren-und"
+ },
+ {
+  "name": "EU-Heimtierausweis und Impf-Erinnerung",
+  "vorbild": [
+   "Pet Care Tracker - Dog Cat App"
+  ],
+  "land": "USA",
+  "problem": "Halter verpassen Tollwut-, Entwurmungs- und Ausweis-Termine, die für Reisen Pflicht sind",
+  "modell": "Abo 3,99 €/Monat",
+  "beleg": "Similarweb listet Pet Care Tracker mit Nutzer-Überschneidung, keine Zahlen (schwach)",
+  "url": "https://www.similarweb.com/app/google/com.petai.pethealth.petcare.tracker/",
+  "de_anker": "Heimtierausweis: EU-weit Pflicht bei Reisen, Tollwut-Impfung mit Wartezeit 21 Tage vor Einreise",
+  "de_hinweis": "Tierarztpraxen versenden Impferinnerungen kostenlos; Tierarzt-Apps der Praxen existieren teils.",
+  "quelle": "17_haustiere",
+  "id": "eu-heimtierausweis-und-impf-erinnerung"
+ },
+ {
+  "name": "Futter-Kostenrechner und Abo-Vergleich",
+  "vorbild": [
+   "Ollie (USA)"
+  ],
+  "land": "USA",
+  "problem": "Halter zahlen zu viel für Hundefutter und vergleichen Preis je Kilo nicht sauber",
+  "modell": "Provision je Futter-Abo, Affiliate",
+  "beleg": "Marktwissen, keine Zahl gefunden (schwach)",
+  "url": "https://www.ollie.com",
+  "de_anker": "Hundefutter-Preise steigen; BARF-Rechner und Dosierung nach Gewicht, Futterkosten 40–90 €/Monat",
+  "de_hinweis": "Zooplus, Fressnapf und Vergleichsportale kostenlos; Verbraucherberatung.",
+  "quelle": "17_haustiere",
+  "id": "futter-kostenrechner-und-abo-vergleich",
+  "auch_gefunden_von": [
+   "17_haustiere"
+  ]
+ },
+ {
+  "name": "Welpen-Kaufcheck gegen Vermittlungsbetrug",
+  "vorbild": [],
+  "land": "kein Vorbild",
+  "problem": "Käufer fallen auf Online-Welpenhändler und Auslandstierschutz-Betrug herein und zahlen Vorkasse",
+  "modell": "Einmalkauf 9,99 € je Check",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.tierschutzbund.de",
+  "de_anker": "Welpenhandel über Kleinanzeigen und Auslandsvermittler, Vorkasse-Forderungen, Gesundheitsnachweise fehlen",
+  "de_hinweis": "Tierschutzvereine und Verbraucherzentralen beraten kostenlos; Tierheim-Vermittlung ohne Gebühr.",
+  "quelle": "17_haustiere",
+  "id": "welpen-kaufcheck-gegen-vermittlungsbetrug"
+ },
+ {
+  "name": "Haustierkosten-Tracker mit Tierarzt-Belegen",
+  "vorbild": [
+   "Pawkit (io.pawkit.app)"
+  ],
+  "land": "USA",
+  "problem": "Halter verlieren Überblick über Tierarzt-, Futter- und Versicherungskosten und Belege",
+  "modell": "Abo 2,99 €/Monat",
+  "beleg": "Similarweb listet Pawkit in Pet-Kategorie, keine Zahlen (schwach)",
+  "url": "https://www.similarweb.com/app/google/io.pawkit.app/",
+  "de_anker": "Steuerlich absetzbare Hundekosten nur Haftpflicht; Tierarztrechnungen für Versicherungseinreichung nötig",
+  "de_hinweis": "Finanz-Apps wie Finanzguru erfassen Ausgaben allgemein; Excel-Vorlagen kostenlos.",
+  "quelle": "17_haustiere",
+  "id": "haustierkosten-tracker-mit-tierarzt-belegen"
+ },
+ {
+  "name": "Auslandstier-Import-Checkliste",
+  "vorbild": [
+   "BringFido"
+  ],
+  "land": "USA",
+  "problem": "Halter von Auslandshunden kennen Einreisepapiere, Tollwut-Titer und Wartezeiten nicht",
+  "modell": "Einmalkauf 14,99 € je Import",
+  "beleg": "BringFido mit Reise-Fokus, keine Nutzerzahl (schwach)",
+  "url": "https://apps.apple.com/app/bringfido/id682820712",
+  "de_anker": "Auslandstierschutz-Import: Tollwut-Titer-Test mit 3-Monats-Wartezeit, Heimtierausweis, Zoll-Abfertigung",
+  "de_hinweis": "Veterinärämter und Tierschutzorganisationen beraten kostenlos; Import-Checklisten der Verbände.",
+  "quelle": "17_haustiere",
+  "id": "auslandstier-import-checkliste"
+ },
+ {
+  "name": "Einbürgerungstest mehrsprachig erklärt",
+  "vorbild": [
+   "Citizenry",
+   "Citizen Now"
+  ],
+  "land": "USA",
+  "problem": "Einbürgerungsfragen in Muttersprache mit Erklärung lernen",
+  "modell": "Freemium, Pro 3–5 €/Monat (Vorschlag)",
+  "beleg": "(schwach) Citizenry: 4,9 Sterne, ca. 12K Bewertungen (App Store); Citizen Now: Werbekritik in Bewertungen",
+  "url": "https://apps.apple.com/us/app/citizenry-uscis-civics-test/id6451455299",
+  "de_anker": "Einbürgerungstest auf Deutsch, Antworten oft schwer zu verstehen für Neuangekommene",
+  "de_hinweis": "Kostenlos: BAMF-Fragenkatalog offiziell; Sprachmittlung über Migrationsberatung (kostenlos)",
+  "quelle": "20_zuwanderer",
+  "id": "einburgerungstest-mehrsprachig-erklart"
+ },
+ {
+  "name": "Deutsch-Sprechtrainer B1/B2 mit KI-Prüfer",
+  "vorbild": [
+   "Speak",
+   "IELTS Pulse"
+  ],
+  "land": "USA",
+  "problem": "Mündliche Prüfung B1/B2 mit KI-Gegenüber und Feedback üben",
+  "modell": "Abo 9,99 €/Monat (Vorschlag)",
+  "beleg": "(schwach) Speak: ca. 100 Mio. $ Jahresumsatz laut Forbes via Benzinga (sekundär, kein Deutsch-Produkt); IELTS Pulse: 51 $ in 30 Tagen",
+  "url": "https://ai-founder-atlas.pages.dev/cases/speak/",
+  "de_anker": "Deutsch-Zertifikat B1 (telc, Goethe, ÖSD) mit mündlichem Teil, Pflicht für viele Aufenthalts- und Einbürgerungswege",
+  "de_hinweis": "Kostenlos: Goethe- und telc-Musterprüfungen; Deutsche Welle Lernangebote",
+  "quelle": "20_zuwanderer",
+  "id": "deutsch-sprechtrainer-b1-b2-mit"
+ },
+ {
+  "name": "Aufenthaltstitel-Antragspaket Verlängerung",
+  "vorbild": [
+   "Boundless"
+  ],
+  "land": "USA",
+  "problem": "Checkliste und Antragspaket für Aufenthaltstitel-Verlängerung, ohne Rechtsberatung",
+  "modell": "Festpreis-Paket ca. 99–199 € (Vorschlag)",
+  "beleg": "(schwach) Boundless: Eigenangabe 100K+ Kunden; Essential-Paket 899 $ (Boundless-Seite)",
+  "url": "https://www.boundless.com/",
+  "de_anker": "Aufenthaltstitel-Verlängerung mit Ausländerbehörde-Termin, Unterlagenliste und Fiktionsbescheinigung",
+  "de_hinweis": "Bürgerwecker (kostenlos) für Ausländerbehörde-Termine; Migrationsberatung für Erwachsene (kostenlos)",
+  "quelle": "20_zuwanderer",
+  "id": "aufenthaltstitel-antragspaket-verlangerung"
+ },
+ {
+  "name": "Behördenbrief-Erklärer mit Fristenwecker",
+  "vorbild": [
+   "DoNotPay"
+  ],
+  "land": "USA",
+  "problem": "Behördenbriefe in Muttersprache erklären und Fristen erinnern",
+  "modell": "Abo 5 €/Monat (Vorschlag); Erklärung nur, keine Rechtsberatung (RDG)",
+  "beleg": "(schwach) aus Wissen, nicht geprüft: Widerspruchs-Generator mit US-Medienpräsenz, FTC-Verfahren 2025",
+  "url": "https://donotpay.com",
+  "de_anker": "Amtsbriefe mit Fristen, z. B. Bescheid mit einmonatiger Widerspruchsfrist, in Amtsdeutsch",
+  "de_hinweis": "Migrationsberatung für Erwachsene (kostenlos); Übersetzungshilfen der Kommunen",
+  "quelle": "20_zuwanderer",
+  "id": "behordenbrief-erklarer-mit-fristenwecker"
+ },
+ {
+  "name": "Einbürgerungsantrag-Dokumentenmappe",
+  "vorbild": [
+   "Boundless (Citizenship-Service)"
+  ],
+  "land": "USA",
+  "problem": "Einbürgerungsunterlagen sammeln, übersetzen lassen und prüfen",
+  "modell": "Festpreis-Paket 49–99 € (Vorschlag)",
+  "beleg": "(schwach) Boundless: Eigenangabe 100K+ Kunden; bietet Einbürgerungs-Service (Boundless-Seite)",
+  "url": "https://www.boundless.com/",
+  "de_anker": "Einbürgerungsantrag mit Geburtsurkunde, Übersetzungen, Nachweisen und Beglaubigungen",
+  "de_hinweis": "Migrationsberatung für Erwachsene (kostenlos); Merkblätter der Einbürgerungsbehörde (kostenlos)",
+  "quelle": "20_zuwanderer",
+  "id": "einburgerungsantrag-dokumentenmappe"
+ },
+ {
+  "name": "Einbürgerungstest Landesfragen-Trainer",
+  "vorbild": [
+   "US Citizenship Test Prep 2026"
+  ],
+  "land": "USA",
+  "problem": "Einbürgerungstest inklusive der Landesfragen je Bundesland üben",
+  "modell": "Einmalkauf 9,99 € (Vorschlag)",
+  "beleg": "(schwach) App-Store-Listing: Eigenangabe 1500+ Fragen, 300+ Karteikarten; keine Downloadzahl",
+  "url": "https://apps.apple.com/us/app/us-citizenship-test-prep-2026/id1606619101",
+  "de_anker": "Einbürgerungstest mit 3 Landesfragen je Bundesland, 16 Länderversionen",
+  "de_hinweis": "BAMF-Fragenkatalog offiziell kostenlos",
+  "quelle": "20_zuwanderer",
+  "id": "einburgerungstest-landesfragen-trainer"
+ },
+ {
+  "name": "Amtsdeutsch-Rollenspiel für Behördengespräche",
+  "vorbild": [
+   "Speak"
+  ],
+  "land": "USA",
+  "problem": "Sprechtraining für Gespräche am Amtsschalter mit Feedback",
+  "modell": "Abo 9,99 €/Monat (Vorschlag)",
+  "beleg": "(schwach) Speak: ca. 100 Mio. $ Jahresumsatz laut Forbes via Benzinga (sekundär, kein Behörden-Produkt)",
+  "url": "https://ai-founder-atlas.pages.dev/cases/speak/",
+  "de_anker": "Bürgeramt-, Jobcenter- und Ausländerbehörde-Gespräche auf Amtsdeutsch, Antragsfristen",
+  "de_hinweis": "Migrationsberatung und Integrationskurse (kostenlos)",
+  "quelle": "20_zuwanderer",
+  "id": "amtsdeutsch-rollenspiel-fur-behordengesprache"
+ },
+ {
+  "name": "Führerschein-Umschreibung aus Drittstaaten",
+  "vorbild": [],
+  "land": "–",
+  "problem": "Ausländischen Führerschein umschreiben, Fristen und Unterlagen prüfen",
+  "modell": "Einmalpreis 14,99 € (Vorschlag)",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.make-it-in-germany.com/",
+  "de_anker": "Führerschein-Umschreibung aus Drittstaaten nach Wohnsitznahme, Fristen je nach Herkunftsland",
+  "de_hinweis": "unbekannt",
+  "quelle": "20_zuwanderer",
+  "id": "fuhrerschein-umschreibung-aus-drittstaaten"
+ }
+]

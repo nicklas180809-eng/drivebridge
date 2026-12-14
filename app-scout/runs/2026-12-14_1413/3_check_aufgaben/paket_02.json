@@ -1,0 +1,46 @@
+[
+ {
+  "id": "abfindungs-rechner-nach-kundigung",
+  "name": "Abfindungs-Rechner nach Kündigung",
+  "vorbild": [
+   "US-Severance-Rechner-Seiten (Eigenangabe, keine URL verifiziert)"
+  ],
+  "land": "USA",
+  "problem": "Abfindungshöhe und Steuerwirkung vor Unterschrift berechnen",
+  "modell": "einmalig 5-15 Euro oder Einmalzahlung",
+  "beleg": "Vorbild aus Wissen, keine Zahl verifiziert (schwach)",
+  "de_anker": "Abfindung nach KSchG-Faustformel 0,5 Monatsgehälter pro Beschäftigungsjahr, verhandelbar",
+  "de_hinweis": "Gewerkschaften und Fachanwalt Arbeitsrecht; Erstberatung teils kostenlos",
+  "triage_grund": "KSchG-Faustformel DE-spezifisch; Vorbild nicht belegt, Steuerwirkung schwer"
+ },
+ {
+  "id": "todesfall-konten-und-vertrage-melden",
+  "name": "Todesfall: Konten und Verträge melden",
+  "vorbild": [
+   "Settld (UK)",
+   "Grace (NL)",
+   "Australian Death Notification Service"
+  ],
+  "land": "UK",
+  "problem": "Konten, Verträge und Abos nach Todesfall einzeln melden und kündigen",
+  "modell": "Abo oder Gebühr je Meldung; Kernmeldung bei Settld kostenlos",
+  "beleg": "Settld 1.400+ Firmen (Eigenangabe, schwach); Grace 1.200+ Organisationen (Eigenangabe, schwach)",
+  "de_anker": "Rund 1 Mio. Todesfälle pro Jahr; Bank, Versicherer und Anbieter einzeln benachrichtigen",
+  "de_hinweis": "unbekannt; kostenlos: Verbraucherzentrale-Ratgeber, Bankauskunft",
+  "triage_grund": "Auslandsvorbilder vorhanden; kein bekanntes DE-Pendant für Banken und Versicherer"
+ },
+ {
+  "id": "amtsdeutsch-rollenspiel-fur-behordengesprache",
+  "name": "Amtsdeutsch-Rollenspiel für Behördengespräche",
+  "vorbild": [
+   "Speak"
+  ],
+  "land": "USA",
+  "problem": "Sprechtraining für Gespräche am Amtsschalter mit Feedback",
+  "modell": "Abo 9,99 €/Monat (Vorschlag)",
+  "beleg": "(schwach) Speak: ca. 100 Mio. $ Jahresumsatz laut Forbes via Benzinga (sekundär, kein Behörden-Produkt)",
+  "de_anker": "Bürgeramt-, Jobcenter- und Ausländerbehörde-Gespräche auf Amtsdeutsch, Antragsfristen",
+  "de_hinweis": "Migrationsberatung und Integrationskurse (kostenlos)",
+  "triage_grund": "Kein bekannter DE-Konkurrent; Migrationsberatung kostenlos; Zahlung schwach"
+ }
+]

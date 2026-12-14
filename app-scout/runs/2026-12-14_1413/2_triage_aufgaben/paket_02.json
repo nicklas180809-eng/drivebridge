@@ -1,0 +1,269 @@
+[
+ {
+  "id": "kfz-ummeldung-nach-umzug",
+  "name": "Kfz-Ummeldung nach Umzug",
+  "land": "DE",
+  "problem": "Fahrzeug bei neuer Zulassungsstelle ummelden, Termine knapp, Versicherung umstellen",
+  "modell": "Zulassungsdienst-Abo oder Einmalgebühr",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Fahrzeug-Ummeldung bei neuer Zulassungsstelle nach Umzug, neue Zulassungsbescheinigung",
+  "de_hinweis": "Kostenlos: Online-Termin der Zulassungsstelle. Kostenpflichtig: Zulassungsdienste, die den Gang übernehmen"
+ },
+ {
+  "id": "zuzug-checkliste-fur-neuankommlinge",
+  "name": "Zuzug-Checkliste für Neuankömmlinge",
+  "land": "DE",
+  "problem": "Anmeldung, Steuer-ID, Krankenkasse und Bankkonto in richtiger Reihenfolge ohne Behördenkenntnis",
+  "modell": "Relocation-Abo oder Einmalpaket",
+  "beleg": "kein Vorbild gefunden; Zuzugszahlen aus dem Ausland im sechsstelligen Bereich pro Jahr (Schätzung, nicht geprüft)",
+  "de_anker": "Anmeldung beim Bürgeramt, danach Steuer-ID vom Bundeszentralamt für Steuern, Krankenkassenwahl",
+  "de_hinweis": "Kostenlos: Migrationsberatung von Caritas und Diakonie, städtische Willkommensportale. Kostenpflichtig: Relocation-Agenturen"
+ },
+ {
+  "id": "got-kostenrechner-fur-tierarztrechnungen",
+  "name": "GOT-Kostenrechner für Tierarztrechnungen",
+  "vorbild": [
+   "ukcalculator.com Pet-Cost-Rechner"
+  ],
+  "land": "UK",
+  "problem": "Hunde-/Katzenhalter kennen GOT-Preise und Behandlungskosten vorab nicht und erleben Kostenschock",
+  "modell": "Abo 4,99 €/Monat oder Einmalkauf",
+  "beleg": "Konsultation im Schnitt £61,99 (+6 %, ManyPets-Umfrage Jan 2026); CMA: Tierarztpreise +63 % 2016–2023 (schwach)",
+  "de_anker": "GOT 2022: Gebührenfaktor 1–3,5 je Leistung, Rechnungen nach Operation oft 500–2.000 €",
+  "de_hinweis": "Tierärztliche Preislisten der Landestierärztekammern kostenlos; Verbraucherzentralen erklären GOT. Kostenlose Hilfe ist Konkurrenz."
+ },
+ {
+  "id": "tierkranken-op-versicherung-wartezeit-und",
+  "name": "Tierkranken-OP-Versicherung: Wartezeit- und Tarifcheck",
+  "vorbild": [
+   "Lassie (UK, Start 2026)"
+  ],
+  "land": "UK",
+  "problem": "Halter wissen nicht, welcher OP-Tarif Wartezeiten, Leistungsgrenzen und Vorerkrankungs-Ausschlüsse hat",
+  "modell": "Abo 5 €/Monat oder Provision je Abschluss",
+  "beleg": "Lassie kündigt UK-Launch Juli 2026 mit KI-Schadenabwicklung an (schwach)",
+  "de_anker": "Tierkrankenversicherung: Wartezeiten bis 8 Monate, Gesundheitsfragen beim Abschluss, Beitragserhöhung mit Alter",
+  "de_hinweis": "Check24, Verivox, Tarifcheck vergleichen Tarife kostenlos; Verbraucherzentralen geben kostenlose Beratung."
+ },
+ {
+  "id": "erstattungsassistent-fur-tierarztrechnungen",
+  "name": "Erstattungsassistent für Tierarztrechnungen",
+  "vorbild": [
+   "Fetch Pet Health (AU)"
+  ],
+  "land": "Australien",
+  "problem": "Halter reichen Tierarztrechnungen einzeln bei der Versicherung ein und warten Wochen auf Erstattung",
+  "modell": "Abo 9 €/Monat inkl. Einreichung",
+  "beleg": "Fetch: Direktabrechnung mit Tierarzt, Claims über App (schwach, Google-Play-Listing)",
+  "de_anker": "Erstattungsantrag Tierkrankenversicherung: Rechnung nach GOT, Einzelpositionen, Fristen für Einreichung",
+  "de_hinweis": "Versicherer haben eigene Apps mit Schadenmeldung; kostenlos."
+ },
+ {
+  "id": "hundesteuer-und-anmeldefristen-rechner",
+  "name": "Hundesteuer- und Anmeldefristen-Rechner",
+  "land": "kein Vorbild",
+  "problem": "Welpen- und Zweithund-Halter vergessen Anmeldefrist und zahlen Steuer je Kommune unterschiedlich",
+  "modell": "Einmalkauf 4,99 € oder Abo 2 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Hundesteuer je Gemeinde: München 100 €, Hamburg 90 €, Hannover 150/276 € (1./2. Hund), Anmeldung innerhalb 2 Wochen",
+  "de_hinweis": "Städte bieten eigene Online-Anmeldung und Rechner kostenlos; Gebühren 32 € online in Hamburg."
+ },
+ {
+  "id": "hundehaftpflicht-pflicht-checker-nach-bundesland",
+  "name": "Hundehaftpflicht-Pflicht-Checker nach Bundesland",
+  "land": "kein Vorbild",
+  "problem": "Halter wissen nicht, ob Hundehaftpflicht in ihrer Kommune Pflicht ist und welche Mindestdeckung gilt",
+  "modell": "Einmalkauf 2,99 € oder Abo 1 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Hundehaftpflicht-Pflicht in mehreren Bundesländern, Deckungssumme 1–10 Mio. €, Tarife ab ~50 €/Jahr",
+  "de_hinweis": "Verivox, Tarifcheck, Allianz-Rechner vergleichen kostenlos; Verbraucherzentralen informieren kostenlos."
+ },
+ {
+  "id": "leinen-und-maulkorbpflicht-atlas-je",
+  "name": "Leinen- und Maulkorbpflicht-Atlas je Kommune",
+  "land": "kein Vorbild",
+  "problem": "Halter kennen Leinen- und Maulkorbregeln ihrer Stadt nicht und zahlen Bußgelder",
+  "modell": "Abo 1,99 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Landeshundegesetze: Leinenpflicht in Parks, Kampfhund-Listen, Maulkorbpflicht je Stadtgebiet",
+  "de_hinweis": "Städtische Ordnungsämter und Landesportale kostenlos; Bußgeldkataloge online."
+ },
+ {
+  "id": "urlaub-mit-hund-gebuhren-und",
+  "name": "Urlaub mit Hund: Gebühren- und Größenfilter",
+  "vorbild": [
+   "BringFido"
+  ],
+  "land": "USA",
+  "problem": "Hundehalter finden Unterkünfte nicht, die Hundegröße und Zusatzgebühren ehrlich ausweisen",
+  "modell": "Provision je Buchung, Premium 3 €/Monat",
+  "beleg": "BringFido: App-Store-Filter für Größe, Zusatzgebühr, Anzahl Hunde (schwach, keine Nutzerzahl)",
+  "de_anker": "Hunde in Deutschland: Ferienhäuser verlangen Hundezuschlag, Strand- und Nationalparkverbote je Bundesland",
+  "de_hinweis": "Booking.com, Vrbo und Hotels.com haben Haustierfilter kostenlos; Hundeportale mit Gratis-Listen."
+ },
+ {
+  "id": "eu-heimtierausweis-und-impf-erinnerung",
+  "name": "EU-Heimtierausweis und Impf-Erinnerung",
+  "vorbild": [
+   "Pet Care Tracker - Dog Cat App"
+  ],
+  "land": "USA",
+  "problem": "Halter verpassen Tollwut-, Entwurmungs- und Ausweis-Termine, die für Reisen Pflicht sind",
+  "modell": "Abo 3,99 €/Monat",
+  "beleg": "Similarweb listet Pet Care Tracker mit Nutzer-Überschneidung, keine Zahlen (schwach)",
+  "de_anker": "Heimtierausweis: EU-weit Pflicht bei Reisen, Tollwut-Impfung mit Wartezeit 21 Tage vor Einreise",
+  "de_hinweis": "Tierarztpraxen versenden Impferinnerungen kostenlos; Tierarzt-Apps der Praxen existieren teils."
+ },
+ {
+  "id": "futter-kostenrechner-und-abo-vergleich",
+  "name": "Futter-Kostenrechner und Abo-Vergleich",
+  "vorbild": [
+   "Ollie (USA)"
+  ],
+  "land": "USA",
+  "problem": "Halter zahlen zu viel für Hundefutter und vergleichen Preis je Kilo nicht sauber",
+  "modell": "Provision je Futter-Abo, Affiliate",
+  "beleg": "Marktwissen, keine Zahl gefunden (schwach)",
+  "de_anker": "Hundefutter-Preise steigen; BARF-Rechner und Dosierung nach Gewicht, Futterkosten 40–90 €/Monat",
+  "de_hinweis": "Zooplus, Fressnapf und Vergleichsportale kostenlos; Verbraucherberatung."
+ },
+ {
+  "id": "welpen-kaufcheck-gegen-vermittlungsbetrug",
+  "name": "Welpen-Kaufcheck gegen Vermittlungsbetrug",
+  "land": "kein Vorbild",
+  "problem": "Käufer fallen auf Online-Welpenhändler und Auslandstierschutz-Betrug herein und zahlen Vorkasse",
+  "modell": "Einmalkauf 9,99 € je Check",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Welpenhandel über Kleinanzeigen und Auslandsvermittler, Vorkasse-Forderungen, Gesundheitsnachweise fehlen",
+  "de_hinweis": "Tierschutzvereine und Verbraucherzentralen beraten kostenlos; Tierheim-Vermittlung ohne Gebühr."
+ },
+ {
+  "id": "haustierkosten-tracker-mit-tierarzt-belegen",
+  "name": "Haustierkosten-Tracker mit Tierarzt-Belegen",
+  "vorbild": [
+   "Pawkit (io.pawkit.app)"
+  ],
+  "land": "USA",
+  "problem": "Halter verlieren Überblick über Tierarzt-, Futter- und Versicherungskosten und Belege",
+  "modell": "Abo 2,99 €/Monat",
+  "beleg": "Similarweb listet Pawkit in Pet-Kategorie, keine Zahlen (schwach)",
+  "de_anker": "Steuerlich absetzbare Hundekosten nur Haftpflicht; Tierarztrechnungen für Versicherungseinreichung nötig",
+  "de_hinweis": "Finanz-Apps wie Finanzguru erfassen Ausgaben allgemein; Excel-Vorlagen kostenlos."
+ },
+ {
+  "id": "auslandstier-import-checkliste",
+  "name": "Auslandstier-Import-Checkliste",
+  "vorbild": [
+   "BringFido"
+  ],
+  "land": "USA",
+  "problem": "Halter von Auslandshunden kennen Einreisepapiere, Tollwut-Titer und Wartezeiten nicht",
+  "modell": "Einmalkauf 14,99 € je Import",
+  "beleg": "BringFido mit Reise-Fokus, keine Nutzerzahl (schwach)",
+  "de_anker": "Auslandstierschutz-Import: Tollwut-Titer-Test mit 3-Monats-Wartezeit, Heimtierausweis, Zoll-Abfertigung",
+  "de_hinweis": "Veterinärämter und Tierschutzorganisationen beraten kostenlos; Import-Checklisten der Verbände."
+ },
+ {
+  "id": "einburgerungstest-mehrsprachig-erklart",
+  "name": "Einbürgerungstest mehrsprachig erklärt",
+  "vorbild": [
+   "Citizenry",
+   "Citizen Now"
+  ],
+  "land": "USA",
+  "problem": "Einbürgerungsfragen in Muttersprache mit Erklärung lernen",
+  "modell": "Freemium, Pro 3–5 €/Monat (Vorschlag)",
+  "beleg": "(schwach) Citizenry: 4,9 Sterne, ca. 12K Bewertungen (App Store); Citizen Now: Werbekritik in Bewertungen",
+  "de_anker": "Einbürgerungstest auf Deutsch, Antworten oft schwer zu verstehen für Neuangekommene",
+  "de_hinweis": "Kostenlos: BAMF-Fragenkatalog offiziell; Sprachmittlung über Migrationsberatung (kostenlos)"
+ },
+ {
+  "id": "deutsch-sprechtrainer-b1-b2-mit",
+  "name": "Deutsch-Sprechtrainer B1/B2 mit KI-Prüfer",
+  "vorbild": [
+   "Speak",
+   "IELTS Pulse"
+  ],
+  "land": "USA",
+  "problem": "Mündliche Prüfung B1/B2 mit KI-Gegenüber und Feedback üben",
+  "modell": "Abo 9,99 €/Monat (Vorschlag)",
+  "beleg": "(schwach) Speak: ca. 100 Mio. $ Jahresumsatz laut Forbes via Benzinga (sekundär, kein Deutsch-Produkt); IELTS Pulse: 51 $ in 30 Tagen",
+  "de_anker": "Deutsch-Zertifikat B1 (telc, Goethe, ÖSD) mit mündlichem Teil, Pflicht für viele Aufenthalts- und Einbürgerungswege",
+  "de_hinweis": "Kostenlos: Goethe- und telc-Musterprüfungen; Deutsche Welle Lernangebote"
+ },
+ {
+  "id": "aufenthaltstitel-antragspaket-verlangerung",
+  "name": "Aufenthaltstitel-Antragspaket Verlängerung",
+  "vorbild": [
+   "Boundless"
+  ],
+  "land": "USA",
+  "problem": "Checkliste und Antragspaket für Aufenthaltstitel-Verlängerung, ohne Rechtsberatung",
+  "modell": "Festpreis-Paket ca. 99–199 € (Vorschlag)",
+  "beleg": "(schwach) Boundless: Eigenangabe 100K+ Kunden; Essential-Paket 899 $ (Boundless-Seite)",
+  "de_anker": "Aufenthaltstitel-Verlängerung mit Ausländerbehörde-Termin, Unterlagenliste und Fiktionsbescheinigung",
+  "de_hinweis": "Bürgerwecker (kostenlos) für Ausländerbehörde-Termine; Migrationsberatung für Erwachsene (kostenlos)"
+ },
+ {
+  "id": "behordenbrief-erklarer-mit-fristenwecker",
+  "name": "Behördenbrief-Erklärer mit Fristenwecker",
+  "vorbild": [
+   "DoNotPay"
+  ],
+  "land": "USA",
+  "problem": "Behördenbriefe in Muttersprache erklären und Fristen erinnern",
+  "modell": "Abo 5 €/Monat (Vorschlag); Erklärung nur, keine Rechtsberatung (RDG)",
+  "beleg": "(schwach) aus Wissen, nicht geprüft: Widerspruchs-Generator mit US-Medienpräsenz, FTC-Verfahren 2025",
+  "de_anker": "Amtsbriefe mit Fristen, z. B. Bescheid mit einmonatiger Widerspruchsfrist, in Amtsdeutsch",
+  "de_hinweis": "Migrationsberatung für Erwachsene (kostenlos); Übersetzungshilfen der Kommunen"
+ },
+ {
+  "id": "einburgerungsantrag-dokumentenmappe",
+  "name": "Einbürgerungsantrag-Dokumentenmappe",
+  "vorbild": [
+   "Boundless (Citizenship-Service)"
+  ],
+  "land": "USA",
+  "problem": "Einbürgerungsunterlagen sammeln, übersetzen lassen und prüfen",
+  "modell": "Festpreis-Paket 49–99 € (Vorschlag)",
+  "beleg": "(schwach) Boundless: Eigenangabe 100K+ Kunden; bietet Einbürgerungs-Service (Boundless-Seite)",
+  "de_anker": "Einbürgerungsantrag mit Geburtsurkunde, Übersetzungen, Nachweisen und Beglaubigungen",
+  "de_hinweis": "Migrationsberatung für Erwachsene (kostenlos); Merkblätter der Einbürgerungsbehörde (kostenlos)"
+ },
+ {
+  "id": "einburgerungstest-landesfragen-trainer",
+  "name": "Einbürgerungstest Landesfragen-Trainer",
+  "vorbild": [
+   "US Citizenship Test Prep 2026"
+  ],
+  "land": "USA",
+  "problem": "Einbürgerungstest inklusive der Landesfragen je Bundesland üben",
+  "modell": "Einmalkauf 9,99 € (Vorschlag)",
+  "beleg": "(schwach) App-Store-Listing: Eigenangabe 1500+ Fragen, 300+ Karteikarten; keine Downloadzahl",
+  "de_anker": "Einbürgerungstest mit 3 Landesfragen je Bundesland, 16 Länderversionen",
+  "de_hinweis": "BAMF-Fragenkatalog offiziell kostenlos"
+ },
+ {
+  "id": "amtsdeutsch-rollenspiel-fur-behordengesprache",
+  "name": "Amtsdeutsch-Rollenspiel für Behördengespräche",
+  "vorbild": [
+   "Speak"
+  ],
+  "land": "USA",
+  "problem": "Sprechtraining für Gespräche am Amtsschalter mit Feedback",
+  "modell": "Abo 9,99 €/Monat (Vorschlag)",
+  "beleg": "(schwach) Speak: ca. 100 Mio. $ Jahresumsatz laut Forbes via Benzinga (sekundär, kein Behörden-Produkt)",
+  "de_anker": "Bürgeramt-, Jobcenter- und Ausländerbehörde-Gespräche auf Amtsdeutsch, Antragsfristen",
+  "de_hinweis": "Migrationsberatung und Integrationskurse (kostenlos)"
+ },
+ {
+  "id": "fuhrerschein-umschreibung-aus-drittstaaten",
+  "name": "Führerschein-Umschreibung aus Drittstaaten",
+  "land": "–",
+  "problem": "Ausländischen Führerschein umschreiben, Fristen und Unterlagen prüfen",
+  "modell": "Einmalpreis 14,99 € (Vorschlag)",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Führerschein-Umschreibung aus Drittstaaten nach Wohnsitznahme, Fristen je nach Herkunftsland",
+  "de_hinweis": "unbekannt"
+ }
+]

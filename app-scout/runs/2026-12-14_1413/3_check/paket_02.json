@@ -1,0 +1,63 @@
+[
+ {
+  "id": "abfindungs-rechner-nach-kundigung",
+  "de_konkurrenz": [
+   "Abfindungsrechner 2026 (iOS-App, kostenlos mit In-App-Käufen, wenige Bewertungen)",
+   "Lexware Abfindungsrechner (kostenlos, Web)",
+   "test.de Abfindungsrechner (Web)",
+   "arbeitsrechte.de Abfindungsrechner (kostenlos, Web)"
+  ],
+  "de_konkurrenz_staerke": 3,
+  "beleg_bestaetigt": "nein",
+  "nachfrage_signal": 1,
+  "luecke": "Keine Lücke: mehrere kostenlose deutsche Rechner und Ratgeber mit Steuer- und KSchG-Logik vorhanden",
+  "urteil": "stop",
+  "grund": "Viele gratis deutsche Rechner und eine App; US-Vorbild nicht belegt",
+  "quellen": [
+    "https://www.lexware.de/werkzeuge-ebooks/abfindungsrechner/",
+    "https://apps.apple.com/app/id6761006467",
+    "https://www.test.de/Abfindungsrechner-Job-weg-So-viel-Abfindung-ist-mindestens-drin-10006132/",
+    "https://arbeitsrechte.de/abfindungsrechner",
+    "https://www.randstad.de/karriere/gehalt/abfindungsrechner/"
+  ]
+ },
+ {
+  "id": "todesfall-konten-und-vertrage-melden",
+  "de_konkurrenz": [
+   "Keine übergreifende App gefunden",
+   "Einzelne Online-Meldeformulare: Commerzbank, DKB (per Post), Telekom (Vertragskündigung im Todesfall)"
+  ],
+  "de_konkurrenz_staerke": 1,
+  "beleg_bestaetigt": "nein",
+  "nachfrage_signal": 1,
+  "luecke": "Keine zentrale Meldung aller Konten, Verträge und Abos nach Todesfall; Anbieter nur einzeln",
+  "urteil": "weiter",
+  "grund": "Nur Einzelformulare und Ratgeber; Settld/Grace-Beleg nicht geprüft",
+  "quellen": [
+    "https://www.vzhh.de/themen/gesundheit-patientenschutz/patientenverfuegung-vorsorge/todesfall-was-tun-wenn-jemand-stirbt",
+    "https://www.commerzbank.de/hilfe/persoenliche-daten-einstellungen/todesfall-nachlass-informationen-meldung/",
+    "https://www.telekom.de/hilfe/vertrag-rechnung/vertrag/kuendigen/todesfall?samChecked=true",
+    "https://www.lv1871.de/magazin/sterben-erben/digitales-erbe-wie-sie-onlinekonten-und-passwoerter-vererben/"
+  ]
+ },
+ {
+  "id": "amtsdeutsch-rollenspiel-fur-behordengesprache",
+  "de_konkurrenz": [
+   "Keine Amtsdeutsch-Trainings-App gefunden",
+   "Goethe-Institut Vokabeltrainer (kostenlos, A1-B1, allgemein)",
+   "Sprechübung (kostenlos, B1-Prüfungsvorbereitung, Rollenspiele, allgemein)"
+  ],
+  "de_konkurrenz_staerke": 2,
+  "beleg_bestaetigt": "nein",
+  "nachfrage_signal": 1,
+  "luecke": "Kein App-Training für Amtsdeutsch am Schalter mit Feedback; nur Artikel und allgemeine Sprachlern-Apps",
+  "urteil": "weiter",
+  "grund": "Allgemeine gratis Sprach-Apps vorhanden; Speak-Umsatz nicht belegt",
+  "quellen": [
+    "https://www.bpb.de/apuz/245595/nur-fuer-eingeweihte-das-amt-und-seine-sprache",
+    "https://www.goethe.de/prj/dlp/de/magazin-sprache/23576324.html",
+    "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/sprachkurse",
+    "https://www.drweb.de/sprachlern-apps-vergleich/"
+  ]
+ }
+]
