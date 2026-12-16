@@ -1,0 +1,51 @@
+{"name": "looksmax-de",
+ "verdict": "pivot",
+ "strongest_counterargument": "Die Idee will mit einem TikTok-Trend wachsen, den deutsche Medien und Kassen fast nur als Gefahr für junge Männer darstellen (84 % negative Gespräche laut Brandwatch, CCDH-Bericht über verstärkte TikTok-Empfehlungen). Die Kategorie hat ihren Umsatz-Peak schon hinter sich: Laut AppMagic fiel Umax bis August 2024 um 52 % auf etwa 173.000 $ im Monat. Das 18+-Gate schließt genau die Teenager aus, die den viralen Kreislauf antreiben. Die App bleibt eine austauschbare Kopie, sie bekommt Gegenwind von Presse und Plattform und hat für einen Gründer ohne Budget keinen Burggraben.",
+ "verified_claims": [
+  "Umsatzverfall der Kategorie belegt: AppMagic meldet für Umax ca. 2 Mio. $ Gesamtumsatz nach dem Start Anfang 2024, Peak im Februar, -52 % bis August 2024 (ca. 173.000 $/Monat). LooksMax lag bei ca. 53.000 $/Monat (-28 %). Downloads sinken seit März 2024 parallel zum Interesse an 'Rizz'. Daten für 2025 und 2026 fehlen (ungeprüft).",
+  "Die Kategorie ist ein Markt voller nahezu identischer Klone (Umax, Umaxx, Youmax, UMax AI, LooksMax AI, Auraface ...). Die Store-Lage bestätigt also, dass es keinen Differenzierungsraum über Funktionen gibt.",
+  "Die Reputationslage ist überwiegend negativ: Brandwatch zählt über 806.000 Erwähnungen zwischen Sept. 2025 und Anfang 2026, davon 84 % negativ. CCDH (2026) zeigt, dass TikTok-Empfehlungen für schädliche Looksmaxxing-Inhalte sich verdreifachen. Die Scorecard schätzt das Risiko für Reputation und Regulierung also eher zu niedrig als zu hoch ein.",
+  "Die Scorecard sagt zu Recht, dass Sprache kein Burggraben ist. Gleichzeitig sind die 'deutschen' Konkurrenten schwächer als angenommen, siehe refuted_claims.",
+  "Vibe-Codability 8 hält der Prüfung stand: Foto, Vision-LLM, Plan und RevenueCat sind Standard."
+ ],
+ "refuted_claims": [
+  "AuraFace ist laut Scorecard ein 'direkter Konkurrent'. Tatsächlich hat 'AI Face Analysis: AuraFace' laut mwm.ai ca. 100 Downloads und im App Store zu wenige Bewertungen für eine Übersicht. Die zweite App 'Auraface - Level Up Your Aura' gibt es nur auf Englisch (10 Bewertungen). Als Bedrohung ist AuraFace vernachlässigbar. Die deutsche Lücke bei der Qualität ist damit eher offen, der Wettbewerb über das Kategorie-Image bleibt aber.",
+  "Umax-Umsatz '200–500k $/Monat': Fortune (500k) beruht nur auf der Aussage des Gründers. AppMagic schätzt ca. 173k $ im August 2024 und ca. 2 Mio. $ insgesamt. Die Vorbild-Zahlen der Scorecard sind eher Peak-Werte und nicht repräsentativ.",
+  "Organic Growth 6 über TikTok: Die Plattform steht wegen Looksmaxxing unter Druck. Präzedenzfall ist die EU-getriebene Sperre von #SkinnyTok 2025 mit Weiterleitung auf Hilfeseiten. Eine gleiche Maßnahme gegen #looksmaxxing ist nicht belegt, aber plausibel (ungeprüft). Ein Wachstumsplan, der nur auf TikTok setzt, ist ein Klumpenrisiko."
+ ],
+ "overlooked_competitors": [
+  "dm x dermanostic 'KI-Hautanalyse' – deutscher Drogerie-Riese mit Dermatologen-Partner, KI-Hautanalyse direkt bei dm.de. Relevant vor allem für einen Skincare-Pivot.",
+  "YouCam Makeup (Perfect Corp) – KI-Hautanalyse mit Chat-Assistent auf Deutsch (Werte für Falten, Flecken, Feuchtigkeit), große Reichweite",
+  "OnSkin: Kosmetik-Inhaltsstoffe – deutscher App Store, Inhaltsstoff-Scanner, Nachbar einer Pflege-Routine-App",
+  "LooksMax AI – laut Anbieter 4,5 Sterne bei über 42.000 Bewertungen, Männer-Fokus inkl. Hautpflege und Haarschnitt (Herstellerangabe)",
+  "Klon-Flut: Umaxx, Youmax, UMax AI, Auraface (Ashtral Labs), FacialScore, Aesthetica, Caarisma – teils kostenlose oder günstigere Alternativen"
+ ],
+ "score_adjustments": [
+  "organic_growth: 6 -> 4, weil TikTok laut CCDH-Bericht 2026 unter Druck wegen Looksmaxxing-Empfehlungen steht, der Präzedenzfall #SkinnyTok eine Hashtag-Sperre in der EU zeigt, das 18+-Gate die viralste Zielgruppe ausschließt und der Gründer ohne Budget nur einen Kanal hat",
+  "timing: 5 -> 3, weil der Umsatz-Peak der Kategorie 2024 war (Umax -52 %, Downloads seit März 2024 fallend) und die DE-Debatte 2026 fast nur noch warnend ist (84 % negativ)",
+  "monetization: 6 -> 5, weil die Vorbild-Umsätze nach Tracker-Angaben deutlich niedriger als die Selbstangaben sind (173k statt 500k $/Monat) und die 'faire Paywall' die Conversion Richtung Freemium (2,1 %) drückt",
+  "regulatory_ease: 3 -> 2 (Reputation inkl.), weil 'Gesichtsbewertung' in der DE-Öffentlichkeit mit Körperdysmorphie, Incel-Szene und Bonesmashing verknüpft ist. Für ein Solo-Projekt mit eigenem Gesicht auf TikTok ist das ein persönliches Reputationsrisiko. Eine Apple-Ablehnung speziell von Face-Rating-Apps ist nicht belegt (viele sind live, teils 4+). Unter 1.1 und 1.1.6 ('irreführend', wenn Scores wissenschaftlich wirken) ist sie aber plausibel (ungeprüft)",
+  "competition_gap: 3 -> 3 (unverändert), weil die deutschen Klone schwach sind (AuraFace ca. 100 Downloads), die Kategorie aber mit englischen Klonen gesättigt ist. Im Pivot-Feld Skincare gibt es mit dm/dermanostic und YouCam starke DE-Spieler"
+ ],
+ "pivot_suggestion": "Pivot zu einem verantwortungsvolleren, aber TikTok-tauglichen Angebot: 'Pflege-Coach für Männer'. Gemeint ist ein deutscher KI-Grooming- und Skincare-Routine-Coach für Männer ab 18, ohne Attraktivitäts- oder PSL-Note. Selfie und Fragen ergeben Hauttyp, Bartpflege und Frisur passend zur Gesichtsform sowie eine 30-Tage-Routine mit Erinnerungen und Fortschrittsfotos (nur lokal gespeichert). Dazu kommen Produktempfehlungen mit dm-/Rossmann-/Amazon-Affiliate als zweite Einnahmequelle neben einem Monatsabo von ca. 4,99–7,99 €. Positionierung: 'Glow-up ohne Bewertung, ohne Abo-Falle', bewusst als Gegenentwurf zu Looksmaxxing. Das senkt das Risiko bei Store, Presse und Plattform deutlich, macht Kassen- und Gesundheitsmedien eher zu Fürsprechern als zu Gegnern und passt zum wachsenden Männerpflege-Markt. Der TikTok-Content funktioniert weiter ('30 Tage Routine, Tag 1 vs. Tag 30', 'dm-Haul unter 20 €'). Preis dafür: weniger viraler 'Schock-Score' und Konkurrenz durch dm/dermanostic und YouCam bei der reinen Hautanalyse. Differenzierung deshalb über das Routine- und Coaching-Erlebnis für Männer, nicht über die Analyse.",
+ "first_validation_step": "7-Tage-Test ohne App: 1) Einen deutschen TikTok-Account anlegen und 7–10 Videos posten, z. B. 'KI baut mir eine Pflege-Routine für 15 € bei dm', 'Tag 1 von 30' oder 'Bartpflege nach Gesichtsform'. Dazu 2–3 Videos im Looksmaxxing-Framing ('KI bewertet mein Gesicht') als A/B-Vergleich. 2) Link in Bio zu einer Carrd-/Tally-Warteliste mit Preisfrage (4,99 € vs. 7,99 €/Monat) und optional einem 'Vorbestellen für 1 €'-Button über Stripe. Erfolgsschwelle: über 300 Wartelisten-Einträge oder mehr als 20 Vorbestellungen bei mindestens 1 Video über 10.000 Aufrufe. Zusätzlich prüfen, ob die Videos im Looksmaxxing-Framing von TikTok eingeschränkt werden (Reichweite, Hinweise). Kosten: 0–20 €.",
+ "sources": [
+  "https://appmagic.rocks/blog/tiktok-trends-non-gaming-apps",
+  "https://fortune.com/2024/07/01/looksmaxxing-apps-rate-teen-boys-faces-mental-health",
+  "https://plisio.net/de/ai/looksmax-ai",
+  "https://mwm.ai/de/apps/ai-face-analysis-auraface/6748925325",
+  "https://apps.apple.com/app/id6748925325",
+  "https://apps.apple.com/app/id6759899685",
+  "https://apps.apple.com/DE/app/id6471026798",
+  "https://apps.apple.com/us/app/-/id6753069128",
+  "https://apps.apple.com/us/app/id6479165516",
+  "https://developer.apple.com/app-store/review/guidelines/",
+  "https://developer.apple.com/forums/thread/845300",
+  "https://developer.apple.com/forums/thread/809787",
+  "https://digitaltrends.com/social-media/tiktok-has-a-toxic-looksmaxxing-problem-and-teenage-boys-are-paying-the-price",
+  "https://www.tubefilter.com/2025/06/03/tiktok-bans-skinnytok-hashtag-european-union-eu/",
+  "https://www.dm.de/services/gesundheitsdienstleistungen/dermanostic/ki-hautanalyse",
+  "https://www.perfectcorp.com/de/consumer/blog/ai-skincare/ki-hautanalyse-beauty-agent",
+  "https://apps.apple.com/DE/app/id1630768985",
+  "https://similarlabs.com/de/p/looksmax-ai"
+ ]}

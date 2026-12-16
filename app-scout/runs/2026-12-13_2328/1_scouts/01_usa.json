@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Injektions- und Medikamenten-Tracker (GLP-1)",
+    "original_apps": ["Shotsy (GLP-1 Tracker)"],
+    "origin_markets": ["USA"],
+    "problem": "Menschen, die Abnehm-Medikamente wie Ozempic, Wegovy, Mounjaro spritzen, verlieren den Überblick über Dosis, Injektionsstelle und Termine und brauchen Erinnerungen.",
+    "target_group": "Erwachsene mit wöchentlicher Injektionstherapie (GLP-1), auch Angehörige und Kliniken",
+    "business_model": "Freemium mit Abo (Erinnerungen, Export, Gewichtsverlauf)",
+    "traction_evidence": "Keine verifizierte Umsatzzahl des Anbieters. Drittschätzungen widersprechen sich stark: Adapty ca. 300.000 $/Monat, Screensdesign ca. 350.000 $/Monat (ca. 45.000 Installationen/Monat), AppGoblin nur 10.000+ $/Monat. Gründerin Aja Beckett wurde im RevenueCat-Podcast 2025 vorgestellt. Belastbar ist nur: starkes Wachstum laut Drittschätzungen, Zahlen unbestätigt.",
+  "why_not_in_de": "Teilweise geprüft (eine Suche): Im deutschen App Store gibt es mehrere GLP-1-Tracker (z. B. GLP-1-Tracker von Superbrandnew, DoseMate Pro), die meisten aber englischsprachig. Keine klar dominante deutsche Version gefunden. Grenzfall, vor Weiterverfolgung genauer prüfen. Zusätzlich: Gesundheitsdaten nach DSGVO, Abgrenzung zum Medizinprodukt.",
+    "sources": [
+      "https://www.revenuecat.com/blog/growth/aja-beckett-shotsy-launched-podcast-2025.md",
+      "https://adapty.io/paywall-library/shotsy-glp-1-tracker/",
+      "https://screensdesign.com/discover/apps/shotsy-glp-1-tracker/",
+      "https://appgoblin.info/apps/6499510249",
+      "https://apps.apple.com/de/app/glp-1-tracker/id6503652688",
+      "https://apps.apple.com/de/app/dosemate-pro/id6760630544"
+    ]
+  },
+  {
+    "name": "Handy-Speicher-Reiniger (Fotos, Duplikate, Speicher freigeben)",
+    "original_apps": ["Cleanup: Phone Storage Cleaner"],
+    "origin_markets": ["USA"],
+    "problem": "Der iPhone-Speicher ist voll, Fotos und Duplikate sind unübersichtlich, und Nutzer wollen Platz schaffen, ohne Dateien manuell zu sortieren.",
+    "target_group": "iPhone-Nutzer mit vollem Speicher, besonders Fotosammler",
+    "business_model": "Freemium mit Wochen-/Jahresabo (Premium-Funktionen für Bereinigung)",
+    "traction_evidence": "Platz 1 der US-iOS-Utilities-Top-Grossing am 18.03.2026 laut Marlvel (nur Rangliste, keine Umsatzzahl). Keine Umsatzbelege gefunden. Schwach belegt.",
+    "why_not_in_de": "Nicht geprüft. Speicher-Reiniger sind im deutschen App Store vermutlich verbreitet, ohne Prüfung nicht zu beurteilen. Vor Weiterverfolgung zwingend prüfen.",
+    "sources": [
+      "https://marlvel.ai/rankings/us/ios/utilities-grossing/2026-03-18"
+    ]
+  },
+  {
+    "name": "Gewohnheits-Tracker (Habit-Tracking, Widget-first)",
+    "original_apps": ["HabitKit"],
+    "origin_markets": ["USA"],
+    "problem": "Nutzer wollen tägliche Gewohnheiten sichtbar und ohne Aufwand abhaken, besonders über Home- und Sperrbildschirm-Widgets.",
+    "target_group": "Gewohnheitsbewusste Einzelnutzer, iOS",
+    "business_model": "Abo (Premium-Funktionen, Widgets)",
+    "traction_evidence": "Ein Ratgeber (Swift Kit) beschreibt den Weg des HabitKit-Gründers Sebastian Röhl von 0 auf 10.000 $ MRR, nur aus Sekundärquelle und unbestätigt. RevenueCat-Podcast 2026 zu HabitKit vorhanden. Die Zahl ist nicht belegt.",
+    "why_not_in_de": "Nicht geprüft. Habit-Tracker sind ein stark besetztes Feld (z. B. Streaks, Habitica), wahrscheinlich mit deutschen Alternativen. Ohne DE-Suche nicht bewertbar. Schwach belegt.",
+    "sources": [
+      "https://theswiftk.it.com/blog/zero-to-10k-mrr-indie-ios-app",
+      "https://www.revenuecat.com/blog/growth/sebastian-rohl-habitkit-launched-podcast-2026.md"
+    ]
+  }
+]

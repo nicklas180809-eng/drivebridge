@@ -1,0 +1,59 @@
+{"name": "babyschlaf-de",
+ "one_liner": "SweetSpot: Die deutsche Baby-Schlaf-App, die aus Wachfenstern und Tracking eine verständliche Schlafprognose macht und Eltern ohne 100-€-Schlafcoach durch die Nächte bringt.",
+ "scores": {
+  "problem_severity": {"score": 7, "reasoning": "Schlafprobleme bei Säuglingen und Elternschlafmangel sind verbreitet: etwa jeder fünfte Säugling schreit übermäßig (bayerische Broschüre), Mütter verlieren in den ersten drei Monaten rund eine Stunde Schlaf (Sekundärbericht), und Eltern zahlen 75–410 € für Coaching. Das Problem ist aber zeitlich begrenzt (0–24 Monate) und die Quellen sind teils sekundär. Daher keine 8."},
+  "demand_de": {"score": 5, "reasoning": "Der Markt ist groß (654.241 Geburten 2025, Destatis, sinkend) und die Zahlungsbereitschaft für menschliches Coaching ist belegt. Für die App selbst fehlen Belege: kein Suchvolumen (z. B. Wachfenster Tabelle), keine DE-Downloadzahlen, keine deutschen Huckleberry-Bewertungen. Die Zahlungsbereitschaft für ein App-Abo ist offen. Dass mindestens drei deutsche Apps existieren, zeigt Nachfrage, aber nicht deren Größe."},
+  "competition_gap": {"score": 3, "reasoning": "Die DE-Konkurrenz ist nicht leer: Napper, Happy Baby, SleepyAI und Baby Daybook sind auf Deutsch und decken Schlafplan und Wachfenster ab. Huckleberry ist im Store nur auf Englisch gefunden, ein Similarweb-Eintrag deutet aber auf Präsenz in DE hin. Die Lücke 'Huckleberry auf Deutsch' ist unbestätigt. Die im Shortlist genannte deutsche Besonderheit ist durch die Recherche nicht gestützt. Sprache ist ein schwacher Burggraben."},
+  "monetization": {"score": 5, "reasoning": "Preisanker sind vorhanden (Huckleberry Premium ca. 120–130 €/$ pro Jahr, Happy Baby ca. 15 €/Monat, Talli 3,99 €/Monat, Baby Daybook ab ca. 35 € Lifetime). Die Nutzungsdauer ist kurz, und ein Jahresabo wird vermutlich nur ein- bis zweimal gekauft, was Wiederkehr schwächt. Der realistische Preis liegt bei etwa 4–5 €/Monat oder 39–59 € einmalig. Die Umsatzschätzungen Dritter sind widersprüchlich (Huckleberry 10.000 $ bis 2 Mio. $/Monat), die Shortlist-Zahlen sind nicht belegt. Napper rund 300.000 $ insgesamt bei über 60.000 Downloads zeigt zumindest, dass ein Nischenplayer Umsatz macht."},
+  "vibe_codability": {"score": 7, "reasoning": "Tracking (Schlaf, Stillen, Windeln) und regelbasierte Wachfenster nach Alter sind mit Expo und Supabase in 4–6 Wochen machbar (Einschätzung, nicht belegt). Partner-Sync und Widgets treiben den Aufwand, ML-Prognosen gehören nicht in den MVP. Die Zwei-Wochen-Marke ist für einen soliden MVP knapp, deshalb 7."},
+  "organic_growth": {"score": 5, "reasoning": "Plausible Kanäle sind SEO (Wachfenster Tabelle), Mama-Instagram und TikTok, Hebammen-Kooperationen und Partner-Einladungen. Das Suchvolumen ist nicht geprüft, für Huckleberrys Wachstum gibt es keine belastbare Quelle. Der App-Name ist austauschbar, die Kategorie ist stark umkämpft. Der Zielgruppen-Zugang über Social Media ist gut, Belege für virales Wachstum fehlen."},
+  "regulatory_ease": {"score": 5, "reasoning": "Schlafdaten eines Kindes sind sehr wahrscheinlich Gesundheitsdaten nach Art. 9 DSGVO (ausdrückliche Einwilligung, EU-Hosting nötig). Eine Prognose mit Gesundheitsbezug kann als Medizinprodukt (MDR) gelten, die Abgrenzung ist nicht geprüft. Fachleute warnen öffentlich vor Schlaf-Tracking, und eine SIDS-Haftung ist nicht recherchiert. Als Wellness-App ohne Aussagen zu Atmung oder SIDS ist es beherrschbar, braucht aber rechtliche Klärung. Konkurrenten wie SleepyAI deklarieren sich als Nicht-Medizinprodukt."},
+  "timing": {"score": 4, "reasoning": "Die Geburtenzahl sinkt (2025 minus 3,4 %, niedrigster Wert der Nachkriegszeit), der Markt ist bereits besetzt und es gibt keinen belegten Auslöser für jetzt. Pluspunkte sind KI-gestützte Coaches und Coding-Werkzeuge, die den Einstieg günstig machen, und die Schwäche von Huckleberry laut Bewertungen (64 % negativ per NLP-Auswertung, Ursachen unbelegt). Insgesamt kein klares Zeitfenster belegt."}
+ },
+ "german_competitors": [
+  "Napper (Schlafplan & Geräusche) – Deutsch, nur iOS, Freemium, Jahresplan ca. 70; direkter Konkurrent bei Schlafplan, Umsatz laut Adapty ca. 300.000 $ gesamt",
+  "Happy Baby: Schlaf & Sprünge – Deutsch, Abo ca. 15 €/Monat bis 56 €/Jahr; besetzt Schlaf und Entwicklungssprünge",
+  "SleepyAI – Baby Schlafcoach (CoddyKit) – Deutsch, kostenlos, altersbasierte Wachfenster und KI-Coach; direkter Funktionsüberschneider",
+  "Baby Daybook – breiter Tracker, Freemium, Premium ca. 5 $/Monat oder Lifetime ca. 35–70 $; eigene Angabe über 2 Mio. Eltern, Preisanker nach unten",
+  "Huckleberry – US-Marktführer, im Store nur Englisch gefunden, aber Similarweb-Eintrag für DE; Premium ca. 120–130 €/Jahr; Status in DE unbestätigt",
+  "Baby Tracker (Zuordnung unverifiziert), Smart Sleep Coach by Pampers (entfernt), Soft Signal, BabyBell, Wake Wise – kleinere Wachfenster- und Tracker-Apps",
+  "Menschliche Schlafberatung (z. B. Kindaling) – 75–410 €, keine Kassenleistung; Alternative statt App, kein App-Konkurrent"
+ ],
+ "pricing_hypothesis": "Freemium: Basis-Tracking kostenlos, Premium (Prognose, Partner-Sync, Widgets) 4,99 €/Monat oder 39,99 €/Jahr, dazu Einmalkauf 'Schlafphase' für ca. 49 €. Unter Huckleberry (ca. 120 €/Jahr) und Happy Baby (ca. 15 €/Monat), weil die Nutzungsdauer kurz ist.",
+ "revenue_potential": "Vorsichtige Schätzung nach 12 Monaten: ca. 500–1.500 € Monatsumsatz (MRR), im Optimalfall wenige Tausend €. Herleitung (alles Annahmen): ca. 654.000 Geburten pro Jahr; bei 8.000–25.000 Downloads im ersten Jahr, 3–5 % zahlende Nutzer und ca. 40 € Erlös je Zahler ergeben sich ca. 10.000–50.000 € Jahresumsatz. Napper (ca. 300.000 $ bei über 60.000 Downloads) liegt als Obergrenze eines etablierten Nischenplayers darüber. Die Huckleberry-Zahlen aus der Shortlist sind nicht belegt und werden nicht herangezogen.",
+ "mvp_scope": [
+  "Tracking von Schlaf, Stillen/Flasche und Windeln mit Ein-Tipp-Eingabe",
+  "Altersbasierte Wachfenster-Regeln mit Hinweis auf nächste Schlafenszeit (regelbasiert, kein ML)",
+  "Tagesübersicht und Wochenmuster als einfache Diagramme",
+  "Partner-Sync (Einladung per Link) für zwei Elternteile",
+  "Benachrichtigung zum nächsten Schlaffenster",
+  "DSGVO-konformes Onboarding mit ausdrücklicher Einwilligung (Art. 9) und klarem Wellness-Hinweis ohne SIDS- oder Atemaussagen",
+  "Freemium-Paywall mit Premium-Prognose"
+ ],
+ "tech_stack": "Expo (React Native) für iOS und Android, Supabase (EU-Region) für Auth, Datenbank und Sync, RevenueCat für Abos, Expo Notifications. Widgets später als native Module. Kein ML im MVP, nur Regeln.",
+ "growth_channels": [
+  "SEO-Landingpage und Tool 'Wachfenster Tabelle nach Alter' (Suchvolumen vorab prüfen)",
+  "TikTok und Instagram Reels: Kurzvideos zu Wachfenstern, 'Dein Baby ist übermüdet, wenn ...'",
+  "Kooperationen mit Hebammen und Geburtsvorbereitungskursen (Empfehlungskarten, Rabattcode)",
+  "Mama-Influencerinnen und Mikro-Creator im Tausch gegen Premium-Zugang",
+  "Partner-Einladung innerhalb der App als Wachstumsschleife",
+  "App-Store-Optimierung für deutsche Suchbegriffe (Wachfenster, Schlafplan Baby)"
+ ],
+ "kill_risks": [
+  "Gesättigter DE-Markt: Napper, Happy Baby, SleepyAI und Baby Daybook sind bereits auf Deutsch vorhanden, der Sprachvorteil ist schwach oder nicht vorhanden",
+  "Huckleberry ist laut Similarweb in DE präsent und könnte jederzeit besser lokalisieren",
+  "Kurze Nutzungsdauer und sinkende Geburtenzahlen begrenzen Wiederkehr und Marktgröße",
+  "Gesundheitsdaten von Kindern (Art. 9 DSGVO) und mögliche Einstufung als Medizinprodukt (MDR); SIDS-Haftungsrisiko nicht geprüft",
+  "Öffentliche Kritik von Fachleuten an Schlaf-Tracking-Apps kann Eltern und Multiplikatoren abschrecken",
+  "Kein belegter Burggraben und unklare Zahlungsbereitschaft für ein App-Abo gegenüber kostenlosen Apps"
+ ],
+ "open_questions": [
+  "Ist Huckleberry in DE auf Deutsch nutzbar (DE-Store, In-App-Sprache, deutsche Bewertungen)?",
+  "Welche konkrete deutsche Besonderheit trägt die Idee (Hebammen-Kontext, Kinderarzt-Untersuchungen U1–U9, Mutterschutz)?",
+  "Wie hoch ist das Suchvolumen für Wachfenster Tabelle, Baby schläft nicht und ähnliche Begriffe?",
+  "Warum bewerten Nutzer Huckleberry schlecht, und was fehlt den deutschen Apps laut ihren Bewertungen?",
+  "Ab wann gilt eine Schlafprognose als Medizinprodukt (MDR/MDCG-Leitlinien), und was sagt ein Fachanwalt?",
+  "Zahlen deutsche Eltern für ein Abo, oder genügt ihnen die kostenlose Konkurrenz (Lifetime oder Einmalkauf testen)?",
+  "Wie ist der Umsatz der deutschen Konkurrenz tatsächlich, wenn die Shortlist-Zahlen zu Huckleberry nicht belegbar sind?"
+ ],
+ "confidence": "niedrig"}

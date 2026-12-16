@@ -1,0 +1,57 @@
+{
+  "name": "vinted-listing",
+  "one_liner": "Foto machen, fertiges Vinted- und Kleinanzeigen-Inserat mit deutschen Kategorien, Marke, Preisvorschlag und Paketgröße zum Kopieren erhalten.",
+  "scores": {
+    "problem_severity": {"score": 4, "reasoning": "Der Verkäuferschmerz (Zeitaufwand, Preisfindung) ist laut Nachfrage-Bericht nicht belegt, nur Forenbeiträge. Belegt sind Pain Points wie Ghosting und Feilschen, die die App nicht löst. Das Problem ist häufig, aber eher ein Komfortproblem."},
+    "demand_de": {"score": 5, "reasoning": "Die Plattformgröße ist gut belegt (Vinted 1,1 Mrd. € Umsatz 2025, DE viertgrößter Markt laut ECDB-Schätzung, Kleinanzeigen stark). Nachfrage nach einem Listing-Tool ist nicht belegt: keine DE-Suchdaten, keine deutschen Creator oder Videos, Preloved-AI-Umsatz nicht verifiziert (nur Eigenangabe 20.000+ Nutzer)."},
+    "competition_gap": {"score": 4, "reasoning": "Es wurde kein DE-spezifisches Vinted-Tool gefunden (nur 5 Suchanfragen, also kein Beweis). Dagegen stehen viele englischsprachige KI- und Crosslisting-Tools (Preloved AI, Vendoo, Crosslist, Listvore u. a.). Kleinanzeigen bietet KI-Texte kostenlos im eigenen Produkt, eBay Magical Listing ist angekündigt. Die Lücke ist schmal und gefährdet."},
+    "monetization": {"score": 4, "reasoning": "Preloved AI belegt ein Abomodell (4,99 bis 29,99 £, Gratisstufe), der Umsatz ist aber nicht verifiziert. Gelegenheitsverkäufer zahlen vermutlich 0 bis 5 €, Zahlungsbereitschaft im Bereich 9 bis 30 € nur bei Power-Sellern, die eine kleine Gruppe sind. Die LLM-Kosten sind niedrig, die Marge bleibt positiv, aber eng. Kostenlose Kleinanzeigen-KI drückt den Preis."},
+    "vibe_codability": {"score": 8, "reasoning": "Ein MVP als Text-zum-Kopieren (Foto, Vision-LLM, Titel, Beschreibung, Kategorie, Marke, Paketgröße) ist in 2 Wochen machbar, der Nutzer postet selbst, daher entfällt das Bot-Risiko. Das Kernrisiko ist die Erkennungsqualität, nicht die Technik. Ohne Auto-Posting sauber umsetzbar."},
+    "organic_growth": {"score": 5, "reasoning": "Reseller- und Ausmist-Content ist auf TikTok verbreitet und Vinted wirbt dort selbst. Es gibt aber kein virales deutsches Video zu einem Tool und keine deutschen Hustle-Creator als Beleg. Der Vorher/Nachher-Effekt (Foto zu fertigem Inserat) ist gut zeigbar, realistischer sind Tutorials und Creator-Kooperationen als echte Viralität."},
+    "regulatory_ease": {"score": 7, "reasoning": "Keine Lizenz nötig. Beim reinen Textgenerator ohne Automatisierung ist das Risiko gering. Auto-Posting oder Browser-Autofill läuft laut Berichten in die Vinted-Klauseln gegen nicht autorisierte Tools, Sperrrisiko für Nutzer (Originaltext der AGB nicht geprüft, Datumsangaben widersprüchlich). Kleinanzeigen-AGB nicht geprüft. Hinzu kommt der Datenschutz bei Fotos (DSGVO)."},
+    "timing": {"score": 5, "reasoning": "Pro: Vinted wächst (+38 %), Second-Hand ist Trend, KI-Vision ist billig. Contra: Kleinanzeigen hat KI-Listing bereits gestartet, eBay Magical Listing kommt, Vinted verschärft die Regeln gegen Drittanbieter. Das Zeitfenster schließt sich eher, als dass es sich öffnet."}
+  },
+  "german_competitors": [
+    "Kleinanzeigen KI-Anzeigenerstellung – kostenlos im eigenen Produkt, iOS und Android, fast alle Kategorien außer Fahrzeuge und Dienstleistungen, Fotoeingabe und Preisermittlung geplant. Größte Bedrohung für den Kleinanzeigen-Teil",
+    "eBay Magical Listing – Foto zu Kategorie, Titel, Beschreibung, Preis und Versand, DE-Start laut Quellen widersprüchlich (techbook und t3n: zuerst DE, Giga: offen)",
+    "Preloved AI – UK-fokussiert, Gratisstufe plus 4,99 bis 29,99 £, kein DE-Fokus erkennbar, Eigenangabe 20.000+ Nutzer",
+    "Crosslist, Vendoo, List Perfectly, SellerAider – englischsprachige Crosslisting-Tools, 9 bis 70 $ pro Monat, nicht DE-spezifisch, Vinted-Zugang laut einem Artikel möglicherweise eingeschränkt",
+    "Listvore, Vinting, Saljbar, VintSnap, Thriftify – Vinted-KI-Tools und Browser-Extensions, überwiegend UK/US, keine DE-Tiefe gefunden"
+  ],
+  "pricing_hypothesis": "Freemium: 1 bis 3 Inserate gratis, 2,99 bis 4,99 €/Monat Einstieg (ca. 30 bis 50 Inserate), 9 bis 14 €/Monat Mittelstufe, 19 bis 29 €/Monat Power-Seller; Kontingentabo statt Pay-per-Listing. Alles Annahme, abgeleitet von Preloved AI und Crosslisting-Tools.",
+  "revenue_potential": "Vorsichtig: Annahme 5.000 aktive Nutzer nach 12 Monaten ohne Werbebudget, 4 % zahlend (200) bei durchschnittlich 6 € = ca. 1.200 €/Monat MRR. Optimistisch bei viralem TikTok-Hit: 600 Zahler à 8 € = ca. 4.800 €/Monat. Dazwischen nichts belegt; die Referenz Preloved AI (3,4k $ MRR) ist nicht verifiziert. LLM-Kosten ca. 0,006 bis 0,03 $ pro Inserat.",
+  "mvp_scope": [
+    "Foto-Upload (1 bis 5 Bilder) mit Vision-LLM-Analyse",
+    "Generierung von Titel, Beschreibung und Hashtags im Vinted- bzw. Kleinanzeigen-Stil",
+    "Vorschlag für Vinted-DE-Kategorie, Marke, Größe und Zustand",
+    "Preisvorschlag mit Begründung (Heuristik, zunächst ohne Marktdaten)",
+    "Paketgrößen-Empfehlung (DHL/Hermes/DPD) nach Artikeltyp",
+    "Ein-Klick-Kopieren der Texte, kein Auto-Posting",
+    "Gratis-Kontingent und Abo per In-App-Kauf"
+  ],
+  "tech_stack": "Mobile-First PWA oder Flutter/React Native; Backend mit serverlosen Funktionen; Vision-LLM (Haiku-Klasse bis Mittelklasse) per API; Supabase oder Firebase für Auth und Verlauf; RevenueCat für Abos.",
+  "growth_channels": [
+    "TikTok: Vorher/Nachher-Videos (Foto zu fertigem Inserat in 10 Sekunden), Ausmist- und Kleiderschrank-Content",
+    "Kooperationen mit kleinen deutschen Second-Hand- und Reseller-Creatorn",
+    "SEO und Ratgeber: Vinted-Titel schreiben, Paketgröße bestimmen, Preis finden",
+    "Reddit- und Facebook-Gruppen zu Vinted DE und Ausmisten",
+    "App-Store-Optimierung für Suchbegriffe wie Vinted Beschreibung, Kleinanzeigen Anzeige erstellen"
+  ],
+  "kill_risks": [
+    "Kleinanzeigen und eBay liefern KI-Listing kostenlos und nativ; Vinted könnte es ebenfalls einführen",
+    "Vinted-AGB gegen nicht autorisierte Tools und Bots; Cross-Posting oder Autofill kann Nutzer-Sperren auslösen und ist dann nicht tragfähig",
+    "Verkäuferschmerz und Zahlungsbereitschaft von Gelegenheitsverkäufern unbelegt, die zahlende Zielgruppe (Power-Seller) ist klein",
+    "Fehler der KI bei Marke, Kategorie und Größe führen zu schlechter Qualität; eBay-Forum zeigt Beschwerden über falsche KI-Texte",
+    "Schwache DE-Differenzierung: Titel und Beschreibung kann jedes allgemeine LLM; der Mehrwert liegt nur in der DE-Kategorien- und Paketlogik",
+    "Referenz Preloved AI (MRR, Nutzer) nicht verifiziert"
+  ],
+  "open_questions": [
+    "Was sagt der Originaltext der Vinted-AGB zu Automatisierung und Drittanbieter-Tools, und gilt ein reines Copy-Tool als unproblematisch?",
+    "Wie viel Umsatz macht Preloved AI tatsächlich, und welcher Anteil der Nutzer kommt aus Deutschland?",
+    "Wann und in welchem Umfang startet Kleinanzeigen die Foto-Eingabe mit Preisermittlung, und kommt eBay Magical Listing nach DE?",
+    "Würden deutsche Gelegenheitsverkäufer überhaupt für Inserat-Texte zahlen (Test per Landingpage oder Umfrage)?",
+    "Gibt es zuverlässige Datenquellen für Preisvorschläge (verkaufte Vinted-Artikel) ohne Scraping-Verstoß?",
+    "Gibt es deutsche Creator und Videos zu Vinted-Verkaufs-Tools?"
+  ],
+  "confidence": "niedrig"
+}

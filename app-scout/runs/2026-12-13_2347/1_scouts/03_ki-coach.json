@@ -1,0 +1,107 @@
+[
+  {
+    "name": "KörperScan KI (Körperfett & Physique per Foto)",
+    "original_apps": ["BodyIQ", "GainFrame", "ScanFit: AI Body Fat Scanner", "PhysiqueIQ", "TrueForm AI: Body Scanner"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Körperfettanteil und Physique per Handyfoto schätzen und Fortschritt über Zeit verfolgen, ohne Waage oder DEXA-Termin.",
+    "target_group": "Fitness-Einsteiger und Gym-Trainierende (18-35), die Body-Recomp verfolgen wollen",
+    "business_model": "Freemium; Wochen-Abo (ca. 7,99 USD), Pro-Jahresabo (ca. 59,99 USD), Paywall nach Scan-Auswertung. Abo über RevenueCat.",
+    "traction_evidence": "BodyIQ: ca. 390 USD Umsatz in 30 Tagen laut Marktplatz-Listing, Verkaufspreis 12k USD, Download-zu-Paid 5,6 % (Datum unklar, Listing-Snapshot). GainFrame: Gründer-Angabe 1,5k USD MRR, 296 zahlende Abos, App-Start Feb 2026, Wachstum laut Gründer rein organisch über SEO/App-Store-Suche (Selbstangabe, Stand 2026). Keine verifizierten Download-Zahlen gefunden.",
+    "why_not_in_de": "Teilweise Lücke, nicht vollständig geprüft. Gefunden: Weight Watchers hat einen KI-Bodyscan per Handykamera, der als Teil der Mitgliedschaft läuft (Anbieter-Blog) - Abdeckung eher allgemein, kein reiner Physique-Scanner. ScanFit und BodyPedia nennen Deutsch in ihren App-Store-Sprachen (ungeprüft). bodyfatAI: keine Sprachangabe gefunden. Keine deutschsprachige, eigenständige Körperfett-Foto-App als klare Nr.-1 gefunden. Direkter App-Store-Check auf Lokalisierung nötig.",
+    "tiktok_angle": "Hypothese, keine TikTok-Daten gefunden: 'Ich habe meinen Körperfett per Handyfoto scannen lassen - hier das Ergebnis' mit Vorher/Nachher-Scan-Einblendung und Ergebnis-Reveal am Ende; Duett/Stitch-Format zu 'Schätzt die KI meinen Körperfettanteil richtig?' mit DEXA-Vergleich.",
+    "sources": [
+      "https://trustmrr.com/startup/bodyiq",
+      "https://trustmrr.com/startup/bodyiq?metric=mrr",
+      "https://www.starterstory.com/businesses/cal-ai/sources",
+      "https://apps.apple.com/app/id6755650689",
+      "https://apps.apple.com/app/id6744414471",
+      "https://www.weightwatchers.com/de/blog/lern-den-body-scanner-kennen"
+    ]
+  },
+  {
+    "name": "Cal AI (KI-Kalorienzähler per Foto)",
+    "original_apps": ["Cal AI"],
+    "origin_markets": ["USA"],
+    "problem": "Mahlzeiten per Foto in Sekunden kalorisch erfassen, ohne manuelles Suchen in Datenbanken.",
+    "target_group": "Abnehmwillige und Muskelaufbauer, 18-35, die Kalorientracking bisher aufgeben",
+    "business_model": "Abo (Freemium mit Paywall nach Onboarding), Jahresabo dominierend.",
+    "traction_evidence": "Gründer-Angabe im TechCrunch-Interview: über 2 Mio. USD in einem Monat, Retention über 30 %. Sekundärquellen (superframeworks, valueaddvc, Latka): ca. 30 Mio. USD Jahresumsatz bis Ende 2025, Latka nennt 40 Mio. USD Stand März 2026, über 15 Mio. Downloads (eWeek). Übernahme durch MyFitnessPal (Abschluss Dez 2025, bekanntgegeben März 2026). Zahlen widersprechen sich, kein offizieller Filing.",
+    "why_not_in_de": "Verworfen: starke deutsche Konkurrenz mit Foto-Logging. Yazio hat KI-Foto-Tracking als Teil von Yazio Pro (App-Store-Beschreibung), Fddb hat einen KI-Food-Scanner, Foodvisor und ScanFood sind mit deutschen Einträgen im App-Store, Calz und NutriScan werben mit Foto-Scan. Kein Lücke-Befund.",
+    "tiktok_angle": "Nicht empfohlen als Lücke, nur als Format-Referenz: Mahlzeit-Foto-Reveal mit Kalorienzahl-Overlay ('Ich habe das KI-Kalorien-Foto gegen meine Waage getestet').",
+    "sources": [
+      "https://superframeworks.com/case-study/cal-ai",
+      "https://www.eweek.com/de/news/myfitnesspal-acquires-cal-ai-teen-founders/",
+      "https://valueaddvc.com/pulse/cal-ai-30m-revenue-myfitnesspal-acquisition-2026",
+      "https://getlatka.com/companies/calai.app",
+      "https://www.yazio.com/de/beste-kalorienzaehler-app",
+      "https://apps.apple.com/de/app/yazio-ki-kalorien-z%C3%A4hler/id946099227",
+      "https://apps.apple.com/at/app/fddb-ki-kalorienz%C3%A4hler-di%C3%A4t/id1105332761"
+    ]
+  },
+  {
+    "name": "Posture-Coach (Haltung per Kamera)",
+    "original_apps": ["Olly Posture", "Align - Fix Your Posture", "Posture AI: Reminder & Scale"],
+    "origin_markets": ["USA"],
+    "problem": "Haltung per Kamera oder Handy analysieren und mit kurzen Übungen und Erinnerungen am Schreibtisch korrigieren.",
+    "target_group": "Büroangestellte und Studierende, 20-40, mit Nackenschmerzen durch Handy- und Schreibtischnutzung",
+    "business_model": "Abo/IAP (Jahresabo), 100 % IAP laut AppGoblin-Schätzung.",
+    "traction_evidence": "Olly Posture (TrustMRR, Revenue als RevenueCat-verifiziert markiert): ca. 6,9k USD Umsatz 30 Tage, ca. 4,1k USD MRR (Snapshot, Datum im Listing nicht eindeutig). Align und Posture AI: AppGoblin-Schätzung unter 10k USD Monatsumsatz (Schätzung, nicht verifiziert). Olly ist eher Übungs-App als reine KI-App.",
+    "why_not_in_de": "Ungeprüft: Deutsch-Check für Posture-Apps nicht durchgeführt (Suchbudget erschöpft). Kein deutschsprachiger Treffer in den Suchergebnissen, aber auch keine Lokalisierungsprüfung. Vor Empfehlung App-Store-DE-Seiten prüfen.",
+    "tiktok_angle": "Hypothese, keine TikTok-Daten gefunden: 'Ich checke meine Haltung 30 Tage lang mit KI - Vorher/Nachher-Kamera-Overlay' und 'Der 10-Sekunden-Fix für Nackenschmerzen am Schreibtisch' als Serie.",
+    "sources": [
+      "https://trustmrr.com/startup/olly-posture",
+      "https://appgoblin.info/apps/6670690205",
+      "https://appgoblin.info/apps/6740603022",
+      "https://www.revenuecat.com/blog/company/the-state-of-subscription-apps-2025-launch"
+    ]
+  },
+  {
+    "name": "Haarausfall-Tracker (KI-Haarfoto-Verlauf)",
+    "original_apps": ["Folicle", "MyHairAI", "Hairmaxxr: Hair Growth Coach", "Hair Growth AI", "DermaRoot - Hair Loss Tracker"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Haarausfall über Monate per Fotoverlauf dokumentieren und Behandlungen (Minoxidil, Routinen) vergleichbar machen.",
+    "target_group": "Männer 20-35 mit beginnendem Haarausfall",
+    "business_model": "Abo (Freemium), Routine-/Coaching-Abo.",
+    "traction_evidence": "Schwache Belege: MyHairAI laut AppGoblin-Schätzung unter 10k USD/Monat (Schätzung). Folicle: Indie-Hackers-Produktseite (Mai 2026), keine Umsatzzahlen gefunden. TrustMRR-Treffer waren Haar-Stylings (HairLab ca. 1,5k USD MRR), keine Haarausfall-Tracker. Keine verifizierte Zahl für einen Haarausfall-Tracker gefunden.",
+    "why_not_in_de": "Ungeprüft. Keine deutschsprachige Haarausfall-Foto-App im Suchergebnis. Haarausfall ist in DE ein Themenfeld mit medizinischen Anbietern (Apotheken-/Arzt-Apps), das muss separat geprüft werden. Evidenz zu schwach für Empfehlung.",
+    "tiktok_angle": "Hypothese: 'Monat 0 vs. Monat 6 - ich dokumentiere meinen Haarausfall mit KI' als Vorher/Nachher-Slider; kritisch: Fotovergleich ist emotional stark, aber Compliance-Risiko bei Heilversprechen.",
+    "sources": [
+      "https://appgoblin.info/apps/6504231900",
+      "https://www.indiehackers.com/product/folicle",
+      "https://trustmrr.com/startup/hairlab?metric=mrr"
+    ]
+  },
+  {
+    "name": "KI-Fitness-Coach (Workout + Körperanalyse)",
+    "original_apps": ["Flex Aura - AI Fitness App", "GymFlow AI Workout Planner"],
+    "origin_markets": ["USA"],
+    "problem": "Personalisierte Trainingspläne und KI-Mahlzeitenplanung, die sich an Körperdaten (Körperfett-Foto) anpassen.",
+    "target_group": "Gym-Einsteiger, 18-30, die keinen Trainer zahlen wollen",
+    "business_model": "Freemium; Pro-Tier mit KI-Körperfett-Analyse, Wochenreports und Mahlzeiten-Generator, Abo/IAP.",
+    "traction_evidence": "Gründer-Angabe: 250k+ Nutzer in ca. 4 Monaten, überwiegend organisch (nicht unabhängig verifiziert). TrustMRR-Snapshot: ca. 862 USD MRR, 2.055 aktive Abos, 30-Tage-Wachstum -14,5 %, Lifetime-Umsatz ca. 13k USD. Andere Snapshots: 1,0k bis 1,8k USD MRR. App ist zum Verkauf gelistet. GymFlow AI: TrustMRR-MRR nahezu 0. Umsatz schwach, Nutzerzahl widersprüchlich.",
+    "why_not_in_de": "Ungeprüft für Lokalisierung. Gefunden wurde keine deutsche Lokalisierung. Im DE-Markt konkurrieren Freeletics und Gymondo, die im Suchbudget nicht geprüft wurden. Wegen schwacher Umsätze und Verkaufsanzeige nur bedingt empfehlenswert.",
+    "tiktok_angle": "Hypothese: 'Ich lasse mir von einer KI einen Trainingsplan aus meinem Körperfoto erstellen - Woche 1 bis 4' als Serie mit Fortschrittsclips; Hinweis: Das Umsatzsignal ist schwach, eine Nutzerzahl ohne Umsatz ist kein Kaufbeleg.",
+    "sources": [
+      "https://trustmrr.com/startup/flex-aura-ai-fitness-app-with-250k-users-organic-growth",
+      "https://www.starterstory.com/businesses/flex-aura-ai-fitness-app-with-250k-users-organic-growth/revenue",
+      "https://apps.apple.com/app/id6753220467",
+      "https://trustmrr.com/startup/gymflow.md"
+    ]
+  },
+  {
+    "name": "Sprech-Coach (KI-Stimmtraining)",
+    "original_apps": ["Elispeak", "Talq AI", "Vocal Image"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Stimme und Sprechweise per KI-Feedback trainieren (Stimmlage, Präsenz, Aussprache) statt Sprachkurs oder Coach.",
+    "target_group": "Berufstätige 25-45, Bewerber und Führungskräfte, die präsenter sprechen wollen",
+    "business_model": "Abo; Coaching-Stufe mit wöchentlichen Übungen.",
+    "traction_evidence": "Sehr schwach: Elispeak (AI English Speaking Coach) ohne MRR-Angabe im Suchergebnis. Vocal Image: Sacra nennt 12,0 Mio. USD Umsatz 2025, aber als finanzierte Firma, nicht als Indie-Benchmark, Basis unklar. Voicy (Diktat-App, kein Coach) als Indie-Benchmark mit ca. 13k USD/Monat (Stand Nov 2026, Starter Story). Keine Zahl für einen reinen Stimm-Coach gefunden.",
+    "why_not_in_de": "Ungeprüft. Elispeak und Talq sind auf Englisch-Sprachtraining ausgerichtet, daher ist der DE-Fall ungeklärt. Im DE-Markt gibt es Sprachlern-Apps (Babbel, Duolingo), aber keine Stimmcoach-Lücke bestätigt. Evidenz zu dünn für Empfehlung.",
+    "tiktok_angle": "Hypothese: 'Ich lasse mir meine Stimme von einer KI bewerten - so klinge ich wirklich' mit Audio-Score-Overlay als Reveal; Duett mit Vorher-Aufnahme.",
+    "sources": [
+      "https://trustmrr.com/startup/elispeak",
+      "https://sacra.com/research/vocal-image",
+      "https://www.starterstory.com/businesses/voicy/revenue"
+    ]
+  }
+]

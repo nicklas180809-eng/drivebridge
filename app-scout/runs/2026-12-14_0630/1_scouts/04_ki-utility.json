@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Farbtyp + Outfit-Match mit Second-Hand-Suche (Vinted-DE, Zalando)",
+    "original_apps": ["Color Analysis: Season Palette (App Store US, Abo inkl. unbegrenzter KI-Analyse und FitCheck AI)", "Colorwise (kostenlose KI-Farbanalyse)", "Dressika (AppMagic-Umsatzbracket, Metrik unklar)"],
+    "origin_markets": ["USA", "global (Colorwise-Anbieter)"],
+    "problem": "Viele Menschen wissen nicht, welche Farben und Schnitte ihnen stehen, und finden passende Kleidung nicht zu bezahlbarem Preis.",
+    "target_group": "Modebewusste Frauen und Männer 18-40 in DE, die auf Vinted-DE und Zalando kaufen",
+    "business_model": "Kostenloses Foto-Quiz als Einstieg, Abo für Farbpalette plus Outfit-Suche, die Treffer direkt aus Vinted-DE-Angeboten zeigt",
+    "traction_evidence": "Colorwise: Anbieter gibt >17 Mio. Nutzer weltweit an (colorwise.me, Stand Suche Dez 2026, nicht unabhängig verifiziert). Season Palette: Abo mit unbegrenzter KI-Analyse und FitCheck AI (App Store US). Keine verifizierten MRR-Zahlen gefunden. Schwache Belege, Kategorie ist breit belegt, Umsatz nicht.",
+    "why_not_in_de": "DE-Konkurrenz: mehrere kostenlose Web-Quizze auf Deutsch (farbtypanalyse.de, Palette Hunt, Makeup Check AI, mycoloranalysis.ai DE-Seite). Keine etablierte deutsche App mit Outfit-Suche in DE-Second-Hand-Angeboten gefunden. Reine Farbanalyse auf Deutsch allein ist kein Burggraben (Lehre aus Lauf 2). Der Burggraben entsteht nur durch die Kopplung an Vinted-DE. Suche nur oberflächlich geprüft.",
+    "sources": [
+      "https://apps.apple.com/us/app/color-analysis-season-palette/id6740197585",
+      "https://colorwise.me/",
+      "https://appmagic.rocks/publisher/anastasiia-stepanova/2_1536745356/?hl=en",
+      "https://www.palettehunt.com/test-farbanalyse",
+      "https://farbtypanalyse.de/kostenloser-farbtyp-test",
+      "https://www.makeupcheckai.com/de/makeup-analyzer/color-season-quiz",
+      "https://mycoloranalysis.ai/de/farbanalyse"
+    ]
+  },
+  {
+    "name": "Vinted-DE Listing-Generator (Foto zu Verkaufsanzeige, Preis, Versandgewicht)",
+    "original_apps": ["Preloved AI (iOS, Foto zu Vinted-Listing)", "Vinted Manager (Dashboard, Starter 7,99 EUR/Monat, Pro 14,99 EUR/Monat)", "VintiText", "Vintly", "VintAgent (Chrome-Erweiterung)", "Listed AI (App Store)"],
+    "origin_markets": ["USA/Europa (Preloved AI, Anbieter-Sitz nicht eindeutig)", "Frankreich (Listed AI)"],
+    "problem": "Verkäufer auf Vinted müssen für jedes Teil Titel, Beschreibung, Marke, Zustand, Preis und Kategorie tippen. Das kostet Zeit und Verkäufe.",
+    "target_group": "Private Vinted-DE-Verkäufer mit Kleiderschrank-Ausmistern und Gelegenheitsverkäufer, besonders Eltern mit Kinderkleidung",
+    "business_model": "Freemium: X kostenlose Listings pro Monat, Abo für unbegrenzte Listings plus Preisvorschläge aus verkauften Vinted-DE-Artikeln",
+    "traction_evidence": "Preloved AI auf TrustMRR (Seite tortolitos, Stand Suche Dez 2026): ca. 3,8k USD Umsatz in 30 Tagen, ca. 3,4k USD MRR, ca. 27k USD gesamt, Start Aug 2025. Agent Money List behauptet 21.543 USD MRR bei 451 Abos (Anbieterangabe, unverifiziert). Die Traktion ist klein, aber belegt. Das Kategorie-Potenzial ist eher gering als groß.",
+    "why_not_in_de": "Vinted-Tools existieren, sind aber meist englischsprachig oder multi-markt. Keine DE-spezifische Lösung gefunden, die Vinted-DE-Kategorien, DE-Markenlisten, Paketgrößen und Kleinanzeigen-Export kombiniert. Die DE-Konkurrenz wurde nur mit einer Suche geprüft. Vor Bau nachprüfen, ob Vinted-DE-Verkäufer die ausländischen Tools bereits nutzen. Das Vinted-Ökosystem ist DE-stark (groß und nicht global aufgeteilt).",
+    "sources": [
+      "https://trustmrr.com/startup/tortolitos",
+      "https://agentmoneylist.com/",
+      "https://vintedmanager.com/",
+      "https://vintitext.com/",
+      "https://vintly.xyz/",
+      "https://apps.apple.com/fr/app/listed-ai-listing-generator/id6746462486?l=en-GB"
+    ]
+  },
+  {
+    "name": "Biometrisches Passfoto-KI (Behörden-Normen, DE)",
+    "original_apps": ["Boothie: AI Photo Editor (TrustMRR)", "Pro Photo (AI-Porträts aus Selfies, Aggregator)", "Headshot AI (TrustMRR)"],
+    "origin_markets": ["USA"],
+    "problem": "Ein gültiges Passbild oder Ausweisbild braucht Maße, Blickwinkel, neutralen Hintergrund und Abstand, die Behörden prüfen. Fotoautomaten sind teuer und Selbstfotos werden oft abgelehnt.",
+    "target_group": "Menschen mit Personalausweis-, Reisepass- oder Bewerbungsfotobedarf in DE, besonders Ausländer und Ältere, die keinen Fotografen nutzen",
+    "business_model": "Einmalzahlung pro Bild im Export (Biometrie-Check mit Ablehnungsrisiko-Ampel), optional Abo für Bewerbungsbilder",
+    "traction_evidence": "Boothie auf TrustMRR: 30-Tage-Umsatz ca. 56,3k USD (Seite trustmrr.com/startup/boothie, Stand Suche Dez 2026). Die Angaben weichen zwischen Seiten ab (55,1k MRR laut anderer Seite). Pro Photo: ca. 11,3k USD MRR laut Aggregator (nicht direkt TrustMRR). Headshot AI: 14-88 USD in 30 Tagen (schwach). Belegt ist die Kategorie KI-Porträt, nicht der Passfoto-Sub-Use-Case.",
+    "why_not_in_de": "Die DE-Besonderheit ist die Norm: Biometrie-Vorgaben für Ausweis- und Passfotos sind international (ICAO) und in DE von Behörden umgesetzt. Die US-Vorbilder erfüllen diese Normen nicht. DE-Konkurrenz (Passfoto-Apps, Drogerie-Fotoservice, Bürgeramt-Hinweise) NICHT systematisch geprüft. Vor Bau prüfen, ob DE-Passfoto-Apps mit Biometrie-Check bereits starke Bewertungen haben. Wenn ja, verwerfen."
+  },
+  {
+    "name": "Tattoo-Try-on (Motiv auf eigenen Körper, KI)",
+    "original_apps": ["Tattoo AI - Tattoo Design (Türkei, Adapty-Schätzung)", "Next Ink (Singapur, Adapty-Schätzung)", "InkLab / AI Tattoo Generator (Sensor Tower)", "Inkhunter (AR-Try-on)", "Tatship (Try-on)"],
+    "origin_markets": ["Türkei", "Singapur", "Australien/Portugal (InkLab)", "global"],
+    "problem": "Menschen wollen vor einem Tattoo sehen, wie ein Motiv an ihrem Körper aussieht, bevor sie sich dauerhaft entscheiden.",
+    "target_group": "Tattoo-Interessierte 18-35 in DE",
+    "business_model": "Freemium: wenige kostenlose Try-ons, Abo für unbegrenzte Motive und Körperstellen, Export für Studio-Termin",
+    "traction_evidence": "Tattoo AI: Adapty-Schätzung ca. 200k Downloads und 100k USD Umsatz in einem Monat (Datum unklar), zweite Quelle 400k Downloads / 200k USD. Next Ink: ca. 80k USD Monatsumsatz laut Adapty. InkLab: Sensor Tower zeigt 7k USD (AU) bzw. 100k USD (PT) im letzten Monat. Inkhunter: 12,5 Mio.+ Downloads laut Tatship-Vergleich. Zahlen weichen 2-4x zwischen Quellen ab. Starke Kategorie, unsicher in der Höhe.",
+    "why_not_in_de": "Keine DE-Besonderheit gefunden. Die Tattoo-Kategorie ist global und gut besetzt, und KI-Motiv-Generatoren sind leicht zu klonen. Die Idee erfüllt den Auftragsfilter (DE-Besonderheit) nicht ohne Zusatz, z. B. DE-Studio-Verzeichnis mit Terminbuchung. Nur als schwacher Kandidat aufnehmen. Keine DE-Konkurrenz-Suche durchgeführt."
+  },
+  {
+    "name": "Giftpflanzen-Check für Haustiere (Pflanzen-KI mit DE-Giftinfo)",
+    "original_apps": ["PictureThis - Plant Identifier (Pflanzenerkennung, Sensor Tower/Noctral)"],
+    "origin_markets": ["USA", "UK", "China (Entwickler Danatech, Angabe aus Store-Daten)"],
+    "problem": "Halter von Katzen, Hunden und Kleinkindern wissen nicht, ob eine Zimmer- oder Gartenpflanze giftig ist. Die Pflanze lässt sich per Foto nicht immer eindeutig erkennen.",
+    "target_group": "Haustierhalter und Eltern in DE mit Zimmerpflanzen oder Garten",
+    "business_model": "Kostenlose Erkennung, Abo für Warnhinweise, Alarm bei Gift-Pflanze und Verweis auf Giftinformationszentrum",
+    "traction_evidence": "PictureThis: Sensor Tower US-Seite nennt ca. 700k Downloads und 5 Mio. USD letzten Monat (Seite 256 Tage alt). Noctral-Schätzung Dez 2026: 2-5 Mio. USD monatlich US (Schätzung, keine Herstellerangabe). Die Kategorie ist belegt, die Nische Giftcheck nicht.",
+    "why_not_in_de": "Die Hauptkonkurrenz PictureThis ist auch in DE verfügbar und stark. Die Idee ist nur als Nischen-Variante denkbar, z. B. mit Giftinfo-Verweis auf deutsche Stellen. Nicht geprüft: DE-Konkurrenz für Giftpflanzen-Checks speziell. Ohne diesen Nachweis eher verwerfen."
+  }
+]

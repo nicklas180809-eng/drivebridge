@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Mülltrennungs-Foto-Check (Foto zeigen, Tonne wissen)",
+    "original_apps": ["さんあ〜る (Japan, kommunale Sortier- und Abholungs-App)", "Trash Lens (Japan, Foto-Sortierung, mehrsprachig)"],
+    "origin_markets": ["Japan"],
+    "problem": "Viele Menschen wissen nicht, in welche Tonne ein konkreter Gegenstand gehört, besonders wenn die kommunalen Regeln kompliziert oder neu sind.",
+    "target_group": "Haushalte und Mieter in deutschen Städten und Gemeinden, besonders Zugezogene und Menschen mit Deutsch als Zweitsprache.",
+    "business_model": "Freemium: kostenlose Foto-Prüfungen mit monatlichem Limit, Abo für unbegrenzte Prüfungen und Erinnerungen; Werbung im Gratis-Tarif.",
+    "traction_evidence": "Japan: さんあ〜る wird in einem AppBank-Ranking mit 1.602.546+ Installationen als Spitzenreiter der Kategorie ごみ geführt; Yokohama-App 147.639+ (Rang 2). Stand des Rankings nicht erkennbar. Die Stadt Suginami hat ihre eigene App eingestellt und empfiehlt jetzt さんあーる. Keine Umsatzzahlen belegt. Belegqualität: mittel bis schwach (undatiert, Installationszahlen als Untergrenze).",
+    "why_not_in_de": "Deutsche Kommunal-Apps (Abfall+, AWISTA, RE:MINDER u.a.) decken Abfallkalender ab, aber die Recherche fand keine etablierte deutsche Foto-KI-Mülltrennungs-App. Gefunden wurden nur Wettbewerbsprojekte (TrashRight, WasteWise) und Hardware (Trashbot). Offen: Funktionsumfang der iOS-App TrashSort (Anbieter in Ennepetal) wurde nicht geprüft. Die Lücke liegt bei der Foto-Erkennung, nicht beim Kalender.",
+    "sources": [
+      "https://www.appbank.net/app-rank/life/children-nursing/gomi",
+      "https://apps.apple.com/jp/app/trash-lens/id1640726539",
+      "https://www.city.suginami.tokyo.jp/s105/714.html",
+      "https://ai.google.dev/competition/projects/trashright?hl=de",
+      "https://apps.apple.com/de/app/trashsort/id6757679049"
+    ]
+  }
+]

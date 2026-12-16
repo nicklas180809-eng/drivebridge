@@ -1,0 +1,57 @@
+{"name": "focus-buddy",
+ "one_liner": "Niedliche Fokus-App auf Deutsch, in der Schüler und Studierende gemeinsam mit Freunden in Räumen lernen, Lern-Streaks sammeln und sich auf Abi und Klausurenphase vorbereiten.",
+ "scores": {
+  "problem_severity": {"score": 6, "reasoning": "Belegt: DAK-Präventionsradar (rund 30.000 Schüler) zeigt Erschöpfung und Stress, 43 % empfinden die Schulbelastung als zu hoch. Die FU-Berlin-Studie belegt Prokrastination bei Studierenden, gilt aber nur für eine Uni. ADHS-Erstdiagnosen bei Erwachsenen stiegen von 8,6 auf 25,7 pro 10.000. Das Problem ist häufig, aber nicht schmerzhaft genug, um bewiesenermaßen Geld auszulösen. Ob Fokusprobleme ein Kaufmotiv sind, ist offen."},
+  "demand_de": {"score": 4, "reasoning": "Zielgruppengröße belegt (rund 2,86 Mio. Studierende laut Destatis WS 2026/27), aber das ist die Gesamtzahl, nicht die Nutzer von Fokus-Apps. Es gibt keine DE-Daten zu Suchvolumen, StudyTok-Views, Downloads oder Communities. Die Behauptung 'StudyTok ist riesig' aus der Shortlist ist nicht geprüft. Die Focus-Friend-Zahlen (1,9 Mio. Geräte) sind global und US-lastig, nicht auf DE bezogen. Vorsichtig bewertet."},
+  "competition_gap": {"score": 5, "reasoning": "Eine explizit deutsche Co-Focus-App wurde nicht gefunden, aber ohne DE-Store-Zugriff ist das kein Beweis für eine Lücke. Focus Friend hat einen DE-Store-Eintrag (Preise 1,99 €/Monat, 17,99 €/Jahr), Sprachumfang unbestätigt. Forest, Flora, Finch, YPT und Focusmate sind etabliert, ihre DE-Lokalisierung ist nicht geprüft. Knowunity und StudySmarter haben Lerngruppen, aber keinen Fokus-Timer. Die Lücke wäre höchstens Lokalisierung plus Prüfungsphasen-Kontext, was leicht kopierbar ist."},
+  "monetization": {"score": 4, "reasoning": "Focus Friend und Finch zeigen, dass Fokus- und Pet-Apps über IAP oder Abo Umsatz machen (Focus Friend ca. 800k $ kumuliert, Finch Plus 69,99 $/Jahr). Dagegen: RevenueCat nennt für Productivity die niedrigste Erneuerungsrate (23 % im ersten Jahr), Education gilt als schwere Umsatzkategorie. Zahlungsbereitschaft von Schülern und Studierenden in DE ist nicht belegt. Focus-Friend-Umsatzzahlen widersprechen sich (Adapty 100k $/Monat, AppGoblin unter 10k $/Monat). Plausibler Preis 2,99–3,99 €/Monat bzw. Lifetime, ungeprüft."},
+  "vibe_codability": {"score": 7, "reasoning": "Einschätzung, nicht belegt: Expo, Supabase Realtime und RevenueCat tragen einen MVP in etwa 2–6 Wochen. Hürden sind Live Activities (native Module) und eine konsistente Illustrations- und Animationspipeline. Echtzeit-Räume mit Moderation und Altersprüfung erhöhen den Aufwand über eine reine Timer-App hinaus. Daher keine 8."},
+  "organic_growth": {"score": 4, "reasoning": "Positiv: Focus Friend kam über einen Creator-Launch auf TikTok auf Platz 2 der US-Charts, Finch wuchs laut Teardown fast nur über nutzergenerierte TikToks. Aber Focus Friend fiel nach dem Spike schnell ab (Retention-Problem), und der Effekt hing an Hank Greens Reichweite, die ein Solo-Gründer nicht hat. Deutsches TikTok und Study-with-me-Reichweite wurden nicht geprüft. Der Freunde-Einladungs-Loop funktioniert nur, wenn ein Co-Focus-Partner gebraucht wird. Ranglisten-Viralität ist fraglich."},
+  "regulatory_ease": {"score": 4, "reasoning": "Einschätzung aus Kenntnis, in der Recherche nicht geprüft: DSGVO Art. 8 setzt in DE die Einwilligungsgrenze bei 16 Jahren, unter 16 sind Elternzustimmung oder Altersprüfung nötig. Freundes-Räume und Chats mit Minderjährigen verlangen Melde-, Block- und Moderationsfunktionen (DSA-Minderjährigenschutz). Klassen- und Schul-Ranglisten sind datenschutzrechtlich das größte Risiko. ADHS-Bezug im Marketing ist heikel (kein Diagnose- oder Therapieersatz). Keine Lizenzpflicht, aber spürbare Auflagen, falls Schüler die Kernzielgruppe sind."},
+  "timing": {"score": 5, "reasoning": "Pro: Focus Friend zeigte 2025 den Hype um kuschelige Fokus-Apps, ADHS-Diagnosen steigen, Cozy- und Study-Formate sind verbreitet. Contra: Der Hype ist bereits über ein Jahr alt, Focus Friend ist aus den Charts gefallen, und Studierendenzahlen sinken leicht (-0,2 %). Saisonale Peaks (Abi, Klausurenphase) sind plausibel, aber nicht belegt. Kein belegter akuter Auslöser für DE."}
+ },
+ "german_competitors": [
+  "Focus Friend – direkter Maßstab, DE-Store-Eintrag vorhanden (1,99 €/Monat, 17,99 €/Jahr), deutsche Sprache unbestätigt",
+  "Forest – etabliert, Freemium mit IAP, DE-Lokalisierung nicht geprüft",
+  "Flora – Fokus-Gruppen-App, nicht recherchiert",
+  "Finch – Pet-Self-Care mit Abo (Plus 69,99 $/Jahr), kein Co-Focus-Schwerpunkt, DE-Status nicht geprüft",
+  "YPT (Yeolpumta) – Lerngruppen mit Ranking und Pomodoro, direkt vergleichbar, DE-Lokalisierung unbestätigt",
+  "Focusmate – Co-Working per Video, vermutlich nur englisch, anderer Use-Case",
+  "Knowunity – deutsche Lern-Community und KI-Tutor, kein Fokus-Timer, Konkurrenz um Lernzeit",
+  "StudySmarter – deutsche Lern-App mit Lerngruppen, kein belegtes Fokus-Feature"
+ ],
+ "pricing_hypothesis": "Freemium mit Abo 2,99–3,99 €/Monat bzw. 19,99–29,99 €/Jahr, Lifetime ca. 39,99 €, optional Kosmetik-Pakete 0,99–2,99 €. Ungeprüft, abgeleitet von Focus Friend und Finch, gesenkt auf Schülerniveau.",
+ "revenue_potential": "Grobe Schätzung, niedrige Sicherheit: Realistisch 5.000–20.000 € Gesamtumsatz in 12 Monaten ohne Creator-Hit. Herleitung: z. B. 20.000 Downloads in DE, 2–3 % Conversion (RevenueCat Freemium 2,1 %), im Mittel 25 € pro Zahler ergibt etwa 10.000–15.000 €. Mit Viral-Hit ein Vielfaches, aber nicht planbar. Focus-Friend-Zahlen (800k $) sind US-Creator-getrieben und nicht übertragbar.",
+ "mvp_scope": [
+  "Fokus-Timer mit Haustier/Maskottchen, das beim Fokussieren wächst",
+  "Gemeinsame Fokus-Räume mit Freunden per Einladungslink (Realtime)",
+  "Lern-Streaks und persönliche Statistik",
+  "Deutsche Prüfungsphasen-Modi (Abi, Klausurenphase) mit Countdown",
+  "Melden und Blockieren sowie Altersabfrage mit Elternzustimmung unter 16",
+  "Freemium-Paywall mit Abo und Lifetime (RevenueCat)"
+ ],
+ "tech_stack": "Expo (React Native), Supabase (Auth, Realtime, Postgres), RevenueCat, Rive oder Lottie für Maskottchen-Animationen, Push-Benachrichtigungen. Live Activities über native Module oder Config-Plugin.",
+ "growth_channels": [
+  "TikTok: Study-with-me- und Cozy-Fokus-Videos mit dem Maskottchen (eigene Account-Serie, Duette mit DE-StudyTok-Creatorn)",
+  "Micro-Creator-Kooperationen in DE (Abi- und Uni-Lerncreator) gegen Lifetime-Code",
+  "Saisonale Content-Peaks zu Abi-Phase und Klausurenphase (Februar/März, Juli/August)",
+  "Freunde-Einladungslinks (WhatsApp, Instagram Stories) für Co-Focus-Räume",
+  "ASO für deutsche Keywords (Lernen, Konzentration, Pomodoro, Abi)"
+ ],
+ "kill_risks": [
+  "Focus Friend, Forest oder Flora sind bereits auf Deutsch lokalisiert: Dann entfällt die einzige Differenzierung.",
+  "Retention: Focus Friend fiel nach dem Spike schnell ab, die Productivity-Erneuerungsrate liegt bei nur 23 %.",
+  "Geringe Zahlungsbereitschaft von Schülern und Studierenden, Eltern als Zahler.",
+  "Datenschutz und Jugendschutz (unter 16, Moderation von Freundes-Räumen), hoher Aufwand für Solo-Gründer.",
+  "Kein planbarer Viral-Hebel ohne Creator-Reichweite, organisches DE-TikTok-Wachstum ungeprüft.",
+  "Netzwerkeffekt: Co-Focus-Räume sind leer, wenn zu wenige Freunde aktiv sind (Kaltstart)."
+ ],
+ "open_questions": [
+  "Sind Focus Friend, Forest, Flora und YPT im DE-Store auf Deutsch verfügbar, und wie viele DE-Bewertungen haben sie?",
+  "Wie groß ist die deutsche StudyTok-Szene (Views, Creator, Engagement)?",
+  "Wie hoch ist das Google-Suchvolumen für 'Konzentration Lernen App' und 'Pomodoro App'?",
+  "Zahlen deutsche Schüler und Studierende für Fokus-Apps, und wer zahlt (Eltern oder sie selbst)?",
+  "Welche Alterszielgruppe ist rechtlich handhabbar: nur 16+ und Studierende?",
+  "Wie war die Retention von Focus Friend nach dem Hype und warum?"
+ ],
+ "confidence": "niedrig"}

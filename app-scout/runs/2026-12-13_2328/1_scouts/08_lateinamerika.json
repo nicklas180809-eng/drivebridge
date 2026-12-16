@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Entwicklungs-Tracker für Eltern von Kleinkindern",
+    "original_apps": ["Kinedu"],
+    "origin_markets": ["Lateinamerika (Sprachen Spanisch/Portugiesisch; Firmensitz laut Quellen nicht bestätigt)"],
+    "problem": "Eltern wollen die Entwicklung ihres Kindes im ersten Lebensjahr verstehen, Meilensteine und Aktivitäten erfassen und dafür verlässliche Alltagstipps bekommen.",
+    "target_group": "Eltern von Säuglingen und Kleinkindern (0 bis ca. 3 Jahre)",
+    "business_model": "Freemium: kostenlose Basisfunktionen, Abo für vollständige Aktivitäten und Inhalte",
+    "traction_evidence": "Über 9 Mio. Familien laut Eigenangabe im App-Store-Eintrag (undatiert, abgerufen 2026-12-13). Quelle: apps.apple.com/br/app/id741277284. Keine unabhängige Zahl gefunden.",
+    "why_not_in_de": "Kinedu ist nicht auf Deutsch lokalisiert. Im ZHAW-Vergleich (Schweiz, Quelle: zhaw.ch und axa.ch) wurden fünf kostenlose deutschsprachige bzw. DACH-nahe Baby-Apps getestet; Kinedu war nicht dabei. Am besten bewertet wurde Baby+ (Philips, 8,8/10), das Schlaf, Gewicht, Wachstum, Mahlzeiten und Zahnen abdeckt. Es gibt also DE-taugliche Alternativen, aber keine starke, deutschsprachige Lösung, die Kinedu-Umfang mit Eltern-Community verbindet. Bewertung: Nische mit Konkurrenz, Lokalisierung ist der Hebel.",
+    "sources": [
+      "https://apps.apple.com/br/app/kinedu-baby-development/id741277284?l=en-GB",
+      "https://www.zhaw.ch/de/gesundheit/institute-zhaw-gesundheit/ihg/alle-news/news-detailansicht/event-news/baby-apps-digitale-helfer-fuer-eltern-im-test",
+      "https://www.axa.ch/de/privatkunden/blog/gesundheit/familie-und-kind/baby-apps-im-test.html"
+    ]
+  },
+  {
+    "name": "Gewohnheits- und Gesundheitscoach mit lokalen Programmen",
+    "original_apps": ["Longevo"],
+    "origin_markets": ["Kolumbien"],
+    "problem": "Menschen wollen gesunde Gewohnheiten (Bewegung, Ernährung, Schlaf) aufbauen und dranbleiben, ohne sich durch generische Tracker oder Fitness-Abos gedrängt zu fühlen.",
+    "target_group": "Erwachsene 25 bis 55, die Alltagsgesundheit verbessern wollen",
+    "business_model": "Freemium mit Abo; Inhalte und Programme ggf. über Partner (Krankenkassen, Arbeitgeber) zu prüfen",
+    "traction_evidence": "Über 1 Mio. Nutzer in Kolumbien laut Pulzo-Schlagzeile (Datum im Ergebnis nicht erkennbar, Quelle: pulzo.com/noticias/aplicaciones). Nur als Schlagzeile belegt, Zahl nicht unabhängig geprüft.",
+    "why_not_in_de": "Keine deutschsprachige Gesundheits-Gewohnheiten-App mit Testergebnis gefunden. Generische Habit-Tracker dominieren den Markt, meist international (z. B. Habit Tracker, Davetech: 4,7/5 bei 11.739 Bewertungen im DE-App-Store). Keine Stiftung-Warentest- oder c't-Bewertung gefunden. Kein starker deutscher Anbieter gefunden, aber die Konkurrenz über internationale Tracker ist stark. Bewertung: Differenzierung nur über Gesundheitsfokus und Zielgruppe realistisch.",
+    "sources": [
+      "https://www.pulzo.com/noticias/aplicaciones",
+      "https://apps.apple.com/de/app/habit-tracker/id1438388363?l=en&uo=2",
+      "https://clickup.com/de/blog/30902/beste-gewohnheits-tracker-app"
+    ]
+  },
+  {
+    "name": "KI-Familienassistent und Co-Parenting-Helfer",
+    "original_apps": ["Fambot", "Niddo", "Wizzer", "XOUL"],
+    "origin_markets": ["Chile", "Argentinien", "Mexiko", "Lateinamerika (Fambot-Sitz nicht eindeutig bestätigt)"],
+    "problem": "Familien mit vielen Terminen, Aufgaben und Abstimmungsbedarf (inkl. getrennter Eltern) wollen Organisation und Kommunikation über eine KI entlastet bekommen, ohne Konflikte zu verschärfen.",
+    "target_group": "Familien mit Kindern, getrennte Eltern, berufstätige Eltern",
+    "business_model": "Abo für Familien; Co-Parenting-Modus als Premium-Feature",
+    "traction_evidence": "Fambot: Finanzierungsrunde über US$ 3,5 Mio. (Pre-Seed; Datum im Ergebnis nicht erkennbar, Quelle: ecosistemastartup.com/?p=103587). Niddo: Piloten in Chile, Förderung für LatAm-Expansion, vorgestellt auf dem MWC Barcelona 2026 (Datum laut Artikel 2026, Quelle: ecosistemastartup.com/niddo-la-app-con-ia-para-padres-separados-en-latam/). Keine Nutzerzahlen belegt.",
+    "why_not_in_de": "Co-Parenting-Apps gibt es in DE, aber keine starke deutschsprachige KI-Lösung mit Testergebnis gefunden. Gefunden wurden: BestInterest (KI-Moderation, international), OurFamilyWizard (laut Anbieter über 1 Mio. Nutzer, US-Anbieter), WeParent (App of the Day, Apple), Custody Calendar, Elternschaft Tools. FamilyWall, FAMANICE und TimeTree decken Familienorganisation ohne KI ab. Bewertung: DE-Lücke bei KI-Familienassistent vorhanden, aber etablierte internationale Konkurrenz mit hohen Bewertungen (WeParent, OurFamilyWizard).",
+    "sources": [
+      "https://ecosistemastartup.com/?p=103587",
+      "https://ecosistemastartup.com/niddo-la-app-con-ia-para-padres-separados-en-latam/",
+      "https://ecosistemastartup.com/?p=65955",
+      "https://apps.apple.com/de/app/weparent/id1441850251",
+      "https://apps.apple.com/us/app/bestinterest-for-coparents/id6503981502",
+      "https://www.cronista.com/infotechnology/it-business/xoul-la-startup-argentina-que-usa-ia-para-que-los-padres-acompanen-a-sus-hijos-en-lugar-de-espiarlos/"
+    ]
+  }
+]

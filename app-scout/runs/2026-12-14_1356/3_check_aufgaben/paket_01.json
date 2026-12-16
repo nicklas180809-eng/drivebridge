@@ -1,0 +1,44 @@
+[
+ {
+  "id": "ihk-fachwirt-prufungstrainer",
+  "name": "IHK-Fachwirt Prüfungstrainer",
+  "vorbild": [
+   "Oncourse AI"
+  ],
+  "land": "USA",
+  "problem": "Fachwirt-Teilnehmer üben schriftliche Fallaufgaben mit KI-Feedback",
+  "modell": "Abo, Preis unbekannt",
+  "beleg": "3.592 $ MRR, 409 Abos (TrustMRR, Scraping, 2026, Bereich Medizin-Prüfungen)",
+  "de_anker": "IHK-Fachwirt-Prüfung mit schriftlichem Teil, Fallaufgaben und mündlicher Prüfung",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Stärkster Beleg, IHK-Format DE-spezifisch, KI-Feedback aufwendig."
+ },
+ {
+  "id": "vera-vorbereitung-3-und-8",
+  "name": "VERA-Vorbereitung 3. und 8. Klasse",
+  "vorbild": [
+   "Adapt - Revision & Assessment"
+  ],
+  "land": "UK",
+  "problem": "Eltern wissen nicht, was Lernstandserhebungen verlangen und wie der Ergebnisbrief zu lesen ist",
+  "modell": "Abo oder Einmalkauf",
+  "beleg": "(schwach) App-Store-Listing, Revision-und-Assessment-Kategorie",
+  "de_anker": "VERA-3 und VERA-8 mit Ergebnisbrief und Förderempfehlung",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "VERA ist DE-spezifisch, aber Zahlungsbereitschaft der Eltern eher gering."
+ },
+ {
+  "id": "betriebskosten-abrechnungs-checker",
+  "name": "Betriebskosten-Abrechnungs-Checker",
+  "vorbild": [
+   "Trim"
+  ],
+  "land": "USA",
+  "problem": "Nebenkostenabrechnung Zeile für Zeile auf Umlagefehler prüfen",
+  "modell": "Einmalgebühr 9-19 € pro Abrechnung",
+  "beleg": "(schwach) Trim: über 8 Mio $ Ersparnis, Eigenangabe (FinanceBuzz, 2026)",
+  "de_anker": "Betriebskostenabrechnung, Einwendungsfrist 12 Monate nach Ende des Abrechnungszeitraums",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Mietervereine prüfen Abrechnungen oft kostenlos; Zahlungsbereitschaft niedrig"
+ }
+]

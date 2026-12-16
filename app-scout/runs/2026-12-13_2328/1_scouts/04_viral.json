@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Community-Warnsystem für Dating (anonyme Erfahrungsberichte, verifizierte Nutzer)",
+    "original_apps": ["Tea (Tea Dating Advice)"],
+    "origin_markets": ["USA"],
+    "problem": "Menschen im Online-Dating wollen vor Partnern mit problematischem Verhalten gewarnt werden und haben dafür keine verlässliche Informationsquelle.",
+    "target_group": "Singles im Online-Dating, insbesondere Frauen; Kernnutzung in der Altersgruppe 20 bis 40",
+    "business_model": "In den Quellen nicht belegt. Das Modell (Monetarisierung, Premium-Funktionen) muss separat geprüft werden.",
+    "traction_evidence": "Juli 2025: Tea war laut Berichten die Nummer 1 der kostenlosen Apps im US App Store, mit über 1 Mio. Anmeldungen in einer Woche (Tribune, Ground News). Die Verbreitung lief über Reddit und TikTok (Time Out, 28.07.2025). Gegenbeleg: Laut Berichten wurden rund 72.000 Selfies und Ausweisfotos geleakt; Tea gibt an, die Daten seien älter als zwei Jahre. Die Quellen bestätigen Traktion, aber keine stabile Retention.",
+    "why_not_in_de": "Eine einzige Suche fand keine deutsche Version mit nennenswerter Nutzung. Die Suche war nicht erschöpfend. Die rechtlichen Hürden in Deutschland sind hoch (DSGVO, Persönlichkeitsrechte Dritter bei anonymen Bewertungen, Haftung für Nutzerinhalte). Das ist eine Einschätzung und keine belegte Ursache für das Fehlen.",
+    "sources": [
+      "https://www.timeout.com/usa/news/a-new-dating-app-is-letting-women-warn-each-other-about-men-in-their-city-072825",
+      "https://tribune.com.pk/story/2557828/viral-women-only-app-tea-hits-1-million-downloads-amid-privacy-concerns-over-anonymous-posting",
+      "https://ground.news/article/what-is-tea-the-viral-women-only-app-with-1-million-downloads",
+      "https://www.bluewin.ch/de/digital/app-will-frauen-schuetzen-dann-kam-das-datenleck-li.2811330",
+      "https://www.commonsensemedia.org/app-reviews/tea-dating-advice"
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "name": "glp1-tracker",
+  "verdict": "kill",
+  "strongest_counterargument": "Das Vorbild selbst ist bereits da: Shotsy führt Deutsch als unterstützte Sprache (Release-Notes erwähnen deutsche Übersetzungskorrekturen), hat 4,6–4,9 Sterne, ca. 1,8 Mio. Installationen und verlangt in EU-Stores nur 4,39 €/Monat bzw. 21,90 €/Jahr. Die geplante Preis-Hypothese (6,99 €/49,99 €) liegt also über dem lokalisierten Marktführer, und die Kernthese 'Shotsy gibt es nicht auf Deutsch' trägt nicht.",
+  "verified_claims": [
+    "Shotsy-Umsatz von ca. 300–350k $/Monat wird von Drittanbietern (Adapty, ScreensDesign) geschätzt, mit 30–45k Downloads/Monat; der Gründerin zufolge ohne bezahlte Werbung (RevenueCat) – die Zahlen sind als Schätzung korrekt wiedergegeben",
+    "Die Kategorie ist voll mit billigen Klonen (Weightly 5,99 $/Monat, Mounjari, TrackShot mit Spiegelkurve, GLP-1 Tracker: Injections Log, GlucoPal) – die Scorecard warnt zu Recht davor",
+    "MyTherapy positioniert sich aktiv als GLP-1-Begleit-App mit Injektionstagebuch und Arztbericht-Export (mytherapyapp.com/glp1-apps)",
+    "Der vorsichtige Score (5,19, Confidence 'niedrig') und die Einschätzung der niedrigen Wettbewerbslücke halten der Prüfung stand; die Scorecard war eher zu optimistisch als zu pessimistisch",
+    "Vibe-Codability 8 ist plausibel: Mehrere Ein-Personen-Klone zeigen, dass der Funktionsumfang schnell baubar ist (was zugleich die fehlende Burggraben-Wirkung belegt)"
+  ],
+  "refuted_claims": [
+    "'Shotsy/MeAgain/Pep in DE nicht belegt lokalisiert': Shotsy führt Deutsch als unterstützte Sprache und hat in EU-Stores Euro-Preise (4,39 €/Monat, 21,90 €/Jahr)",
+    "Preisanker 'Shotsy 9,99 $' ist für Europa falsch: in EU-Stores ca. 4,39 €/Monat, Jahresabo 21,90 € – die geplanten 49,99 €/Jahr liegen mehr als doppelt so hoch",
+    "Shotsy-Umsatz ist nicht belastbar: AppGoblin schätzt nur ca. 10k $/Monat, also rund 30-mal weniger als Adapty – das Monetarisierungsargument steht auf sehr wackliger Basis",
+    "Differenzierung 'Arztbericht als PDF' ist kein Alleinstellungsmerkmal: MyTherapy (gratis) bewirbt Arztbericht-Export ausdrücklich für GLP-1-Nutzer"
+  ],
+  "overlooked_competitors": [
+    "Shotsy selbst – auf Deutsch verfügbar, 4,39 €/Monat bzw. 21,90 €/Jahr in EU-Stores, ca. 1,8 Mio. Installationen, 4,6–4,9 Sterne",
+    "WeightWatchers GLP-1-Begleitprogramm in DE – inkl. Injektions- und Nebenwirkungs-Tracker, Protein-/Makroziele, Coaching, Community (ab ca. 18 €/Monat laut Testseite)",
+    "GoLighter (Wellster Healthtech) – Telemedizin-Plattform für Adipositasbehandlung; seit 01.09.2026 exklusive Kooperation mit WeightWatchers, sodass Rezept + Begleit-App aus einer Hand kommen",
+    "Weightly, Mounjari (inkl. Wegovy-Tablette und Fasten-Timer), TrackShot (Spiegelkurve, Pen-Klickzähler), GLP-1 Tracker: Injections Log, GlucoPal – internationale Klone, im DE-Store abrufbar",
+    "Nicht per Suche geprüft (Budget erschöpft): ZAVA, Fernarzt/HeyPharm, Apotheken-Apps, Krankenkassen-Programme und Hersteller-Begleitprogramme (Novo/Lilly) – wahrscheinlich weitere Gratis-Begleiter"
+  ],
+  "score_adjustments": [
+    "competition_gap: 4 -> 2, weil Shotsy auf Deutsch und günstiger verfügbar ist und WeightWatchers+GoLighter dieselben Tracker-Funktionen gebündelt mit Rezept und Coaching anbieten",
+    "monetization: 6 -> 4, weil der lokalisierte Marktführer 21,90 €/Jahr verlangt, MyTherapy gratis ist und die Shotsy-Umsatzschätzungen um den Faktor 30 auseinanderliegen",
+    "timing: 6 -> 4, weil Großanbieter (WW, Telemedizin-Plattformen) 2026 bereits mit integrierten Begleitprogrammen in DE gestartet sind; das Zeitfenster für einen Solo-Tracker ist geschlossen",
+    "organic_growth: 4 -> 3, weil die Store-Keywords von Shotsy (Bewertungsvorsprung) und Dutzenden Klonen besetzt sind und HWG die Nennung der Präparatenamen in Werbung verbietet"
+  ],
+  "pivot_suggestion": "Kein Consumer-Tracker. Höchstens B2B/White-Label: DSGVO-konformes Begleit-Modul (Dosis, Nebenwirkungen, Arztbericht) für kleinere Telemedizin-Anbieter, Schwerpunktpraxen oder Apotheken, die nicht wie GoLighter einen WW-Deal haben – Vertrieb über 10 direkte Gespräche statt über den App Store. Nur verfolgen, wenn mindestens 2 zahlende Pilotkunden zusagen.",
+  "first_validation_step": "In 7 Tagen: (1) Den deutschen App Store für 'Abnehmspritze', 'Mounjaro Tracker' und 'GLP-1' auslesen und Shotsys deutsche Bewertungen nach konkreten Beschwerden durchsuchen (fehlt etwas, das eine deutsche App lösen würde?). (2) Parallel eine Landingpage ohne Präparatenamen mit Warteliste und Vorbestellung 'Gründerpreis 19,99 €/Jahr' schalten und in 3–5 deutschen Facebook-/Reddit-Gruppen zur Abnehmspritze (nach Moderatorfreigabe) teilen. Kill-Kriterium: weniger als 100 Eintragungen bzw. weniger als 10 Vorbestellungen oder keine wiederkehrende Beschwerde über Shotsy.",
+  "sources": [
+    "https://adapty.io/paywall-library/shotsy-glp-1-tracker/",
+    "https://screensdesign.com/discover/apps/shotsy-glp-1-tracker/",
+    "https://appgoblin.info/apps/6499510249",
+    "https://www.revenuecat.com/blog/growth/aja-beckett-shotsy-launched-podcast-2025.md",
+    "https://apps.apple.com/si/app/glp1-tracker-shotsy/id6499510249",
+    "https://apps.apple.com/dk/app/id6499510249",
+    "https://apps.apple.com/app/id6743134664",
+    "https://apps.apple.com/app/id6757125283",
+    "https://apps.apple.com/app/id6749947080",
+    "https://www.mytherapyapp.com/glp1-apps",
+    "https://www.weightwatchers.com/de/programm/glp-1-programm",
+    "https://www.apotheke-adhoc.de/branchennews/alle-branchennews/branchennews-detail/golighter-und-weight-watchers-begleitung-fuer-glp-1-patienten/"
+  ]
+}

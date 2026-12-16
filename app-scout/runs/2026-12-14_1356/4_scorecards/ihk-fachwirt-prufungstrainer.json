@@ -1,0 +1,79 @@
+{
+  "name": "IHK-Fachwirt Prüfungstrainer",
+  "one_liner": "Übe schriftliche IHK-Fachwirt-Fallaufgaben und bekomme sofort KI-Feedback nach dem IHK-Bewertungsschema, damit du im ersten Anlauf bestehst.",
+  "scores": {
+    "problem_severity": {
+      "score": 6,
+      "reasoning": "Wirtschaftsfachwirt-Bestehensquote 61,9 % (2025), also rund 38 % Durchfall; Handelsfachwirt 62,4 %. Das Problem ist real und mit hohen Folgekosten verbunden (Wiederholung, Karriere). Die Quoten sind jedoch Sekundärauswertungen eines Blogs, die DIHK-Tabelle wurde nicht direkt gelesen. Fehlendes Feedback auf freie Antworten als konkreter Schmerz ist nicht durch Nutzeraussagen belegt (Foren nicht erhoben)."
+    },
+    "demand_de": {
+      "score": 5,
+      "reasoning": "Zielgruppe groß: 22.882 Fachwirt-Prüfungsteilnehmer 2025, rund 8.100 allein Wirtschaftsfachwirt (Tendenz leicht fallend: 8.766 -> 8.103). Das ist Marktgröße, aber keine belegte Nachfrage nach KI-Feedback: Suchvolumen, Foren und Download-Zahlen/Bewertungen der bestehenden Trainer fehlen. Daher mittlere Wertung."
+    },
+    "competition_gap": {
+      "score": 5,
+      "reasoning": "Mehrere DE-Trainer existieren (TestHelden mit vielen Fachwirt-Produkten, PractiPrep, Wirtschaftsfachwirt Trainer, Handelsfachwirt Trainer, Quizacademy), dazu Lehrgangsanbieter. PractiPrep wirbt bereits mit einem KI-Lernassistenten. Eine KI-Bewertung freier Fallaufgaben wurde nach nur sechs Snippet-Suchen nicht gefunden, die Lücke ist plausibel, aber nicht sicher belegt und für etablierte Anbieter leicht zu schließen."
+    },
+    "monetization": {
+      "score": 5,
+      "reasoning": "Bestehende Trainer verkaufen einmalig für 29-69 €, Abos sind im Segment unüblich. Aufstiegs-BAföG deckt Lehrgänge und macht Zusatzkosten tragbar, Förderfähigkeit eines reinen Software-Trainers ist aber ungeklärt. Auslandsvorbild Oncourse AI (3.592 $ MRR, 409 Abos) ist unverifiziert und stammt aus einem anderen Fach und Markt; Preise dort 4-15 $/Monat. Prüfungsfokus (1-2 Termine pro Jahr) spricht für Zeitraum-Pass statt Dauerabo, also eher geringe Retention. KI-Kosten pro Bewertung nicht berechnet."
+    },
+    "vibe_codability": {
+      "score": 8,
+      "reasoning": "Web-App mit Aufgabenbank, Texteingabe, LLM-Bewertung gegen Bewertungsschema, Login und Bezahlung ist mit KI-Coding in rund 2 Wochen machbar. Der Engpass ist nicht der Code, sondern der Inhalt: Originalaufgaben sind urheberrechtlich geschützt, eigene Fallaufgaben nach DIHK-Rahmenplan müssen erstellt und fachlich geprüft werden, und die Bewertungsqualität der KI ist unvalidiert."
+    },
+    "organic_growth": {
+      "score": 4,
+      "reasoning": "SEO (z. B. 'Handelsfachwirt Prüfung Fallaufgaben') und YouTube/TikTok sind plausibel, aber nicht geprüft; keine Lerngruppen oder Communities gefunden, nur Kursanbieter. Kein viraler Mechanismus erkennbar. Bildungsträger-Partnerschaften sind ein möglicher Kanal, jedoch nicht belegt. Wegen fehlender Belege vorsichtig bewertet."
+    },
+    "regulatory_ease": {
+      "score": 7,
+      "reasoning": "Keine Lizenz nötig. Hauptrisiken: Urheberrecht an IHK-Prüfungsaufgaben (IHK prüft Veröffentlichungen im Netz), daher nur eigene Aufgaben; DSGVO bei Nutzertexten und Hinweispflichten nach EU-AI-Act sind moderat. Eine Bewertung als 'offizielle' Prüfungsbewertung wäre irreführend und muss vermieden werden."
+    },
+    "timing": {
+      "score": 6,
+      "reasoning": "LLMs bewerten freie Texte inzwischen brauchbar, und Auslandsvorbilder (Oncourse AI, IELTS-Checker WRITING9 mit 5.440 $ MRR, Bar-Exam-Grader) zeigen das Muster, alles Selbstangaben ohne DE-Bezug. Aufstiegs-BAföG-Reform (ca. +8 % Bedarfssätze ab 10/2026) stärkt die Lernbereitschaft indirekt. Gleichzeitig kann PractiPrep oder TestHelden KI-Feedback kurzfristig nachrüsten, das Zeitfenster ist unklar."
+    }
+  },
+  "german_competitors": [
+    "TestHelden – etablierter Anbieter vieler Fachwirt-Trainer, Einmalpreise 29-69 €, laut Recherche ohne KI-Feedback auf freie Antworten; stärkster Gegner bei Reichweite",
+    "PractiPrep – App für vier Fachwirt-Typen mit KI-Lernassistent (erklärt Lösungswege); Preis und Bewertungen unbekannt, nächster direkter Konkurrent",
+    "Wirtschaftsfachwirt Trainer (iOS) – Fallaufgaben und Lernsets, Preis nicht geprüft",
+    "Handelsfachwirt Trainer / HAFAWI – Quiz-App ohne ausgewiesene KI, laut App Store kostenlos",
+    "Quizacademy – in der Recherche nicht geprüft",
+    "WBS Training und IHK-Akademien – Lehrgänge mit Bildungsgutschein bzw. Förderung, eher Partner oder Substitut als direkter Konkurrent"
+  ],
+  "pricing_hypothesis": "ca. 15-20 €/Monat als Zeitraum-Pass (3-6 Monate, kein Dauerabo) oder 49-79 € Einmalzahlung pro Fachwirt-Abschluss; Orientierung an TestHelden 29-69 € plus Aufschlag für KI-Feedback. Zahlungsbereitschaft für KI-Feedback unbelegt.",
+  "revenue_potential": "Grobe Schätzung nach 12 Monaten: ca. 1.000-3.000 € Monatsumsatz, Herleitung: rund 22.900 Fachwirt-Prüflinge pro Jahr, ca. 2.000 Prüflinge pro Jahr nur im Wirtschafts-/Handelsfachwirt erreichbar (ca. 5-9 %), davon 2-3 % zahlend bei ca. 60 € = ca. 2.400-4.000 € Jahresumsatz je 1.000 Reichweite hochgerechnet auf realistische 100-300 Zahler pro Jahr (6.000-18.000 € Jahresumsatz). Stark abhängig von der Konversion und dem Reichweitenkanal, beides unbelegt. Das Oncourse-Vorbild (3.592 $ MRR) ist unverifiziert und nicht übertragbar.",
+  "mvp_scope": [
+    "Aufgabenbank mit eigenen situationsbezogenen Fallaufgaben für Wirtschaftsfachwirt und Handelsfachwirt nach DIHK-Rahmenplan (ca. 30-50 Aufgaben)",
+    "Freitext-Antwort mit KI-Bewertung nach IHK-nahem Punkteschema inkl. Musterlösung und Verbesserungshinweisen",
+    "Fortschritts- und Schwächenübersicht pro Handlungsbereich",
+    "Login (E-Mail) und Zeitraum-Pass-Bezahlung (Stripe) mit 1-2 kostenlosen Probeaufgaben",
+    "Hinweis-Seite: kein offizielles IHK-Produkt, Datenschutz"
+  ],
+  "tech_stack": "Next.js oder SvelteKit Web-App, Supabase (Auth + Postgres), Claude- oder GPT-API mit Prompt-Caching für Rahmenplan und Bewertungsschema, Stripe, Hosting Vercel; EU-Datenverarbeitung beachten.",
+  "growth_channels": [
+    "SEO-Inhalte zu Keywords wie 'Handelsfachwirt Prüfung Fallaufgaben' und 'Wirtschaftsfachwirt Prüfung Tipps' (Keyword-Check offen)",
+    "YouTube/TikTok-Kurzvideos 'Fachwirt bestanden', Beispiel-Bewertungen einer Antwort",
+    "Partnerschaften mit Bildungsträgern und Dozenten (z. B. WBS Training, lokale IHK-Lehrgänge) als Begleitangebot",
+    "Kostenlose Probeaufgabe als Lead-Magnet mit E-Mail-Sammlung"
+  ],
+  "kill_risks": [
+    "KI-Bewertung ist fachlich unzuverlässig oder weicht vom IHK-Korrekturstil ab; Nutzer vertrauen ihr nicht und zahlen nicht",
+    "PractiPrep oder TestHelden ergänzen KI-Feedback und haben Reichweite und Marke",
+    "Keine eigenen hochwertigen Fallaufgaben möglich, weil Originale urheberrechtlich geschützt sind; Aufgabenerstellung ist zeitaufwändig",
+    "Kurze Nutzungsdauer (Prüfung 1-2x pro Jahr) führt zu geringer Retention, und Kundengewinnung ohne Werbebudget bleibt ungeklärt",
+    "Zahlungsbereitschaft für KI-Feedback über den Einmalpreis von 29-69 € hinaus nicht belegt, KI-Kosten pro Bewertung nicht berechnet"
+  ],
+  "open_questions": [
+    "Hilft KI-Feedback nachweislich beim Bestehen, und wie gut stimmt es mit echten IHK-Korrektoren überein (Pilot mit Musterantworten)?",
+    "Bietet PractiPrep tatsächlich Bewertung freier Antworten, und zu welchem Preis? Bewertungen und Preise der übrigen Trainer prüfen",
+    "Ist ein reiner Software-Trainer über Aufstiegs-BAföG oder Bildungsgutschein förderfähig, oder zahlen Arbeitgeber?",
+    "Suchvolumen und Forennachfrage (Reddit, gutefrage, YouTube) zu Fachwirt-Fallaufgaben",
+    "Kosten pro KI-Bewertung und Marge beim Preispunkt",
+    "DIHK-Originaltabellen gegen die Blog-Werte prüfen; Zahlen für Industriefachwirt ergänzen",
+    "Ist die Oncourse-AI-Zahl (3.592 $ MRR) aktuell und korrekt?"
+  ],
+  "confidence": "niedrig"
+}

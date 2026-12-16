@@ -1,0 +1,61 @@
+{
+  "name": "beikost-de",
+  "one_liner": "Der deutsche Beikost-Begleiter: Was darf mein Baby wann essen, Brei oder Baby-led Weaning, mit Allergen-Plan und Würgen-vs-Verschlucken-Erklärung nach deutschen Empfehlungen.",
+  "scores": {
+    "problem_severity": {"score": 6, "reasoning": "Beikost betrifft praktisch alle Eltern (KiESEL: 98,5 % füttern Beikost, ca. 400.000 Säuglinge gleichzeitig in der Phase) und die Empfehlungen sind widersprüchlich (DGKJ/BVKJ gegen strenges BLW). Das Problem ist aber zeitlich begrenzt (ca. 6-9 Monate), nur gefühlt dringlich und durch gratis Ratgeber (Verbraucherzentrale, Rewe, Kassen) teilweise gelöst. Dass Eltern einen 'evidenzbasierten Begleiter' wollen, ist Annahme, nicht belegt."},
+    "demand_de": {"score": 5, "reasoning": "Zielgruppengröße ist solide belegt (654.241 Geburten 2025, sinkend). Zahlungsbereitschaft zeigt sich indirekt an Kursen (24,50-47 €, ein Workshop ausgebucht) und Bestsellern (GU Breifrei). Es fehlen aber Suchvolumen, Download- und Umsatzzahlen DE-Apps, Foren-Stimmung und belastbare Creator-Reichweiten; BLW-Anteil in DE ist nicht gemessen, Brei bleibt laut Verbraucherseiten beliebter. Wegen fehlender direkter Belege vorsichtig."},
+    "competition_gap": {"score": 4, "reasoning": "Der Markt ist nicht leer: mindestens drei deutschsprachige Apps (Beikost App & Baby Essen & BLW mit 250+ Rezepten und KI, Little Foodie mit BLW-Plänen, Baby & Essen vom Netzwerk Gesund ins Leben, gratis mit Brei-Kalkulator) plus gratis Inhalte von Kassen, Rewe, Verbraucherzentrale, familie.de. Solid Starts ist auf Deutsch nicht belegt und laut Rezensionen buggy, das ist eine echte, aber schmale Lücke. Netzwerk-Empfehlungen sind öffentlich und kein Burggraben. Bewertungen und Downloads der DE-Apps nicht geprüft."},
+    "monetization": {"score": 5, "reasoning": "Preisanker vorhanden (DE-Kurs 47 €, Kindaling 24,50-39 €, US-Beikost-Apps 30-100 $/Jahr, Little Foodie 34,99 €/Jahr, Happy Baby ab 14,99 €/Monat). Aber Nutzungsdauer von nur ca. 6-9 Monaten bedeutet eingebauten Churn, Jahresabo passt schlecht, realistisch Einmalkauf oder 6-Monats-Pass bei 19-29 €. Gratis-Konkurrenz drückt den Preis. Umsatz von Solid Starts nur widersprüchliche Drittschätzungen (500k-750k $/Monat), für DE nicht übertragbar."},
+    "vibe_codability": {"score": 8, "reasoning": "Content-App mit Lebensmitteldatenbank (ca. 100 Einträge), Filtern, Tagesplan, Paywall und Push; Expo/React Native MVP in 2-6 Wochen laut Recherche realistisch. Engpass ist nicht der Code, sondern die fachliche Prüfung des Contents und die Store-Freigabe. Keine Hardware, keine komplexe Backend-Logik."},
+    "organic_growth": {"score": 5, "reasoning": "Das Format passt zu TikTok/Reels (Würgen vs. Verschlucken, Lebensmittel-Check) und zu SEO-Fragen wie 'Erdbeeren ab wann'; Solid Starts ist so gewachsen. Aber das dauerte Jahre, Standardfragen sind in DE bei Verbraucherzentrale, Rewe, familie.de besetzt, Reichweiten deutscher BLW-Creator sind nicht belegt, und der Solo-Gründer braucht viel Content-Vorlauf. Zielgruppe wechselt alle paar Monate, Wachstum durch Empfehlung ist begrenzt."},
+    "regulatory_ease": {"score": 5, "reasoning": "Allgemeine Ernährungsinformation liegt meist außerhalb der MDR, aber Allergie-Funktionen und Aussagen zu Würgen/Erstickung grenzen an Medizinprodukt (Zweckbestimmung entscheidend) und an Haftungsrisiken bei Säuglingen. Heilmittelwerbegesetz und Herstellerkooperationen (Kennzeichnung) wurden nicht recherchiert. Mit Beschränkung auf Info, keine individuellen Empfehlungen beherrschbar, aber nicht frei von Risiko."},
+    "timing": {"score": 4, "reasoning": "Kein belegter akuter Auslöser: BLW-Debatte in DE läuft (DGKJ/BVKJ-Kritik), Solid Starts ist schwach auf Deutsch, aber Geburtenzahl fällt (-3,4 % 2025, weiter sinkend) und mehrere DE-Apps sind bereits aktiv. Das Zeitfenster ist offen, aber ohne klaren Grund, warum gerade jetzt."}
+  },
+  "german_competitors": [
+    "Baby & Essen (Netzwerk Gesund ins Leben, IN-FORM) – gratis, Brei-Kalkulator, offizielle Empfehlungen; stärkste Gratis-Konkurrenz, Funktionsstand unklar (Meldungen von 2014-2018)",
+    "Beikost App & Baby Essen & BLW (WISERAPPS) – deutsch, Freemium, 250+ Rezepte, KI-Rezepte, Wochenabo; direkter Wettbewerber, Bewertungen ungeprüft",
+    "Little Foodie: Start Solids – deutsch, Abo ab 3,99 €/Woche bzw. 34,99 €/Jahr, personalisierte BLW-Pläne; direkter Wettbewerber",
+    "Solid Starts – US-Marktführer, Deutsch nicht belegt, laut Rezensionen buggy; Lücke, aber Marke wächst global",
+    "Grubsy – überwiegend englisch, USD-Preise; geringe DE-Relevanz",
+    "Gratis-Inhalte: Verbraucherzentrale, Rewe-Beikostplan, familie.de, AOK, Mobil Krankenkasse – kein App-Wettbewerb, aber Gratis-Anker für Standardfragen",
+    "Kurse und Bücher (Kindaling 24,50-39 €, Digistore24 47 €, GU Breifrei-Reihe) – Substitute mit belegter Zahlungsbereitschaft",
+    "happyhug und Beikost App (mwm.ai) – nicht geprüft"
+  ],
+  "pricing_hypothesis": "Freemium mit Gratis-Lebensmitteldatenbank. Beikost-Pass 6 Monate 19-29 € als Hauptangebot (Einmalkauf), Lifetime 39-49 €, optional Monatsabo 4,99-6,99 €. Kein reines Jahresabo wegen 6-9 Monaten Nutzungsdauer. Preise sind Hypothese, Euro-Preise im DE-App-Store ungeprüft.",
+  "revenue_potential": "Grobe Schätzung nach 12 Monaten, nicht belegt: Geht man von ca. 420.000 Säuglingen in der Beikost-Phase und ca. 650.000 neuen Beikost-Starts pro Jahr aus, sind 0,1-0,3 % Käufer (650-2.000) bei ca. 25 € Durchschnitt realistisch für einen Solo-Gründer ohne Werbebudget, also ca. 16.000-50.000 € Jahresumsatz (nach Store-Gebühr ca. 14.000-42.000 €). Ein optimistisches Szenario mit viralem Content liegt bei 1 % (ca. 160.000 €). Die Annahme zur Konversion ist ungestützt; Solid-Starts-Umsätze sind kein Maßstab.",
+  "mvp_scope": [
+    "Lebensmitteldatenbank mit ca. 100 Lebensmitteln: frühestes Alter, Zubereitung je Alter (Brei und BLW), Würge-Risiko",
+    "Bereitschaftszeichen-Check und Startzeitpunkt nach deutschen Empfehlungen (5.-7. Monat)",
+    "Allergen-Einführungsplan und Tagebuch (nur Reihenfolge und Dokumentation, keine individuelle Empfehlung)",
+    "Wochen-/Tagesplan für Beikost-Einstieg mit Einkaufsliste",
+    "Würgen vs. Verschlucken: Erklärkarten mit Verweis auf Erste-Hilfe-Säuglingskurse",
+    "Paywall (6-Monats-Pass) und Suche nach Lebensmittel ('Darf mein Baby ...?')",
+    "Redaktionelle Prüfung durch Ernährungsberaterin und Hebamme/Kinderärztin"
+  ],
+  "tech_stack": "Expo / React Native mit lokaler Content-Datenbank (JSON/SQLite), Supabase oder Firebase nur für optionalen Account/Sync, RevenueCat für Paywall und Einmalkauf, Push-Benachrichtigungen für Tagesplan, optional statische SEO-Website (Next.js/Astro) für 'ab wann'-Fragen.",
+  "growth_channels": [
+    "TikTok/Reels: 'Würgen vs. Verschlucken', 'Darf mein Baby das?'-Kurzvideos nach deutschen Empfehlungen",
+    "SEO-Landingpages für spezifische Fragen (Allergen-Reihenfolge, Zubereitung je Alter), nicht für Standardfragen wie 'Erdbeeren ab wann'",
+    "Kooperationen mit Hebammen und Ernährungsberaterinnen (Kurs-Upsell, Empfehlungen)",
+    "Eltern-Foren und Gruppen (urbia, Facebook-Beikostgruppen) ohne Spam, mit Mehrwert",
+    "Nischen-Creator (BLW-Instagram-Accounts) für Mikro-Kooperationen, Reichweiten vorher prüfen"
+  ],
+  "kill_risks": [
+    "Haftung bei Würge-/Allergie-Inhalten für Säuglinge; Disclaimer allein schützt kaum, Fehlinformation hätte schwere Folgen",
+    "Grenze zur Medizinproduktesoftware (MDR) und HWG bei Allergie-Aussagen, nicht abschließend geprüft",
+    "Gratis-Konkurrenz (Netzwerk Gesund ins Leben, Kassen, Rewe, Verbraucherzentrale) und bereits drei DE-Apps drücken Zahlungsbereitschaft",
+    "Kurze Nutzungsdauer von 6-9 Monaten: Churn eingebaut, Kunden müssen laufend neu gewonnen werden",
+    "Content-Vorlauf und Glaubwürdigkeit (Solid Starts ist über Jahre mit Experten-Team gewachsen); ohne Fachpartner kein Vertrauen",
+    "Sinkende Geburtenzahlen und Kontroverse um BLW in DE (DGKJ/BVKJ), Brei bleibt dominant"
+  ],
+  "open_questions": [
+    "Wie gut sind Bewertungen, Downloads und Umsätze der drei DE-Beikost-Apps (App-Store-Seiten direkt prüfen)?",
+    "Hat Solid Starts inzwischen eine deutsche Lokalisierung?",
+    "Reichweiten deutscher BLW-Creator auf TikTok/Instagram und Foren-Stimmung (urbia, Hipp, Reddit) nachprüfen",
+    "Euro-Preise und Konversion bei Beikost-Apps im DE-App-Store",
+    "Rechtliche Einordnung (MDR, HWG) für Allergie- und Würge-Inhalte klären",
+    "Wer übernimmt die fachliche Prüfung (Ernährungsberaterin, Hebamme, Kinderärztin) und zu welchen Kosten?",
+    "Wie aktuell ist die App Baby & Essen (Netzwerk Gesund ins Leben) wirklich?"
+  ],
+  "confidence": "niedrig"
+}

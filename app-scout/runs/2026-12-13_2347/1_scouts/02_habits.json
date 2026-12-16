@@ -1,0 +1,85 @@
+[
+  {
+    "name": "Pornofrei – 90-Tage-Streak-Tracker",
+    "original_apps": ["Quittr", "Quit Porn°", "Quitcorn (TrustMRR-Listing)"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Männer wollen Pornokonsum beenden und brauchen tägliche Check-ins, Streak-Tracking, Rückfall-Logging und einen Notfall-Button.",
+    "target_group": "Männer 18–35, die Pornokonsum reduzieren wollen; erreichbar über Social-Media-Content zu Dopamin und Selbstkontrolle",
+    "business_model": "Freemium; Wochen-/Jahresabo plus Lifetime per RevenueCat; Paywall nach dem Onboarding",
+    "traction_evidence": "Quittr (iOS 'Break Free Now'): AppGoblin-Schätzung 1,8 Mio. Installs, unter 10 Tsd. USD/Monat (undatiert). Adapty-Paywall-Library: Schätzung 20 Tsd. USD/Monat (undatiert). Starter Story: Gründerzitat ~100 Tsd. USD Umsatz, nicht eindeutig Quittr zugeordnet (undatiert). Android 'Quit Porn Now': AppGoblin 404,6 Tsd. Installs, 30,3 Tsd. MAU, unter 10 Tsd. USD/Monat (undatiert). TrustMRR 'Quitcorn': 105 USD MRR, 50 aktive Abos, 6.049 USD all-time, gegründet Feb. 2025 (Snapshot-Datum unbekannt). Alle Umsatzzahlen Drittschätzungen mit starken Widersprüchen; keine verifizierte Zahl.",
+    "why_not_in_de": "DE-Check (1 Suche): Keine deutschsprachige, eigenständige Porno-Ausstiegs-App gefunden. Quit Porn° ist im DE-App-Store gelistet, die Oberfläche ist aber englisch. MindMolt, ZenStreak, CURE, STOPPR sind englischsprachig. Quittr laut deutschem Artikel über 1 Mio. Downloads, aber nicht lokalisiert geprüft. Lücke plausibel, nicht abschließend belegt. Risiko: App-Store-Altersfreigabe (16+/17+) und stark umkämpfter englischer Markt.",
+    "tiktok_angle": "Serie 'Tag X ohne Porn' mit Ehrlichkeits-Vlog und Hook-Frage; Erklärvideo 'Was im Gehirn nach 60 Tagen passiert' mit Schnitt-Animation; ehrliche Rückfall-Videos. Format-Wirkung ist Hypothese, nicht belegt.",
+    "sources": [
+      "https://appgoblin.info/apps/6532588521",
+      "https://adapty.io/paywall-library/quittr/",
+      "https://www.starterstory.com/businesses/quittr/revenue",
+      "https://trustmrr.com/startup/quitcorn",
+      "https://appgoblin.info/apps/com.quittrapp.quittr_mobile_application_2",
+      "https://apps.apple.com/de/app/quit-porn/id6450371042",
+      "https://www.nssmag.com/de/lifestyle/44903/es-gibt-eine-app-die-pornoabhangigen-menschen-hilft",
+      "https://www.techlockdown.com/de/artikel/Pornosucht-Entzug"
+    ]
+  },
+  {
+    "name": "Wett-Habit – Gewohnheit mit Einsatz und Freunden",
+    "original_apps": ["Habit Buddy - Track Together", "HabitHook"],
+    "origin_markets": ["unbekannt (App-Store-Listings, EN)"],
+    "problem": "Gewohnheiten scheitern ohne soziale Verbindlichkeit; Einsatz (Geld oder Strafe) und Freunde-Wettbewerb erhöhen die Bindung.",
+    "target_group": "Studenten und junge Erwachsene 18–30 in Freundesgruppen, die gemeinsam Ziele verfolgen wollen",
+    "business_model": "Abo (ca. 3,99 USD/Monat, 7 Tage Trial) plus einmaliger In-App-Kauf (19,99 USD); Gruppen-Wetten als Premium-Feature",
+    "traction_evidence": "SCHWACH. Habit Buddy: nur App-Store-Listing (ca. 3 Bewertungen, Datum unbekannt), kein Umsatz- oder Download-Beleg gefunden. HabitHook: Listing-Angabe '5000K+ users' offensichtlich fehlerhaft, kein Umsatz. Kein TrustMRR-Eintrag mit Wett-Mechanik gefunden.",
+    "why_not_in_de": "DE-Check (1 Suche): Kein deutsches Pendant mit Wetteinsatz gefunden. CoHabit (TrustMRR, Stand 4.11.2026) hat Freundes-Kreise ohne Einsatz und 0 aktive Abos. Habit Buddy: Sprache des Listings nicht geprüft. Generische Habit-Tracker zählen nicht als Konkurrenz. Ergebnis unsicher, Validierung nötig.",
+    "tiktok_angle": "Duett-/Stitch-Format 'Mein Freund zahlt, wenn ich scheitere' mit Live-Wette; Split-Screen Gruppen-Challenge mit Ergebnis am Ende.",
+    "sources": [
+      "https://appshunter.io/ios/app/habit-buddy-track-together/id6751577946",
+      "https://www.producthunt.com/products/habithook-social-habit-tracker/launches/habithook",
+      "https://trustmrr.com/startup/cohabit"
+    ]
+  },
+  {
+    "name": "Pixel-Habit – Gewohnheiten als Pixel-Kalender",
+    "original_apps": ["Habit Pixel"],
+    "origin_markets": ["unbekannt (Indie-Hackers-Berichte, EN)"],
+    "problem": "Visuelles Gamification-Raster, das Fortschritt über Wochen als Muster sichtbar macht und Streaks motiviert.",
+    "target_group": "Gewohnheitsaufbauer 18–35, die visuelle Fortschrittsanzeige mögen",
+    "business_model": "Freemium mit Abo; Einmalkauf-Option für Premium-Themen (Annahme, nicht geprüft)",
+    "traction_evidence": "Selbstberichtet (Indie Hackers, Solo-Dev): ca. 208 USD MRR Anfang Nov. 2026; späterer Beitrag nennt 840 USD MRR (+106%) für Dezember, Zeitpunkt nicht eindeutig. Quelle Indie Hackers, nicht unabhängig verifiziert.",
+    "why_not_in_de": "DE-Check NICHT durchgeführt (Suchbudget erschöpft). Vorbild ist englisch; deutsche Pixel-Tracker nicht geprüft. Vor Bau nachholen.",
+    "tiktok_angle": "Timelapse-Video des eigenen Pixel-Rasters über 90 Tage; 'Ich habe 365 Tage jeden Tag X gemacht' mit Pixel-Zoom-Reveal.",
+    "sources": [
+      "https://www.indiehackers.com/post/from-0-to-1k-mrr-in-8-months-bootstrapping-habit-pixel-as-a-solo-dev-684b6c056d",
+      "https://www.starterstory.com/businesses/habit-pixel/revenue"
+    ]
+  },
+  {
+    "name": "Rauchfrei-Streak – Geld-gespart-Tracker",
+    "original_apps": ["Quittr Quit Smoking (AppGoblin-Listing 6503163176)"],
+    "origin_markets": ["USA (vermutet, nicht belegt)"],
+    "problem": "Raucher wollen aufhören und sehen Fortschritt in Tagen, gesparten Euro und gesunden Meilensteinen.",
+    "target_group": "Raucher und Vape-Nutzer 18–40, Einstieg über Kurzvideos zu gesparten Kosten",
+    "business_model": "Freemium; Abo plus Lifetime; Coaching-Upsell möglich",
+    "traction_evidence": "SCHWACH. Nur Listing und Kategorie-Präsenz gefunden; keine Umsatz-, Download- oder MRR-Zahl für eine Rauchfrei-App im Recherchezeitraum. Beleg nicht ausreichend, Kandidat nur wegen Adjazenz zur Quittr-Familie aufgenommen.",
+    "why_not_in_de": "DE-Check NICHT durchgeführt. Quittr-Familie ist englisch; deutsche Rauchstopp-Apps nicht geprüft. Vor Bau nachholen.",
+    "tiktok_angle": "'Was 365 rauchfreie Tage mit meinem Geld gemacht haben' mit Kontostand-Overlay; Vorher-Nachher-Lunge-Erklärvideo.",
+    "sources": [
+      "https://appgoblin.info/apps/6503163176",
+      "https://appgoblin.info/apps/6503163176/trends"
+    ]
+  },
+  {
+    "name": "75-Hart-Tracker – Challenge mit Tagesprotokoll",
+    "original_apps": ["75 Day Habit Challenge Tracker", "Cold Shower Therapy / Cosho (Kaltdusche)"],
+    "origin_markets": ["unbekannt (App-Store-Listings, EN)"],
+    "problem": "Challenge-Teilnehmer brauchen strukturierte Tageslogs, Regelprüfung und Fortschrittsnachweis für 75-Tage-Programme.",
+    "target_group": "Männer 20–35, die Selbstdisziplin-Challenges (75 Hard, Kaltdusche, Morgenroutine) machen",
+    "business_model": "Freemium; Abo für Challenge-Pakete und Fortschrittsexport",
+    "traction_evidence": "SCHWACH. Nur App-Store-Präsenz (75 Day Habit Challenge Tracker, Cosho, Cold Shower Therapy) gefunden; keine Umsatz- oder Download-Zahl im Recherchezeitraum.",
+    "why_not_in_de": "DE-Check: Keine deutschsprachige Kaltduschen-Challenge-App gefunden (1 Suche). Kneipp-/Eisbad-Begriffe nicht gesucht. Cosho und Cold Shower Therapy englisch, Lokalisierung nicht geprüft. Lücke möglich, nicht belegt.",
+    "tiktok_angle": "Tägliches 'Tag X von 75' mit Kaltdusch-Schock-Cut und Schluss-Reveal nach 75 Tagen; Serie 'Ich mache 75 Hard auf Deutsch'.",
+    "sources": [
+      "https://apps.apple.com/app/id6744525032",
+      "https://apps.apple.com/app/id693240707",
+      "https://apps.apple.com/pl/app/id6447518045"
+    ]
+  }
+]

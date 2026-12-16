@@ -1,0 +1,486 @@
+[
+ {
+  "id": "englisch-sprachlern-app",
+  "name": "Englisch-Sprachlern-App (Alltag)",
+  "vorbild": [
+   "Duolingo",
+   "Speak",
+   "Learna"
+  ],
+  "land": "USA",
+  "problem": "Englisch im Alltag lernen per Audio und Dialog",
+  "modell": "Abo ca. 10 $/Monat",
+  "beleg": "#1 US iOS Education Top-Grossing bei Duolingo (Marlvel, 24.03.2026); Speak auf Platz 3 (Appfigures)",
+  "de_hinweis": "Babbel, Busuu bekannt; Duolingo am DE-Markt stark"
+ },
+ {
+  "id": "fahrtenbuch-app-fur-selbststandige",
+  "name": "Fahrtenbuch-App für Selbstständige",
+  "vorbild": [
+   "MileIQ"
+  ],
+  "land": "USA",
+  "problem": "Geschäftsfahrten automatisch erfassen für Steuer",
+  "modell": "Abo ca. 6 $/Monat",
+  "beleg": "#1 US iOS Finance Top-Grossing (Marlvel, 16.03.2026); auch im Aug-2026-Snapshot oben",
+  "de_hinweis": "Fahrtenbuch-Apps existieren, Konkurrenz unbekannt"
+ },
+ {
+  "id": "budget-app-mit-abo-erkennung",
+  "name": "Budget-App mit Abo-Erkennung",
+  "vorbild": [
+   "Rocket Money",
+   "YNAB"
+  ],
+  "land": "USA",
+  "problem": "Ausgaben und wiederkehrende Abos im Blick behalten",
+  "modell": "Abo ca. 8–15 $/Monat",
+  "beleg": "Abo-Budgetapps in US-Grossing-Charts, Renewals zählen (schwach, Quelle fasst Chart zusammen)",
+  "de_hinweis": "Finanzguru deckt das ab"
+ },
+ {
+  "id": "ausgaben-tracker-mit-creator-marketing",
+  "name": "Ausgaben-Tracker mit Creator-Marketing",
+  "vorbild": [
+   "Mon ai"
+  ],
+  "land": "USA",
+  "problem": "Ausgaben per Foto oder Sprache erfassen",
+  "modell": "Abo oder Einmalkauf",
+  "beleg": "Solo-Gründer, später über 35k $ MRR nach Video-Kampagne (schwach, Starter Story, undatiert)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "offline-karten-app-fur-wanderer",
+  "name": "Offline-Karten-App für Wanderer",
+  "vorbild": [
+   "Momego"
+  ],
+  "land": "USA",
+  "problem": "Karten und Routen ohne Mobilfunk nutzen",
+  "modell": "Einmalkauf oder Abo",
+  "beleg": "Solo-Gründer auf 30k $ MRR (schwach, Starter Story, undatiert)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "wecker-mit-aufgabe-vor-dem",
+  "name": "Wecker mit Aufgabe vor dem Stoppen",
+  "vorbild": [
+   "Alarm-Clock-Apps"
+  ],
+  "land": "USA",
+  "problem": "Aufwachen erzwingen durch Mathe- oder Foto-Aufgabe",
+  "modell": "Einmalkauf 3 €",
+  "beleg": "Ein Wecker-App-Projekt bei 261 $ MRR im RevenueCat-Hackathon (schwach)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "ki-kalender-mit-terminplanung",
+  "name": "KI-Kalender mit Terminplanung",
+  "vorbild": [
+   "Kalender-Apps mit KI-Scheduling"
+  ],
+  "land": "USA",
+  "problem": "Termine automatisch in freie Slots legen",
+  "modell": "Abo ca. 8 $/Monat",
+  "beleg": "Blog-Aussage: KI-Kalender konvertieren gut (schwach, Einzelquelle ohne Daten)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "ki-schreibassistent-fur-mails",
+  "name": "KI-Schreibassistent für Mails",
+  "vorbild": [
+   "AI-Writing-Apps"
+  ],
+  "land": "USA",
+  "problem": "Antworten und Texte schneller formulieren",
+  "modell": "Abo ca. 10 $/Monat",
+  "beleg": "Blog H1 2026: KI-Schreibtools mit hoher Conversion (schwach, ohne Zahlen)",
+  "de_hinweis": "DE-Konkurrenz vorhanden, Umfang unbekannt"
+ },
+ {
+  "id": "pdf-editor-mit-ki-funktionen",
+  "name": "PDF-Editor mit KI-Funktionen",
+  "vorbild": [
+   "PDF-Editoren"
+  ],
+  "land": "USA",
+  "problem": "PDFs bearbeiten, unterschreiben, zusammenführen",
+  "modell": "Abo ca. 8 $/Monat",
+  "beleg": "Blog H1 2026: PDF-Editoren konvertieren Free-User stark (schwach, Einzelquelle)",
+  "de_hinweis": "PDF-Expert-Konkurrenz bekannt"
+ },
+ {
+  "id": "fitness-coaching-app-fur-ios",
+  "name": "Fitness-Coaching-App für iOS",
+  "vorbild": [
+   "unbekannte iOS-Fitness-Apps"
+  ],
+  "land": "USA",
+  "problem": "Trainingspläne und Fortschritt ohne Studio",
+  "modell": "Abo",
+  "beleg": "Zwei TrustMRR-Listings mit ca. 77–80k $ MRR, 2026 (schwach, Zuordnung zu Apps unklar)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "innenraum-ki-fur-wohnungsplanung",
+  "name": "Innenraum-KI für Wohnungsplanung",
+  "vorbild": [
+   "Interiores AI"
+  ],
+  "land": "USA",
+  "problem": "Zimmer mit KI neu einrichten oder umgestalten",
+  "modell": "Abo oder Kredite",
+  "beleg": "TrustMRR-Ranking #2774 (schwach, kein Umsatz angegeben)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "rezept-app-mit-wochenplan",
+  "name": "Rezept-App mit Wochenplan",
+  "vorbild": [
+   "ReciMe: Recipes & Meal Planner"
+  ],
+  "land": "USA",
+  "problem": "Rezepte sammeln und Wochenplan mit Einkaufsliste",
+  "modell": "Abo ca. 5 $/Monat",
+  "beleg": "#1 US iOS Food & Drink Top-Grossing (Marlvel, 18.03.2026)",
+  "de_hinweis": "Chefkoch bekannt; nah an bereits geprüftem Prospekt-Mealplan"
+ },
+ {
+  "id": "kochrezept-abo-mit-kuratierung",
+  "name": "Kochrezept-Abo mit Kuratierung",
+  "vorbild": [
+   "NYT Cooking"
+  ],
+  "land": "USA",
+  "problem": "Geprüfte Rezepte für schnelle Mahlzeiten",
+  "modell": "Abo ca. 5 $/Monat",
+  "beleg": "#1 US Google Play Food & Drink Top-Grossing (AppBrain, undatiert, schwach)",
+  "de_hinweis": "Chefkoch bekannt"
+ },
+ {
+  "id": "prufungsvorbereitung-fur-berufsexamen",
+  "name": "Prüfungsvorbereitung für Berufsexamen",
+  "vorbild": [
+   "Pocket Prep",
+   "ATI TEAS Exam Prep"
+  ],
+  "land": "USA",
+  "problem": "Fragenbank und Lernpläne für Berufsexamen",
+  "modell": "Abo ca. 15 $/Monat",
+  "beleg": "Mehrere Lern-Apps in US Top-Grossing Education (AppBrain, Jan 2026, schwach)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "bus-und-bahn-tracker-fur",
+  "name": "Bus- und Bahn-Tracker für Pendler",
+  "vorbild": [
+   "Momego"
+  ],
+  "land": "USA",
+  "problem": "Bus- und Bahnverbindungen im Alltag tracken",
+  "modell": "unklar (Abo vermutet)",
+  "beleg": "30k $ MRR, solo (Starter Story, o. J.)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "manifestations-app",
+  "name": "Manifestations-App",
+  "vorbild": [
+   "Stella (Hot High Priestess)"
+  ],
+  "land": "USA",
+  "problem": "Manifestieren als tägliche Praxis (Details unklar)",
+  "modell": "unklar (Abo vermutet)",
+  "beleg": "300k $ MRR in 2 Monaten, laut Podcast-Zusammenfassung (unverifiziert)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "atemubungs-app",
+  "name": "Atemübungs-App (Breathwork)",
+  "vorbild": [
+   "Breathwork-App (Starter Story, Nov. 2025)"
+  ],
+  "land": "USA",
+  "problem": "Geführte Atemübungen per App",
+  "modell": "Abo mit RevenueCat",
+  "beleg": "85k $ MRR-Fall, solo-Build (Starter Story, 2025)",
+  "de_hinweis": "Atem-Apps (z. B. Breathwrk) bekannt"
+ },
+ {
+  "id": "iphone-app",
+  "name": "iPhone-App (Steven Cravotta)",
+  "vorbild": [
+   "Cravotta-iPhone-App"
+  ],
+  "land": "USA",
+  "problem": "unbekannt, Details in Zusammenfassung dünn",
+  "modell": "unbekannt",
+  "beleg": "40k $/Monat (Starter Story, o. J.)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "personal-best-app",
+  "name": "Personal-Best-App",
+  "vorbild": [
+   "Personal Best"
+  ],
+  "land": "USA",
+  "problem": "unbekannt, Kategorie im Beitrag nicht genannt",
+  "modell": "unbekannt",
+  "beleg": "5k $ MRR, 500k Downloads, 50k MAU (Indie Hackers, 2026)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "ausgaben-tracker-app",
+  "name": "Ausgaben-Tracker-App",
+  "vorbild": [
+   "Mon AI"
+  ],
+  "land": "USA",
+  "problem": "Ausgaben erfassen und auswerten",
+  "modell": "unklar (Abo vermutet)",
+  "beleg": "ca. 13k $ MRR nach Creator-Deal (Starter Story, 2026)",
+  "de_hinweis": "Finanzguru deckt das ab"
+ },
+ {
+  "id": "indie-app-mit-plattformrisiko",
+  "name": "Indie-App mit Plattformrisiko",
+  "vorbild": [
+   "unbekannte Mobile-App"
+  ],
+  "land": "USA",
+  "problem": "unbekannt, Beitrag handelt von Plattformrisiko",
+  "modell": "unbekannt",
+  "beleg": "9k $/Monat, danach 1,5k (Indie Hackers, o. J.)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "ios-fitness-app",
+  "name": "iOS-Fitness-App (verifiziert)",
+  "vorbild": [
+   "TrustMRR mobile-app-1"
+  ],
+  "land": "USA",
+  "problem": "Fitness-App für iOS (Details im Listing)",
+  "modell": "Abo, 86 aktive Subs (RevenueCat-verifiziert)",
+  "beleg": "14k $ MRR (TrustMRR, Stand März 2026)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "ios-fitness-app-2",
+  "name": "iOS-Fitness-App (Top-Listing)",
+  "vorbild": [
+   "TrustMRR paddle-business-18"
+  ],
+  "land": "USA",
+  "problem": "Fitness-App für iOS (Details im Listing)",
+  "modell": "unbekannt (Abo vermutet)",
+  "beleg": "80k $ MRR, 127k $ 30-Tage-Umsatz (TrustMRR, Stand Juli 2026)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "vokabel-app-fur-sprachlerner",
+  "name": "Vokabel-App für Sprachlerner",
+  "vorbild": [
+   "WordPal"
+  ],
+  "land": "USA",
+  "problem": "Wortschatz lernen per App",
+  "modell": "Abo",
+  "beleg": "100k $/Monat, bootstrapped (RevenueCat, o. J.)",
+  "de_hinweis": "Babbel, Anki bekannt"
+ },
+ {
+  "id": "ski-und-snowsport-app",
+  "name": "Ski- und Snowsport-App",
+  "vorbild": [
+   "Slopes"
+  ],
+  "land": "USA",
+  "problem": "Wintersport-Erfassung für Skifahrer (Details im Interview)",
+  "modell": "Abo",
+  "beleg": "1 Mio $ ARR, solo (RevenueCat, Interview)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "nischen-app",
+  "name": "Nischen-App (Kopie einer Idee)",
+  "vorbild": [
+   "unbekannte Mobile-App"
+  ],
+  "land": "USA",
+  "problem": "unbekannt, laut Titel Kopie einer bewährten Idee",
+  "modell": "unbekannt",
+  "beleg": "50k $/Monat (Starter Story, o. J.)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "ki-astrologie-tageshoroskop",
+  "name": "KI-Astrologie-Tageshoroskop",
+  "vorbild": [
+   "Starla"
+  ],
+  "land": "unbekannt (global)",
+  "problem": "Tägliche persönliche Horoskope per KI, Viral über TikTok",
+  "modell": "unbekannt (Quelle nennt keinen Preis)",
+  "beleg": "2,2 Mio. Nutzer, Downloads Peak >100k/Tag (Appfigures-Schätzung, Jun 2025)",
+  "de_hinweis": "unbekannt (Astro-Apps aus USA bekannt, DE-Lage nicht recherchiert)"
+ },
+ {
+  "id": "geld-verdienen-mit-angeboten",
+  "name": "Geld verdienen mit Angeboten",
+  "vorbild": [
+   "Freecash"
+  ],
+  "land": "USA",
+  "problem": "Belohnungen für Apps testen und Angebote abschließen",
+  "modell": "kostenlos, vermutlich Provision je Angebot (nicht verifiziert)",
+  "beleg": "~876k Downloads Okt 2025, TikTok-Ads auf Platz 1 US App Store (Appfigures-Schätzung)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kurzvideo-app-fur-clips",
+  "name": "Kurzvideo-App für Clips",
+  "vorbild": [
+   "Clapper"
+  ],
+  "land": "USA",
+  "problem": "Kurze Videoclips erstellen und teilen als TikTok-Ersatz",
+  "modell": "unbekannt",
+  "beleg": "+646k Downloads im Jan 2025 nach TikTok-Verbot (Appfigures)",
+  "de_hinweis": "unbekannt (Social-Netzwerk, Netzwerkeffekt als Hürde für spätere Prüfung)"
+ },
+ {
+  "id": "lifestyle-feed-mit-shopping-tipps",
+  "name": "Lifestyle-Feed mit Shopping-Tipps",
+  "vorbild": [
+   "RedNote (Xiaohongshu)"
+  ],
+  "land": "China/USA",
+  "problem": "Lifestyle-Beiträge und Produkttipps in einem Feed",
+  "modell": "Werbung/Shopping (vermutlich)",
+  "beleg": "260k US-Downloads Anfang 2025, +867% zum Vorjahr (Appfigures via Decrypt)",
+  "de_hinweis": "unbekannt (Social-Netzwerk, Netzwerkeffekt als Hürde für spätere Prüfung)"
+ },
+ {
+  "id": "video-netzwerk-als-tiktok-alternative",
+  "name": "Video-Netzwerk als TikTok-Alternative",
+  "vorbild": [
+   "UpScrolled"
+  ],
+  "land": "USA",
+  "problem": "Kurzvideo-Community für Nutzer, die TikTok verlassen",
+  "modell": "unbekannt",
+  "beleg": "~140k Downloads Jan 2026 nach TikTok-Ausfall, vorher <500/Tag (Yahoo News, Quelle ist Zusammenfassung)",
+  "de_hinweis": "unbekannt (Social-Netzwerk, Netzwerkeffekt als Hürde für spätere Prüfung)"
+ },
+ {
+  "id": "lokaler-messenger-neustart",
+  "name": "Lokaler Messenger-Neustart",
+  "vorbild": [
+   "Arattai"
+  ],
+  "land": "Indien",
+  "problem": "Alternativer Messenger als Ersatz für eine dominante Chat-App",
+  "modell": "kostenlos (vermutlich)",
+  "beleg": "~350k Anmeldungen in 3 Tagen, Sep 2025 (Wikipedia, nicht gegen Appfigures geprüft)",
+  "de_hinweis": "unbekannt (Messenger-Netzwerkeffekt als Hürde für spätere Prüfung)"
+ },
+ {
+  "id": "ki-fahrraddesign-webapp",
+  "name": "KI-Fahrraddesign-Webapp",
+  "vorbild": [
+   "Ride FX"
+  ],
+  "land": "unbekannt",
+  "problem": "Fahrräder per KI entwerfen, Gestaltung ohne Designkenntnisse",
+  "modell": "Einzelverkäufe/Designs (vermutlich, nicht verifiziert)",
+  "beleg": "94.400 $ Umsatz seit Launch, bester Tag 22.700 $, TikTok-Ads (Bericht via indianeagle, CNBC-Zitat)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "paar-tagesritual-app",
+  "name": "Paar-Tagesritual-App",
+  "vorbild": [
+   "Flame"
+  ],
+  "land": "unbekannt",
+  "problem": "Gemeinsame tägliche Rituale für Paare in der App",
+  "modell": "Abo (vermutlich)",
+  "beleg": "3k auf 10k $ MRR in unter 8 Monaten, ~58 Mio. organische Views (YouTube-Video, Gründer-Angabe)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "stella",
+  "name": "Stella (Produkt unklar)",
+  "vorbild": [
+   "Stella"
+  ],
+  "land": "unbekannt",
+  "problem": "Produkt laut Quelle nicht beschrieben, vor Prüfung klären",
+  "modell": "unbekannt",
+  "beleg": "Launch bis ~340-360k $ MRR in ca. 2 Monaten (StealWhatWorks, Sep 2026, Zusammenfassung)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "halo-ki-app",
+  "name": "Halo KI-App (Produkt unklar)",
+  "vorbild": [
+   "Halo AI"
+  ],
+  "land": "unbekannt",
+  "problem": "Produkt laut Quelle nicht beschrieben, vor Prüfung klären",
+  "modell": "unbekannt",
+  "beleg": "300k $ MRR in 45 Tagen (StealWhatWorks, Sep 2026, Zusammenfassung)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "tiktok-viralitats-analyse-tool",
+  "name": "TikTok-Viralitäts-Analyse-Tool",
+  "vorbild": [
+   "ViralIQ"
+  ],
+  "land": "unbekannt",
+  "problem": "Viralpotenzial von TikTok-, Reels- und Shorts-Videos vorab schätzen",
+  "modell": "Abo (Preis unbekannt)",
+  "beleg": "406 $ MRR (TrustMRR, Okt 2026, selbst gemeldet)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "dumbphone-modus-app",
+  "name": "Dumbphone-Modus-App",
+  "vorbild": [
+   "Dumbphone (Michael Tigas)"
+  ],
+  "land": "unbekannt",
+  "problem": "Handynutzung reduzieren durch minimalistischen Telefonmodus",
+  "modell": "unbekannt",
+  "beleg": "20k Downloads, 9k $ MRR in 78 Tagen, TikTok-Videos 2,4 Mio. Views (Shortimize-Blog, Datum unklar)",
+  "de_hinweis": "unbekannt (thematisch nah an Focus-Friend, vor Prüfung abgrenzen)"
+ },
+ {
+  "id": "ausgaben-tracker-mit-kontoanbindung",
+  "name": "Ausgaben-Tracker mit Kontoanbindung",
+  "vorbild": [
+   "ExpensePad: Spending Tracker"
+  ],
+  "land": "UK",
+  "problem": "Alltagsausgaben ohne Tabellen im Blick behalten",
+  "modell": "Abo, Preis nicht belegt",
+  "beleg": "Top-100 Finanz-Paid-Charts UK, Rang 14 (schwach, Similarweb, Jan 2026)",
+  "de_hinweis": "Finanzguru, Outbank decken das ab"
+ },
+ {
+  "id": "personlicher-finanzmanager-fur-alltag",
+  "name": "Persönlicher Finanzmanager für Alltag",
+  "vorbild": [
+   "Money Pro: Personal Finance"
+  ],
+  "land": "UK",
+  "problem": "Einnahmen, Ausgaben und Sparziele in einer App planen",
+  "modell": "Abo, Preis nicht belegt",
+  "beleg": "Steigend in Similarweb-Finanzcharts UK (schwach, Jan 2026)",
+  "de_hinweis": "unbekannt"
+ }
+]

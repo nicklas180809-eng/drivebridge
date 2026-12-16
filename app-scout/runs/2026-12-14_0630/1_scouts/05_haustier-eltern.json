@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Babyschlaf- und Stillen-Tracker (Huckleberry-Klon für DE)",
+    "original_apps": ["Huckleberry: Baby & Child (App Store ID 1169136078)"],
+    "origin_markets": ["USA (Hauptmarkt laut Store-Daten; Firmensitz nicht verifiziert)"],
+    "problem": "Eltern von Säuglingen verlieren täglich Schlaf und wollen Schlaf-, Still- und Wickelzeiten ohne Papierliste erfassen und Schlafprobleme gezielt angehen.",
+    "target_group": "Eltern von Babys und Kleinkindern (0 bis ca. 3 Jahre), vor allem Erstgeborene",
+    "business_model": "Freemium mit Abo. Laut Adapty-Paywall-Daten: Plus 9,99 bis 11,99 $/Monat bzw. 58,99 $/Jahr, Premium 14,99 $/Monat bzw. 119,99 $/Jahr (Stand unklar).",
+    "traction_evidence": "Umsatz nur als Schätzung, Quellen weichen etwa um Faktor 10 ab: Appto ca. 300.000 bis 1 Mio. $/Monat (App Store, geschätzt); AppSprint ca. 500.000 $/Monat und ca. 100.000 Downloads/Monat; Adapty/iMedia ca. 600.000 $/Monat; Trends.vc ca. 18 Mio. $/Jahr (Stand Sept. 2026). Die Firma selbst nennt 1,3 Mio. Nutzer (alt, unverifiziert). Kein TikTok-Bezug in den Quellen gefunden.",
+    "why_not_in_de": "NICHT GEPRÜFT: Die DE-Konkurrenz (Babyschlaf-Apps, Krankenkassen- und Familienportale) wurde im Lauf nicht gesucht, weil das Suchbudget für die Ausland-Belege nötig war. Vor dem Red Team nachholen. Eine DE-Besonderheit ist bisher nicht erkennbar.",
+    "sources": [
+      "https://appto.store/apps/huckleberry",
+      "https://appsprint.app/apps/1169136078",
+      "https://trends.vc/opportunities/companies/huckleberry",
+      "https://adapty.io/paywall-library/huckleberry/",
+      "https://min.news/en/tech/43ea2e22393545fe25425490a8f1a422.html"
+    ]
+  },
+  {
+    "name": "Beikost-Start-Begleiter (Solid-Starts-Klon für DE)",
+    "original_apps": ["Solid Starts: Baby First Foods (App Store ID 1564189151; Google Play com.digitas.solidstarts)"],
+    "origin_markets": ["USA (Launch US und global am 10.05.2021)"],
+    "problem": "Eltern sind beim Beikoststart unsicher (ab wann, welche Lebensmittel, Allergene, Stufenplan, Breifrei oder Brei) und suchen einen verlässlichen Plan über mehrere Monate.",
+    "target_group": "Eltern von Säuglingen im Alter von ca. 4 bis 12 Monaten",
+    "business_model": "In-App-Käufe und Pakete laut Sensor Tower zwischen 19,99 und 99,99 $ je Produkt; Paywall über Adapty.",
+    "traction_evidence": "Sensor Tower (App Store, USA): zuletzt 50.000 bis 100.000 Downloads und 500.000 bis 1 Mio. $ Umsatz pro Monat (geschätzt). Adapty: ca. 500.000 $/Monat und 100.000 Downloads/Monat. AppBrain (Google Play): 1,8 Mio. Downloads gesamt, 34.000 in den letzten 30 Tagen. Umsatzzahlen sind Schätzungen und nicht geprüft. Kein TikTok-Bezug gefunden.",
+    "why_not_in_de": "NICHT GEPRÜFT: DE-Konkurrenz nicht gesucht (Suchbudget). Mögliche DE-Besonderheit, NUR HYPOTHESE und nicht belegt: deutsche Empfehlungen (z. B. DGE-Beikostempfehlungen) und Allergen-Regeln. Vor dem Red Team prüfen.",
+    "sources": [
+      "https://app.sensortower.com/overview/1564189151?country=US",
+      "https://adapty.io/paywall-library/solid-starts-baby-first-foods/",
+      "https://appsprint.app/solid-starts-monthly-recurring-revenue",
+      "https://www.appbrain.com/app/solid-starts-baby-food-app/com.digitas.solidstarts"
+    ]
+  },
+  {
+    "name": "Katzen-Training und Verhaltens-Coach (Meowz-Klon für DE)",
+    "original_apps": ["Meowz: Cat Training & Pet care"],
+    "origin_markets": ["unklar (Herkunftsmarkt nicht geprüft; Store-Listing im Google Play)"],
+    "problem": "Katzenhalter wollen Stubenreinheit, Kratzen, Beißen und Zusammenleben mit Katzen trainieren und suchen dafür kurze, konkrete Anleitungen.",
+    "target_group": "Katzenhalter, vor allem Erstkatzen und Halter von Tieren aus dem Tierschutz",
+    "business_model": "Abo oder Einmalkauf für Trainingskurse (Preise nicht ermittelt).",
+    "traction_evidence": "SCHWACH: Meowz ca. 50.000 Installationen gesamt (AppstoreSpy, Zeitpunkt nicht angegeben), kein Umsatzwert. Für Katzen-Themen allgemein: Sensor Tower Q4 2025 meldet für die Katzen-Spiel-App My Cat eine Wochen-Umsatz von 53.000 $ und Downloads von 22.000 auf 80.000 pro Woche. Das ist ein Spiel, kein Training. Die Katzen-Spiel-App I Am Cat war auf TikTok populär (Substack, Schätzung). Kein Beleg für Katzentraining-Umsatz gefunden.",
+    "why_not_in_de": "NICHT GEPRÜFT: DE-Konkurrenz nicht gesucht (Suchbudget). Schwache Traktion im Ausland macht den Fall ohnehin dünn.",
+    "sources": [
+      "https://appstorespy.com/android-google-play/meowz.app-trends-revenue-statistics-downloads-ratings",
+      "https://sensortower.com/blog/2025-q4-unified-top-5-virtual-pet-revenue-us-62f83d1bf5dff39390bc09c4",
+      "https://felixbraberg.substack.com/p/from-vr-meme-to-mobile-empire-how-7d0"
+    ]
+  },
+  {
+    "name": "Kinder-Taschengeld- und Ämtli-App (Greenlight-Klon, GRENZFALL)",
+    "original_apps": ["Greenlight: For Families (Google Play me.greenlight)", "BusyKid"],
+    "origin_markets": ["USA"],
+    "problem": "Eltern wollen Taschengeld, Aufgaben (Ämtli) und Sparziele von Kindern ohne Bargeldchaos und mit Lerneffekt verwalten.",
+    "target_group": "Eltern von Kindern zwischen 6 und 14 Jahren",
+    "business_model": "Abo. Greenlight Core laut Google-Play-Listing 5,99 $/Monat, höhere Stufen bis 14,98 $/Monat. BusyKid laut Vergleich 48 $/Jahr. Preise laut Sekundärquellen teils widersprüchlich.",
+    "traction_evidence": "Greenlight Google Play: 1 Mio.+ Downloads. Greenlight-Eigenangabe: 6,7 Mio. Nutzer und 213 Mio. $ Taschengeld ausgezahlt (nicht unabhängig geprüft). App Store Greenlight 4,8 bei ca. 490.000 Bewertungen. BusyKid App Store 3,4 bei 1.500 Bewertungen (laut Greenlight-Vergleich). Kein Umsatz-Beleg von Dritten.",
+    "why_not_in_de": "GRENZFALL, Scout empfiehlt den Ausschluss: Die KNAX-Taschengeld-App der Sparkassen ist kostenlos, braucht kein eigenes Konto und kein Kinder-Smartphone (laut Anbieter und giga.de). Eine Bewertung von KNAX wurde nicht geprüft. Banken-Gratisangebote sind laut Auftrag der häufigste Scheiterungsgrund. Volksbank-Kinderkonten laufen über die Banking-App. Finalino (9,99 EUR/Jahr) ist ein Drittanbieter-Tracker, nicht geprüft. Red Team soll entscheiden.",
+    "sources": [
+      "https://play.google.com/store/apps/details?id=me.greenlight&hl=en",
+      "https://greenlight.com/busykid-vs-greenlight",
+      "https://www.knax.de/die-knax-taschengeld-app.html",
+      "https://giga.de/tech/taschengeld-app-der-sparkasse-das-kann-die-kostenlose-knax-app-fuer-kinder--01KP8C3DABEZTBRTT9K5HYG081",
+      "https://www.neuebanken.de/taschengeld-per-app/"
+    ]
+  },
+  {
+    "name": "Hunde-Sachkundenachweis-Trainer nach Bundesland (Hundeführerschein-Vorbereitung, GRENZFALL)",
+    "original_apps": ["keine ausländische Vorlage gefunden"],
+    "origin_markets": ["DE"],
+    "problem": "Hundehalter in Pflichtländern müssen einen Sachkundenachweis erbringen. Die Regeln und Fragenkataloge hängen vom Bundesland ab (z. B. NRW LHundG mit 20/40-Regel, Niedersachsen NHundG § 3, Berlin BlnHundeG, Bremen BremHundeG ab Juli 2026 laut Anbieter) und sind schwer durchschaubar.",
+    "target_group": "Hundehalter in Bundesländern mit Sachkundepflicht, vor allem Neuhalter und Halter großer oder gelisteter Hunde",
+    "business_model": "Einmalkauf oder Abo für Lernmodul und Probeprüfung. Ein Anbieter nennt einmalig 9,99 EUR (hundefuehrerschein24.de).",
+    "traction_evidence": "KEIN BELEG: Kein Download-, Umsatz- oder Ranking-Wert gefunden. Die Traktion im Ausland fehlt ganz, weil die Idee DE-eigen ist. Die Anbieter (Stand 2026) sind Wolfi (wolfi.app), Hundeführerschein24 (hundefuehrerschein24.de) und Hundekunde (hundekunde.app); ihre Downloads und Bewertungen wurden nicht geprüft.",
+    "why_not_in_de": "Drei DE-Anbieter existieren bereits (Wolfi, Hundeführerschein24, Hundekunde). Ihre Stärke ist nicht geprüft. Die Prüfung muss bei einer anerkannten Stelle unter Aufsicht stattfinden, die App ist nur Vorbereitung. Der Fall ist eine echte DE-Besonderheit, aber ohne Beleg aus dem Ausland. Red Team soll entscheiden, ob er trotzdem bleibt.",
+    "sources": [
+      "https://www.hundefuehrerschein24.de/blog/hundefuehrerschein-app-pruefungsvorbereitung-2026",
+      "https://wolfi.app/pruefung",
+      "https://hundekunde.app/sachkundenachweis-niedersachsen",
+      "https://hundekunde.app/bremen"
+    ]
+  }
+]

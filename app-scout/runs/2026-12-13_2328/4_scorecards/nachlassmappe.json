@@ -1,0 +1,61 @@
+{
+  "name": "nachlassmappe",
+  "one_liner": "Die digitale Notfall- und Vorsorgemappe, in der Angehörige im Ernstfall alles finden: geführte Checkliste, verschlüsselter Tresor und Notfallzugang für Vertrauenspersonen, ohne Rechtsberatung.",
+  "scores": {
+    "problem_severity": {"score": 7, "reasoning": "Problem gut belegt: nur 35 % haben ein Testament, unter 50-Jährigen haben nur 12-14 % Vollmacht bzw. Patientenverfügung, nur 16 % haben den digitalen Nachlass vollständig geregelt (Bitkom 2023), rund 1 Mio. Sterbefälle pro Jahr. Passwörter gelten als Hauptproblem für Angehörige. Aber: Es fehlen Berichte über konkrete Erfahrungen Hinterbliebener, das Problem ist einmalig statt häufig wiederkehrend, und die Umfragen stammen von interessierten Anbietern."},
+    "demand_de": {"score": 4, "reasoning": "Latenter Bedarf plausibel (6,8 Mio. Einträge im Vorsorgeregister, 70 % nennen das Thema, nur 32 % haben es geregelt). Aber kein Suchvolumen, keine Google-Trends-Daten, keine Nutzerzahlen irgendeines Anbieters, und kostenlose Alternativen (Verbraucherzentralen, test.de, Justizministerium, Uniklinik-Notfallmappen) decken den Kernnutzen ab. Belegte Nachfrage nach einer bezahlten App fehlt."},
+    "competition_gap": {"score": 4, "reasoning": "Kein deutscher Trust-&-Will-Äquivalent belegt, aber es gibt direkte Konkurrenz: Mein Vorsorge-Center (kostenlose App mit Tresor), Parata Notfallordner (9,99 EUR), Patientenverfügungplus (24,90 EUR/Jahr), Afilio (29-72 EUR/Jahr, Trustpilot 4,4), DigitalWill im App Store, dazu Behörden und Vorlagenportale und die Plattformfunktionen von Google und Apple. Die Lücke ist nur möglich, nicht bewiesen; Recherche war flach (8 Suchen, keine Seitenaufrufe)."},
+    "monetization": {"score": 4, "reasoning": "Belegte deutsche Preisanker liegen niedrig: 9,99 EUR einmalig, 24,90-48 EUR/Jahr, Sets 5-17 EUR. Zahlungsbereitschaft nur für Tresor, Erinnerungen und Notfallzugang plausibel, nicht belegt. Vorsorge wird meist einmalig erledigt, Abo-Retention unklar. B2B2C (Versicherer, Bestatter) ist reine Hypothese ohne Beleg und für einen Solo-Gründer langsam."},
+    "vibe_codability": {"score": 7, "reasoning": "Checkliste, Vorlagen, Dokumentenablage, Erinnerungen, PDF-Export und Notfallkontakt sind laut Recherche in 2-6 Wochen machbar (Supabase, Stripe). Abzug für 2-Wochen-Ziel: clientseitige Verschlüsselung mit Schlüsselwiederherstellung für Erben, Totmannschalter-Logik und nötiges Sicherheitsreview sind riskant; ein Tresor mit sensiblen Daten verlangt mehr als Vibe-Coding."},
+    "organic_growth": {"score": 4, "reasoning": "SEO rund um Vorsorgevollmacht und Patientenverfügung ist plausibel, aber Suchvolumen ungeprüft und die SERPs werden von Behörden, Verbraucherzentralen und Vorlagenportalen besetzt. Empfehlung durch Erben kommt erst nach dem Todesfall; Viralität über eingeladene Notfallkontakte ist ein schwacher Hebel. Vertrauensthema erschwert Creator-Marketing. Bestatter und Hospizvereine als Kanal unbelegt."},
+    "regulatory_ease": {"score": 4, "reasoning": "Vorlagen und Organisation sind laut Recherche RDG-unkritisch, individuelle Empfehlungen oder generierte Einzeltexte jedoch heikel (BGH 2021 zu Vertragsgenerator nur als Schlagzeile geprüft). Dazu DSGVO Art. 9 (Gesundheitsdaten, Einwilligung), EU-Hosting, AVV, Löschkonzept, Formvorschriften (digital keine Gültigkeit suggerieren), anwaltliche Prüfung der Inhalte vor Launch nötig, und das Haftungs- und Vertrauensrisiko bei Passwörtern."},
+    "timing": {"score": 5, "reasoning": "Digitaler Nachlass ist ein wachsendes Thema und das Vorsorgeregister wächst (6,06 Mio. Ende 2023, über 6,8 Mio. Ende 2025), Sterbefälle stabil bei rund 1 Mio. und hohe Erbschaftsvolumina. Es gibt aber keinen belegten akuten Auslöser oder Trendschub, Vorsorgequoten sinken teils (Testament 39 % auf 35 %), und Plattformanbieter bauen eigene Nachlassfunktionen."}
+  },
+  "german_competitors": [
+    "Mein Vorsorge-Center (CONVELA) – kostenlose iOS-App mit Tresor, Vollmachten und Vorlagen; direkter Preisdruck, Nutzerzahlen unbekannt",
+    "Parata Notfallordner (Priotecs) – Basis kostenlos, 9,99 EUR einmalig, Cloud 1,99 EUR/Monat; nahes Produkt zum MVP",
+    "Patientenverfügungplus – 24,90-39,90 EUR/Jahr; zeigt Abo-Preisniveau",
+    "Afilio – Berliner Vorsorge- und Pflegeplattform, 29-72 EUR/Jahr, Trustpilot ca. 4,4; etablierter, aber mit Versicherungsvermittlung",
+    "DigitalWill (CircleIt) – im deutschen App Store, Details ungeprüft",
+    "Verbraucherzentralen, test.de, Bayerisches Justizministerium – kostenlose Vorlagen und Kontenlisten; setzen den Preisanker nahe null",
+    "Google Inaktivitätsmanager / Apple Nachlasskontakt – Plattformfunktionen für den digitalen Teil",
+    "Zentrales Vorsorgeregister – ca. 20-23 EUR einmalig, rechtlich relevante Registrierung, ergänzt eher als dass es konkurriert"
+  ],
+  "pricing_hypothesis": "Freemium: Checkliste kostenlos; Plus 24,90 EUR/Jahr (Abo mit Erinnerungen und Notfallzugang), alternativ Einmalkauf 19,90-29,90 EUR; Familien-Tresor 39,90 EUR/Jahr. Orientiert an Patientenverfügungplus und Parata, ohne eigenen Zahlungsbereitschaftsbeleg.",
+  "revenue_potential": "Spekulativ, Recherche nennt keine Nutzerzahlen. Annahme: 12 Monate ohne Werbebudget, 4.000-8.000 Free-Nutzer über SEO und Empfehlungen, 2-4 % Conversion = 80-320 zahlende Nutzer x ca. 25 EUR/Jahr = ca. 2.000-8.000 EUR Jahresumsatz, d. h. unter 700 EUR MRR. B2B2C-Upside (Versicherer, Bestatter) ist unbelegt und braucht Pilotgespräche.",
+  "mvp_scope": [
+    "Geführte Vorsorge-Checkliste (Vollmacht, Patientenverfügung, Konten, Versicherungen, digitale Konten) mit Fortschrittsanzeige",
+    "Kuratierte, anwaltlich geprüfte Vorlagen und Verweise auf kostenlose offizielle Formulare, mit Hinweis auf Unterschrift und Notar, keine Rechtsberatung",
+    "Dokumentenablage mit clientseitiger Verschlüsselung, Schlüssel beim Nutzer",
+    "Notfallkontakte mit gestuftem Zugang und Einladung per Link",
+    "Erinnerungen (jährliche Aktualisierung) per E-Mail",
+    "PDF-Export als Notfallmappe zum Ausdrucken",
+    "Stripe-Bezahlung für Plus"
+  ],
+  "tech_stack": "Next.js/React (PWA), Supabase (EU-Region, Auth, Storage, Postgres mit RLS), clientseitige Verschlüsselung per WebCrypto, Stripe, Resend für E-Mail, PDF-Erzeugung serverseitig.",
+  "growth_channels": [
+    "SEO-Ratgeberseiten zu Vorsorgevollmacht, Patientenverfügung, Notfallordner, digitaler Nachlass (Suchvolumen erst prüfen)",
+    "Kostenlose Checkliste und PDF-Notfallmappe als Lead-Magnet mit E-Mail-Anmeldung",
+    "Einladungen von Notfallkontakten in die App",
+    "Kooperation mit Bestattern und Hospizvereinen (unbelegt, erst testen)",
+    "Beiträge in Foren und Communities zu Todesfall-Bürokratie, z. B. Finanztip-Forum"
+  ],
+  "kill_risks": [
+    "Kostenlose, behördliche Alternativen und kostenlose Konkurrenz-App (Mein Vorsorge-Center) drücken die Zahlungsbereitschaft",
+    "Vorsorge ist ein einmaliges Ereignis, daher schwache Abo-Retention",
+    "Vertrauensproblem: Verbraucherzentrale rät, Passwörter nicht an kommerzielle Anbieter zu geben; ein Solo-Gründer ohne Marke hat Glaubwürdigkeitsnachteil",
+    "Sicherheits- und Haftungsrisiko bei sensiblen Daten und Datenleck oder Schlüsselverlust",
+    "RDG-Abgrenzung und DSGVO Art. 9 verursachen Rechts- und Kostenaufwand vor dem Launch",
+    "SEO-SERPs von Behörden und Vorlagenportalen besetzt, kein bezahlter Kanal",
+    "Plattformfunktionen von Google und Apple decken den digitalen Teil ab"
+  ],
+  "open_questions": [
+    "Wie hoch ist das Suchvolumen für Vorsorgevollmacht Vorlage, Notfallordner, digitaler Nachlass (Google Trends, Keyword-Planer)?",
+    "Zahlen Nutzer überhaupt über 10-25 EUR für einen Tresor, wenn Vorlagen kostenlos sind (Fake-Door- oder Wartelistentest)?",
+    "Wie viele Nutzer und welche Bewertungen haben Mein Vorsorge-Center, Parata und Afilio tatsächlich?",
+    "Was kostet anwaltliche Prüfung der Inhalte und wie wird die RDG-Grenze konkret gezogen?",
+    "Gibt es Interesse bei Bestattern, Versicherern oder Banken an einer B2B2C-Lizenz?",
+    "Wie lassen sich Schlüsselwiederherstellung für Erben und Notfallzugang sicher und einfach lösen?"
+  ],
+  "confidence": "niedrig"
+}

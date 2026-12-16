@@ -1,0 +1,45 @@
+[
+ {
+  "id": "entlastungsbetrag-tracker",
+  "name": "Entlastungsbetrag-Tracker",
+  "vorbild": [
+   "CareVault"
+  ],
+  "land": "Australien",
+  "problem": "Monatliche Entlastungsbeträge und Leistungsbudgets im Blick behalten",
+  "modell": "unbekannt",
+  "beleg": "App-Store-Listing, kein Rang belegt (schwach)",
+  "de_anker": "Entlastungsbetrag 131 €/Monat, Verfall am Jahresende, Erstattungsantrag",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Entlastungsbetrag DE-spezifisch, Tracker simpel, Zahlungswille gering."
+ },
+ {
+  "id": "pflegehilfsmittel-budget-tracker",
+  "name": "Pflegehilfsmittel-Budget-Tracker",
+  "vorbild": [
+   "Plan Tracker Portal"
+  ],
+  "land": "Australien",
+  "problem": "Budget für Pflegehilfsmittel und Eigenanteile je Kalendermonat nachhalten",
+  "modell": "unbekannt",
+  "beleg": "App-Store-Listing, kein Rang belegt (schwach)",
+  "de_anker": "Pflegehilfsmittel-Pauschale 42 €/Monat, Zuzahlung 10 % je Produkt",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Pflegehilfsmittel-Pauschale DE-spezifisch, Tracker simpel, Zahlung gering."
+ },
+ {
+  "id": "grundsteuer-einspruch-helfer",
+  "name": "Grundsteuer-Einspruch-Helfer",
+  "vorbild": [
+   "Ownwell",
+   "AppealFile"
+  ],
+  "land": "USA",
+  "problem": "Grundsteuerbescheid prüfen, Einspruchsfrist und Belege in einer Checkliste",
+  "modell": "Abo oder Einmalgebühr, Einspruch als Vorlage",
+  "beleg": "Ownwell 50 Mio $ Series B, 74 Mio $ gesamt (Inman, Feb 2026)",
+  "de_anker": "Grundsteuer-Feststellungsbescheid nach Reform, Einspruchsfrist 1 Monat",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Starker US-Beleg; DE-Reform bundeslandabhängig, Eigentümer zahlen eher"
+ }
+]

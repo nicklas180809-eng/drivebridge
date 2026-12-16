@@ -1,0 +1,88 @@
+{
+  "name": "Pflegebudget-Tracker",
+  "one_liner": "Die App, die pflegenden Angehörigen zeigt, welche Pflegekassen-Töpfe (Entlastungsbetrag, Pflegehilfsmittel, Verhinderungs-/Kurzzeitpflege) noch offen sind, wann sie verfallen und welche Belege für die Erstattung fehlen.",
+  "scores": {
+    "problem_severity": {
+      "score": 6,
+      "reasoning": "Das Problem ist real und finanziell spürbar: Laut AOK (2024) wird der Entlastungsbetrag nur zu ca. 55 % genutzt, und die Zielgruppe ist groß (4,9 Mio. Pflegebedürftige zu Hause, Destatis 2023). Das Ausmaß ist aber unsicher: Die VdK-Angabe von 12 Mrd. € ist sekundär und unklar abgegrenzt, die Angabe 'bis 80 %' ist unbelegt. Der Schmerzpunkt stützt sich auf Einzelfälle, Foren oder Gruppen wurden nicht gefunden. Das Problem tritt zudem eher episodisch auf (Fristen, Anträge) und weniger täglich."
+    },
+    "demand_de": {
+      "score": 5,
+      "reasoning": "Es gibt viel Ratgeberinhalt zu 'Entlastungsbetrag verfällt' (gegen-hartz.de, TK, Pflegewegweiser), also Informationsinteresse. Belegt ist aber keine Nachfrage nach einer App: Suchvolumen wurde nicht erhoben, es wurden keine Forenthreads gefunden, und die DiVa-Studie zeigt eher sporadische App-Nutzung durch Angehörige. Die Konkurrenz-Apps haben keine belegten Nutzerzahlen, deshalb ist die Nachfrage nur indirekt plausibel."
+    },
+    "competition_gap": {
+      "score": 4,
+      "reasoning": "Die Shortlist ging von keiner dedizierten DE-App aus, die Recherche widerlegt das teilweise: PflegePur Zuhause bietet einen dauerhaft kostenlosen §45b-Budget-Tracker, HomePflegies hat eine Budget-Funktion im Pflegekreis ab 0,90 €/Monat, und einfach pflegen, Pflegemio und sanus+ Care besetzen das Umfeld. Die DAK Pflege-App zeigt Leistungsübersicht und Checklisten, aber keinen belegten Kontostand. Die Lücke 'alle Töpfe plus Fristen plus Belege' bleibt plausibel, ist aber nicht belegt. Hinzu kommt das Risiko, dass Kassen Budgetübersichten nachrüsten."
+    },
+    "monetization": {
+      "score": 4,
+      "reasoning": "Der Abo-Korridor ist durch Wettbewerber belegt (einfach pflegen und PflegePur Navigator 9,99 €/Monat bzw. 99 €/Jahr, Pflegemio 59,99 €/Jahr, MeinPflegetagebuch 3,99 €/Monat), das spricht für Zahlungsbereitschaft bei breiteren Pflege-Apps. Ein reiner Budget-Tracker steht jedoch unter Preisdruck, weil PflegePur Zuhause ihn kostenlos anbietet. Die Zahlungsbereitschaft speziell für ein Budget-Tool ist unbelegt. Das Box-Provisionsmodell ist ungeklärt und rechtlich wie reputativ heikel, B2B an Pflegedienste ist nur eine Hypothese ohne Quelle."
+    },
+    "vibe_codability": {
+      "score": 7,
+      "reasoning": "Der MVP ist laut Einschätzung mit Expo, Supabase und Stripe in 2 bis 4 Wochen machbar (Budgetlogik, Fristen, Belegfotos, Erinnerungen). Das ist nicht extern belegt. Abzüge gibt es, weil die Budgetlogik je Pflegegrad und Bundesland korrekt und aktuell gehalten werden muss, weil keine Kassenanbindung existiert und alles manuell eingegeben wird, und weil Gesundheitsdaten sauber behandelt werden müssen."
+    },
+    "organic_growth": {
+      "score": 5,
+      "reasoning": "SEO-Potenzial ist plausibel: Begriffe wie 'Entlastungsbetrag', 'Verhinderungspflege beantragen' und 'Pflegebox 42 Euro' haben viel Ratgeberinhalt. Das bedeutet aber auch starke Konkurrenz durch etablierte Portale, und Suchvolumen und Rankbarkeit sind nicht geprüft. Facebook-Gruppen und Pflegestützpunkte sind nur Hypothesen. Für einen Solo-Gründer ohne Werbebudget ist ein Verfallsfristen-Rechner als Lead-Magnet denkbar, aber unbewiesen."
+    },
+    "regulatory_ease": {
+      "score": 6,
+      "reasoning": "Eine Lizenz ist nicht nötig. Fristen-Tracking und Formularhilfe sind laut Einschätzung RDG-unkritisch, solange keine individuellen Anspruchsaussagen erfolgen. Ein Medizinprodukt liegt bei reiner Budget- und Dokumentenverwaltung vermutlich nicht vor. Pflegedaten sind Gesundheitsdaten nach DSGVO Art. 9 und erfordern eine zweckgebundene Einwilligung, Hosting und Datenschutzkonzept. Die rechtlichen Punkte sind nur eingeschätzt, nicht anwaltlich geprüft, und die Anerkennung von Angeboten nach § 45a unterscheidet sich je Bundesland."
+    },
+    "timing": {
+      "score": 4,
+      "reasoning": "Die Beträge für 2026 sind bestätigt, und der gemeinsame Jahresbetrag von 3.539 € seit 07/2025 macht die Töpfe unübersichtlicher, was für ein Bündelungstool spricht. Die für 2027 laut Sekundärquellen geplante Reform (Entlastungsbetrag bei Pflegegrad 1 entfällt, Sozialraumbudget 175 € ab Pflegegrad 2) könnte die Produktlogik ändern und ist ungeprüft. Gleichzeitig ist der Markt mit mehreren Pflege-Apps schon in Bewegung. Ein klarer 'Warum jetzt'-Beleg fehlt."
+    }
+  },
+  "german_competitors": [
+    "PflegePur Zuhause – kostenloser §45b-Budget-Tracker, direktester Wettbewerber und Preisanker",
+    "HomePflegies – Pflegekreis mit Budget-Funktion ab 0,90 €/Person/Monat",
+    "einfach pflegen – Angehörigen-App, 9,99 €/Monat bzw. 99 €/Jahr, Fokus Pflegeorganisation",
+    "PflegePur Navigator – Premium 9,99 €/Monat, breiteres Modulangebot",
+    "Pflegemio – Familien-Abo 59,99 €/Jahr",
+    "sanus+ Care – 13,99 €/Monat, an Pflegebox gekoppelt, bis Ende 2026 kostenlos",
+    "MeinPflegetagebuch – Kern kostenlos, Premium 3,99 €/Monat, Fokus Dokumentation",
+    "DAK Pflege-App – Leistungsübersicht und Checklisten, Kontostand nicht belegt, Kassenbindung",
+    "fabel – Aufgaben, Erinnerungen, Antragsvorlagen, kein Budget-Tracker",
+    "pflegetipp – Pflegehilfsmittel bestellen und Kostenübernahme einreichen, nicht Entlastungsbetrag",
+    "BARMER Pflegekompass, Box4Pflege – laut Schnellcheck übernommen, nicht geprüft"
+  ],
+  "pricing_hypothesis": "Freemium: Basis-Budgetübersicht mit Fristen-Erinnerung kostenlos (wegen kostenlosem Wettbewerber), Premium (Belege, Mehrpersonen-Zugriff, Antragshilfe) 3,99 bis 5,99 €/Monat bzw. ca. 39 bis 49 €/Jahr, Familienzugang inklusive. B2B-Lizenz für Pflegedienste nur als spätere Hypothese.",
+  "revenue_potential": "Grobe Schätzung nach 12 Monaten: 5.000 Nutzer (organisch, optimistisch) x 4 % Conversion = 200 zahlende x ca. 45 €/Jahr = ca. 9.000 € Jahresumsatz bzw. ca. 750 €/Monat. Alle Annahmen (Nutzerzahl, Conversion, Preis) sind nicht belegt, Preise orientieren sich nur an Wettbewerbern. Realistisch eher Nebenprojekt als tragfähiges Einkommen, solange kein B2B-Kanal funktioniert.",
+  "mvp_scope": [
+    "Profil mit Pflegegrad und Bundesland, automatische Budgetberechnung (Entlastungsbetrag, Pflegehilfsmittel-Pauschale, gemeinsamer Jahresbetrag)",
+    "Dashboard mit Restbetrag je Topf, Ansparstand und Verfallsdatum",
+    "Erinnerungen vor Fristen (30. Juni, Jahresende) per Push und E-Mail",
+    "Belegerfassung per Foto mit Zuordnung zu einem Topf und Erstattungsstatus (eingereicht, erstattet)",
+    "Link und Export zu Kassenformularen (z. B. AOK-Antrag), ohne Rechtsberatung",
+    "Familienzugang für mehrere Angehörige",
+    "Kostenloser Verfallsrechner als Web-Lead-Magnet"
+  ],
+  "tech_stack": "Expo (React Native) für iOS und Android, Supabase (Postgres, Auth, Storage, EU-Region) für Backend und Belegfotos, Stripe bzw. In-App-Käufe für Abos, einfache Next.js-Landingpage mit Rechner für SEO. Budgetregeln als konfigurierbare Datentabelle, damit Reformen ohne App-Update eingepflegt werden können.",
+  "growth_channels": [
+    "SEO-Rechner und Ratgeberseiten zu 'Entlastungsbetrag verfällt', 'Verhinderungspflege beantragen', 'Pflegebox 42 Euro'",
+    "Facebook-Gruppen für pflegende Angehörige (Mehrwert-Beiträge statt Werbung)",
+    "Pflegestützpunkte und Pflegeberatung als Empfehlungsstellen",
+    "Instagram und TikTok mit Pflege-Creatorn",
+    "App-Store-Optimierung für 'Pflege Budget' und 'Entlastungsbetrag'"
+  ],
+  "kill_risks": [
+    "Kostenloser Budget-Tracker von PflegePur Zuhause und weitere Apps mit Budget-Funktion drücken Preis und Differenzierung",
+    "Pflegereform 2027 (Wegfall Entlastungsbetrag bei Pflegegrad 1, Sozialraumbudget) könnte die Produktlogik entwerten, bisher nur über Sekundärquellen belegt",
+    "Kassen rüsten Budgetübersichten in ihren Apps nach und haben die Daten direkt",
+    "Zahlungsbereitschaft für ein reines Budget-Tool ist unbelegt, Nutzung durch Angehörige tendenziell sporadisch",
+    "Manuelle Eingabe ohne Kassenanbindung: Nutzer pflegen Daten nicht dauerhaft, Retention gering",
+    "Falsche Budgetangaben je Pflegegrad oder Bundesland können zu Haftungs- und Reputationsproblemen führen (RDG-Grenze, Gesundheitsdaten nach DSGVO Art. 9)"
+  ],
+  "open_questions": [
+    "Wie weit geht der Funktionsumfang von PflegePur Zuhause und HomePflegies tatsächlich (Verfallsfristen, Belege, Mehrtopf)? Store-Rezensionen und Nutzerzahlen prüfen",
+    "Was genau sieht die Pflegereform 2027 vor, und wann wird sie wirksam? Primärquelle prüfen",
+    "Wie hoch ist das Suchvolumen für 'Entlastungsbetrag', 'Verhinderungspflege' und verwandte Begriffe, und wer rankt dort?",
+    "Zeigen die DAK Pflege-App, TK und BARMER tatsächlich keine Budgetstände?",
+    "Sind pflegende Angehörige bereit, für ein Budget-Tool zu zahlen, oder nur für ein breiteres Pflegepaket? Kurztest per Landingpage oder Interviews",
+    "Wie groß ist die tatsächliche Verfallsquote (12 Mrd. € VdK gegenüber 45 % ungenutzt laut AOK), und ist die VdK-Studie auffindbar?",
+    "Gibt es einen validen B2B-Kanal (Pflegedienste, Pflegestützpunkte, Kassen)?"
+  ],
+  "confidence": "niedrig"
+}

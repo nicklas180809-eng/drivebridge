@@ -1,0 +1,90 @@
+[
+  {
+    "name": "ZyklusFit DE: Training und Essen nach Zyklusphase",
+    "original_apps": ["28 (Twenty-Eight)", "CycleFit: PCOS Period Tracker", "Nyra"],
+    "origin_markets": ["USA", "UK", "global (App Store / Google Play)"],
+    "problem": "Frauen wollen Training und Ernährung an ihrem Zyklus ausrichten, finden aber vor allem englischsprachige Apps mit Abo-Mauer.",
+    "target_group": "Frauen 20-40, Freizeitsportlerinnen, TikTok-affin",
+    "business_model": "Freemium mit Jahres-Abo (Vorbild: 28, Clue Plus)",
+    "traction_evidence": "#CycleSyncing rund 125 Mio. TikTok-Tags, +153 % YoY (Glossy, Datum unklar). 28 wird von Peter Thiel finanziert (Glossy). Clue: 1 Mio. zahlende Abos (Presse, Mai 2025). Keine app-spezifischen Download-Zahlen gefunden.",
+    "why_not_in_de": "Teilweise besetzt: Lunaletics (kostenlos, zyklusbasiertes Calisthenics, ohne Ernährung), qalcha (nur iPhone, Trainingspläne), Clue (Tracking, Ernährungsartikel). Lücke: keine deutschsprachige App gefunden, die Training UND Ernährung nach Phase verbindet (nur ein Suchlauf). Fachlich umstritten: Dr. Katharine Lee (Tulane) sieht keine überzeugenden Belege für Cycle Syncing (aponet/Pharmazeutische Zeitung, Okt. 2026); Gynäkologin rät zuerst zu ausgewogener Basisernährung.",
+    "sources": [
+      "https://apps.apple.com/app/id6443715544",
+      "https://www.glossy.co/beauty/is-cycle-syncing-wellnesss-next-frontier/",
+      "https://graziamagazine.com/us/articles/how-the-28-app-is-providing-a-wellness-compass-to-cycle-synching-and-optimizing-womens-health/",
+      "https://www.aap.com.au/aapreleases/globenewswire1001098214/",
+      "https://apps.apple.com/de/app/lunaletics-zyklus-fitness/id6744465014",
+      "https://apps.apple.com/de/app/qalcha/id6670239372",
+      "https://www.aponet.de/artikel/sport-und-ernaehrung-an-den-zyklus-anpassen-was-die-forschung-sagt-34041",
+      "https://web.de/magazine/gesundheit/essen-zyklusphasen-aerztin-42385320"
+    ]
+  },
+  {
+    "name": "PCOS-Alltag DE: Ernährung und Training mit deutschen Lebensmitteln",
+    "original_apps": ["Cysterhood: PCOS Weight Loss", "PCOS App (Caitlin Johnson, RD)", "CycleFit: PCOS Period Tracker"],
+    "origin_markets": ["USA", "global (App Store)"],
+    "problem": "PCOS-Betroffene brauchen alltagstaugliche Ernährungs- und Trainingspläne. Die Vorbilder sind englisch, nutzen US-Lebensmittel und setzen auf Abos.",
+    "target_group": "Frauen mit PCOS-Diagnose, 18-35",
+    "business_model": "Abo (PCOS App: PCOS+ ab 11,99 EUR/Monat); Kassenkooperation denkbar, nicht geprüft",
+    "traction_evidence": "Keine Download- oder Umsatzzahlen gefunden, nur App-Store-Präsenz. Schwacher Beleg.",
+    "why_not_in_de": "Deutschsprachige Inhalte nur als Ratgeber (Utopia). Keine deutsche PCOS-App mit Rezepten oder deutschen Lebensmitteln gefunden (nur ein Suchlauf). Kassenangebote zu PCOS nicht geprüft (Suchlimit). Medizinprodukt-Grenze: Versprechen wie 'verbessert PCOS-Symptome' können eine Zweckbestimmung als Medizinprodukt auslösen (MDR); reine Ernährungsinformation eher nicht.",
+    "sources": [
+      "https://apps.apple.com/es/app/cyclefit-pcos-period-tracker/id6752703979?l=en-GB",
+      "https://apps.apple.com/us/app/id1638723168",
+      "https://utopia.de/ratgeber/ernaehrung-bei-pocs-so-kann-dir-eine-gesunde-ernaehrung-helfen_751273/",
+      "https://play.google.com/store/apps/details?id=com.nyra"
+    ]
+  },
+  {
+    "name": "Wechseljahre-Trainingscoach DE (Kraft, Gehen, Ernährung)",
+    "original_apps": ["Balance (Menopause & Hormones, UK)", "Pvolve", "Sweat"],
+    "origin_markets": ["UK", "USA"],
+    "problem": "Wechseljahresbeschwerden (Kraftverlust, Schlaf, Hormonbauch) treiben Frauen zu konkreten Bewegungs- und Ernährungsplänen.",
+    "target_group": "Frauen 45-60",
+    "business_model": "Freemium mit Premium-Abo (Balance+: laut App Store ca. 49,99 USD/Jahr)",
+    "traction_evidence": "Balance: App Store 4,7 Sterne bei 973 Bewertungen (Stand Suche). Similarweb: Rang #718 Health & Fitness in DE (Datum unklar). Sweat: Umsatz 99 Mio. USD 2023 laut Blogpost, Similarweb Unternehmensumsatz 75-100 Mio. USD.",
+    "why_not_in_de": "Stark besetzt, schwache Kandidatur: Frieda (Rezept-Freischaltung), femfeel (teils Kassenübernahme), FEMNA Care (KKH, Mobil Krankenkasse, AOK Bayern: kostenlos), hermaid, Menosity, Evela Health (DAK). Kassenangebote sind hier der Hauptgrund für Scheitern. Eine Lücke bleibt nur bei der Kombination Training plus Ernährung, nicht beim Symptom-Coaching.",
+    "sources": [
+      "https://apps.apple.com/app/id1503345959",
+      "https://similarweb.com/app/google/com.balance_app.app/germany",
+      "https://apps.apple.com/de/app/frieda-die-wechseljahres-app/id6550913920",
+      "https://apps.apple.com/de/app/femfeel-die-wechseljahre-app/id1640058077?l=en-GB",
+      "https://www.kkh.de/leistungen/familie-kind/frauengesundheit/femna-care",
+      "https://www.dak.de/dak/leistungen/online-coachings/evela-health_170082",
+      "https://apps.apple.com/de/app/hermaid-wechseljahre-companion/id6742313604",
+      "https://www.techaheadcorp.com/blog/how-the-sweat-app-conquered-fitness-with-100-million-in-revenue/"
+    ]
+  },
+  {
+    "name": "Hot-Girl-Walk- und Pilates-Challenge fuer Frauen (30 Tage, Community)",
+    "original_apps": ["Sweat", "Pvolve", "28 (Challenge-Format)"],
+    "origin_markets": ["USA"],
+    "problem": "Niedrigschwellige tägliche Bewegung als Challenge mit sozialem Druck und Community; Einsteigerinnen brauchen einen klaren Plan.",
+    "target_group": "Frauen 25-45, Einsteigerinnen",
+    "business_model": "Freemium-Abo; Challenge als Viral-Hebel",
+    "traction_evidence": "Sweat: App-Store-Schaetzung ca. 3,1 Mio. Installs und 61,4k Bewertungen (AppGoblin, unsicher); Unternehmensumsatz 75-100 Mio. USD (Similarweb). Pvolve: Umsatz vor allem mit Hardware; App-Schaetzung 445,9k Installs (AppGoblin).",
+    "why_not_in_de": "NICHT GEPRUEFT: Suchlimit erreicht, keine separate deutsche Konkurrenzsuche. Deutsche Fitness-Apps fuer Frauen existieren (z. B. Gymky, MCI, Wild.AI im DE-Store), Deckung unbekannt. Das Format ist global und hat keine erkennbare deutsche Besonderheit; der Auftrag verlangt aber genau eine solche. Wahrscheinlich schwacher Kandidat, im Red Team pruefen.",
+    "sources": [
+      "https://appgoblin.info/apps/1049234587",
+      "https://www.similarweb.com/company/sweat.com",
+      "https://www.similarweb.com/company/pvolve.com",
+      "https://appgoblin.info/apps/com.pvolve.my",
+      "https://apps.apple.com/DE/app/id6470682855"
+    ]
+  },
+  {
+    "name": "Zyklus-Essensplan mit Einkaufsliste fuer dm, Rewe, Lidl",
+    "original_apps": ["Clue (Berlin) als Referenz", "Nyra", "Cycle-Syncing-Diet-Apps (App Store)"],
+    "origin_markets": ["global"],
+    "problem": "Phasenbasierte Ernährung scheitert im Alltag, wenn Rezepte und Einkaufslisten nicht zu deutschen Supermärkten und Lebensmitteln passen.",
+    "target_group": "Frauen 25-40 mit Zyklusbeschwerden, Berufstätige",
+    "business_model": "Abo; optional Rezeptpakete oder Einkaufslisten-Funktion",
+    "traction_evidence": "Keine Zahl fuer eine Einkaufsfunktion gefunden. Nur indirekter Markt-Beleg: Clue Umsatz rund 10,9 Mio. EUR (Deutsche Startups, Jan. 2026, Geschäftsjahr unklar), 11 Mio. Nutzer laut Unternehmensangabe. Schwacher Beleg.",
+    "why_not_in_de": "Clue (Berlin) deckt Tracking breit ab; eine Einkaufs- oder Rezeptfunktion bei Clue wurde nicht geprüft. Hohe Konkurrenz durch Clue. Die Lücke liegt vermutlich bei lokalen Lebensmitteln, nicht beim Konzept: Red Team pruefen.",
+    "sources": [
+      "https://www.deutsche-startups.de/2026/01/27/clue-anthropia-ventures-1komma5-mannheim/",
+      "https://www.aap.com.au/aapreleases/globenewswire1001098214/",
+      "https://play.google.com/store/apps/details?id=com.nyra"
+    ]
+  }
+]

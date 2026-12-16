@@ -1,0 +1,49 @@
+[
+  {
+    "name": "Prayer Lock DE (Gebets-Bildschirmzeit-Sperre)",
+    "original_apps": ["Prayer Lock (prayer lock: christian focus), App Store id6744703926"],
+    "origin_markets": ["USA (englischsprachiger App Store)"],
+    "problem": "Ablenkende Apps werden gesperrt und lassen sich nur durch Gebet oder Bibelvers wieder freischalten.",
+    "target_group": "Christliche Nutzer, die ihre Handynutzung reduzieren und mehr beten wollen",
+    "business_model": "Auto-Abo: 49,99 USD/Jahr oder 9,99 USD/Woche (Stand laut Quelle, nicht aktuell geprüft)",
+    "traction_evidence": "Founder-reported (Mau Baron, Starter Story): 58k Downloads und 20k USD Monatsumsatz nach 6 Monaten; Dezember-Umsatz 21k USD (Vormonate 15k und 10k). Organisch über TikTok: 10.000 Views/Tag, 200-300 Downloads/Tag. Datum der Interviews nicht eindeutig; Umsatzzahl eines Drittanbieters (75k USD/Monat) liegt weit darüber und ist unzuverlässig. Quelle: starterstory.com/businesses/prayer-lock/sources und /monetization (Suchsnippets, nicht selbst aufgerufen). Hinweis: Eine Quelle nennt den Gründer 'Matt' statt Mau Baron.",
+    "why_not_in_de": "Unvollständig geprüft. Suche fand nur englischsprachige Listings (USA, AE, SE); keine deutsche Lokalisierung und keine deutschsprachige Konkurrenz-App im Suchergebnis gefunden. Ein gezielter DE-Store-Check (Titel, Lokalisierung, Konkurrenz 'Gebets-App Bildschirmzeit') steht noch aus.",
+    "tiktok_angle": "Vorher/Nachher-Reels: 'Ich habe mein Handy 24h gesperrt und musste erst beten'; kurze POV-Clips beim Sperr-Bildschirm, Bibelvers-Reaktion als Hook",
+    "sources": [
+      "https://www.starterstory.com/businesses/prayer-lock/sources",
+      "https://www.starterstory.com/businesses/prayer-lock/monetization",
+      "https://apps.apple.com/app/id6744703926"
+    ]
+  },
+  {
+    "name": "Creator-Growth-Helfer (Viral-Tool für TikTok/Reels)",
+    "original_apps": ["Private Enterprise (TrustMRR-Listing, Mobile-Kategorie)"],
+    "origin_markets": ["USA (laut TrustMRR-Listing, Herkunft nicht vollständig geprüft)"],
+    "problem": "Creator wissen nicht, wie sie auf TikTok und Reels viral gehen; die App liefert Hilfestellung dafür.",
+    "target_group": "Creator, Solo-Selbstständige und Marketer, die kurze Videos auf TikTok/Reels produzieren",
+    "business_model": "Abo (Preis nicht geprüft)",
+    "traction_evidence": "Self-reported (TrustMRR-Listing, Suchsnippet): gestartet Juni 2025, 20k USD MRR (244k ARR), 4.700+ zahlende Abonnenten, 327k+ Installs in 12 Monaten, profitabel ab Monat 2, selbstfinanziert; Listing-Stand (Datum) nicht sichtbar, Rang #3278. Quelle: trustmrr.com/startup/private-enterprise-48 (nur Suchsnippet, Seite nicht selbst aufgerufen; trustmrr.com war in dieser Sitzung nicht erreichbar).",
+    "why_not_in_de": "Teilweise geprüft. Deutsche Suche fand als Alternativen vor allem Apps wie 'Go Viral: AI Creator Assistant' (englische Ausrichtung im Snippet) und 'TrendTok Analytics' (DE-Store, Trend-Analyse statt Erstellungshilfe). Keine deutschsprachige App mit vergleichbarem Angebot gefunden, aber auch keine Prüfung der Lokalisierung von Private Enterprise selbst.",
+    "tiktok_angle": "Zeigt Creatorn konkret ein Hook-Template pro Nische; Reel 'Ich habe 30 Tage meinen Hook-Test gemacht' mit Ergebnis-Overlay",
+    "sources": [
+      "https://trustmrr.com/startup/private-enterprise-48",
+      "https://apps.apple.com/DE/app/id1550778062"
+    ]
+  },
+  {
+    "name": "Gesichtsanalyse-App (Looksmax, Face-Rating)",
+    "original_apps": ["Umax AI: Face Scan & Rate face (App Store id6478508605)"],
+    "origin_markets": ["USA (Gründer Blake Anderson, englischsprachiger Markt)"],
+    "problem": "Nutzer machen ein Selfie und erhalten eine KI-Analyse ihrer Gesichtsproportionen mit Verbesserungstipps.",
+    "target_group": "Männer, meist jung, die ihr Aussehen verbessern wollen (Looksmax-Community)",
+    "business_model": "Freemium: Basis-Analyse kostenlos, Umax Premium als Auto-Abo (ein Kündigungsguide nennt ca. 1,99 USD/Woche, eventuell veraltet)",
+    "traction_evidence": "Interview-/Podcast-Angaben, nicht verifiziert: Blake Anderson sagt im Whop-Interview 'Umax is still doing 350 to 400(k) a month'; Blog nennt 500k USD/Monat; Podcast-Listing nennt 3,5 Mio. Downloads. Datum der Aussagen nicht sichtbar. Quellen: whop.com/blog/looksmaxxing-blake-anderson/ und Podcast-Listing (hu.player.fm, Suchsnippets).",
+    "why_not_in_de": "Teilweise geprüft. Ähnlich benannte Apps (Umaxx, UMax AI, Ubermax) erschweren den Check; eine deutschsprachige Alternative wurde nicht gezielt gesucht. Ethik- und Store-Risiko (Altersfreigabe 17+, Körperbild-Themen) vor einem Bau klären.",
+    "tiktok_angle": "Vorher/Nachher-Selfie-Vergleich mit Score-Anzeige; 'Ich habe meinen Score in 30 Tagen verbessert'-Format mit Tipp-Overlay",
+    "sources": [
+      "https://whop.com/blog/looksmaxxing-blake-anderson/",
+      "https://apps.apple.com/app/id6478508605",
+      "https://hu.player.fm/series/emergent-behavior/why-paperclipmaxx-when-you-can-looksmaxx-with-blake-anderson"
+    ]
+  }
+]

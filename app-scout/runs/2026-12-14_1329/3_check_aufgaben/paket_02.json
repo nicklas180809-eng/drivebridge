@@ -1,0 +1,42 @@
+[
+ {
+  "id": "haushalts-app-gegen-mental-load",
+  "name": "Haushalts-App gegen Mental Load",
+  "vorbild": [
+   "MéliMélo"
+  ],
+  "land": "Frankreich",
+  "problem": "Aufgaben, Einkauf und Termine im Haushalt gemeinsam organisieren",
+  "modell": "unbekannt",
+  "beleg": "25.000 Nutzer seit Lancierung Ende 2025 (Lyon Capitale); Hinweis: 2 Gründer",
+  "de_hinweis": "FamilyWall, Cozi ähnlich; DE-Pendant unbekannt",
+  "triage_grund": "Mental-Load-Thema stark in DE-Social-Media; Vorbild kleiner Nutzerkreis"
+ },
+ {
+  "id": "malbuch-app-fur-erwachsene",
+  "name": "Malbuch-App für Erwachsene",
+  "vorbild": [
+   "Happy Color"
+  ],
+  "land": "Frankreich",
+  "problem": "Ausmalbilder nach Zahlen zur Entspannung am Abend",
+  "modell": "unbekannt (Kauf/Abo nicht geprüft)",
+  "beleg": "Platz 1 Apple App Store FR, Juli 2025 (Pixalate)",
+  "de_hinweis": "Malbuch-Apps allgemein bekannt; konkretes DE-Pendant unbekannt",
+  "triage_grund": "Einfach baubar und visuell; gutes Vorbild, DE-Lücke moderat"
+ },
+ {
+  "id": "prufungsvorbereitung-fur-berufsexamen",
+  "name": "Prüfungsvorbereitung für Berufsexamen",
+  "vorbild": [
+   "Pocket Prep",
+   "ATI TEAS Exam Prep"
+  ],
+  "land": "USA",
+  "problem": "Fragenbank und Lernpläne für Berufsexamen",
+  "modell": "Abo ca. 15 $/Monat",
+  "beleg": "Mehrere Lern-Apps in US Top-Grossing Education (AppBrain, Jan 2026, schwach)",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Deutsche Prüfungsinhalte nötig; Content-Aufwand hoch für Solo-Gründer."
+ }
+]

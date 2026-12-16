@@ -1,0 +1,38 @@
+[
+ {
+  "id": "pauschalreise-minderungsrechner",
+  "name": "Pauschalreise-Minderungsrechner",
+  "land": "unbekannt",
+  "problem": "Berechnet Minderungsquote bei Reisemängeln",
+  "modell": "Einmal 9,90 €",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Pauschalreise-Minderung nach § 651m BGB, Mängelanzeige-Pflicht vor Ort",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Nische mit starkem DE-Recht, aber kein Vorbild belegt."
+ },
+ {
+  "id": "kautionsruckforderungs-assistent",
+  "name": "Kautionsrückforderungs-Assistent",
+  "land": "unbekannt",
+  "problem": "Prüft Kautionsabrechnung und Fristen, erstellt Rückforderung",
+  "modell": "Einmal 14,90 €",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Kaution: Abrechnung meist binnen 3–6 Monaten nach Auszug (BGH)",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Starke DE-Regeln, aber Mietervereine bieten Hilfe an."
+ },
+ {
+  "id": "fahrdienst-koordination-jugendturniere",
+  "name": "Fahrdienst-Koordination Jugendturniere",
+  "vorbild": [
+   "TeamSnap"
+  ],
+  "land": "USA",
+  "problem": "Fahrgemeinschaften zu Auswärtsspielen organisieren, Sitzplätze und Rückfahrt planen",
+  "modell": "Abo pro Team, Stufen ab ca. 10 $/Monat",
+  "beleg": "Eigenangabe: 19.000 Organisationen, 30 Mio. Nutzer; Umsatz laut Adapty-Schätzung 200 Tsd. $/Monat (schwach)",
+  "de_anker": "Fahrdienst Jugendtraining, Aufsichtspflicht bei Minderjährigen im Auto",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Aufsichtspflicht ist DE-relevant; Vereine zahlen wenig."
+ }
+]
