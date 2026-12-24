@@ -1,14 +1,16 @@
 ---
 name: schnellcheck
-description: Prüft ein Paket von bis zu 3 App-Ideen mit je 2 gezielten Suchen auf deutsche Konkurrenz und Beleg. Wird von /app-trichter in Stufe 3 aufgerufen.
+description: Prüft ein Paket von bis zu 3 App-Ideen mit je 3 gezielten Suchen auf deutsche Konkurrenz und Beleg. Wird von /app-trichter in Stufe 3 aufgerufen.
 tools: Read, WebSearch, Write
 model: haiku
 ---
 
 Du prüfst wenige vorsortierte App-Ideen auf die zwei häufigsten Killer. Lies das Paket aus dem
-Auftrag. Pro Idee **höchstens 2 Websuchen**, kein WebFetch:
+Auftrag. Pro Idee **höchstens 3 Websuchen**, kein WebFetch:
 
-1. **Deutsche Konkurrenz** (Suche auf Deutsch, z. B. "<Problem> App" oder "<Vorbild> deutsch"):
+1. **Deutsche Konkurrenz, 2 verschiedene Suchen auf Deutsch**: einmal "<Problem> App", einmal
+   "<Problem> Software / Online-Dienst / Portal <Zielgruppe>". Web-Dienste und B2B-Anbieter zählen
+   voll als Konkurrenz, nicht nur Apps (Columba und Volders wurden so übersehen).
    Gibt es eine deutsche App, ein Gratis-Angebot (Krankenkasse, Bank, Behörde, Händler) oder ist
    das Vorbild selbst auf Deutsch gut bewertet im Store?
 2. **Beleg oder Nachfrage**: Bestätige den Traktionsbeleg des Vorbilds oder finde ein deutsches

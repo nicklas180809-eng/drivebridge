@@ -1,7 +1,7 @@
 ---
 name: app-trichter
 description: Ideen-Trichter. Sammelt sehr viele App-Ideen breit ein, sortiert sie billig vor (Skript + Triage ohne Websuche), prüft nur die besten kurz nach und recherchiert erst dann wenige Finalisten tief. Spart Kontingent gegenüber /app-scout.
-argument-hint: "[schnell | groß | weiter] [ausland] [Fokus: Thema]"
+argument-hint: "[schnell | groß | weiter] [ausland | branchen] [Fokus: Thema]"
 disable-model-invocation: true
 ---
 
@@ -20,7 +20,7 @@ Argumente des Nutzers: `$ARGUMENTS`
 2. **Unteragenten antworten mit einer Zeile.** Alle Inhalte stehen in Dateien.
 3. **Pakete statt Einzelaufträge:** Triage prüft 40 Ideen pro Agent, der Schnellcheck 3 Ideen
    pro Agent. Jeder Agent-Start kostet Grundlast, deshalb so wenige wie möglich.
-4. **Websuche nur dort, wo sie Wert hat:** Triage ohne Suche, Schnellcheck mit 2 Suchen je
+4. **Websuche nur dort, wo sie Wert hat:** Triage ohne Suche, Schnellcheck mit 3 Suchen je
    Idee, Tiefenrecherche mit höchstens 6 Suchen je Agent.
 5. Starte höchstens **5 Unteragenten gleichzeitig**. Bei mehr parallelen Suchen sperrt das
    Suchkontingent.
@@ -80,6 +80,18 @@ zuerst“ oder „Richtung: Ausland zuerst“).
 18. Auto: HU/TÜV, Bußgeld, Reifen, Parkregeln, Fahrzeugpapiere
 19. Energie: Balkonkraftwerk, Heizungsgesetz, Förderung, Zählerstände
 20. Zuwanderer: Einbürgerungstest, Deutsch B1/B2, Anerkennung, Ausländerbehörde
+
+### Liste C – Mini-Branchen (Argument `branchen`)
+
+Kleine Betriebe und Soloselbstständige mit einem wiederkehrenden Arbeitsablauf. Vorteil: kaum
+kostenlose Hilfe, ChatGPT ersetzt keinen Ablauf, Zahlungsbereitschaft ist üblich.
+
+1. Bau & Handwerk (Aufmaß, Baustellendoku, Angebote per Sprache, Wartung)
+2. Kinderbetreuung & Unterricht (Tagespflege, Musik-, Nachhilfe-, Schwimm-, Tanzlehrer)
+3. Tiere & Land (Reitställe, Hundeschulen, Hundesitter, Imker, Jäger, Hofläden)
+4. Körper & Schönheit (Kosmetik, Nagelstudio, Tattoo, Physio-Selbstzahler, Personal Trainer)
+5. Immobilien & Unterkunft (Kleinvermieter, Ferienwohnung, Hausmeister, Reinigung)
+6. Gastro, Events & Verkauf (Foodtruck, Café, HACCP, Fotografen, DJs, Marktstände, Kleinanzeigen-Händler)
 
 ### Liste B – Ausland zuerst (Argument `ausland`)
 
