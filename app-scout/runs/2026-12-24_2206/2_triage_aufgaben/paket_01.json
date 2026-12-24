@@ -1,0 +1,88 @@
+[
+ {
+  "id": "froschteich-chor",
+  "name": "Froschteich-Chor",
+  "vorbild": [
+   "Blob Opera",
+   "Draw a Fish",
+   "Kudoboard"
+  ],
+  "land": "USA/UK",
+  "problem": "Einen Ton ins Handy singen, daraus wird ein Frosch im gemeinsamen Teich. Antippen, ziehen, dirigieren: Fremde und Freunde singen als Chor.",
+  "modell": "Gratis: öffentlicher Teich. Bezahlt: privater Gratulationsteich (Geburtstag, Abschied, Hochzeit, Verein) mit Lied und Download, einmalig 6-10 €.",
+  "beleg": "gradient.horse (Zeichen-Zoo): über 600.000 Zeichnungen seit Jan. 2026 (Sekundärquelle, schwach). Bezahlseite: Kudoboard 5,99-19,99 $ je Board (xpay-Stand 05/2026, Quellen widersprüchlich).",
+  "de_anker": "Ständchen zum runden Geburtstag, Verein, Karnevals-Tusch, Dialekt-Quak, Froschkönig",
+  "de_hinweis": "Genau so nicht gefunden (je 1 Suche DE und EN). Nah: Blob Opera (ohne eigene Stimme), virtuelle Chöre per Einsendung (Popupchoir, Shabach)."
+ },
+ {
+  "id": "kritzel-kettenreaktion",
+  "name": "Kritzel-Kettenreaktion (Welt-Murmelbahn)",
+  "vorbild": [
+   "marblerun.at",
+   "Draw a Fish",
+   "DoodleRun (MakerWorld)"
+  ],
+  "land": "Österreich/USA",
+  "problem": "Jeder kritzelt genau ein Bahnstück; die Murmel rollt durch alle Stücke, Kamera fährt mit, am Ende klingelt dein Name.",
+  "modell": "Gratis: endlose Weltbahn, Link zum eigenen Stück. Bezahlt: private Geschenk-Bahn, jeder Gast baut ein Stück mit Botschaft, am Ende Überraschung; 6-10 € einmalig.",
+  "beleg": "Draw a Fish: ca. 700.000 Besuche kurz nach Start (Bericht laut Auftrag, nicht verifiziert, schwach). Bezahlseite: Kudoboard 8,99 $ Premium-Board (schwach).",
+  "de_anker": "Murmelbahn aus dem Kinderzimmer; 'Jeder baut ein Stück' für Klasse, Büro-Abschied, Vereinsjubiläum",
+  "de_hinweis": "Gezeichnete Weltbahn nicht gefunden (DE und EN). marblerun.at: gemeinsame Baustein-Bahn seit ca. 2011, ohne Zeichnen (Aktivität unklar). DoodleRun: Linie zu 3D-Druck-Bahn."
+ },
+ {
+  "id": "platzchenblech-der-welt",
+  "name": "Plätzchenblech der Welt",
+  "vorbild": [
+   "CookieMaker3D",
+   "Draw a Fish"
+  ],
+  "land": "USA",
+  "problem": "Ausstecher mit dem Finger zeichnen, zusehen wie der Teig im Ofen verläuft, verzieren, aufs gemeinsame Blech legen. Manche Formen scheitern lustig.",
+  "modell": "Gratis: backen und teilen. Bezahlt: echter Ausstecher aus der eigenen Kritzelei (Druckpartner) ab ca. 12-25 € oder STL 2-3 €; Klassen-Blech als Poster.",
+  "beleg": "Ausstecher nach eigener Zeichnung: 25 € bei deutschen Shops; CookieMaker3D 8 $ gedruckt. Zeichen-Spielzeug-Typ: gradient.horse >600.000 Zeichnungen (schwach).",
+  "de_anker": "Weihnachtsbäckerei, Adventssonntage, Plätzchenteller, Ostern als zweite Saison, Kita-Backtag",
+  "de_hinweis": "Back-Spielzeug nicht gefunden. Ausstecher nach Zeichnung gibt es in DE mehrfach (sunda3d, Cookiehaus, Keksmeister), freie STL-Generatoren auch. Stark saisonal."
+ },
+ {
+  "id": "daumenkino-kette",
+  "name": "Daumenkino-Kette",
+  "vorbild": [
+   "The Flipbook Experiment (The Pudding)",
+   "Storyflip"
+  ],
+  "land": "USA/DE",
+  "problem": "Du siehst nur das vorige Bild blass durch, zeichnest das nächste; sofort läuft der Film. Kette für Anlass endet als gedrucktes Daumenkino.",
+  "modell": "Gratis: öffentliche Ketten. Bezahlt: private Kette für Abschied, Hochzeit, Klasse; gedrucktes Daumenkino 15-25 € oder Druck-PDF 3-5 €.",
+  "beleg": "The Pudding Flipbook Experiment (2024): 22.454 Zeichnungen. Storyflip: gedrucktes Daumenkino 19,99 € plus Versand; daumenvideo.de ab 27,99 €.",
+  "de_anker": "Abschied Erzieherin/Lehrkraft, Abizeitung, Hochzeitsgeschenk der Gäste",
+  "de_hinweis": "Kette online existiert (Pudding-Experiment, GitHub 'Flipbook Phone'): Spielkern NICHT neu. Gemeinsames Zeichnen plus Druck in DE nicht gefunden; Storyflip druckt nur Video/Fotos."
+ },
+ {
+  "id": "buchstaben-von-fremden",
+  "name": "Buchstaben von Fremden",
+  "vorbild": [
+   "Crowd-Font (HN Showcase)",
+   "Half & Half"
+  ],
+  "land": "USA",
+  "problem": "Zeichne einen Buchstaben, dann erscheint dein Satz als Kühlschrankmagnete in den Buchstaben fremder Leute; antippen zeigt, wer woher.",
+  "modell": "Gratis: Satz schreiben und als Bild teilen. Bezahlt: nur eigene Gäste liefern Buchstaben (Abschied, Hochzeit), Druck-Poster 9-15 € Datei.",
+  "beleg": "Half & Half (halb fertige Zeichnungen von Fremden): über 48 Mio. X-Views auf den Startpost (Fast Company). Bezahlpreis für genau dieses Poster nicht belegt (schwach).",
+  "de_anker": "Magnetbuchstaben am Kühlschrank, Ä Ö Ü ß, Abschiedsplakat im Kollegium, Ortsnamen",
+  "de_hinweis": "Nachricht in fremden Buchstaben nicht gefunden (DE und EN). Nah: Crowd-Durchschnitts-Schrift (HN). Moderation der Zeichnungen nötig."
+ },
+ {
+  "id": "kuscheltier-nachtschicht",
+  "name": "Kuscheltier-Nachtschicht",
+  "vorbild": [
+   "Stuffed Animal Sleepover (Bibliotheken)",
+   "Draw a Fish"
+  ],
+  "land": "USA/DE",
+  "problem": "Kuscheltier fotografieren, freistellen lassen: nachts tobt es als wackelnde Figur mit Tieren anderer Gäste durch Bücherei, Bäckerei, Bahnhof.",
+  "modell": "Gratis: eigene Nacht als Bild. Bezahlt: Gruppenraum für Kita, Bücherei, Buchladen mit Bildergeschichte je Kind zum Drucken, 9-19 € je Event.",
+  "beleg": "Kuscheltierübernachtung läuft in vielen Bibliotheken (Sacramento, Buchholz, Regensburg u. a.), meist kostenlos; Zahlungsbereitschaft nicht belegt (schwach).",
+  "de_anker": "Kuscheltierübernachtung in Stadtbücherei und Kita, Sandmännchen-Uhrzeit, Spielorte aus der Kleinstadt",
+  "de_hinweis": "Digitales Werkzeug dafür nicht gefunden (DE und EN); Büchereien fotografieren von Hand. Offen: Freistellen im Browser, Fotodatenschutz, Kinder."
+ }
+]
