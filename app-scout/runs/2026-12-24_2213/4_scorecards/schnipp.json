@@ -1,0 +1,58 @@
+{
+  "name": "Schnipp (Arbeitstitel) – Rentenband als Kollegengeschenk",
+  "one_liner": "Das Team füllt per Link ein digitales Maßband mit Sprüchen und Fotos, der künftige Rentner schneidet jeden Tag im Browser einen Zentimeter ab und bekommt am Ende alle Schnipsel als Diashow (einmalig ca. 12,99 €).",
+  "scores": {
+    "problem_severity": {"score": 3, "reasoning": "Ein Abschiedsgeschenk für Kollegen ist ein echter, aber seltener und leichter Anlass mit vielen Ersatzlösungen: Sammlung (meist 5–20 € pro Person), Gruppenkarte, physisches Maßband, Türchenkalender. Kein Leidensdruck belegt."},
+    "demand_de": {"score": 4, "reasoning": "2025 rund 926.000 Altersrentenzugänge (DRV), allerdings nicht alle mit Arbeitsabschied. Rentenmaßbänder und Rentencountdown-Kalender werden physisch angeboten, vier bis fünf Renten-Countdown-Apps existieren, gutefrage-Fragen zum Rentenmaßband. Verkaufs- und Bewertungszahlen, Suchvolumen und ein aktueller Trend sind nicht belegt. Für ein digital befülltes Band gibt es keinen Nachfragebeleg."},
+    "competition_gap": {"score": 4, "reasoning": "Die Kombination aus Schneidegeste, Freundes-Schnipseln und Abschlussfilm auf Deutsch wurde nicht gefunden (kein Beweis). Jeder Baustein existiert aber: Befüllen per Link mit einem Inhalt pro Tag meist gratis (Birthday Countdown, Advent with Friends, Doorist), Renten-Apps, Maßband-Optik (Bandende, 'Tage bis Rente'), Gruppenkarten um dasselbe Budget. Vorsprung wäre nur Ritual und Gestaltung, leicht kopierbar."},
+    "monetization": {"score": 3, "reasoning": "Einmalkauf ohne wiederkehrenden Umsatz. Hinweise auf Zahlungsbereitschaft: analoges Maßband 9,95 €, digitale Gruppenkarten 8,90–14,99 € (Preisangebote, keine Verkaufszahlen), Teambudget deckt 12,99 € leicht. Der Preis für ein digitales Rentenband ist nicht belegt, befüllbare digitale Kalender sind oft gratis. Netto ca. 10,47 € je Verkauf (Zahlgebühr unbelegt), 96 Verkäufe pro Monat für 1.000 €."},
+    "vibe_codability": {"score": 7, "reasoning": "Web mit Befüll-Link, Bezahlung, Schnitt und Diashow wird auf 3–5 Wochen für eine Person geschätzt (unbelegt), also über 2 Wochen, aber ohne Hardware oder Team. Kein Widget für den ersten Test nötig. Einschränkungen: Vibration in iOS Safari nur per Trick, Erinnerung per E-Mail nötig, Foto-Upload und Löschfunktion."},
+    "organic_growth": {"score": 4, "reasoning": "Der Befüll-Link erreicht je Band geschätzt 5–20 Personen (unbelegt, ungetestet). Weiterverschenken dreht langsam, weil Verabschiedungen selten sind. SEO ('Geschenk Rente Kollege') trifft auf Ratgeber und Händler, wirkt erst nach Monaten, Suchvolumen ungeprüft. Filmbarkeit des Schnitts für Kurzvideos ist Vermutung, und die Käuferzielgruppe wurde dort nicht belegt."},
+    "regulatory_ease": {"score": 6, "reasoning": "Keine Lizenz oder Zulassung. Übliche Pflichten: DSGVO und Einwilligung für Fotos (KUG § 22), Lösch- und Meldeweg für Insider, Widerrufsbelehrung samt Widerrufsbutton, USt. Teils nur Allgemeinwissen ohne Recherche. Im Web-Start kein App-Review-Risiko, Minderjährige beim Rentenfall kaum relevant."},
+    "timing": {"score": 4, "reasoning": "Rente läuft ganzjährig, ein Test ist jederzeit möglich. Ein besonderer Anlass gerade jetzt ist nicht belegt. Der Start zum Abi-100-Tage-Termin 2027 ist praktisch verpasst (Niedersachsen 27.12.26, NRW 03.01.27), höchstens Test zum 50-Tage-Punkt."}
+  },
+  "german_competitors": [
+    "Reservistenmaßband / Rentenmaßbänder (physisch) – direkter Ersatz, 9,95 € für das Abroller-Band, ohne Teaminhalte",
+    "Countdown-Kalender zur Rente mit Türchen zum Selbstbefüllen, Abreißkalender – stärkster physischer Ersatz mit Teaminhalten",
+    "Ouvella, Ocardoo (digitale Gruppenkarten) – 8,90–14,99 €, gleiches Kollegenbudget, weniger Aufwand",
+    "Türchen.com – befüllbarer Kalender, laut heise auch Countdown-Modus, gratis bis 30 €; Mitbefüllen ungeklärt",
+    "Bandende – Maßband-Darstellung der Arbeitstage für DE/AT; Schneiden, Freunde und Preis unbekannt",
+    "Countdown zur Rente, RentenTracker, Ruhestand Countdown, Rentenrechner Countdown (0,99 €), Tage bis Rente – reine Zähler zum Selbstnutzen",
+    "BWDienstzeitrechner – 'digitales Maßband' für Soldaten, relevant erst für spätere Anlässe",
+    "Birthday Countdown, Advent with Friends, Doorist (international) – Befüllen per Link mit Tagesinhalt, gratis oder meist gratis"
+  ],
+  "pricing_hypothesis": "12,99 € einmalig pro Geschenkband (kein Monatsabo), bezahlt im Web vom organisierenden Kollegen; Befüllen gratis. Selbstkauf (4–7 €) und Abi-Jahrgangsband erst später. Preis ist eine ungetestete Hypothese.",
+  "revenue_potential": "Grobe Annahme, nicht belegt: nach 12 Monaten 5–40 verkaufte Bänder pro Monat bei ca. 10,47 € netto, also rund 50–420 € Überschuss pro Monat vor Einkommensteuer und Werbung. Für 1.000 € wären 96 Verkäufe nötig, bei angenommenen 10 % Bezahlquote etwa 960 neue Bänder pro Monat; dafür ist ohne Werbebudget kein Kanal belegt. 5.000 € (478 Verkäufe) sind unplausibel.",
+  "mvp_scope": [
+    "Band anlegen mit Enddatum und wählbarer Länge (20/30/50/100 Tage), leere Tage mit Vorlagen füllbar",
+    "Befüll-Link ohne Konto für Sprüche und Fotos, mit Einwilligungshaken",
+    "Vorschau, Moderation und Löschen durch den Organisator",
+    "Bezahlung 12,99 € mit korrekter Widerrufsbelehrung und Widerrufsbutton",
+    "Täglicher Schnitt per Fingerwisch mit Ton, Schnipsel wird enthüllt",
+    "E-Mail-Erinnerung und druckbare Übergabekarte mit QR-Code",
+    "Abschluss-Diashow aller Schnipsel"
+  ],
+  "tech_stack": "Mobile Web-App (z. B. Next.js oder SvelteKit), Supabase oder vergleichbar für Daten und Fotos (EU-Region), Stripe Checkout, E-Mail-Dienst für Erinnerungen; keine native App im MVP.",
+  "growth_channels": [
+    "Befüll-Link mit Angebot 'Selbst ein Band verschenken' direkt nach dem Abgeben eines Schnipsels",
+    "SEO-Seiten zu 'Geschenk Rente Kollege' und 'Maßband Rente' mit spielbarer Demo",
+    "10–20 Testvideos des Schnitts auf TikTok/Instagram",
+    "Kostenlose druckbare Vorlagen und Spruchsammlungen zum Ruhestand als Suchmagnet (ungetestet)"
+  ],
+  "kill_risks": [
+    "Keine Zahlungsbereitschaft für digital: Befüll-Kalender meist gratis, Gruppenkarte oder physisches Maßband wirken als greifbarer",
+    "Der künftige Rentner öffnet den Link nicht täglich und bricht ab",
+    "Das Team bekommt 50–100 Schnipsel nicht zusammen oder plant zu spät für ein langes Band",
+    "Zu wenig Reichweite: seltener Anlass, langsame Weitergabeschleife, umkämpfte Suchergebnisse",
+    "Leicht kopierbar durch Gruppenkarten-, Kalender- oder Countdown-Anbieter"
+  ],
+  "open_questions": [
+    "Zahlen Teams 12,99 €? Test: Landingpage mit Demo-Schnitt und Vorbestellung, z. B. 10 zahlende Teams in 4 Wochen",
+    "Woher kommen die Besucher für diesen Test ohne Werbebudget?",
+    "Suchvolumen und Saisonalität von 'Maßband Rente' und 'Geschenk Rente Kollege'",
+    "Amazon-Rezensionszahlen physischer Rentenmaßbänder",
+    "Bieten Bandende oder BWDienstzeitrechner bereits Schneiden oder Botschaften?",
+    "Wie viele Tage schneidet ein 60- bis 67-Jähriger tatsächlich, und wie lange vor dem Abschied wird geschenkt?"
+  ],
+  "confidence": "niedrig"
+}
