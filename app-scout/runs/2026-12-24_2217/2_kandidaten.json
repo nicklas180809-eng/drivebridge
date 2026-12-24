@@ -1,0 +1,82 @@
+[
+ {
+  "name": "Schwapp: Handy ist randvolles Glas",
+  "vorbild": [
+   "Initial D Water Cup (GitHub)",
+   "SlapMac"
+  ],
+  "land": "Japan/Italien",
+  "problem": "Handy zeigt schwappendes Glas: Maßkrugstemmen, Tablettlauf, Beifahrer-Test. Jedes Wackeln verschüttet sichtbar, Freunde schlagen deine Restmenge.",
+  "modell": "Einmalkauf 3,99 € für Gläser/Orte. Wiederkehr: Wochen-Challenge (Parcours, Haltezeit), Freundes-Rekorde. Bezahlgrund: Sammelgläser, Gruppenduell. Fahrmodus nur vom Beifahrer gehalten.",
+  "beleg": "Muster Sensor-Spaß: SlapMac ca. 5.000 $ in 3 Tagen, ca. 7.000 Installationen (UNILAD Tech, 2026). Für das Glas selbst keine Traktionszahl (schwach).",
+  "url": "https://www.uniladtech.com/news/tech-news/slapmac-app-982380-20260327",
+  "de_anker": "Oktoberfest-Maßkrugstemmen, Kirmes, Kellnern, 'Fahr mal so, dass nix überschwappt'",
+  "de_hinweis": "2 Suchen (EN+DE): kein Maßkrug-Spiel gefunden. Nah dran: Initial-D-Water-Cup (Hobbyprojekt), 'Water Cup Challenge' (anderes Spielprinzip), Fahrstil-Apps wie HB-FahrstilAnalyse, Toyota 'A Glass of Water' (2015). Nicht gefunden ist kein Beweis.",
+  "quelle": "01_gegenstand",
+  "id": "schwapp-handy-ist-randvolles-glas"
+ },
+ {
+  "name": "Flaschenorgel: Leergut wird Instrument",
+  "vorbild": [
+   "Accorduon (iPhone Duo)",
+   "Stimmgerät-Apps"
+  ],
+  "land": "USA",
+  "problem": "Song wählen, in Flaschen pusten; Mikrofon sagt 'mehr trinken/auffüllen', bis jeder Ton sitzt. Dann führt die App die Gruppe als Dirigent.",
+  "modell": "Einmalkauf 4,99 € oder Liedpakete (gemeinfrei). Wiederkehr: WG-Abend, Grillen, Camping, neues Lied je Woche. Bezahlgrund: Liederpakete, Gruppenmodus, Video-Rahmen.",
+  "beleg": "Muster 'Alltagsding wird Instrument': Accorduon als bekanntestes Duo-Akkordeon, inzwischen Bezahlversion; Fold Accordion 2,99 $ (TechPP-Listing, 2026); keine Downloadzahlen (schwach).",
+  "url": "https://github.com/artemnovichkov/Accorduon",
+  "de_anker": "Bierflaschen und Pfand, WG-Küche, Festival-Camping, Blasmusik",
+  "de_hinweis": "2 Suchen (EN+DE): keine App gefunden, die Flaschen per Füllstand auf ein Lied stimmt; nur allgemeine Stimmgeräte und Bastelanleitungen. Nicht gefunden ist kein Beweis.",
+  "quelle": "01_gegenstand",
+  "id": "flaschenorgel-leergut-wird-instrument"
+ },
+ {
+  "name": "Pssst-Drache auf dem Tisch",
+  "vorbild": [
+   "Spaceteam",
+   "SlapMac"
+  ],
+  "land": "Kanada/Italien",
+  "problem": "Handy liegt mitten auf dem Tisch mit schlafendem Drachen. Wackeln oder Lärm weckt ihn: beim Turmbauen, Kartenlegen, Mäuschenspiel.",
+  "modell": "Einmalkauf 3,99 €. Wiederkehr: Spieleabend, Kinderzimmer, neue Wesen und Mutproben-Karten, Schlafalbum der Familie. Bezahlgrund: Wesen sammeln, Spielmodi.",
+  "beleg": "Muster Handy als Spielfigur: SlapMac ca. 5.000 $ in 3 Tagen (UNILAD Tech, 2026); für Tisch-Wächter-Spiele keine Zahl (schwach).",
+  "url": "https://www.uniladtech.com/news/tech-news/slapmac-app-982380-20260327",
+  "de_anker": "Spieleabend, 'Pssst, nicht wecken', Jenga-Turm, Kita und Grundschule",
+  "de_hinweis": "2 Suchen (EN+DE): genau dieses Spiel nicht gefunden. Entfernt: 'Wake them up' (Kunstprojekt), HYBR 'Ungeheuer hungrig' (App-Monster mit Karten), Senso Monsterlab. Lärm-Ampeln wurden nicht separat geprüft.",
+  "quelle": "01_gegenstand",
+  "id": "pssst-drache-auf-dem-tisch"
+ },
+ {
+  "name": "Drehstuhl-Grand-Prix",
+  "vorbild": [
+   "SlapMac",
+   "Spin Counter Plus"
+  ],
+  "land": "Italien/USA",
+  "problem": "Handy in der Tasche, einmal abstoßen: Gyroskop zählt Umdrehungen, Reporterstimme kommentiert, Büro oder WG fährt Liga mit Weitergeben.",
+  "modell": "Einmalkauf 2,99–4,99 €. Wiederkehr: Mittagspausen-Liga, Wochenrekord, Disziplinen (ein Schubs, Punktlandung auf 360°). Bezahlgrund: Stimmenpakete, Teamtabelle.",
+  "beleg": "Muster Büro-Quatsch mit Sensor: SlapMac ca. 7.000 Installationen in 3 Tagen (UNILAD Tech, 2026); für Drehstuhl keine Zahl (schwach).",
+  "url": "https://www.uniladtech.com/news/tech-news/slapmac-app-982380-20260327",
+  "de_anker": "Mittagspause, Azubis, Homeoffice, Vertretungsstunde",
+  "de_hinweis": "2 Suchen (EN+DE): kein Drehstuhl-Spiel gefunden. Nüchterne Zähler existieren (Spin Counter Plus, Drehzähler, Gyroscope Counter). Leicht nachzubauen; Sturzgefahr beachten.",
+  "quelle": "01_gegenstand",
+  "id": "drehstuhl-grand-prix"
+ },
+ {
+  "name": "Knusper-Richter",
+  "vorbild": [
+   "Applause Meter PRO",
+   "SlapMac"
+  ],
+  "land": "USA/Italien",
+  "problem": "Ins Schnitzel beißen, Mikrofon hört den Crunch: Knusperwert, Richterspruch, Zeitlupen-Tonspur als teilbarer Clip. Döner gegen Döner.",
+  "modell": "Einmalkauf 3,99 €. Wiederkehr: jedes Essen, persönliche Knusper-Rangliste der Läden, Familienduell. Bezahlgrund: Richterstimmen, Essens-Sammelbuch.",
+  "beleg": "Muster Geräusch-Messer: Applause Meter PRO als Bezahl-/Pro-App im Store (ohne Zahlen); SlapMac ca. 5.000 $ in 3 Tagen (UNILAD Tech, 2026). Food-Crunch selbst ohne Zahl (schwach).",
+  "url": "https://apps.apple.com/ch/app/applause-meter-pro-clap-o-meter/id1218106529",
+  "de_anker": "Schnitzel-Sonntag, Döner, Brötchenkruste, Grillabend",
+  "de_hinweis": "2 Suchen (EN+DE): keine Knusper-App für Verbraucher gefunden, nur Laborforschung und allgemeine Pegelmesser. Messwert ist Spaßwert; Mikrofonunterschiede je Handy.",
+  "quelle": "01_gegenstand",
+  "id": "knusper-richter"
+ }
+]
