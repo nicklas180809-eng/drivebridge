@@ -1,0 +1,68 @@
+{
+  "name": "elternfahrten-app",
+  "verdict": "pivot",
+  "strongest_counterargument": "Das bezahlte Protokoll ist kein eigenes Produkt: Die Fahrschule gibt die Form vor, Papier kostet laut Regierungsschätzung 5 €, TheorieCoach und Fahrschul-Copilot bewerben das Fahrtenbuch bereits, und in Österreich bietet der Automobilclub ÖAMTC eine Gratis-App mit L17-Fahrtenbuch an. Selbst im Basisfall bleiben einem Solo-Gründer im ersten Jahr nur rund 5.000 € netto.",
+  "verified_claims": [
+    "TheorieCoach ist im App Store und bewirbt Fahrtenbuch (Fahrten, Kilometer, Anleiter), Fortschritt bis 1.000 km und Teilnahmenachweis als PDF. Laut Anbieter 'zum Start' des Modells, ob es heute schon nutzbar ist, ist offen (nur Suchauszug).",
+    "TheorieCoach ist noch sehr klein: 5 Bewertungen (Schnitt 5,0) laut Store-Auszug, 12 laut eigener Website seit Juni 2026. Download-Zahlen nicht gefunden.",
+    "Fahrschul-Copilot bewirbt ein GPS-Fahrtenbuch mit Kilometern, Anleiter und Beobachtungsfahrt. Elternfahrten (Eltern fahren, Schüler schaut zu) sind laut Anbieter schon möglich, Laienfahrten erst ab 2027. Preis, Bewertungen und Downloads nicht gefunden.",
+    "Österreich zeigt, dass das Modell groß werden kann: 2025 kamen 33.324 von 90.171 neuen B-Lenkberechtigungen (37 %) über L17; Burgenland 56 %, Wien 9 % der 17-Jährigen. Das ist aber ein lange eingeführtes System mit dem Vorteil 'ab 17 fahren', kein Wert für ein deutsches Startjahr. Der Anteil der separaten dualen Ausbildung wurde nicht gefunden.",
+    "Civey (Februar 2026, rund 5.000 Befragte): 51 % positiv, 33 % negativ zur Laienausbildung. Das ist Zustimmung der Bevölkerung, keine Teilnahmeabsicht.",
+    "Zu Versicherungstarifen für Übungsfahrten wurde weiterhin kein Angebot gefunden; das ist die größte offene Hürde für Familien."
+  ],
+  "refuted_claims": [
+    "'Beifahrercoach' von runnersdrive.de ist nach dem Suchauszug keine Protokoll-App, sondern ein Handbuch für Begleitpersonen einer einzelnen Fahrschule. Die App 'Runnies Weg' ist nur für eigene Fahrschüler. Als App-Konkurrent zu streichen, als Beleg für das Coach-Thema behalten.",
+    "fahrduo.de: keine App gefunden, aber mehrere Ratgeberseiten zur Reform. Es ist also ein Konkurrent um Google-Plätze, nicht um das Protokoll. Der Kanal 'SEO-Ratgeber' ist damit nicht mehr frei.",
+    "Zustimmung 'gut die Hälfte' ist nicht robust: Im SPIEGEL-Ipsos-Monitor bewerten nur 35 % Übungsfahrten mit Angehörigen positiv, 44 % lehnen sie ab.",
+    "Die Marktbasis von ca. 700.000 Bewerbern ist eher zu hoch: 1.044.772 praktische B-Prüfungen bei 41,4 % Durchfallquote ergeben rechnerisch rund 612.000 bestandene Prüfungen. Eigene Rechnung, keine KBA-Zahl zu Ersterteilungen; ob BF17 enthalten ist, ist unklar.",
+    "Die Annahme, Unterschriften machten eine App unbrauchbar, stimmt so nicht: Bei österreichischen Apps (laut Suchauszug u. a. ÖAMTC) unterschreiben Begleiter und Bewerber am Smartphone. Ob deutsche Fahrschulen das akzeptieren, ist nicht belegt."
+  ],
+  "overlooked_competitors": [
+    "ÖAMTC 'Führerschein-Test' (Österreich): Gratis-App des Automobilclubs, laut Recherche mit automatischem L17-Fahrtenbuch und Unterschrift am Smartphone. Fertige Blaupause für den ADAC; dass der ADAC so etwas plant, wurde nicht gefunden.",
+    "AMEDREEVO (amedreevo.de): Ausbildungsplattform für Fahrschulen, in der Suche mit Fahrtenbuch-Funktion genannt, Umfang ungeprüft",
+    "Fahro (fahro.at): österreichischer Anbieter mit Fahrtenbuch-Funktion, könnte nach Deutschland erweitern (Annahme)",
+    "KI-Pilot von Fahrschulcockpit: Fahrschul-Plattform, könnte das Protokoll beilegen (Annahme)",
+    "fahrduo.de und young-drive.de: besetzen bereits Ratgeber-Suchanfragen von Eltern",
+    "Kostenlose PDF-Protokolle: in Österreich stellen viele Fahrschulen sie frei ins Netz; in Deutschland ist dasselbe zu erwarten"
+  ],
+  "analysis": {
+    "wer_baut_schon": "Zwei echte Produkte (TheorieCoach, Fahrschul-Copilot), beide klein oder ohne messbare Nutzung. Kein Anbieter hat bisher erkennbar Reichweite. Der Vorsprung liegt nicht in Nutzern, sondern in der Fahrschulnähe. Alles nur aus Suchauszügen: apps.apple.com, theoriecoach.app und runnersdrive.de waren im Netzwerk gesperrt.",
+    "vorgabe_der_fahrschule": "Beides. Für eine App mit eigenem starrem Protokoll ist es fast ein K.-o.: Lehnt die Fahrschule das Format ab, ist die App nach bis zu 1.000 km wertlos. Chance nur, wenn die App das Muster der Fahrschule ausgibt, beide Unterschriften je Fahrt erfasst und die Fahrschule vor der ersten Fahrt zustimmt. Dann ist aber die Fahrschule der Türsteher und ihr Software-Anbieter im Vorteil. Risiko für Unabhängige überwiegt.",
+    "kosten_je_familie": "Regierungsschätzung: 19,20 € Genehmigung + 20 € Schilder + 5 € Fahrtenbuch + ca. 342 € Versicherung = ca. 386 €, mit ca. 265 € Autokosten ca. 651 €. Bei 69 € je Fahrstunde lohnt es sich erst ab ca. 6 bzw. 10 eingesparten Fahrstunden. Das bremst die Teilnahme.",
+    "teilnahme_jahr_1": "Annahme 1 % / 4 % / 8 % der rund 600.000 Personen = 6.000 / 24.000 / 48.000 Familien. Begründung: 37 % in Österreich ist der Reifezustand; im Startjahr bremsen Behörde, Versicherung, möglicher Länderausstieg und ablehnende Fahrlehrerverbände.",
+    "umsatz_jahr_1": "Zeitraum Juli 2027 bis Juni 2028, 19,99 € einmalig = ca. 14,28 € netto (nach 19 % USt und 15 % Store-Gebühr). Käuferanteil an allen Teilnehmern 0,3 % / 1,5 % / 3,5 % (Annahme). Tief: 18 Käufe = ca. 250 €. Basis: 360 Käufe = ca. 5.100 €. Hoch: 1.680 Käufe = ca. 24.000 €. Vor Kosten und Steuern. Teilnahme und Käuferanteil sind geschätzt, nicht belegt.",
+    "wer_verschenkt_es": "Am wahrscheinlichsten Fahrschul-Software (Protokoll als Beigabe) und die Fahrschule selbst (Papier oder PDF). ADAC: unterstützt die Laienausbildung und hat mit dem ÖAMTC ein Vorbild. Versicherer: Motiv vorhanden (Tarifverkauf), aber keine Aktivität gefunden. Theorie-Anbieter wie Fahrschule.de, Degener, Vogel: könnten es in ihre Apps einbauen. Konkrete Pläne wurden bei keinem gefunden."
+  },
+  "score_adjustments": [
+    "competition_gap: 4 -> 3, weil das Protokoll bereits beworben wird und die ÖAMTC-App zeigt, dass ein Automobilclub es gratis liefern kann; Beifahrercoach entfällt dafür als App-Konkurrent",
+    "monetization: 3 -> 2, weil der Basisfall nur rund 5.000 € netto im ersten Jahr ergibt und das Kernfeature gratis oder für 5 € zu haben ist",
+    "demand_de: 4 bleibt, weil 37 % L17 in Österreich langfristig für das Modell sprechen, Ipsos (35 % dafür, 44 % dagegen) und rund 386 € Einstiegskosten aber dagegen",
+    "organic_growth: 5 -> 4, weil fahrduo.de und young-drive.de die Reform-Ratgeber schon besetzen",
+    "timing: 8 -> 7, weil Verordnung und Versicherungstarife noch offen sind und im ersten Jahr nur wenige Familien starten dürften"
+  ],
+  "pivot_suggestion": "Reichweite zuerst, Protokoll gratis: eine Eltern-Seite 'Üben mit Eltern' mit kostenlosem Protokoll (PDF, später einfache App, die das Muster der Fahrschule ausgibt), Länder-Status, Kostenrechner und Versicherungs-Check. Geld verdient ein Coach für Eltern (Lernplan für die ersten 1.000 km, was übe ich in welcher Fahrt, Vorbereitung auf die Beobachtungsfahrt) für ca. 19-29 €, wahlweise im Paket mit Schildern. Versicherer-Provision erst, wenn es Tarife gibt; Vermittlung vorher rechtlich prüfen. Fahrschul-Lizenz nur als Nebenweg, weil dort TheorieCoach und Fahrschul-Copilot näher am Kunden sind. Preise und Zahlungsbereitschaft sind Annahmen und Gegenstand des Tests. Keine App bauen, bevor der Test bestanden ist.",
+  "first_validation_step": "7-Tage-Test, Budget ca. 150 €, Start nach den Feiertagen. Tag 1-2: eine Landingpage mit kostenlosem Protokoll-PDF (klar als inoffiziell, Verordnung noch nicht verkündet), Kostenrechner und E-Mail-Warteliste (Double-Opt-in), dazu ein Knopf 'Eltern-Coach 19 €', der ehrlich 'noch nicht verfügbar, vormerken' zeigt. Tag 3-6: ca. 120 € Google-Anzeigen auf 'Führerschein mit Eltern üben' und ähnliche Begriffe, zwei Kurzvideos, dazu 10 Gespräche mit Eltern von 16- bis 17-Jährigen und 10 Fahrschulen im persönlichen Gespräch: 'Bieten Sie das an? Welches Protokoll geben Sie vor? Akzeptieren Sie Ausdruck oder Handy-Unterschrift?' Parallel TheorieCoach und Fahrschul-Copilot selbst installieren. Tag 7 Entscheidung (Schwellen sind gesetzt, keine Branchenwerte): WEITER bei mind. 150 Besuchern, mind. 15 % Eintragung und mind. 5 % Klicks auf den 19-€-Knopf, dazu mind. 4 von 10 Fahrschulen offen für fremde Protokolle. STOPP bei unter 5 % Eintragung oder unter 2 % Klicks auf 19 €, oder wenn höchstens 1 von 10 Fahrschulen mitmachen will. Dazwischen: warten, bis Verordnung verkündet und erster Versicherungstarif da ist, dann einmal wiederholen.",
+  "sources": [
+    "https://apps.apple.com/de/app/theoriecoach-f%C3%BChrerschein/id6772778221",
+    "https://theoriecoach.app/fuehrerschein-2027",
+    "https://theoriecoach.app/",
+    "https://fs-jendritzki.de/app/",
+    "https://www.fahrschul-copilot.de/elternfahrten.php",
+    "https://www.fahrschul-copilot.de/fahrschulreform.php",
+    "https://fahrschulcockpit.de/2026/07/03/ki-pilot-vs-fahrschul-copilot-vergleich-2027/",
+    "https://www.runnersdrive.de/beifahrercoach/",
+    "https://fahrduo.de/blog/fuehrerschein-mit-eltern-ueben/",
+    "https://www.statistik.at/fileadmin/announcement/2026/08/20260826Fuehrerscheine2025.pdf",
+    "https://www.statistik.at/fileadmin/publications/STATkompakt_Fuehrerschein_2025.pdf",
+    "https://www.oeamtc.at/thema/fuehrerschein/oeamtc-app-gratis-fuehrerschein-test-zum-ueben-und-vorbereiten-16181626",
+    "https://apps.apple.com/at/app/f%C3%BChrerschein-test/id526389880",
+    "https://amedreevo.de/",
+    "https://fahro.at/",
+    "https://www.easydrivers.at/downloads/standort/krems/fahrtenprotokoll.pdf",
+    "https://www.teltarif.de/fuehrerschein-reform-kosten-bundesrat-fahrschule/news/108431.html",
+    "https://web.de/magazine/auto/fuehrerschein-reform-laienausbildung-denken-deutschen-41919372",
+    "https://www.adac.de/news/verkehr-wie-der-fuehrerschein-guenstiger-werden-soll/",
+    "https://motor.com.de/ratgeber/durchfallquote-fuehrerschein",
+    "https://dserver.bundestag.de/brd/2026/0365-26B.pdf"
+  ]
+}
