@@ -1,0 +1,53 @@
+{
+  "name": "Klebt! (Cliquenalbum)",
+  "one_liner": "Das digitale Stickeralbum eurer Clique: eure Fotos werden zu Stickern, täglich gibt es ein Tütchen, getauscht wird nur unter Freunden.",
+  "scores": {
+    "problem_severity": {"score": 4, "reasoning": "Spaß-App, bewertet wird die Stärke des Wunsches. Sammeln ist stark belegt (Panini, Pokémon TCG Pocket, Sammelkarten-Trend in DE), aber für lizenzierte Marken. Für Sticker der eigenen Clique gibt es keinen Nachfragebeleg, und der Anlassbezug (Abi, Urlaub) spricht gegen häufige Nutzung."},
+    "demand_de": {"score": 3, "reasoning": "Nur indirekte Hinweise: Sammeltrend und Fotobuch-Markt in DE (CEWE 6,32 Mio. Stück 2025), gedruckte Gruppenalben als bezahltes Angebot. Keine Suchzahlen, TikTok-Views oder Nutzerzahlen für private Cliquenalben."},
+    "competition_gap": {"score": 5, "reasoning": "Die volle Kombination auf Deutsch wurde nicht belegt. The Stick Packs, Mikii und Wildpack decken aber den Kern weitgehend ab, Klebealbum und Stickerstars den Druck. Die Anbieter wirken klein (Einschätzung); Tauschlogik und Tagespacks von Stick Packs sind unbekannt. Niedrige Einstiegshürden."},
+    "monetization": {"score": 3, "reasoning": "„Einer kauft für die Gruppe“ (4 bis 6 €) ist unbelegt. Belegt sind nur einmalige Event-Zahlungen (z. B. Reveal) und teure gedruckte Alben (22,55 €/Album im Beispiel), was den digitalen Preis nicht belegt. Kein wiederkehrender Umsatz im Konzept, Druckmarge unbekannt, bezahlte Zufalls-Tütchen problematisch."},
+    "vibe_codability": {"score": 6, "reasoning": "Web-App ohne Hardware, Speicherkosten gering. Upload, Album, Tütchen, Tausch, Erinnerungen und Moderation ergeben geschätzt 6 bis 10 Wochen (ohne Quelle), mehr als ein Zwei-Wochen-MVP."},
+    "organic_growth": {"score": 6, "reasoning": "Einladung per Link an 3 bis 20 Freunde ist eingebaut; Locket wuchs über Freunde-Einladungen und TikTok. Für dieses Produkt ist Virales unbelegt, und eine Gruppe wirbt nicht automatisch die nächste."},
+    "regulatory_ease": {"score": 4, "reasoning": "Keine Lizenz, aber Fotos anderer und Minderjähriger auf eigenen Servern: Einwilligungen, Löschung, Meldefunktion, Haushaltsausnahme nicht sicher. Bezahlte Zufallsinhalte träfen Store-Odds-Pflichten und den Entwurf zum Digital Fairness Act. Anwalt nötig."},
+    "timing": {"score": 5, "reasoning": "Sammelkarten-Trend und Panini zur WM 2026 sprechen dafür; TCG Pocket verliert laut Berichten über 50 % Umsatz, die WM ist vorbei. Abi 2027 wäre ein naher Anlass, die Nachfrage dort ist aber nicht recherchiert belegt."}
+  },
+  "german_competitors": [
+    "Klebealbum – gedruckte Event-Alben mit Foto-Upload, ohne Tausch",
+    "Stickerstars – gedruckte Stickeralben für Hochzeiten und Firmen",
+    "Stickers – Sammeln & Tauschen – digitale Tausch-App, eigene Bilder unbelegt",
+    "The Stick Packs (englisch) – eigene Fotos als digitales Stickeralbum mit Packs, sehr nah",
+    "Mikii (englisch) – Event-Fotos als Sammelkarten, sehr nah",
+    "Wildpack (englisch) – Gruppenkarten und Alben, nah"
+  ],
+  "pricing_hypothesis": "Gratis mit täglichem Tütchen; einmalig 4,99 € pro Gruppe (kein Abo) für mehr Seiten und kosmetische Edition, gedrucktes Album separat mit Aufpreis nach Druckangebot. Keine bezahlten Zufalls-Tütchen. Preis nicht validiert.",
+  "revenue_potential": "Reine Annahme: im ersten Jahr 100 bis 500 zahlende Gruppen x 4,99 € = ca. 500 bis 2.500 € brutto, vor Gebühren und Steuer. Druckumsatz nicht kalkulierbar, da Einkaufspreise fehlen.",
+  "mvp_scope": [
+    "Gruppe anlegen und Beitritt per Link im Browser mit Einwilligung",
+    "Foto-Upload mit automatischer Sticker-Erstellung und Seltenheit",
+    "Tägliches Gratis-Tütchen und Albumansicht mit Lücken",
+    "Tausch doppelter Sticker innerhalb der Gruppe",
+    "Freischaltung bei vollen Seiten",
+    "Löschen, Melden und Gruppenverwaltung"
+  ],
+  "tech_stack": "PWA (z. B. Next.js oder SvelteKit), Supabase in EU-Region (Auth, Datenbank, Storage), CSS-Glitzereffekte, Web-Push, Stripe",
+  "growth_channels": [
+    "Einladungslink in WhatsApp-Gruppen",
+    "TikTok-Videos vom Tütchen-Öffnen mit Freunde-Stickern",
+    "Abi-Jahrgänge und Vereinsmannschaften mit je einem Initiator",
+    "Teilbare Albumseite ohne erkennbare Fotos Unbeteiligter"
+  ],
+  "kill_risks": [
+    "Gruppen schlafen nach wenigen Tagen ein",
+    "Niemand zahlt für das Gruppenalbum",
+    "Rechtsproblem mit Fotos Minderjähriger oder unerwünschten Fotos",
+    "Stick Packs, Mikii oder Wildpack besetzen den Kern bereits"
+  ],
+  "open_questions": [
+    "Kommen Gruppen nach Tag 7 noch zurück (Test mit 5 bis 10 Cliquen)?",
+    "Zahlt jemand 5 € für die Gruppe?",
+    "Was können Stick Packs, Mikii und Wildpack wirklich (selbst ausprobieren)?",
+    "Was kostet der Druck eines Einzelalbums?",
+    "Wie muss die Einwilligung Minderjähriger aussehen?"
+  ],
+  "confidence": "niedrig"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Hochzeits-Stickeralbum",
+  "verdict": "pivot",
+  "strongest_counterargument": "Der belegte Kaufgrund ist das gedruckte Album samt Andenken, nicht das Tauschen am Handy; der digitale Teil (Gäste scannen sich gegenseitig, um ins Gespräch zu kommen) existiert mit Jam Bingo und Hoogo bereits, bei Hoogo laut Suchzusammenfassung sogar gratis bis 250 Teilnehmer. Rein digital auf Hochzeiten bleibt ein unbelegter Einmalkauf ohne Andenken.",
+  "verified_claims": [
+    "Das gedruckte Tauschspiel ist ein echtes, laufendes Angebot in DE: Stickerstars bietet Alben für Hochzeiten, Firmen und Vereine an; der Bayerische Fußball-Verband meldete im November 2025 eine neue Partnerschaft.",
+    "Keine digitale Version und keine Online-Tauschbörse von Stickerstars gefunden. Die in Vereinsprojekten erwähnte App dient offenbar nur dazu, Fotos und Teamlisten für das gedruckte Album zu sammeln. Auch kein eingestellter digitaler Vorgänger gefunden. Stores und Anbieterseiten waren nicht direkt prüfbar, daher kein Beweis, dass es nie einen gab.",
+    "Wirtschaftliche Lage Stickerstars: beide Berliner Gesellschaften in Registerverzeichnissen als aktiv geführt, kein Insolvenzhinweis gefunden, Eigenkapitalquote der GmbH laut einem Verzeichnis 49 % (2023). Umsatz nicht gefunden, Mitarbeiterzahl widersprüchlich (41, 45 oder 67). Eine undatierte CB-Insights-Meldung über Verkauf der UK-Tochter und geschlossene deutsche Niederlassungen ist ungeklärt und könnte falsch zugeordnet sein.",
+    "Firmen sind als Markt für das gedruckte Spiel sichtbar: Angebot eines Händlers 1.162,50 € für 50 Personen (23,25 € je Person) und 1.409,48 € für 75 Personen (ca. 18,79 € je Person). Beiersdorf ist laut Stickerstars Referenz, dort bekam jede Person einen Stapel eigener Sticker als Tauschobjekt. Das sind Angebotspreise und Herstellerangaben, keine Verkaufszahlen.",
+    "Die genaue Kombination (Teilnehmer als digitale Sticker, Tütchen, Album, Tausch per QR auf der Feier) wurde auch mit den neuen Suchen nicht gefunden, weder für Hochzeiten noch für Firmen."
+  ],
+  "refuted_claims": [
+    "Teilweise widerlegt: 'Digital ist die Lücke offen'. Offen ist nur die Sticker-Verpackung. Der Nutzen Kennenlernen durch gegenseitiges Scannen im Browser ist durch Jam Bingo und Hoogo besetzt.",
+    "Nicht haltbar: Aus dem Bestehen der gedruckten Anbieter folgt Zahlungsbereitschaft für digital. Bezahlt werden Druck, Gestaltung und Andenken; bei Vereinen ist das Angebot für den Verein laut Anbieter kostenlos und finanziert sich über Albumverkauf und Sponsoren. Das ist ein anderes Geschäft.",
+    "Zu optimistisch: 20 bis 100 bezahlte Hochzeiten in Jahr 1. Dafür fehlt jeder Beleg; zahlungsverifizierte kleine QR-Event-Apps liegen laut business.md bei 67 bis 474 $ Gesamtumsatz.",
+    "Zu pauschal wäre auch die Gegenthese 'niemand tauscht digital': Panini bietet eine Gratis-App mit Tausch, und Papierverkäufe litten laut damaligem Panini-America-Chef nicht darunter. Das betrifft aber wochenlanges Sammeln einer bekannten Marke, nicht einen einzelnen Abend unter Gästen."
+  ],
+  "overlooked_competitors": [
+    "Hoogo (MakeMyPass): Human Bingo für Networking, Gratisstufe bis 250 Teilnehmer, 499 $ je Event, 10.000 $ pro Jahr für Agenturen (laut Suchzusammenfassung)",
+    "Jam Bingo (The Jam Social): Gäste scannen einander und schalten Gesprächsaufgaben frei; Preis widersprüchlich, gratis bis ab 200 $",
+    "IceBreaker Events & Networking: gegenseitiges Scannen per QR, gratis im App Store, nur eine Bewertung",
+    "StampRise: digitaler Event-Pass im Browser mit QR-Stationen, Rangliste und Verlosung",
+    "EventMobi, Zoho Backstage und ähnliche Event-Plattformen: Gamification als Zusatzfunktion",
+    "Stickerstars Business: gedrucktes Album für Firmenfeiern und Teamevents, inklusive Berichten über virtuelle Feiern mit Tauschbörse im Intranet",
+    "SocialPoint und Eventgamification.com: nur als Alternativen genannt, Preise nicht gefunden"
+  ],
+  "score_adjustments": [
+    "competition_gap: 5 -> 4, weil gegenseitiges Scannen zum Kennenlernen schon als Browser-Spiel existiert, teils gratis",
+    "demand_de: 4 -> 3 für die rein digitale Hochzeitsvariante, weil alle Zahlungsbelege den Druck betreffen",
+    "monetization: 4 -> 3 für Hochzeit (Einmalkauf, kein Andenken); 5 für Firmen (höhere sichtbare Preise, wiederholbar, aber Gratis-Konkurrenz und Vertriebsaufwand)",
+    "timing: 4 bleibt für Hochzeit; Firmen sind weniger saisonabhängig, mit Schwerpunkt Sommerfest und Weihnachtsfeier (Einschätzung)",
+    "regulatory_ease: 6 -> 5 bei Firmen, weil Mitarbeiterfotos Freiwilligkeit, AVV und je nach Fall den Betriebsrat berühren (Einschätzung, keine Rechtsberatung)"
+  ],
+  "answers": {
+    "gap_or_warning": "Eher Warnsignal als reine Lücke (Einschätzung). Plausible Gründe: Druck bringt mehrere hundert Euro je Auftrag statt ca. 39 €, das Album ist das Andenken, und der Anbieter verdient an Druck und Sponsoring. Echte Restlücke: Es gibt nichts gefunden, das spontan, billig und trotzdem mit Papier funktioniert.",
+    "digital_or_paper": "Keine Studie gefunden. Indizien sprechen für Papier: Anbieter und Händler betonen Anfassen, Knappheit und persönliches Tauschen. An einem Abend ersetzt ein Scan den Moment des Aushandelns nur teilweise. Muss auf einer echten Feier getestet werden.",
+    "better_first_market": "Ja, Firmen, Konferenzen und Erstsemester sind als erster Markt besser: Veranstalter mit Budget, wiederkehrende Termine, meist besseres Netz (Einschätzung). Sichtbare Preise: 499 $ je Event digital (Hoogo), 10 $ je Teilnehmer bei Hoogah (anderes Networking-Produkt), ca. 19 bis 23 € je Person gedruckt. Aber: Gratisstufen, kalte Akquise, Datenschutzprüfung. Erstsemester taugen zum Testen, haben aber vermutlich wenig Budget."
+  },
+  "revenue_year_1": {
+    "note": "Reine Szenarien mit offenen Annahmen, keine Prognose. Kein Szenario ist durch Verkaufszahlen belegt.",
+    "wedding": {
+      "range": "ca. 200 bis 2.300 € brutto, Mitte ca. 1.000 €",
+      "assumptions": "39 € je Feier; 5 / 25 / 60 bezahlte Feiern; kein Werbebudget; Start zur Saison 2027. Bei ca. 30 € Deckungsbeitrag bleiben ca. 150 / 750 / 1.800 €. Null Verkäufe sind möglich."
+    },
+    "companies": {
+      "range": "ca. 150 bis 5.000 € netto, Mitte ca. 1.600 €",
+      "assumptions": "1 x 149 € / 8 x 199 € / 20 x 249 € je Event; setzt grob 150 bis 300 persönliche Anfragen und einige Gratis-Pilotfeiern voraus; Abschlussquote unbelegt. Vertriebszeit und Druckmaterial nicht abgezogen. Null Verkäufe sind möglich."
+    }
+  },
+  "pivot_suggestion": "Sofort-Stickeralbum für Teamevents: Teilnehmer laden per Link ein Selfie hoch, der Veranstalter erhält sofort druckfertige Bögen für handelsübliches Etikettenpapier und ein Album als PDF. Getauscht wird auf Papier, digital sind nur Fotosammeln, Zufallsverteilung der Tütchen und das fertige Album als Andenken. Vorteil: Haptik bleibt, kein wochenlanger Vorlauf, kein Netz nötig während der Feier, deutlich billiger als 19 bis 23 € je Person, einfacher zu bauen. Erst Firmen und Vereine (149 bis 249 € je Event), Hochzeiten als Nebenprodukt für 39 bis 59 €. Offen: Ob es Selbstdruck-Anbieter schon gibt, wurde nicht geprüft, und ob Veranstalter selbst drucken und schneiden wollen.",
+  "first_validation_step": "7 Tage ohne App. Tag 1-2 (ab 28.12.): 15 bis 30 Gäste einer echten Silvesterparty um Selfie und Zustimmung bitten, Fotos in einer Dokumentvorlage auf Etikettenpapier drucken, Papieralbum falten, je Gast ein Umschlag mit 8 gemischten Stickern. Tag 3: einfache Seite mit Beispielfotos, Preis und Knopf 'unverbindlich reservieren', klar als noch nicht fertig gekennzeichnet, zwei Varianten: digital 39 € und Papier-Sofortset 59 €. Tag 4 (31.12.): spielen, ohne nachzuhelfen; Hälfte der Gäste Papier, andere Hälfte simuliertes Digital-Tauschen (Stickerbilder im Messenger weiterschicken). Zählen: wer tauscht mindestens 3-mal, wer spricht mit mindestens 2 bisher Unbekannten, wer spielt nach 30 Minuten noch. Tag 5-7: Seite an 30 Personen mit konkreter Feier 2027 (Paare, Trauzeugen, Organisatoren) persönlich schicken. WEITER: mindestens 60 % tauschen 3-mal, mindestens 40 % sprechen mit 2 Unbekannten UND mindestens 3 der 30 reservieren mit Termin und nennen den Preis akzeptabel. DIGITAL nur weiterverfolgen, wenn die Digital-Gruppe mindestens 75 % der Tauschquote der Papiergruppe erreicht. STOPP: unter 40 % tauschen 3-mal oder 0 Reservierungen. Dazwischen: einmal mit einer anderen Gruppe wiederholen. Firmen sind zwischen den Jahren kaum erreichbar, daher eigener 7-Tage-Block ab ca. 7.1.: 40 persönliche Anfragen an HR, Vereine und Fachschaften mit Fotos der Party; weiter bei mindestens 5 Gesprächen und 1 bezahlten Pilotzusage ab 99 €, Stopp bei 0 bis 1 Gesprächen. Schwellen sind gesetzt, nicht aus Vergleichsdaten abgeleitet; die Stichprobe ist klein und Freunde sind wohlwollend.",
+  "method_note": "10 Websuchen, alle extended. Drei Seitenabrufe (zweimal business.stickerstars.de, einmal thejamsocial.com) scheiterten an der Netzsperre; Preise und Funktionen stammen daher aus Suchzusammenfassungen und müssen vor Entscheidungen manuell geprüft werden.",
+  "sources": [
+    "https://www.northdata.com/Stickerstars%20Technologies%20GmbH,%20Berlin/Amtsgericht%20Charlottenburg%20(Berlin)%20HRB%20214242%20B",
+    "https://app.implisense.com/de/companies/stickerstars-technologies-gmbh-berlin--DE7Y87I13578",
+    "https://tracxn.com/d/legal-entities/germany/stickerstars-gmbh/__2wwPKlure8dh7qeE8zpHRRBav0Ku1Sg4JXwLd9MGho8",
+    "https://www.cbinsights.com/company/stickerstars",
+    "https://pitchbook.com/profiles/company/175857-76",
+    "https://www.bfv.de/news/partner/2025/11/stickerstars-ist-neuer-bfv-partner",
+    "https://wedding.stickerstars.de/",
+    "https://business.stickerstars.de/produkt/das-sammelerlebnis",
+    "https://business.stickerstars.de/loesungen/firmenevents",
+    "https://blog.stickerstars.de/unternehmen/firmenfeier-ideen",
+    "https://www.hirschfeld.de/event/0518144-individuelles-stickeralbum-fuer-unternehmen/",
+    "https://hoogo.makemypass.com/",
+    "https://hoogah.co/pricing/",
+    "https://thejamsocial.com/tools/digital-networking-bingo",
+    "https://apps.apple.com/ph/app/icebreaker-events-networking/id6758991132",
+    "https://stamprise.com/digital-event-passport",
+    "https://theinventory.com/2026-fifa-world-cup-panini-sticker-album-bundle-deal",
+    "http://swapmasters.co.uk/2026/10/24/football-sticker-albums-a-history-from-1970-to-now/",
+    "https://scanini.app/best-app-to-track-panini-world-cup-2026"
+  ]
+}
