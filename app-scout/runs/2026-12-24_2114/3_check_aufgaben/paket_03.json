@@ -1,0 +1,42 @@
+[
+ {
+  "id": "food-cost-kalkulation-fur-cafe",
+  "name": "Food-Cost-Kalkulation für Café und Imbiss",
+  "vorbild": [
+   "Kyze"
+  ],
+  "land": "USA",
+  "problem": "Wareneinsatz pro Gericht berechnen und Preise anpassen",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "TrustMRR 139k $ MRR (Eigenangabe, Stripe-verifiziert)",
+  "de_anker": "Preisauszeichnung nach PAngV inkl. Grundpreis und Zusatzstoff-Kennzeichnung",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Kyze-Beleg stark (Eigenangabe); DE-Anpassung über PAngV und Kennzeichnung"
+ },
+ {
+  "id": "imker-stockkarte-mit-honig-etikett",
+  "name": "Imker-Stockkarte mit Honig-Etikett-Export",
+  "vorbild": [
+   "Combwise",
+   "HiveKeep"
+  ],
+  "land": "USA",
+  "problem": "Stockkontrollen, Varroa-Werte und Behandlungswartezeiten fehlen als Nachweis für Behörde und Verkauf",
+  "modell": "Abo HiveKeep Apiary Club 39,99 $/Jahr (Listing)",
+  "beleg": "Store-Listing mit Preisangabe, keine Nutzerzahl (schwach)",
+  "de_anker": "Anzeigepflicht der Bienenhaltung beim Veterinäramt, Seuchenmeldung Faulbrut, Honigkennzeichnung nach Honigverordnung",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Schwacher Beleg; Anzeige- und Honigrecht stark, Imkervereine verbreiten gut"
+ },
+ {
+  "id": "allergenkarte-fur-cafe-und-backerei",
+  "name": "Allergenkarte für Café und Bäckerei",
+  "land": "unbekannt",
+  "problem": "14 Pflichtallergene pro Produkt erfassen und auf Karte/Aushang ausgeben",
+  "modell": "Abo 5-15 €/Monat",
+  "beleg": "kein Vorbild-Beleg gefunden (schwach)",
+  "de_anker": "LMIV (EU) 1169/2011 und LMIDV, Allergenkennzeichnung auch bei loser Ware",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "LMIV-Pflicht stark DE-spezifisch, kein Vorbild-Beleg; Kassen haben Teilmodule"
+ }
+]

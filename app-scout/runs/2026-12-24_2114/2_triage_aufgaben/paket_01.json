@@ -1,0 +1,497 @@
+[
+ {
+  "id": "elektro-prufprotokoll-auf-der-baustelle",
+  "name": "Elektro-Prüfprotokoll auf der Baustelle",
+  "vorbild": [
+   "Tradecert"
+  ],
+  "land": "UK",
+  "problem": "Prüfprotokolle nach Messung von Hand auszufüllen und im Büro abzutippen",
+  "modell": "Abo (Preis nicht geprüft)",
+  "beleg": "4,9 Trustpilot, 197 Bewertungen (letzte 12 Monate, Anbieterseite, UK)",
+  "de_anker": "DIN VDE 0100-600 Erstprüfung/Prüfprotokoll und DGUV V3 Prüfung ortsveränderlicher Geräte",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "elektro-prufung-mit-konformitatsnachweis",
+  "name": "Elektro-Prüfung mit Konformitätsnachweis",
+  "vorbild": [
+   "QuickSafety"
+  ],
+  "land": "Australien",
+  "problem": "Prüf- und Konformitätsnachweise pro Anlage manuell erstellen",
+  "modell": "Kostenlos für Elektriker laut Store-Listing (Monetarisierung unklar)",
+  "beleg": "App-Store-Listing, keine Nutzerzahlen gefunden (schwach)",
+  "de_anker": "Prüfprotokoll nach VDE 0100-600 mit Mängelliste und Frist für Nachbesserung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "elektro-baustellendoku-mit-zertifikaten",
+  "name": "Elektro-Baustellendoku mit Zertifikaten",
+  "vorbild": [
+   "Tradify"
+  ],
+  "land": "Australien",
+  "problem": "Zertifikate, Fotos und Auftragsdaten getrennt pro Baustelle verwalten",
+  "modell": "Abo nach Nutzerzahl (Preis nicht geprüft)",
+  "beleg": "4,8/5 aus 9.000+ Bewertungen laut Anbieterseite (Eigenangabe, schwach)",
+  "de_anker": "Abnahmeprotokoll und Übergabe an Bauherrn mit Dokumentation der Prüfung nach DIN VDE 0100",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schadlingsbekampfung-mit-biozid-protokoll",
+  "name": "Schädlingsbekämpfung mit Biozid-Protokoll",
+  "vorbild": [
+   "GorillaDesk"
+  ],
+  "land": "USA",
+  "problem": "Köderstellen, Wirkstoffmengen und Einsätze für Compliance-Berichte von Hand dokumentieren",
+  "modell": "Abo pro Techniker (Preis nicht geprüft)",
+  "beleg": "Marktgröße ca. 13,4 Mrd. USD (NPMA 2025); App-Umsatz nicht gefunden (schwach)",
+  "de_anker": "Dokumentationspflicht Biozid-Anwendung und Sachkundenachweis nach Pflanzenschutz-/Biozidrecht",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "pool-wasserprotokoll-pro-wartungsbesuch",
+  "name": "Pool-Wasserprotokoll pro Wartungsbesuch",
+  "vorbild": [
+   "Pool Service Log",
+   "Pool Founder"
+  ],
+  "land": "USA/Kanada",
+  "problem": "Chemiewerte und Chemikalieneinsatz pro Pool auf Papier oder Tabellen erfassen",
+  "modell": "Abo pro Techniker (Preis nicht geprüft)",
+  "beleg": "App-Store-Listing und Capterra-Einträge, keine Nutzerzahlen (schwach)",
+  "de_anker": "Wasseraufbereitung nach DIN 19643 mit Protokollpflicht für Schwimmbeckenbetreiber",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "dach-aufmass-per-sprachnotiz",
+  "name": "Dach-Aufmaß per Sprachnotiz",
+  "vorbild": [
+   "Speakwise"
+  ],
+  "land": "USA",
+  "problem": "Dachaufmaß und Befund per Sprache diktieren statt später abtippen",
+  "modell": "Abo (Preis nicht geprüft)",
+  "beleg": "4,9 Sterne laut eigener Store-Seite (Eigenangabe, schwach)",
+  "de_anker": "Aufmaß in m² mit Dachneigung nach VOB/C-Positionen und Angebot nach VOB/B",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "dach-aufmass-mit-fotos-und",
+  "name": "Dach-Aufmaß mit Fotos und Skizze",
+  "vorbild": [
+   "iRoofing"
+  ],
+  "land": "USA",
+  "problem": "Dachflächen, Neigung und Fotos am Objekt erfassen und in ein Angebot übernehmen",
+  "modell": "Abo (Preis nicht geprüft)",
+  "beleg": "4,5/5 aus 40 Bewertungen (App Store, US)",
+  "de_anker": "Gewährleistungsfrist 5 Jahre für Bauwerke (BGB §634a) braucht Fotodokumentation bei Abnahme",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "abnahmeprotokoll-mit-mangelfotos",
+  "name": "Abnahmeprotokoll mit Mängelfotos",
+  "vorbild": [
+   "Powered Now"
+  ],
+  "land": "UK",
+  "problem": "Abnahme und Mängelliste am Objekt nachträglich aus Erinnerung schreiben",
+  "modell": "19 £/Monat Starter (Anbieterseite)",
+  "beleg": "Preis bekannt, keine Nutzerzahlen gefunden (schwach)",
+  "de_anker": "Abnahme nach VOB/B §12 mit Vorbehalt und Mängelfrist",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "bauabzugsteuer-abrechnung-fur-subunternehmer",
+  "name": "Bauabzugsteuer-Abrechnung für Subunternehmer",
+  "vorbild": [
+   "Love Invoicing",
+   "InvoiceFree UK"
+  ],
+  "land": "UK",
+  "problem": "Abzüge bei Subunternehmern pro Rechnung manuell berechnen",
+  "modell": "Abo (Preis nicht geprüft)",
+  "beleg": "Anbieterseiten nennen CIS-Abzug, keine Nutzerzahlen (schwach)",
+  "de_anker": "Bauabzugsteuer nach §48 EStG mit Freistellungsbescheinigung und 15 % Einbehalt",
+  "de_hinweis": "Hero (Handwerkersoftware) deckt Rechnungen ab, Bauabzug nicht geprüft"
+ },
+ {
+  "id": "heizungswartung-mit-protokoll-und-erinnerung",
+  "name": "Heizungswartung mit Protokoll und Erinnerung",
+  "vorbild": [
+   "Jobber"
+  ],
+  "land": "Kanada/USA",
+  "problem": "Wartungstermine und Protokolle für Heizungsanlagen manuell verwalten",
+  "modell": "ab 29 $/Nutzer/Monat (Anbieterseite)",
+  "beleg": "Großer Anbieter, Traktion nicht belegt (schwach)",
+  "de_anker": "Gasfeuerstätten-Wartung nach TRGI/DVGW-Vorgaben mit Prüfbescheinigung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schornsteinfeger-kehrbuch-digital",
+  "name": "Schornsteinfeger-Kehrbuch digital",
+  "problem": "Kehrtermine und Feuerstättenschau-Protokolle pro Bezirk von Hand führen",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Kehrbuch und Feuerstättenschau nach Schornsteinfeger-Handwerksgesetz (SchfHwG)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schlusseldienst-einsatzprotokoll",
+  "name": "Schlüsseldienst-Einsatzprotokoll",
+  "problem": "Einsatzprotokolle und Türöffnungsnachweise nachträglich schreiben",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Nachweis der Berechtigung zur Türöffnung und Dokumentation für Versicherer und Vermieter",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "galabau-abnahme-nach-fll-regeln",
+  "name": "GaLaBau-Abnahme nach FLL-Regeln",
+  "problem": "Pflanz- und Pflegeleistungen mit Fotos für Abnahme und Gewährleistung dokumentieren",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Abnahme nach VOB/B §12 und Fertigstellungspflege nach FLL-Richtlinien",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "baumkontrolle-mit-verkehrssicherung",
+  "name": "Baumkontrolle mit Verkehrssicherung",
+  "problem": "Baumkontrollen mit Befund, Foto und Maßnahmenliste pro Baum schriftlich festhalten",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Baumkontrolle nach FLL-Richtlinie und Verkehrssicherungspflicht (§823 BGB)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "tagespflege-monatsabrechnung-jugendamt",
+  "name": "Tagespflege Monatsabrechnung Jugendamt",
+  "vorbild": [
+   "Baby's Days",
+   "MinderHQ"
+  ],
+  "land": "UK",
+  "problem": "Monatsabrechnung für Tagespflege pro Jugendamt mit Krankheits-, Urlaubs- und Vertretungstagen, Unterschrift beider Seiten",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Baby's Days: nur App-Store-Listing, keine Kundenzahl gefunden; MinderHQ: nur Capterra-Listing, keine Zahlen",
+  "de_anker": "Jugendamt-spezifische Abrechnungsbögen mit Kürzeln für Krankheit, Urlaub und Ersatzbetreuung, Unterschrift von Tagespflegeperson und Eltern",
+  "de_hinweis": "Tagesbande (DE, laut Gründer-Interview; Abrechnung nach Jugendamt-Vorgaben)"
+ },
+ {
+  "id": "tagespflege-betreuungsdoku-mit-bildungsjournal",
+  "name": "Tagespflege Betreuungsdoku mit Bildungsjournal",
+  "vorbild": [
+   "Childminding App",
+   "Cradle"
+  ],
+  "land": "UK",
+  "problem": "Tägliche Betreuungsdoku, Anwesenheit und Lernbeobachtungen für Kinder, ohne Papierakte",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Listings auf Capterra/GetApp und App Store, keine Kunden- oder Umsatzzahlen gefunden",
+  "de_anker": "Bildungs- und Entwicklungsdokumentation nach Landesbildungsplan (z. B. BEP Bayern), Anwesenheitsnachweis für das Jugendamt",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "tagespflege-vertrag-und-kundigung",
+  "name": "Tagespflege Vertrag und Kündigung",
+  "vorbild": [
+   "KinderStart"
+  ],
+  "land": "UK",
+  "problem": "Betreuungsvertrag mit Elternbeitrag, Kündigungsfristen und Ferienregelung digital unterschreiben",
+  "modell": "Starter kostenlos, Standard 5 £/Monat",
+  "beleg": "(schwach) Preisangabe nur aus Capterra-Listing, keine Nutzerzahl",
+  "de_anker": "Kindertagespflegevertrag mit Jugendamt-Vorgaben zu Beitrag, Kündigung und Betreuungsumfang",
+  "de_hinweis": "Tagesbande (DE)"
+ },
+ {
+  "id": "eltern-kommunikation-kita-tagespflege-dsgvo",
+  "name": "Eltern-Kommunikation Kita-Tagespflege DSGVO",
+  "vorbild": [
+   "Famly",
+   "brightwheel"
+  ],
+  "land": "UK/USA",
+  "problem": "Tägliche Berichte, Fotos und Nachrichten an Eltern mit sauberer Einwilligung",
+  "modell": "Famly: 49 $/Monat laut US-Preisseite, Staffel pro Kind",
+  "beleg": "(schwach) US-Preisseite Famly; brightwheel nur Angebot auf Anfrage, keine Zahlen",
+  "de_anker": "DSGVO-Einwilligung für Fotos und Gesundheitsdaten, Datenschutz nach Vorgaben der Jugendämter",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "privatmusiklehrer-rechnung-und-ausfallregeln",
+  "name": "Privatmusiklehrer Rechnung und Ausfallregeln",
+  "vorbild": [
+   "My Music Staff"
+  ],
+  "land": "USA",
+  "problem": "Rechnungen, Ausfall- und Ferienregeln für Einzelunterricht schnell verwalten",
+  "modell": "ab 16,95 $/Monat, 30 Tage Test",
+  "beleg": "(schwach) Preis und Testangebot laut Anbieter und Review-Sites, keine Kundenzahl gefunden",
+  "de_anker": "Rechnung nach §19 UStG (Kleinunternehmer) mit Ausfallregeln für Unterricht in Schulferien",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "nachhilfe-lernforderung-antrag-und-abrechnung",
+  "name": "Nachhilfe Lernförderung Antrag und Abrechnung",
+  "vorbild": [
+   "TutorBird"
+  ],
+  "land": "USA",
+  "problem": "Stunden, Ausfälle und Abrechnung mit Nachweis für Jobcenter oder Jugendamt",
+  "modell": "ab 16,95 $/Monat pro Nutzer, Zusatzplätze 4,95 $",
+  "beleg": "269 Bewertungen auf Capterra, 99% positiv laut Capterra (stark)",
+  "de_anker": "Lernförderung nach §28 Abs. 5 SGB II (Bildungs- und Teilhabepaket), Abrechnung mit Anbieter-Nachweis",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "tagespflege-randzeiten-und-nachtzuschlage-abrechnung",
+  "name": "Tagespflege Randzeiten und Nachtzuschläge Abrechnung",
+  "vorbild": [
+   "MinderHQ"
+  ],
+  "land": "UK",
+  "problem": "Zuschläge für Randzeiten und Nacht automatisch in die Monatsabrechnung rechnen",
+  "modell": "unbekannt",
+  "beleg": "(schwach) nur Capterra-Listing, keine Zahlen",
+  "de_anker": "Randzeit- und Nachtzuschläge nach Jugendamt-Formular, keine Zahlung bei Krankheit oder Urlaub der Tagespflegeperson",
+  "de_hinweis": "Tagesbande (DE)"
+ },
+ {
+  "id": "schwimmkurs-wasserpass-nachweis-fur-eltern",
+  "name": "Schwimmkurs Wasserpass Nachweis für Eltern",
+  "land": "keins",
+  "problem": "Teilnahme und Fortschritt (Seepferdchen, Bronze) dokumentieren und als Nachweis ausgeben",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "DLRG-Abzeichen und Schwimmnachweis als Voraussetzung für Schule und Vereine",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "yoga-praventionskurs-kassenerstattung-nachweis",
+  "name": "Yoga-Präventionskurs Kassenerstattung Nachweis",
+  "land": "keins",
+  "problem": "Teilnehmerbescheinigung und Anwesenheit für die Krankenkassen-Erstattung erstellen",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Präventionskurse nach §20 SGB V mit Zertifizierung (ZPP) und Kassenerstattung für Kursteilnehmer",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schwimmkurs-gutschein-und-stornoregeln",
+  "name": "Schwimmkurs Gutschein und Stornoregeln",
+  "land": "keins",
+  "problem": "Kursgebühren, Gutscheine und Stornoregeln bei Ausfall des Kursleiters abrechnen",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Kursrecht mit Stornofristen und Ersatztermin nach AGB, Umsatzsteuer-Befreiung nach §4 Nr. 21 UStG prüfen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "pensionspferd-stallbuch-mit-einstellerabrechnung",
+  "name": "Pensionspferd-Stallbuch mit Einstellerabrechnung",
+  "vorbild": [
+   "BarnBoss",
+   "Equestrian App"
+  ],
+  "land": "USA",
+  "problem": "Stallplan, Boxenbelegung, Einstaller-Rechnungen und Futter-/Einstreukosten laufen auf Zetteln und Excel",
+  "modell": "Abo ca. 40 $/Monat (Listing, Preise widersprüchlich)",
+  "beleg": "Listing mit Stufenabos, keine Nutzerzahl (schwach)",
+  "de_anker": "Einstellerverträge nach BGB-Mietrecht/Pensionsrecht plus Pferdepass/Equidenpass- und HIT-Datenbank-Eintragungen je Pferd",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "hufschmied-termin-und-rechnungsplanung",
+  "name": "Hufschmied-Termin- und Rechnungsplanung",
+  "vorbild": [
+   "The Farriers App",
+   "FarrierPlanner"
+  ],
+  "land": "UK",
+  "problem": "Routenplanung, Hufbeschlag-Historie und Rechnungsstellung für mobile Hufschmiede laufen manuell",
+  "modell": "App-Abo, Preis je nach Anbieter unklar",
+  "beleg": "App-Store- und Capterra-Listings, keine Umsatzzahlen (schwach)",
+  "de_anker": "Rechnungen mit USt-Ausweis und Kleinunternehmerregel (§ 19 UStG), Beschlagsdokumentation pro Pferd für Kunden",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "geflugel-bestandsbuch-mit-hi-tier",
+  "name": "Geflügel-Bestandsbuch mit HI-Tier-Meldung",
+  "vorbild": [
+   "Poultry Keeper: Flock Log",
+   "FlockMaster"
+  ],
+  "land": "USA",
+  "problem": "Impf-, Behandlungs- und Bestandsdaten pro Herde fehlen für Meldungen und Seuchenfälle",
+  "modell": "Einmalkauf (FlockMaster 6,99 $)",
+  "beleg": "Store-Listings, sehr wenige Bewertungen (schwach)",
+  "de_anker": "Bestandsanzeige und Bestandsänderungen im HI-Tier-System, Stallpflicht bei Geflügelpest-Lagen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "imker-stockkarte-mit-honig-etikett",
+  "name": "Imker-Stockkarte mit Honig-Etikett-Export",
+  "vorbild": [
+   "Combwise",
+   "HiveKeep"
+  ],
+  "land": "USA",
+  "problem": "Stockkontrollen, Varroa-Werte und Behandlungswartezeiten fehlen als Nachweis für Behörde und Verkauf",
+  "modell": "Abo HiveKeep Apiary Club 39,99 $/Jahr (Listing)",
+  "beleg": "Store-Listing mit Preisangabe, keine Nutzerzahl (schwach)",
+  "de_anker": "Anzeigepflicht der Bienenhaltung beim Veterinäramt, Seuchenmeldung Faulbrut, Honigkennzeichnung nach Honigverordnung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "gassi-protokoll-mit-schlussel-und",
+  "name": "Gassi-Protokoll mit Schlüssel- und Tiersorgeverwaltung",
+  "vorbild": [
+   "PetHour",
+   "Pet Sitter Dashboard"
+  ],
+  "land": "USA",
+  "problem": "Gassi-Zeiten, Fotos, Schlüsselübergabe und Medikamentengaben werden per Chat dokumentiert",
+  "modell": "Abo oder Provision je Auftrag (Vorbild-Preise unklar)",
+  "beleg": "Scritches ca. 4,4 k $ Umsatz letzte 30 Tage (TrustMRR, Einzelbeispiel, schwach)",
+  "de_anker": "Erlaubnis zur gewerbsmäßigen Tierbetreuung nach § 11 TierSchG, Nachweis Tierhalterhaftpflicht",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "hundeschul-kursbuchung-mit-anwesenheit-und",
+  "name": "Hundeschul-Kursbuchung mit Anwesenheit und Teilnehmererklärung",
+  "vorbild": [
+   "Pup Manager",
+   "Scritches"
+  ],
+  "land": "UK",
+  "problem": "Kursplätze, Impfnachweise und unterschriebene Haftungserklärungen werden getrennt verwaltet",
+  "modell": "Ab ca. 35 $ Startpreis (Listing, schwach)",
+  "beleg": "Capterra-Listing, keine Umsatzzahlen (schwach)",
+  "de_anker": "Impfnachweise (Tollwut, Staupe) und Sachkundenachweise für Ordnungsamt, Teilnehmererklärung nach DE-Haftungsrecht",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "hofladen-pfand-und-kassenverwaltung-fur",
+  "name": "Hofladen-Pfand- und Kassenverwaltung für Direktverkauf",
+  "land": "unbekannt",
+  "problem": "Pfandflaschen, Tagesabschluss und Kleinstbeträge werden nicht sauber gegen Bestand gebucht",
+  "modell": "Abo je Standort",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Kassen-Pflicht mit TSE nach KassenSichV, Pfandrückgabe nach Verpackungsgesetz (Einweg-Pfand)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "eierkennzeichnung-und-verkaufsbuch-fur-huhnerhalter",
+  "name": "Eierkennzeichnung und Verkaufsbuch für Hühnerhalter",
+  "vorbild": [
+   "Chicken & Egg Tracker",
+   "Roost"
+  ],
+  "land": "UK",
+  "problem": "Legeleistung, Verkaufsmengen und Haltungsform-Kennzeichnung der Eier fehlen als Nachweis",
+  "modell": "Kostenlos mit Werbung oder Einmalkauf",
+  "beleg": "App-Store-Listings, keine Nutzerzahl (schwach)",
+  "de_anker": "Eierkennzeichnung mit Erzeugercode und Haltungsform-Ziffer 0–3 nach EU-Vermarktungsnorm, Direktverkaufsregeln",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "jagdstrecken-und-abschussplan-buch",
+  "name": "Jagdstrecken- und Abschussplan-Buch",
+  "land": "unbekannt",
+  "problem": "Strecken, Abschusspläne und Wildbret-Abgaben werden von Revierpächtern nur auf Papier geführt",
+  "modell": "Jahresabo je Revier",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Abschussplan und Streckenmeldung an die Untere Jagdbehörde, Wildbret-Dokumentation nach Wildbrethygiene-Recht",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "zucht-und-wurfbuch-mit-heimtierregister",
+  "name": "Zucht- und Wurfbuch mit Heimtierregister-Meldung",
+  "land": "unbekannt",
+  "problem": "Deckdaten, Würfe, Chip-Nummern und Abgaben an Käufer sind über mehrere Verbandsportale verteilt",
+  "modell": "Abo je Zuchtstätte",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Zuchtbuch- und Wurfmeldung an den Dachverband (VDH-Zuchtbuch), Chip- und Registrierpflicht im Heimtierregister",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "weinbau-kellerbuch-mit-zu-und",
+  "name": "Weinbau-Kellerbuch mit Zu- und Abgängen",
+  "land": "unbekannt",
+  "problem": "Kellerbuch, Tankbewegungen und Abfüllungen werden nachträglich aus Zetteln rekonstruiert",
+  "modell": "Abo je Betrieb",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Kellerbuch- und Bestandsführung nach Weinrecht, Meldung an die Weinbaukartei des Landes",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "hundefriseur-termin-mit-kassenabschluss",
+  "name": "Hundefriseur-Termin mit Kassenabschluss",
+  "vorbild": [
+   "Scritches"
+  ],
+  "land": "USA",
+  "problem": "Terminbuchung, Impfcheck und Barzahlung laufen getrennt, Tagesabschluss ist mühsam",
+  "modell": "Abo ca. 30 €/Monat (geschätzt)",
+  "beleg": "Scritches Zahlen wie oben (schwach)",
+  "de_anker": "Kassen-Pflicht mit TSE bei Barzahlung nach KassenSichV, Kleinunternehmer-Rechnung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "nagel-anzahlung-und-no-show",
+  "name": "Nagel-Anzahlung und No-Show-Schutz",
+  "vorbild": [
+   "GlossGenius"
+  ],
+  "land": "USA",
+  "problem": "Nagel- und Kosmetikerinnen verlieren Umsatz durch kurzfristige Absagen und Nichterscheinen",
+  "modell": "Abo ab ca. 24 $/Monat (laut Capterra-Preisseite, Angaben schwanken)",
+  "beleg": "120.000+ Unternehmen laut App-Store-Eintrag (Eigenangabe); Capterra 4,8 bei ca. 348 Bewertungen",
+  "de_anker": "Anzahlung per SEPA-Lastschrift und Storno-AGB; Kreditkarten-Vorautorisierung ist in DE unüblich",
+  "de_hinweis": "Keine bekannte deutsche Marke; international: Treatwell, Fresha"
+ },
+ {
+  "id": "kosmetik-einwilligung-und-anamnese-digital",
+  "name": "Kosmetik-Einwilligung und Anamnese digital",
+  "vorbild": [
+   "Consentz"
+  ],
+  "land": "UK/Irland",
+  "problem": "Anamnese, Einwilligungen und Behandlungsdoku laufen auf Papier oder verstreut",
+  "modell": "Abo über Klinikpaket (Preis nicht recherchiert)",
+  "beleg": "(schwach) Capterra- und GoodFirms-Bewertungen vorhanden, keine Kundenzahl; Werbeaussage 'grow by 44%' unbelegt",
+  "de_anker": "DSGVO Art. 9 für Gesundheitsdaten und Foto-Einwilligung nach KUG §22",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "tattoo-piercing-einwilligung-mit-minderjahrigen",
+  "name": "Tattoo/Piercing-Einwilligung mit Minderjährigen-Check",
+  "vorbild": [
+   "Piercing and Tattoo Forms"
+  ],
+  "land": "UK",
+  "problem": "Einwilligung, Ausweiskontrolle und Erziehungsberechtigten-Erklärung werden auf Papier geprüft und archiviert",
+  "modell": "unbekannt (App-Store-Listing)",
+  "beleg": "(schwach) App-Store-Listing ohne Zahlen",
+  "de_anker": "Einwilligung Erziehungsberechtigter bei Minderjährigen plus Hygieneplan nach Infektionsschutz, Gesundheitsamt kontrolliert",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "wimpern-kundenkartei-mit-vorher-nachher",
+  "name": "Wimpern-Kundenkartei mit Vorher-Nachher-Fotos",
+  "vorbild": [
+   "Glamorph"
+  ],
+  "land": "USA/UK (unklar)",
+  "problem": "Behandlungsfotos, Allergien und Auffüllintervalle liegen verteilt im Handy oder in Notizbüchern",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Indie-Hackers-Post Mai 2026, keine Umsatzzahlen",
+  "de_anker": "Vorher-Nachher-Fotos nur mit separater Einwilligung (KUG §22, DSGVO Art. 9)",
+  "de_hinweis": "unbekannt"
+ }
+]

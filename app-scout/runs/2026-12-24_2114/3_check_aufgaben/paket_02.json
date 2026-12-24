@@ -1,0 +1,47 @@
+[
+ {
+  "id": "tattoo-piercing-einwilligung-mit-minderjahrigen",
+  "name": "Tattoo/Piercing-Einwilligung mit Minderjährigen-Check",
+  "vorbild": [
+   "Piercing and Tattoo Forms"
+  ],
+  "land": "UK",
+  "problem": "Einwilligung, Ausweiskontrolle und Erziehungsberechtigten-Erklärung werden auf Papier geprüft und archiviert",
+  "modell": "unbekannt (App-Store-Listing)",
+  "beleg": "(schwach) App-Store-Listing ohne Zahlen",
+  "de_anker": "Einwilligung Erziehungsberechtigter bei Minderjährigen plus Hygieneplan nach Infektionsschutz, Gesundheitsamt kontrolliert",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Schwacher Beleg; Minderjährigen-Check DE-spezifisch, kaum DE-Konkurrenz sichtbar"
+ },
+ {
+  "id": "haccp-temperaturprotokoll-imbiss-foodtruck",
+  "name": "HACCP-Temperaturprotokoll Imbiss/Foodtruck",
+  "vorbild": [
+   "PassMyKitchen",
+   "ProChef",
+   "Kitchen HACCP Logs"
+  ],
+  "land": "UK/USA",
+  "problem": "Tägliche Kühl- und Gartemperaturen per Papier erfassen, für Kontrolle bereithalten",
+  "modell": "Abo ca. 10-30 €/Monat (Vorbild-Preise nicht geprüft)",
+  "beleg": "ProChef Trustpilot 4.5 aus 16 Reviews; Store-Präsenz der Vorbilder ohne Umsatzzahlen (schwach)",
+  "de_anker": "Eigenkontrolle nach Art. 5 VO (EG) 852/2004, Belehrungsnachweis nach IfSG §43",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Pflicht-Eigenkontrolle, Gesundheitsamt-Bezug und Gastro-Mundpropaganda; Vorbild schwach belegt"
+ },
+ {
+  "id": "hochzeits-dj-buchung-angebot-und",
+  "name": "Hochzeits-DJ Buchung, Angebot und Vertrag",
+  "vorbild": [
+   "gigReply",
+   "Wedz Studio"
+  ],
+  "land": "USA/Gemischt",
+  "problem": "Anfragen, Angebot, Anzahlung und Vertrag für Hochzeits-DJs bündeln",
+  "modell": "Abo ca. 10-30 €/Monat (nicht geprüft)",
+  "beleg": "gigReply im Beta-Stadium, kein Umsatz; Wedz Studio ohne Zahlen (schwach)",
+  "de_anker": "GEMA-Anmeldung bei Musikveranstaltungen und Stornostaffel im Vertrag",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Hochzeitsbranche empfiehlt sich stark; GEMA-Regeln, Vorbilder ohne Zahlen"
+ }
+]
