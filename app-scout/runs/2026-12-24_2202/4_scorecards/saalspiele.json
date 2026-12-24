@@ -1,0 +1,55 @@
+{"name": "Saalspiele (Arbeitstitel) – Kritzel-Derby als Einstieg",
+ "one_liner": "Alle Gäste malen per QR-Code ihr eigenes Renntier und lassen es gemeinsam auf der Leinwand antreten – Partyprogramm ohne App und ohne Moderator, einmalig je Feier bezahlt.",
+ "scores": {
+   "problem_severity": {"score": 5, "reasoning": "Anlässe sind zahlreich (348.800 Hochzeiten 2025, rund 657.000 zivilgesellschaftliche Organisationen, 53 % von 1.065 Beschäftigten nennen eine Weihnachtsfeier), und Programm wird bezahlt (Pferderennen-Verleih 250–2.990 €, Quizshows ab 30–39 € p. P. oder ab 1.800 €). Für den einzelnen Gastgeber ist der Bedarf aber selten, saisonal und kein dringendes Problem; gratis Alternativen (Spiele aus Ratgebern, Gartic Phone, Game Social) reichen vielen. Wie viele Feiern wirklich gemeinsames Programm suchen, ist nicht erhoben."},
+   "demand_de": {"score": 4, "reasoning": "Indirekt belegt: viele Ratgeber- und Anbieterseiten zu Feierspielen und mindestens sechs Pferderennen-Verleiher. Nicht belegt: Suchvolumina und jeder Wunsch nach einer Handy-Version oder gemalten Renntieren. Das Draw-a-Fish-Signal (ca. 700.000 Besuche) ist gratis, nicht unabhängig geprüft und nicht DE-spezifisch. Gegenwind: DEHOGA meldet Einbußen bei Firmenweihnachtsfeiern (62,9 % der Betriebe) und privaten Feiern (48,2 %)."},
+   "competition_gap": {"score": 5, "reasoning": "Die Kombination (20–150 malen eigene Läufer, live im Saal, Deutsch, ohne Moderator, Einmalpreis) wurde nicht gefunden – bei US-lastiger Suche ohne App-Stores kein Beweis. Die Teile sind besetzt: OddHoof (Figur malen und rennen, asynchron), Track Night (QR-Rennen bis 500), AVMS (DE, QR-Rennspiel für Messen), Gratis-Partyplattformen bis 100, dazu Jackbox, AirConsole, Kahoot. Eine Feature-Lücke, leicht kopierbar."},
+   "monetization": {"score": 4, "reasoning": "39–129 € liegen im Rahmen von Slides With Friends (35–99 $) und Kahoot Event (199–799 $) und sind unter 1 % eines Firmenfeier-Budgets (144 € je Kopf). Die analogen Preise zeigen Zahlungsbereitschaft für Programm, nicht für den digitalen Preis; Track Night (ca. 1 £ p. P.), Rakket (12,99 $/24 h) und Gratisspiele setzen niedrige Anker. Einmalkauf ohne nennenswerte Wiederkehr; die DJ-Lizenz (199 €) ist reine Annahme. 1.000 €/Monat brauchen ca. 204 verkaufte Abende im Jahr. Keine Umsatzbelege für die Nische."},
+   "vibe_codability": {"score": 7, "reasoning": "Web-App mit Canvas, Realtime-Kanal und einfacher Code-Animation; Betriebskosten gering (ca. 25 $/Monat Fixtarif, unbelegt). Nur das Derby in 3–5 Wochen inklusive Saaltests (Schätzung, unbelegt), also länger als 2 Wochen. Haupttechnikrisiko ist Saal-WLAN/Beamer mit 150 Handys; ohne Internet läuft nichts."},
+   "organic_growth": {"score": 5, "reasoning": "Jede Feier zeigt das Produkt 20–150 Menschen und das Format ist filmbar. Folgebuchungen sind aber unbelegt und wegen seltener eigener Anlässe verzögert; TikTok-Reichweite offen, SEO umkämpft, Vertrieb über DJs ohne belegtes Modell."},
+   "regulatory_ease": {"score": 8, "reasoning": "Laut Recherche (keine Rechtsberatung, unbelegt) kein Glücksspiel ohne Einsatz und geldwerten Gewinn. Datensparsam (Spitzname, Zeichnung, automatische Löschung). Zu regeln: anstößige Zeichnungen, DSGVO/AVV, Rechnungen."},
+   "timing": {"score": 4, "reasoning": "Kein starker Anlass für jetzt: QR-Controller und günstige Realtime-Dienste sind Standard, die Saison 2026 ist vorbei, die Feierbudgets der Gastronomie-Kunden schwächeln laut DEHOGA. Leicht positiv: Interesse an lebendig werdenden Kritzeleien (Draw a Fish) und steigendes Weihnachtsfeier-Budget je Kopf (+11 %, MICE-Report). Testfelder ab 2027: Karneval, runde Geburtstage, Sommerfeste."}
+ },
+ "german_competitors": [
+   "AVMS Interaktives Rennspiel – QR-Browser-Rennen für Messen/Firmen, Preis auf Anfrage, ohne Selbstmalen; nächster digitaler DE-Nachbar",
+   "Pferderennen-Verleiher (u. a. Spass-Verleih, Xtreme-Events, Eventportal, mse-connection) – mechanisches Derby 250–2.990 €, wenige gleichzeitige Spieler, konkurriert um dasselbe Budget",
+   "Quizshow-Anbieter (herzbluttigerevents, Bezzerquizzer, Hirschfeld) – moderiert, ab 30 € p. P. oder ab 1.800 €, teurer und personalgebunden",
+   "OddHoof (Herkunft unbekannt, deutschsprachig) – kostenlos, Figur malen und rennen, kein Saalmodus erkennbar (Seite nicht geöffnet)",
+   "Jackbox, AirConsole, Kahoot, Mentimeter (international, in DE nutzbar) – Ersatzprogramm per Handy, teils gratis oder billig"
+ ],
+ "pricing_hypothesis": "0 €/Monat (kein Abo): gratis bis 8 Personen, einmalig 39 € (30 Gäste) bis 129 € (150 Gäste); Jahreslizenz ca. 199 € für DJs/Hotels erst bei belegter Wiederbuchung",
+ "revenue_potential": "Nach 12 Monaten eher 100–600 €/Monat im Jahresmittel (Annahme, nicht belegt): ca. 20–120 bezahlte Abende zu im Mittel 59 € = rund 1.200–7.100 € brutto pro Jahr, stark saisonal. 1.000 €/Monat (ca. 204 Abende/Jahr) frühestens im zweiten Jahr mit SEO oder Partnern.",
+ "mvp_scope": [
+   "Host-Ansicht für Leinwand/TV mit QR-Beitritt ohne Konto",
+   "Zeichenfläche am Handy mit wenigen Farben, Upload vor Rennstart, Reconnect",
+   "Host-simuliertes Rennen mit Anfeuern per Tippen, Teams und Kommentatortexten mit Gästenamen",
+   "Host-Moderation: Vorschau, Zeichnung löschen, Namensfilter",
+   "Probe-/WLAN-Test-Knopf und Notfallmodus mit Ersatztieren",
+   "Siegerehrung mit teilbarem Abschlussbild und Link",
+   "Bezahlung je Feier mit PDF-Rechnung und automatischer Datenlöschung"
+ ],
+ "tech_stack": "Web-App (TypeScript, React oder Svelte, HTML-Canvas), Supabase Realtime Pro (EU-Region) oder alternativ Durable Objects/PartyKit, Zahlung per Stripe o. ä.",
+ "growth_channels": [
+   "Abschlussbild mit Link am Ende jeder Feier",
+   "Kurzvideos (TikTok/Reels) mit Krakeltieren und Kommentator",
+   "SEO-Seiten zu 'Spiele 50. Geburtstag', 'Weihnachtsfeier Spiele', 'Vereinsfest Programm' (bis Spätsommer 2027)",
+   "Hochzeits-/Event-DJs als Aufpreis-Modul",
+   "Direkte Tests bei Vereinen und Karnevalsgesellschaften"
+ ],
+ "kill_risks": [
+   "Gastgeber zahlen nicht 39–129 € bei Gratis- und Billigalternativen",
+   "Einmalkauf ohne Wiederkehr, jeder Verkauf muss neu gewonnen werden",
+   "Saal-WLAN oder Beamer versagen während der Feier",
+   "Gemalte Tiere zünden im Saal nicht oder zu wenige Gäste machen mit",
+   "Schnelle Kopie oder Saalmodus bei OddHoof/Track Night",
+   "Saisonalität und schwächere Feierlaune"
+ ],
+ "open_questions": [
+   "Hat OddHoof einen Live-Leinwandmodus (von Hand prüfen)?",
+   "Zahlt bei 3 echten Feiern mindestens ein Gastgeber den Preis?",
+   "Wie hoch ist die Mitmachquote bei älteren Gästen und großen Gruppen?",
+   "Echte DE-Suchvolumina für Feierspiele?",
+   "Buchen DJs oder Hotels wiederholt?",
+   "Gibt es deutschsprachige Angebote in App-/Play-Store, die die Suche nicht erfasst hat?"
+ ],
+ "confidence": "niedrig"}

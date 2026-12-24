@@ -1,0 +1,85 @@
+[
+ {
+  "name": "Saal-Zauberer",
+  "vorbild": [
+   "Mentalist/Zauberer live",
+   "Hottrix Panda QR"
+  ],
+  "land": "DE",
+  "problem": "Gastgeber wird Mentalist: Handys aller Gäste liefern vorbereitete Gedankenlese-Tricks, Finale leuchtet synchron im Saal. Regieanweisungen geheim aufs Gastgeber-Handy.",
+  "modell": "Einmalkauf 29 € pro Feier; Extra-Akte (Geburtstag, Hochzeit, Silvester) 9 €",
+  "beleg": "Zauberer Hochzeit 590-1.490 €, Geburtstag 490-1.490 € (listando/sommer-jan, Anbieterangaben 2026); mehrere Buchungsportale belegen Verbreitung",
+  "url": "https://www.listando.com/de-de/zauberer/zauberer-kosten",
+  "de_anker": "Runde Geburtstage, Silvester, Weihnachten: Onkel zaubert plötzlich",
+  "de_hinweis": "2 Suchen: keine deutsche Web-App für Gäste-Handys gefunden, nur Online-/Zoom-Shows und Zauberer-Apps (Obsidian) für Profis. EN: Hottrix-Effekte, keine komplette Show."
+ },
+ {
+  "name": "Kachelbild: Alle malen das Jubelpaar",
+  "vorbild": [
+   "Live-Hochzeitsmalerei",
+   "Gäste-Mitmach-Leinwand (Graffiti Coach)"
+  ],
+  "land": "DE",
+  "problem": "Jeder Gast malt blind eine Kachel per Handy; um Mitternacht setzt der Beamer daraus das Porträt zusammen. Druckdatei als Erinnerung.",
+  "modell": "Einmalkauf 39 € pro Feier; Leinwand-/Posterdruck als Aufpreis",
+  "beleg": "Live-Hochzeitsmalerei ca. 1.050-3.250 € (bvents); Gäste-Mitmach-Leinwand ab 500 € (graffiticoachworld, Stuttgart); viele Anbieter",
+  "url": "https://bvents.de/live-painting",
+  "de_anker": "Hochzeit, 50. Geburtstag, Vereinsjubiläum (Vereinswappen, Kirchturm, Maibaum)",
+  "de_hinweis": "DE+EN-Suchen: nur Foto-Mosaike und Gästefoto-Alben (Knipsfest, everlense u. a.), kein gemeinsames Kachel-Malen gefunden."
+ },
+ {
+  "name": "Saal-Hörspiel: Kutschfahrt 2.0",
+  "vorbild": [
+   "Kutscherspiel / Mitmach-Sketch",
+   "Drei Nüsse für Hermann (Live-Hörspiel)"
+  ],
+  "land": "DE",
+  "problem": "Eigene Gästenamen und Anekdoten werden zum Live-Hörspiel: jedes Handy zeigt Einsatz, Satz oder Geräuschknopf, Erzähler läuft über Boxen, Aufnahme bleibt.",
+  "modell": "Einmalkauf 25-35 € pro Stück/Anlass; Aufnahme inklusive",
+  "beleg": "Gedruckter Geburtstags-Sketch 32 € (theaterkomoedien.de); Improtheater privat ab 300-400 € (Improsprotten Kiel), Portale 350-2.500 €",
+  "url": "https://www.theaterkomoedien.de/produkt/sketch-fuer-einen-maennlichen-geburtstag/",
+  "de_anker": "Kutscherspiel kennt jede Hochzeit; Dorffest-Dialekt, Polterabend, Weihnachten",
+  "de_hinweis": "DE+EN-Suchen: keine App mit Rollen auf Gästehandys gefunden. 3KäseHoch (DKH-Verlag) macht Live-Hörspiele für Theatergruppen auf einem Gerät; Sketch-PDFs viele."
+ },
+ {
+  "name": "Dorfderby: Gäste als Rennpferde",
+  "vorbild": [
+   "Pferdederby-Verleih",
+   "Track Night"
+  ],
+  "land": "DE",
+  "problem": "Gäste werden mit Name und Foto zu Pferden, Freunde setzen Spielgeld, Handy-Anfeuern beschleunigt, Kommentator ruft Insider. Keine echten Einsätze.",
+  "modell": "Einmalkauf 29-49 € pro Abend nach Gästezahl",
+  "beleg": "Pferderennen-Verleih ca. 250-950 € zzgl. Lieferung/Personal (spass-events, EVS, Spassmacher, MSE); viele Verleiher DE/CH",
+  "url": "https://www.spass-events.de/produkt/pferde-derby-mieten/",
+  "de_anker": "Vereinsfest, Karneval, Dorffest, Silvester; Kirmes-Pferderennen",
+  "de_hinweis": "DE: QuizXpress hat Pferderennen als Quiz-Modul (Profi-Software), sonst Trinkspiele. EN: Track Night (QR, ca. 1 £/Person) und GitHub-Projekte; Konkurrenz vorhanden, Vorsprung nur deutsch/Gäste als Pferde."
+ },
+ {
+  "name": "Taschenorchester: Der Saal spielt Ständchen",
+  "vorbild": [
+   "Trommelworkshop/Mitmach-Konzert",
+   "Human Orchestra (GitHub)"
+  ],
+  "land": "DE",
+  "problem": "Jedes Handy wird ein Instrument; das Geburtstagskind dirigiert, nach fünf Minuten Probe spielt der Saal ein Ständchen, Ton über die Anlage.",
+  "modell": "Einmalkauf 29 € pro Feier; Liedpakete 5 € (nur gemeinfreie/eigene Musik)",
+  "beleg": "Trommelworkshop 135-850 € (trommelworkshop-sauerland.de); Business Drums AT 400-3.500 €. Belegt Mitmach-Musik, nicht speziell private Feiern (schwach)",
+  "url": "https://trommelworkshop-sauerland.de/preise/",
+  "de_anker": "Runde Geburtstage, Familientreffen, Musikverein, Kirmeskapelle",
+  "de_hinweis": "DE-Suche: keine Web-App gefunden. EN: nur Prototypen (Human Orchestra, Pocket Orchestra), Boomwhackers Online für Schulen. Risiko: Latenz, Bluetooth."
+ },
+ {
+  "name": "Mitternachts-Extrablatt",
+  "vorbild": [
+   "Hochzeitszeitung-Druckdienste (Hochzeit-Extrablatt)"
+  ],
+  "land": "DE",
+  "problem": "Gäste liefern während der Feier per Handy Schlagzeilen, Zeugenaussagen, Fotos; um Mitternacht erscheint die Boulevard-Sonderausgabe auf Beamer und Drucker.",
+  "modell": "Einmalkauf 39 € pro Feier; Nachdruck per Druckpartner gegen Aufpreis",
+  "beleg": "Gedruckte Hochzeitszeitung: 15,50 € Einzelstück, 3,29 €/Stück bei 25 Expl. à 8 Seiten (hochzeit-extrablatt.de, Eigenangabe); Hochzeitszeitung ist etablierter Brauch (Preis eher niedrig, schwach)",
+  "url": "https://hochzeit-extrablatt.de/hochzeitszeitung.html",
+  "de_anker": "Hochzeitszeitung und Abizeitung sind deutsche Bräuche; Lokalblatt-Sprache",
+  "de_hinweis": "DE+EN-Suchen: kein Live-Extrablatt aus Gästeeingaben gefunden; aber Druckvorlagen-Anbieter und viele QR-Gästebücher (Eventoly u. a.) sind nah dran."
+ }
+]

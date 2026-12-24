@@ -1,0 +1,90 @@
+{
+ "name": "Saalspiele (Arbeitstitel) – Kritzel-Derby als Einstieg",
+ "verdict": "pivot",
+ "strongest_counterargument": "Ein guter Zwei-Minuten-Gag ohne wiederkehrenden Käufer: 'Selbst malen und live gegeneinander rennen' gibt es bereits als Raumspiel für Freunde (Garabalope bis 12, Barely A Horse 2–8 Spieler) und als Event-Attraktion mit Santa- und Rentier-Vorlagen auf Großbild in Japan (Oekaki Paradise Race). Übrig bleibt nur die Hochskalierung auf 20–150 Handys. Genau dort wird das Rennen unlesbar (100 Läufer auf 1080 Pixeln Höhe sind rund 10 Pixel je Bahn), und ein Gastgeber feiert selten, sodass jeder 39–129-€-Verkauf neu gewonnen werden muss.",
+ "verified_claims": [
+  "Die exakte Kombination (20–150 Gäste malen am eigenen Handy, alle rennen gleichzeitig auf der Leinwand, Deutsch, Einmalpreis) wurde auch in 10 gründlichen Suchen (englisch, deutsch, japanisch, koreanisch; Twitch/Steam/Jackbox) nicht gefunden. Kein Beweis: Suche läuft über US-Ergebnisse, App-Stores nicht geprüft.",
+  "Gemalte Läufer funktionieren vor Publikum: Oekaki Paradise Race (Nippan Techceed) wurde laut Anbieter-Fallberichten mehrfach eingesetzt, z. B. Seamall Shimonoseki 12/2022 mit ca. 150 Teilnehmern/Tag bei 100 Yen je Teilnahme, TSUTAYA 2019 mit ca. 100 Teilnehmern. Aber: vor allem Kinder, 4 Spieler je Rennen, Kunde ist ein Einkaufszentrum oder Händler, kein privater Gastgeber.",
+  "Track Night: QR-Beitritt, bis 500 Spieler, vorgefertigte Pferde statt gemalter (Suchauszug).",
+  "Rakket: Arena bis 100 Spieler, 12,99 $ für 24 h; Malen/Rennen in den Suchauszügen nicht belegt (Seite nicht abrufbar).",
+  "Einmalpreise für Feiern sind in DE üblich: PinguPix 39 € je Event bis 50 Gäste (Foto-Produkt, kein Spiel).",
+  "Marbles on Stream, Stream Racer, Race on Stream: Zuschauerrennen ja, eigener gemalter Läufer in den Suchauszügen nicht erkennbar. Kein passender Jackbox-Titel gefunden."
+ ],
+ "refuted_claims": [
+  "'Malen + Rennen gibt es nur asynchron (OddHoof)': widerlegt. Barely A Horse (GitHub: Raum, 2–8 Spieler, malen, Echtzeitrennen, Durable Objects) und Garabalope (itch.io, Räume bis 12, laut Suchauszug) machen es live.",
+  "'Kein Eventeinsatz bekannt': widerlegt. Oekaki Paradise Race ist ein mietbares Event-Produkt, inklusive Weihnachtsversion mit Santa und Rentier.",
+  "'Kritzelei wird lebendig' als Umsatzsignal: nicht tragfähig. Für Draw a Fish wurde kein Bezahlmodell gefunden; ein Drittanbieter schätzt ca. 105.000 Besuche/Monat bei rund -67 % Wachstum (alte Schätzung, unzuverlässig). Reichweite ja, Dauer und Geld nein.",
+  "Annahme, das Derby allein trage 20 Minuten: nicht belegt und unwahrscheinlich. Barely A Horse nennt 12–18 Sekunden je Lauf. Selbst mit 45–60 Sekunden sind es nach Malen, Parade und zwei Rennen etwa 6–8 Minuten."
+ ],
+ "overlooked_competitors": [
+  "Barely A Horse (GitHub, 0 Sterne) – malen und live rennen, 2–8 Spieler, Einladungslink; zeigt, wie schnell nachbaubar die Mechanik ist",
+  "Garabalope (itch.io) – Pferde und Stallwappen malen, Räume bis 12 Freunde, Einladungslink",
+  "Oekaki Paradise Race (Nippan Techceed, Japan) – Vorlage ausmalen, scannen, zu viert auf Großbild rennen, auch mit Santa/Rentier; Vermietung über Eventfirmen (für die Oekaki-Paradise-Reihe nennt Nishio Rentall 120.000 Yen netto je Woche, älterer Preis)",
+  "Super 6m-so (akiraboy, Japan) – gemalte Figuren treten auf Großbild gegen Kinder an",
+  "Sketch Rally (GitHub) – gemalte Autos rennen, 4 Spieler",
+  "mein-hochzeitsfest.de – deutsches Live-Brautpaarquiz auf Beamer per Handybrowser, gratis bis 10 Gäste; direkter Konkurrent um denselben Programmpunkt",
+  "OneHostHQ, yooo.games, OnlineParty.Games – QR-Partyspiele für Feiern, gratis oder günstig",
+  "Festora (DE) – kostenlose QR-Eventplattform für Hochzeiten und Firmenfeiern",
+  "red-horse-derby, qr-recreation u. a. (Korea, GitHub) – QR-Pferderennen und Spielesammlungen für Gruppenfeiern, teils mit Leinwand"
+ ],
+ "special_checks": {
+  "1_gibt_es_das_schon": "Die Mechanik ja, live und als Event. Der Saalmodus für 20–150 Handys wurde nicht gefunden. Das ist eine Skalierungs- und Verpackungslücke, kein Schutz.",
+  "2_traegt_es_20_minuten": "Als reines Rennen nein, nach zwei Läufen erzählt (Einschätzung, kein Saaltest). Der Lacher ist die Vorstellung der Zeichnungen, nicht das Rennen. 15–20 Minuten gehen nur als Turnier: Beitritt und Malen 3 Min., Parade mit Kommentator 4 Min., 4 Tisch-Vorläufe mit je höchstens 10–12 sichtbaren Läufern 5 Min., Umbau-/Doping-Kritzelrunde 2 Min., Finale und Siegerehrung inkl. 'hässlichstes Renntier' 4 Min. Bei 100 Gästen: ein Tier je Tisch oder Staffel, sonst sieht niemand sein eigenes.",
+  "3_kaufweg": "Der schwächste Punkt. Der Gastgeber sucht 1–3 Wochen vorher nach 'Spiele 50. Geburtstag', nicht nach gemalten Rennen; diese Suche ist umkämpft und SEO braucht Monate. Ein Gratisspiel (malen, teilen, gegen Freunde rennen) ist als Demo und Türöffner sinnvoll, weil es denselben Code nutzt und der Gastgeber es vorab testen kann. Als alleiniger Kanal trägt es nicht: virales Publikum ist international und jung, zahlende Gastgeber sind deutsch und älter. Rechenbeispiel (Annahme): 100.000 Besuche, 10 % aus DE, 2 % davon planen gerade eine Feier, 5 % davon kaufen = 10 Verkäufe, ca. 490 €. Besser: Gratis bis 8 als Demo, bezahlt ab 9 Gästen, Verkauf direkt an Wiederholer (DJs, Vereinsvorstände, Hotelanimation, Festausschüsse).",
+  "4_umsatz_jahr_1": {
+   "spanne_brutto_eur": "200–7.000",
+   "wahrscheinlich_eur": "1.000–2.500",
+   "rechnung": {
+    "tief": "5 bezahlte Abende x 39 € = 195 €",
+    "mittel": "20–50 bezahlte Abende x 49 € = 980–2.450 €",
+    "hoch": "120 bezahlte Abende x 59 € = 7.080 €"
+   },
+   "annahmen": [
+    "Alle Verkaufszahlen sind geschätzt; es gibt keinen Umsatzbeleg aus der Nische",
+    "Nebenprojekt, kein Werbebudget, verkaufbar ab etwa Februar/März 2027",
+    "Mittel: 200–500 Direktkontakte und etwas Mundpropaganda, rund 10 % Abschluss (optimistisch)",
+    "Hoch: 10 Wiederholer (DJs/Hotels) mit je 6 Abenden plus 60 Einzelkäufe",
+    "Vor Steuern, Zahlungsgebühren und ca. 300 € Betriebskosten/Jahr (25 $/Monat, unbelegt)"
+   ]
+  }
+ },
+ "score_adjustments": [
+  "competition_gap: 5 -> 4, weil Live-Räume mit selbst gemalten Läufern und ein mietbares Eventprodukt mit Rentieren existieren; frei bleibt nur der Saalmodus für viele Handys",
+  "demand_de: 4 -> 4, weil der japanische Fall zeigt, dass Gemaltes auf Großbild Publikum zieht, aber nichts über deutsche Erwachsenenfeiern sagt",
+  "monetization: 4 -> 3, weil Privatkäufer kaum wiederkommen, deutsche Alternativen gratis starten und die einzige gefundene bezahlte Variante an Gewerbe vermietet wird",
+  "organic_growth: 5 -> 4, weil virales Malpublikum nicht der zahlende Gastgeber ist und das Vergleichsprodukt vermutlich schnell abfiel (schwache Schätzung)",
+  "vibe_codability: 7 -> 7, weil Barely A Horse die Machbarkeit zeigt; Lesbarkeit und WLAN mit 100+ Geräten bleiben offen",
+  "problem_severity: 5 -> 4, weil ein kurzer Gag den Programmbedarf eines Abends nicht löst; erst ein geführter 20-Minuten-Block tut das",
+  "timing: 4 -> 4, weil die Weihnachtssaison vorbei ist, aber Vereinsfeiern und Karneval im Januar/Februar einen billigen Test erlauben",
+  "regulatory_ease: 8 -> 8, weil kein Einsatz, keine Fotos und keine Konten nötig sind; für echte Zahlungen vorab Gewerbe, Impressum und Rechnung klären"
+ ],
+ "pivot_suggestion": "Nicht 'ein Rennspiel', sondern 'der fertige 20-Minuten-Programmpunkt': Tisch gegen Tisch malt je Gast ein Tier, der Computer-Kommentator stellt die Kreaturen mit Gästenamen vor, Vorläufe zu höchstens 10–12, Finale, Pokal-Urkunde als Bild. Die Parade der Zeichnungen ist der Kern, das Rennen der Abschluss. Tierart je Anlass wechselbar (Renntier, Vereinsmaskottchen, Karikatur des Jubilars), damit es nicht an Weihnachten hängt. Gratis bis 8 per Link als Demo, 49 € je Abend ohne Staffelung. Hauptkunde sind Wiederholer: Event-DJs, Vereine, Hotelanimation, Karnevalsgesellschaften; Privatgäste sind Beifang. Erst wenn das Derby bezahlt wird, 'Alle zeichnen alle' als zweites Spiel ergänzen. Als Hobbyprojekt mit Lernwert vertretbar, als Einkommensquelle nicht.",
+ "first_validation_step": "7-Tage-Test, 27.12.2026–02.01.2027 (Vereinsfeiern finden danach statt, die Buchung zählt). Tag 1: OddHoof, Garabalope und Rakket selbst spielen; hat eines einen Saalmodus ab 20 Spielern, stoppen. Tag 1–2: Papiertest ohne Code mit 6–10 Leuten: alle malen in 30 s ein Renntier, Zettel abfotografieren, Parade am Fernseher als Diashow mit vorgelesenem Kommentar, Rennen per Würfel auf dem Tisch. Tag 2–4: eine Angebotsseite (49 €, Termin im Januar/Februar, klar als Pilot gekennzeichnet, volle Rückzahlung falls es nicht läuft) mit Zahlungslink und einem 30-Sekunden-Video aus dem Papiertest. Tag 3–7: 40 persönliche Anfragen (15 Vereine mit Jahresfeier, 10 Karnevalsgesellschaften, 10 Event-DJs, 5 Hotels/Gaststätten). Silvester 31.12.: dieselbe Papierversion oder ein Minimal-Prototyp (QR, Malfläche, Parade, ein Rennen, höchstens 12 Läufer, ohne Konto) auf einer echten Feier mit 10+ Gästen. WEITER nur wenn alle drei erfüllt: (a) mindestens 2 echte Zahlungen zu 49 € von Leuten außerhalb des Freundeskreises, (b) mindestens 70 % der Gäste malen mit, (c) die Gäste verlangen von sich aus eine weitere Runde oder schauen nach 15 Minuten noch zu. STOPP: 0 Zahlungen bei 40 Anfragen, oder unter 50 % Mitmachquote, oder Interesse nach zwei Rennen weg. DAZWISCHEN (1 Zahlung oder 50–70 %): einmalig 7 Tage nur mit DJs und Vereinen verlängern, dann entscheiden. Zusagen, Likes und 'coole Idee' zählen nicht. Erst nach WEITER die 3–5 Wochen Entwicklung starten.",
+ "limitations": "10 Websuchen, alle extended. Abrufbar war nur GitHub (Barely A Horse); rakket.app, oddhoof.cc, itch.io, qiita.com, mein-hochzeitsfest.de und die Techceed-Seite waren gesperrt, Angaben dazu stammen aus Suchzusammenfassungen. AVMS, Game Social und Messe-Agenturen nicht erneut einzeln geprüft (Stand markt.md). Gescheiterte deutsche Vorgänger wurden nicht gezielt gesucht. Zeitangaben zum Programmablauf und Umsatzzahlen sind Schätzungen.",
+ "sources": [
+  "https://github.com/0zj-1/barely-a-horse",
+  "https://cry4nide.itch.io/garabalope",
+  "https://oddhoof.cc/",
+  "https://eventsolution.techceed-inc.com/oekakiparadise-race/",
+  "https://eventsolution.techceed-inc.com/case/case_047.html",
+  "https://eventsolution.techceed-inc.com/case/case_014.html",
+  "https://partners.eventbank.jp/company/883",
+  "https://www.nishio-rent.co.jp/rentall/product/playsets_simulated_store/playsets/kids_space/oekaki-paradaisu/",
+  "https://akiraboy.com/produce/6msou.html",
+  "https://github.com/mohammaddhameri-blip/sketch-rally",
+  "https://github.com/vlryun/red-horse-derby",
+  "https://github.com/bbj1986-art/qr-recreation",
+  "https://www.track-night.com/",
+  "https://rakket.app/",
+  "https://store.steampowered.com/app/5317080/Race_on_Stream/",
+  "https://store.steampowered.com/app/1333410/Stream_Racer/",
+  "https://store.steampowered.com/app/1170970/Marbles_on_Stream/",
+  "https://mein-hochzeitsfest.de/quiz",
+  "https://festora.de/",
+  "https://pingupix.com/anlaesse/party",
+  "https://onehosthq.com/interactive-event-games",
+  "https://yooo.games/",
+  "https://onlineparty.games/best/play-instantly-qr-join-party-games",
+  "https://buildornot.io/ai-tools-data/drawafish-com"
+ ]
+}
