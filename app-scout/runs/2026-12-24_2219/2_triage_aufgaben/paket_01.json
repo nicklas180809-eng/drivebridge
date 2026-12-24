@@ -1,0 +1,72 @@
+[
+ {
+  "id": "wackeldackel-furs-meeting",
+  "name": "Wackeldackel fürs Meeting",
+  "vorbild": [
+   "SlapMac",
+   "Bongo Cat"
+  ],
+  "land": "unbekannt (SlapMac), Bongo Cat: Irox Games",
+  "problem": "Desktop-Dackel nickt eifrig zu allem Gesagten, bei Monolog immer müder, kippt schnarchend um. Reagiert nur auf Lautstärke, nimmt nichts auf.",
+  "modell": "Einmalkauf 4 € (Mac/Windows, Direktverkauf); Zusatzfiguren 2 €",
+  "beleg": "SlapMac: ca. 5.000 $ und 7.000+ Installationen in 3 Tagen bis 1 Woche (Entwicklerangabe, 2026). Bongo Cat: netto 2.000–4.050 $/Monat März–Mai 2025 (Entwickler laut Presse); laut Dev trotzdem Verlustgeschäft, ca. halbe Spielerzahl Bots",
+  "de_anker": "Wackeldackel auf der Hutablage; 'Ja, genau, absolut' im Jour fixe",
+  "de_hinweis": "2 Suchen (EN/DE): kein Meeting-Nickdackel gefunden (kein Beweis). Desktop-Hunde ohne Audio-Reaktion existieren (Desktop Dog, DeskyPaw); Pip (Oktopus) nickt mit dem Nutzer mit."
+ },
+ {
+  "id": "tab-last-seite-hangt-durch",
+  "name": "Tab-Last: Seite hängt durch",
+  "vorbild": [
+   "SlapMac",
+   "Mechvibes"
+  ],
+  "land": "unbekannt",
+  "problem": "Jeder Tab ist ein Ziegel: Webseite biegt sich, knarzt, rutscht schief; ab 40 Tabs Einsturz. Tab schließen federt hörbar zurück.",
+  "modell": "Erweiterung gratis bis 15 Tabs-Effekt, Einmalkauf 3 € für Einsturz und Materialien (Ziegel, Aktenordner, Bierkästen)",
+  "beleg": "SlapMac: ca. 5.000 $ in 3 Tagen (Entwicklerangabe, 2026). Mechvibes (Quatsch-Sound, gratis): 7 Mio.+ Downloads seit 2019 (Eigenangabe)",
+  "de_anker": "'Statik nicht geprüft', Bierkasten, Leitz-Ordner; 'Ich brauch die alle noch'",
+  "de_hinweis": "2 Suchen (EN/DE): nur Tab-Manager und Tab-Limiter gefunden, keine Gewichts-Physik (kein Beweis)."
+ },
+ {
+  "id": "wut-enter-bildschirm-bekommt-dellen",
+  "name": "Wut-Enter: Bildschirm bekommt Dellen",
+  "vorbild": [
+   "SlapMac",
+   "Klack"
+  ],
+  "land": "unbekannt",
+  "problem": "Je härter Enter, desto größer Krater, Risse und Büro-Wackeln als Overlay; sanftes Enter poliert alles wieder. Tageshöchstwert als Teilbild.",
+  "modell": "Einmalkauf 4 € (Mac zuerst; Schlagstärke per Sensor wie SlapMac, sonst Mikrofon)",
+  "beleg": "SlapMac: ca. 5.000 $ in 3 Tagen (Entwicklerangabe, 2026). Klack (Tastatursound) verkauft für 4,99 $ im Mac App Store, keine Umsatzzahl gefunden (schwach)",
+  "de_anker": "'Mit freundlichen Grüßen' *BÄMM*; passiv-aggressive Büro-Mail",
+  "de_hinweis": "2 Suchen (EN/DE): kein Enter-Stärke-Riss-Effekt gefunden (kein Beweis). Handy-Risssimulatoren und Tipp-Spielzeug (Gravity Typist) existieren; SlapMac-Klone reagieren auf Schläge, Nähe beachten."
+ },
+ {
+  "id": "downloads-berg-auf-dem-desktop",
+  "name": "Downloads-Berg auf dem Desktop",
+  "vorbild": [
+   "SlapMac",
+   "Rusty's Retirement"
+  ],
+  "land": "unbekannt",
+  "problem": "Downloads-Ordner wächst als Kistenstapel am Bildschirmrand, schwankt und kracht um; 'final_v7_neu' oben drauf. Löscht selbst nichts.",
+  "modell": "Einmalkauf 4 €; Stapel-Skins (Umzugskartons, Pfandflaschen, Pizzakartons) 2 €",
+  "beleg": "SlapMac: ca. 5.000 $ in 3 Tagen (Entwicklerangabe, 2026). Rusty's Retirement (Spiel am Bildschirmrand): 100.000+ in Woche 1, 550.000 bis Juli 2025 (Entwickler laut Wikipedia)",
+  "de_anker": "Pfandflaschen-Turm, 'final_final_neu.docx', Kellerkartons",
+  "de_hinweis": "2 Suchen (EN/DE): keine Stapel-Animation des Ordners gefunden (kein Beweis); nur macOS-Stacks und Aufräum-Tools."
+ },
+ {
+  "id": "dornroschen-buro-hecke-bei-leerlauf",
+  "name": "Dornröschen-Büro: Hecke bei Leerlauf",
+  "vorbild": [
+   "SlapMac",
+   "Aleef: Desktop Pet Collector"
+  ],
+  "land": "unbekannt",
+  "problem": "Kurz weg, und eine Dornenhecke überwuchert den Bildschirm; man schlägt sich mit der Maus frei. Längere Pause, seltenere Blüten.",
+  "modell": "Einmalkauf 3 €; Wucher-Pakete (Efeu, Schrebergarten, Gartenzwerge) 2 €",
+  "beleg": "(schwach) SlapMac: ca. 5.000 $ in 3 Tagen (Entwicklerangabe, 2026). Aleef Desktop Pet: geschätzt 7.000–31.000 $ netto (Drittschätzung Markan)",
+  "de_anker": "Dornröschen, Schrebergarten-Hecke, Kleingartenverordnung, Rückkehr aus der Mittagspause",
+  "de_hinweis": "Grundgag gibt es schon: Diegetic (macOS, Spinnweben auf unbenutzten Fenstern), Spider Buddy, Manor (Web). Nur Hecken-Variante nicht gefunden (nur über Spinnweben-Suchen geprüft). Schwächste Idee."
+ }
+]
