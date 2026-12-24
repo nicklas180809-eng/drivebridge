@@ -1,0 +1,44 @@
+[
+ {
+  "id": "pflegegrad-antrag-begleiter",
+  "name": "Pflegegrad-Antrag-Begleiter",
+  "vorbild": [
+   "one care portal"
+  ],
+  "land": "USA",
+  "problem": "Pflegeantrag, Unterlagen und Fristen für Begutachtung strukturiert durchführen",
+  "modell": "unbekannt, vermutlich Abo",
+  "beleg": "TrustMRR-Profil, 1,3–1,8 k $/Monat 2026 (schwach, Daten widersprüchlich)",
+  "de_anker": "Pflegegrad-Antrag, mehrseitige Formulare, MD-Begutachtung-Termin",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Pflegegrad DE-spezifisch, Pflegeberatung der Kassen und Stützpunkte kostenlos."
+ },
+ {
+  "id": "kautionsfristen-tracker-mit-ruckforderung",
+  "name": "Kautionsfristen-Tracker mit Rückforderung",
+  "vorbild": [
+   "Let Proof"
+  ],
+  "land": "UK",
+  "problem": "Erinnert an Kautionsabrechnung und hilft beim Einfordern von Abzügen",
+  "modell": "Abo 4 €/Monat (Annahme)",
+  "beleg": "(schwach) App-Store-Listing vorhanden, keine Bewertungszahl sichtbar",
+  "de_anker": "Kaution max. drei Nettokaltmieten §551 BGB, getrenntes Konto, Abrechnung nach Auszug",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "§551 BGB DE-spezifisch; Zahlungsbereitschaft für Abo schwach"
+ },
+ {
+  "id": "mangelanzeige-generator-mit-fotos",
+  "name": "Mängelanzeige-Generator mit Fotos",
+  "vorbild": [
+   "TenantDesk"
+  ],
+  "land": "USA",
+  "problem": "Erstellt datierte Mängelanzeige mit Fotos und Fristsetzung",
+  "modell": "Freemium, Einmalkauf oder Abo (Annahme)",
+  "beleg": "(schwach) App-Store-Listing mit Zeitstempel-Fotos, keine Zahlen",
+  "de_anker": "Mängelanzeige an Vermieter, Minderung §536 BGB, Fristsetzung zur Mängelbeseitigung",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "§536 BGB klar DE; Mieterverein-Vorlagen oft kostenlos verfügbar"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "pensionspferd-stallbuch-mit-einstellerabrechnung",
+  "name": "Pensionspferd-Stallbuch mit Einstellerabrechnung",
+  "vorbild": [
+   "BarnBoss",
+   "Equestrian App"
+  ],
+  "land": "USA",
+  "problem": "Stallplan, Boxenbelegung, Einstaller-Rechnungen und Futter-/Einstreukosten laufen auf Zetteln und Excel",
+  "modell": "Abo ca. 40 $/Monat (Listing, Preise widersprüchlich)",
+  "beleg": "Listing mit Stufenabos, keine Nutzerzahl (schwach)",
+  "de_anker": "Einstellerverträge nach BGB-Mietrecht/Pensionsrecht plus Pferdepass/Equidenpass- und HIT-Datenbank-Eintragungen je Pferd",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Pferdepass und HIT-Bezug stark DE; Reitsport-Empfehlung wirkt gut"
+ },
+ {
+  "id": "elektro-prufprotokoll-auf-der-baustelle",
+  "name": "Elektro-Prüfprotokoll auf der Baustelle",
+  "vorbild": [
+   "Tradecert"
+  ],
+  "land": "UK",
+  "problem": "Prüfprotokolle nach Messung von Hand auszufüllen und im Büro abzutippen",
+  "modell": "Abo (Preis nicht geprüft)",
+  "beleg": "4,9 Trustpilot, 197 Bewertungen (letzte 12 Monate, Anbieterseite, UK)",
+  "de_anker": "DIN VDE 0100-600 Erstprüfung/Prüfprotokoll und DGUV V3 Prüfung ortsveränderlicher Geräte",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Starker UK-Beleg, VDE-Bezug gut; DE-Prüfsoftware für Elektriker wahrscheinlich vorhanden"
+ },
+ {
+  "id": "bauabzugsteuer-abrechnung-fur-subunternehmer",
+  "name": "Bauabzugsteuer-Abrechnung für Subunternehmer",
+  "vorbild": [
+   "Love Invoicing",
+   "InvoiceFree UK"
+  ],
+  "land": "UK",
+  "problem": "Abzüge bei Subunternehmern pro Rechnung manuell berechnen",
+  "modell": "Abo (Preis nicht geprüft)",
+  "beleg": "Anbieterseiten nennen CIS-Abzug, keine Nutzerzahlen (schwach)",
+  "de_anker": "Bauabzugsteuer nach §48 EStG mit Freistellungsbescheinigung und 15 % Einbehalt",
+  "de_hinweis": "Hero (Handwerkersoftware) deckt Rechnungen ab, Bauabzug nicht geprüft",
+  "triage_grund": "Bauabzugsteuer stark DE-spezifisch; Standard-Rechnungstools könnten Teile abdecken"
+ }
+]

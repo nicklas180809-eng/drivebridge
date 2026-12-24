@@ -1,0 +1,86 @@
+{
+  "name": "rizz-coach",
+  "one_liner": "Screenshot hochladen und natürliche deutsche Antworten plus Profil-Check für Tinder, Hinge und Bumble bekommen, als Coach statt als Ghostwriter.",
+  "scores": {
+    "problem_severity": {
+      "score": 5,
+      "reasoning": "Überforderung durch Auswahl (37 % der Online-Dating-Nutzer, Bitkom 2025) und Oberflächlichkeit (78 %) sind belegt; 19 % nutzen bereits KI-Text für Chat-Antworten. Das ist ein häufiges, aber kein existenzielles Problem. Die Einsamkeitsdaten junger Männer sind uneinheitlich und lassen sich nicht sauber auf das Produkt beziehen. Der 'Frust über fehlende Matches' ist nicht belegt (Suche blockiert)."
+    },
+    "demand_de": {
+      "score": 4,
+      "reasoning": "Marktgröße belegt: 51 % haben Online-Dating genutzt, aktive DE-Nutzer Q2 2025 Tinder ca. 1,4 Mio., Bumble ca. 1,1 Mio., Hinge ca. 449k (Sensor Tower). Dagegen lehnen 72 % KI für Flirt-Nachrichten ab und rund 4 von 5 KI als Beziehungsberater (web.de 2026). Es fehlen Google-Suchvolumen, deutsche Creator-Views und Download-Zahlen deutscher Rizz-Apps. ELO AI wird auf unter 10k $/Monat geschätzt (AppGoblin). Eine direkte DE-Nachfrage nach dem Produkt ist nicht belegt."
+    },
+    "competition_gap": {
+      "score": 3,
+      "reasoning": "Mehrere globale Rizz-Apps bewerben Deutsch aktiv (Rizz #1 AI Dating Assistant, Rizz: AI Flirt & Dating Coach, RizzGPT mit DE-Seiten bei omr/mwm). Dazu kommen Tinder (KI-Wingman), Hinge (KI-Profilfeedback) und Bumble (KI-Concierge), die ähnliche Funktionen kostenlos integrieren können. Eine deutsche Oberfläche ist kein Alleinstellungsmerkmal. Die einzige Lücke, Qualität der deutschen Umgangssprache, ist plausibel (Testbericht: 'generisch'), aber nicht unabhängig getestet. Immerhin keine deutsche App mit belastbaren Nutzerzahlen gefunden."
+    },
+    "monetization": {
+      "score": 5,
+      "reasoning": "Das Preisschema der Kategorie ist belegt: Wochenabo 4,99 bis 9,99 $, Jahr 20 bis 70 $, Monat 14,99 $. Tinder-Preise in DE (Gold 15 bis 30 € pro Monat) zeigen Zahlungsbereitschaft für Dating-Extras. Dagegen gibt es keine verifizierten Umsätze (Starter Story 500k $/Monat ungeprüft, Appfigures ohne Zahlen, ELO AI unter 10k $ geschätzt), keine Daten zum Hype-Abfall und keine LLM-Kosten. Wochenabos haben hohe Churn-Raten. Der Hype-Umsatz hängt stark an Paid Ads."
+    },
+    "vibe_codability": {
+      "score": 8,
+      "reasoning": "Expo, Screenshot-Upload, Vision-LLM, In-App-Purchase und Prompt-Presets lassen sich mit KI-Coding in 2 bis 4 Wochen umsetzen (Einschätzung der Recherche; viele Klone beweisen, dass der Kern machbar ist). Aufwand liegt bei Onboarding, Abo-Logik und Prompt-Qualität. Eine Tastatur-Erweiterung ist für den MVP nicht nötig. Abzug für Store-Review-Risiko (Apple 4.3) und Datenschutzkonzept."
+    },
+    "organic_growth": {
+      "score": 5,
+      "reasoning": "Das Format 'KI schreibt meine Tinder-Chats' und Profil-Roasts ist plausibel TikTok-tauglich, auf deutschem TikTok aber nicht belegt (keine Creator-Views, keine Belege zu Reaktionsvideos). Chat-Screenshots müssen zensiert werden, das bremst die Reichweite. Die hohe gesellschaftliche Skepsis gegenüber KI-Flirten kann Kommentare polarisieren, aber auch Reichweite bringen. In der Kategorie dominieren Paid-Ads-getriebene Klone. SEO-Potenzial (Tinder Opener) ist ungeprüft."
+    },
+    "regulatory_ease": {
+      "score": 4,
+      "reasoning": "Keine Lizenz nötig. Aber Screenshots enthalten Daten Dritter (Chatpartner), der Anbieter ist Verantwortlicher nach DSGVO und die Haushaltsausnahme greift nicht; Art. 9 DSGVO kann bei Chatinhalten berühren (LG Köln zu Snapchat My AI). Eine DSFA ist wahrscheinlich nötig, dazu Löschkonzept und Altersgrenze (Jugendschutz nicht geprüft). Mozilla kritisiert Dating-Apps beim Datenschutz generell, Fachkritik an KI-Dating-Coaches wegen Manipulation. Machbar, aber nicht trivial."
+    },
+    "timing": {
+      "score": 4,
+      "reasoning": "KI-Wingman-Funktionen der großen Dating-Apps (Tinder, Hinge, Bumble) und Hinges steigendes Suchinteresse in DE sprechen für ein bewegtes Feld. Gleichzeitig ist die Rizz-Kategorie 2026 gesättigt (Apple 4.3-Ablehnungen wegen Sättigung), der Hype-Peak der Kategorie liegt vermutlich zurück, und die DE-Skepsis gegenüber KI im Flirt ist hoch. Ein Zeitfenster für 'jetzt' ist nicht belegt."
+    }
+  },
+  "german_competitors": [
+    "Rizz - #1 AI Dating Assistant (App Store) – Deutsch unterstützt, Gratis mit IAP, Pro ab 7,99 $; direkter Wettbewerber",
+    "Rizz: AI Flirt & Dating Coach (App Store) – Deutsch unterstützt, Wochenabo 4,99 $",
+    "RizzGPT / RIZZ AI (mwm.ai/de, omr.com/de, toolmage.com/de) – DE-Seiten vorhanden, Abo ab ca. 4 $/Monat, Chat-Analyse für Tinder/Hinge/Bumble",
+    "FlirtCoach AI (App Store) – Beschreibung nur Englisch, kein Profil-Check; schwacher Wettbewerber",
+    "Rizz App: AI Wingman – 7 Tage gratis, dann Wochenabo; Standard-Klon",
+    "Tinder / Hinge / Bumble – eigene KI-Funktionen (Wingman, Profilfeedback, Concierge), DE-Verfügbarkeit ungeprüft; größtes strategisches Risiko",
+    "ChatGPT & Co. – Screenshots können schon heute kostenlos verarbeitet werden; Ersatzprodukt",
+    "Nicht geprüft: Plug AI, YourMove, Keys AI, ELO AI (Details)"
+  ],
+  "pricing_hypothesis": "4,99 €/Woche (mit 3 Tagen Testphase), 9,99 bis 12,99 €/Monat, 39,99 bis 59,99 €/Jahr als Anker; Freemium mit 2 bis 3 kostenlosen Antworten pro Tag. Hypothese aus Klon-Preisen, nicht in DE getestet.",
+  "revenue_potential": "Vorsichtige Schätzung nach 12 Monaten: 500 bis 3.000 zahlende Abonnenten x ca. 6 € effektiv pro Monat (nach Store-Gebühr und Churn) = ca. 3.000 bis 18.000 €/Monat. Herleitung: ELO AI als einzig verifizierter Vergleich liegt bei unter 10k $/Monat; die 500k $/Monat von Rizz sind ein Ausreißer-Hype und nicht geprüft. Ohne Werbebudget und ohne belegte TikTok-Reichweite eher unteres Ende. Stark unsicher.",
+  "mvp_scope": [
+    "Screenshot-Upload eines Chats mit Vision-LLM-Analyse",
+    "3 Antwortvorschläge pro Screenshot mit Tonwahl (locker, witzig, ehrlich, Jugendsprache) in natürlichem Deutsch",
+    "Profil-Check: Bio und Fotos von Tinder, Hinge und Bumble bewerten mit konkreten Verbesserungen",
+    "Coach-Framing: kurze Erklärung, warum die Antwort funktioniert (Authentizität statt Manipulation)",
+    "Abo und Paywall (Woche, Monat, Jahr) per In-App-Purchase mit Gratis-Kontingent",
+    "Datenschutz: Screenshots sofort löschen, keine Speicherung, Altersabfrage 18+"
+  ],
+  "tech_stack": "Expo (React Native) für iOS und Android, Supabase oder Firebase für Auth und Kontingent, Vision-fähiges LLM per API (serverseitiger Proxy, keine Speicherung der Bilder), RevenueCat für Abos, PostHog für Analytics.",
+  "growth_channels": [
+    "TikTok: Reaction-Videos 'KI antwortet auf meine Tinder-Chats' mit zensierten Screenshots (Kanal der Gründer-Persona selbst)",
+    "TikTok/Instagram Reels: Profil-Roast-Serien (Vorher/Nachher von Bio und Fotos)",
+    "10 bis 20 Micro-Creator im Dating-Umfeld (UGC, Kosten ca. 50 bis 500 € pro Video, Schätzung)",
+    "ASO für deutsche Keywords (Flirt, Tinder Opener, Dating Profil)",
+    "SEO-Ratgeber auf Deutsch: Opener und Profiltexte für Tinder, Hinge, Bumble",
+    "Reddit/Foren zu Dating in DE (r/FragReddit, Dating-Foren) ohne Spam"
+  ],
+  "kill_risks": [
+    "Sättigung: Mehrere Rizz-Klone bewerben bereits Deutsch; die Sprachqualität als Burggraben ist unbelegt",
+    "Tinder, Hinge und Bumble integrieren KI-Coaching kostenlos in DE",
+    "Hohe gesellschaftliche Ablehnung von KI im Flirt (72 %) begrenzt Zahlungsbereitschaft und Weiterempfehlung",
+    "DSGVO: Verarbeitung von Chat-Screenshots Dritter (Art. 9, DSFA) und Datenschutz-Image von Dating-KI",
+    "Apple-Ablehnung nach Guideline 4.3 (Sättigung) oder wegen Datenschutz Dritter",
+    "Wochenabo-Churn und ohne Werbebudget unbewiesene TikTok-Reichweite; Kategorie lebt sonst von Paid Ads",
+    "ChatGPT mit Screenshot-Funktion ersetzt die App für Kenner"
+  ],
+  "open_questions": [
+    "Wie schneiden deutsche Umgangssprache-Antworten derselben Screenshots in 3 bis 4 Konkurrenz-Apps im direkten Test ab?",
+    "Wie viele Views haben deutsche Dating-/Flirt-Creator auf TikTok, und funktioniert das Screenshot-Format dort?",
+    "Wie hoch ist das Google-Suchvolumen für 'Tinder Opener' und 'was schreiben Tinder'?",
+    "Reale Downloads, Bewertungen und Umsätze deutscher Rizz-Apps per Store-Check und Appfigures",
+    "LLM-Kosten pro Screenshot und Marge bei Wochenabo",
+    "Jugendschutz und Altersfreigabe; Apple 5.1.1/5.1.2 für Dritte-Daten im Original prüfen",
+    "Sind die KI-Funktionen von Tinder, Hinge und Bumble in DE live?"
+  ],
+  "confidence": "niedrig"
+}

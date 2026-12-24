@@ -1,0 +1,606 @@
+[
+ {
+  "id": "angel-schonzeiten-und-mindestmass-check",
+  "name": "Angel-Schonzeiten- und Mindestmaß-Check",
+  "vorbild": [
+   "Fishbrain"
+  ],
+  "land": "Schweden",
+  "problem": "Angler müssen Schonzeiten, Mindestmaße und Gewässerregeln je Bundesland und Gewässer kennen",
+  "modell": "Abo (Pro ca. 10 €/Monat oder 75 $/Jahr, Preise uneinheitlich)",
+  "beleg": "ca. 1 Mio $ Monatsumsatz laut Paywall-Tracker (Schätzung, schwach)",
+  "de_anker": "Landesfischereigesetze und Schonzeiten je Bundesland, Angelschein je Land, Mindestmaße je Fischart",
+  "de_hinweis": "unbekannt (ohne Recherche)"
+ },
+ {
+  "id": "fangbuch-mit-gewasserkarte-und-fangmeldung",
+  "name": "Fangbuch mit Gewässerkarte und Fangmeldung",
+  "vorbild": [
+   "FishAngler"
+  ],
+  "land": "USA",
+  "problem": "Fänge, Gewässer und Köder dokumentieren, Gewässerkarten offline nutzen",
+  "modell": "Abo (VIP-Stufe ca. 50 $/Jahr)",
+  "beleg": "Preisangabe in Roundups, keine Umsatzzahl (schwach)",
+  "de_anker": "Angelkarten je Verband und Gewässer (Vereinsgewässer, Erlaubnisscheine), Fangmeldepflichten in einigen Ländern",
+  "de_hinweis": "unbekannt (ohne Recherche)"
+ },
+ {
+  "id": "zuladungs-und-gewichtsrechner-wohnmobil",
+  "name": "Zuladungs- und Gewichtsrechner Wohnmobil",
+  "vorbild": [
+   "RV LIFE"
+  ],
+  "land": "USA",
+  "problem": "Zulässige Gesamtmasse, Zuladung und Achslast beim Ausbau und Beladen prüfen",
+  "modell": "Abo oder Einmalkauf (Modell nicht geprüft)",
+  "beleg": "Schätzungen 80k bis 187k $/Monat, Quellen widersprechen sich, kein Indie-Vergleich (schwach)",
+  "de_anker": "zulässige Gesamtmasse und Führerschein-Klassen B/C1 nach Fahrzeuggewicht, Wägung und Eintrag im Fahrzeugschein",
+  "de_hinweis": "unbekannt (ohne Recherche)"
+ },
+ {
+  "id": "stellplatz-finder-mit-rechtslage-je",
+  "name": "Stellplatz-Finder mit Rechtslage je Gemeinde",
+  "vorbild": [
+   "StayFree"
+  ],
+  "land": "unbekannt",
+  "problem": "Legale Stellplätze und Übernachtungsregeln je Gemeinde finden und prüfen",
+  "modell": "Abo oder Einmalkauf (Modell nicht geprüft)",
+  "beleg": "ca. 29k $/Monat laut Analyse-Seite (Schätzung, schwach)",
+  "de_anker": "Stellplatzrecht ist kommunal geregelt, Campingplatz- und Stellplatzverzeichnisse nur auf Deutsch sinnvoll",
+  "de_hinweis": "Park4Night und ADAC-Stellplatzführer existieren (aus Wissen)"
+ },
+ {
+  "id": "motorrad-wartungsfristen-mit-hu-und",
+  "name": "Motorrad-Wartungsfristen mit HU- und Ventil-Erinnerung",
+  "vorbild": [
+   "LookOver"
+  ],
+  "land": "unbekannt",
+  "problem": "Wartungsintervalle, HU-Termine und Teile-Historie pro Motorrad im Blick behalten",
+  "modell": "Abo (ca. 4 $/Monat oder 25 $/Jahr) oder Einmalkauf",
+  "beleg": "Preise bekannt, keine Umsatz- oder Nutzerzahl (schwach)",
+  "de_anker": "HU-Pflicht alle zwei Jahre, Fristen nach Fahrzeugschein, Dokumentation für Gewährleistung und Verkauf",
+  "de_hinweis": "unbekannt (ohne Recherche)"
+ },
+ {
+  "id": "reifen-check-alter-profil-und",
+  "name": "Reifen-Check: Alter, Profil und Winterreifenpflicht",
+  "vorbild": [
+   "Drivvo"
+  ],
+  "land": "Brasilien",
+  "problem": "DOT-Alter, Profiltiefe und Saisonreifen-Pflicht je Reifen verwalten",
+  "modell": "Freemium, Pro ca. 30 $/Jahr",
+  "beleg": "Preisangabe, keine Umsatzzahl (schwach)",
+  "de_anker": "O-bis-O-Regel bei Winterreifen, Mindestprofil 1,6 mm, DOT-Code-Pflicht bei Reifentausch",
+  "de_hinweis": "unbekannt (ohne Recherche)"
+ },
+ {
+  "id": "oldtimer-eintragungs-assistent",
+  "name": "Oldtimer-Eintragungs-Assistent (H-Kennzeichen)",
+  "land": "–",
+  "problem": "Unterlagen und Fristen für H-Kennzeichen, Oldtimer-Gutachten und Zulassung ordnen",
+  "modell": "Einmalkauf oder Abo (Modell offen)",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "H-Kennzeichen nach Paragraf 23 StVZO, Oldtimer-Gutachten, Eintrag in Fahrzeugschein",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "tuning-eintragungs-checkliste",
+  "name": "Tuning-Eintragungs-Checkliste (ABE und TÜV-Gutachten)",
+  "land": "–",
+  "problem": "Vor dem Umbau prüfen, welche Teile eine ABE oder ein Teilegutachten brauchen",
+  "modell": "Einmalkauf oder Abo (Modell offen)",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "ABE, Teilegutachten und Eintragungspflicht nach StVZO, Prüfung durch TÜV oder DEKRA",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "pilzbestimmung-mit-sammelregeln-je-bundesland",
+  "name": "Pilzbestimmung mit Sammelregeln je Bundesland",
+  "vorbild": [
+   "Picture Mushroom"
+  ],
+  "land": "unbekannt",
+  "problem": "Pilzfotos bestimmen und dabei Sammelmengen, Schutzgebiete und Giftigkeit prüfen",
+  "modell": "Abo (ca. 10 $/Monat, 40 $/Jahr) oder Lifetime 90 $",
+  "beleg": "ca. 350k $/Monat laut Profil-Schätzer, ca. 100k Installs (schwach)",
+  "de_anker": "Sammelmengen und Schutzgebiete je Bundesland, Pilzberatungsstellen, Giftnotruf-Hinweise",
+  "de_hinweis": "unbekannt (ohne Recherche)"
+ },
+ {
+  "id": "drohnen-flugzonen-check-mit-logbuch",
+  "name": "Drohnen-Flugzonen-Check mit Logbuch",
+  "vorbild": [
+   "Drone Flight Logbook"
+  ],
+  "land": "Kanada (laut Store-Angabe)",
+  "problem": "Vor dem Start Geozonen und Drohnenklasse prüfen und Flüge im Logbuch festhalten",
+  "modell": "Freemium, Pro ca. 18 €/Jahr oder 45 € lifetime",
+  "beleg": "Preisangabe, keine Umsatzzahl (schwach)",
+  "de_anker": "EU-Drohnenklassen, Kenntnisnachweis A1/A3, Registrierungspflicht ab 250 g, DFS-Geozonen",
+  "de_hinweis": "offizielle DFS-Karte existiert (aus Wissen)"
+ },
+ {
+  "id": "amateurfunk-logbuch-mit-pota-und",
+  "name": "Amateurfunk-Logbuch mit POTA und SOTA",
+  "vorbild": [
+   "HAMRS"
+  ],
+  "land": "unbekannt",
+  "problem": "Funkverbindungen für Rufzeichen-Nachweis und Aktivitätsprogramme protokollieren",
+  "modell": "Freemium, Pro ca. 5 $/Jahr",
+  "beleg": "Preisangabe, keine Nutzerzahl (schwach)",
+  "de_anker": "Rufzeichen und Prüfungsklassen über die Bundesnetzagentur, DARC-Diplome, QSL-Bearbeitung",
+  "de_hinweis": "unbekannt (ohne Recherche)"
+ },
+ {
+  "id": "schiesstraining-tagebuch-mit-nachweisen",
+  "name": "Schießtraining-Tagebuch mit Nachweisen",
+  "land": "–",
+  "problem": "Trainingseinheiten und Nachweise für Waffenbesitzkarte und Verbandsanforderungen festhalten",
+  "modell": "Abo oder Einmalkauf (Modell offen)",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Waffenbesitzkarte, Bedürfnisnachweis über Schießsportverband, Aufbewahrungsvorschriften im WaffG",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kletter-routenbuch-mit-schwierigkeitsstatistik",
+  "name": "Kletter-Routenbuch mit Schwierigkeitsstatistik",
+  "land": "–",
+  "problem": "Begehungen, Grade und Projekte in Halle und am Fels dokumentieren",
+  "modell": "Abo oder Einmalkauf (Modell offen)",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Deutsche Grad-Systeme und Hallenkultur mit eigenen Kletterverbänden, Felsgebiets-Sperrungen nach Naturschutz",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "gewasser-und-pegel-karte-fur",
+  "name": "Gewässer- und Pegel-Karte für Bootsfahrer",
+  "vorbild": [
+   "Navionics"
+  ],
+  "land": "Italien (Eigentümer Garmin, USA)",
+  "problem": "Binnenreviere, Pegel und Sperrungen für Boote in einer Karte prüfen",
+  "modell": "Jahresabo (ca. 50 $ Nordamerika) oder Einmalkauf",
+  "beleg": "Preisangabe, keine Umsatzzahl (schwach)",
+  "de_anker": "Befahrensverordnung für Binnen- und Seegewässer, Bootsführerschein je Revier, Pegeldaten der Wasserstraßenverwaltung",
+  "de_hinweis": "PEGELONLINE und ELWIS existieren (aus Wissen)"
+ },
+ {
+  "id": "strick-hakel-reihenzahler-mit-garnvorrat",
+  "name": "Strick-/Häkel-Reihenzähler mit Garnvorrat",
+  "vorbild": [
+   "YarnPal (Knitpal)"
+  ],
+  "land": "Ausland (App-Store-Listing, Herkunft unklar)",
+  "problem": "Reihen und Maschen zählen, Anleitungen und Garnbestand verwalten, damit nichts verloren geht",
+  "modell": "Premium-Upgrade, Listing 59,99 $ (Abo oder Einmalkauf unklar)",
+  "beleg": "Top-Grossing-Lifestyle-Rang ca. #8 bis #40 in mehreren Märkten (AppTail, schwach)",
+  "de_anker": "Garnangaben nach Lauflänge und Nadelstärke in mm, deutsche Anleitungen oft mit Maschenproben in cm",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "stoffvorrat-und-schnittmuster-organizer",
+  "name": "Stoffvorrat- und Schnittmuster-Organizer",
+  "vorbild": [
+   "Stashly"
+  ],
+  "land": "Ausland (App Store)",
+  "problem": "Stoffreste und Schnittmuster katalogisieren, Projekte planen, Vorrat im Blick behalten",
+  "modell": "Katalog gratis, Projektplanung und Statistik per Jahresabo oder Lifetime-Kauf",
+  "beleg": "Keine Umsatz- oder Download-Zahlen gefunden (schwach)",
+  "de_anker": "Schnittmuster-Größen nach DE/EU-Tabellen weichen von US-Größen ab, Stoffmengen oft in cm und Meter",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schnittmuster-bibliothek-mit-grossenabgleich",
+  "name": "Schnittmuster-Bibliothek mit Größenabgleich",
+  "vorbild": [
+   "Patternizer"
+  ],
+  "land": "Ausland (App Store)",
+  "problem": "Hunderte Schnittmuster verwalten und Projektstatus verfolgen, ohne Zettelwirtschaft",
+  "modell": "Gratis-Start, gestaffelte Käufe 14,99 / 19,99 / 39,99 $ nach Musteranzahl",
+  "beleg": "Nur Preisstufen gefunden, keine Traktion (schwach)",
+  "de_anker": "Deutsche Schnittmuster-Verlage und Größentabellen (DE/EU) müssten eingepflegt werden",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "pokemon-karten-scanner-mit-preisubersicht",
+  "name": "Pokémon-Karten-Scanner mit Preisübersicht",
+  "vorbild": [
+   "TCG Card Scanner for Pokemon"
+  ],
+  "land": "Ausland (App Store)",
+  "problem": "Karten per Foto erkennen und Sammlungswert in Euro sehen, ohne jede Karte manuell nachzuschlagen",
+  "modell": "Abo und Werbung, Einkäufe in der App",
+  "beleg": "Adapty schätzt ca. 20.000 $/Monat und 9.000 Downloads/Monat, AppGoblin nur unter 10.000 $/Monat (schwach, widersprüchlich)",
+  "de_anker": "Preise in Euro und deutschen Händlern statt US-Marktpreisen, Sammler handeln oft über Kleinanzeigen und Cardmarket",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "sammelkarten-portfolio-mit-wertverlauf",
+  "name": "Sammelkarten-Portfolio mit Wertverlauf",
+  "vorbild": [
+   "Collectr"
+  ],
+  "land": "Ausland (App Store)",
+  "problem": "Gesamtwert der Sammlung über Zeit verfolgen, Verkaufsentscheidungen treffen",
+  "modell": "Freemium mit In-App-Käufen",
+  "beleg": "Großes Listing mit In-App-Käufen, aber keine Zahlen gefunden (schwach)",
+  "de_anker": "Sammler in DE handeln viel über Kleinanzeigen und Cardmarket, nicht über US-Marktplätze",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "pokemon-scanner-mit-dragon-shield",
+  "name": "Pokémon-Scanner mit Dragon-Shield-Verwaltung",
+  "vorbild": [
+   "Poke TCG Scanner Dragon Shield"
+  ],
+  "land": "Ausland (App Store)",
+  "problem": "Sammlung nach Hüllen- und Binder-Standard verwalten und Werte schätzen",
+  "modell": "In-App-Käufe",
+  "beleg": "AppGoblin schätzt ca. 91.800 monatlich aktive Nutzer und ca. 10.000 $+/Monat aus IAP (schwach)",
+  "de_anker": "Deutsche Sammler nutzen oft Sammelbinder und Hüllen mit EU-Händlern, Kartensets DE-Sprache",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schallplatten-sammlung-mit-discogs-sync",
+  "name": "Schallplatten-Sammlung mit Discogs-Sync",
+  "vorbild": [
+   "My Vinyl"
+  ],
+  "land": "Ausland (TrustMRR-Listing)",
+  "problem": "Plattensammlung erfassen und den Wert über Discogs-Preise verfolgen",
+  "modell": "Abo",
+  "beleg": "TrustMRR: 681 aktive Abos, Umsatz gering (585 $ im Juni 2026, schwach)",
+  "de_anker": "Deutsche Plattenläden und Erstpressungen in Euro, Discogs-Preise in US-Dollar",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "3d-druck-cloud-fur-modelle",
+  "name": "3D-Druck-Cloud für Modelle und Drucker",
+  "vorbild": [
+   "Creality Cloud"
+  ],
+  "land": "Ausland (App Store)",
+  "problem": "3D-Modelle finden, drucken lassen und Druckdateien verwalten",
+  "modell": "Abo 7,99 $/Monat oder 79,99 $/Jahr plus Credits",
+  "beleg": "Adapty schätzt ca. 80.000 $/Monat und 8.000 Downloads/Monat, AppGoblin unter 10.000 $/Monat (schwach, widersprüchlich)",
+  "de_anker": "Bambu-Lab-Drucker und Printables-Community sind in DE stark verbreitet, Dateiformate wie 3MF und Druckprofile sind lokal anders",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "stl-viewer-und-druckvorschau",
+  "name": "STL-Viewer und Druckvorschau",
+  "vorbild": [
+   "STL File Viewer Pro"
+  ],
+  "land": "Ausland (App Store)",
+  "problem": "STL- und 3MF-Dateien prüfen, bevor sie auf dem Drucker landen",
+  "modell": "Abo wöchentlich 1,99 $ oder monatlich 3,99 $, Werbefrei-Jahr 24,99 $",
+  "beleg": "Adapty schätzt ca. 5.000 $/Monat bei unter 1.000 Downloads/Monat (schwach)",
+  "de_anker": "3D-Drucker-Community in DE auf Bambu Lab und Anycubic, Filamentwerte in Euro",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "aquarium-und-riffbecken-tracker-mit",
+  "name": "Aquarium- und Riffbecken-Tracker mit Wasserwerten",
+  "vorbild": [
+   "ReefKeep"
+  ],
+  "land": "Ausland (App Store, Kanada/USA)",
+  "problem": "Wasserwerte, Dosierungen und Wartung im Riffbecken dokumentieren und auswerten",
+  "modell": "Pro-Abo 4,99 $/Monat oder 29,99 $/Jahr, Lifetime 79,99 $",
+  "beleg": "AppGoblin-Schätzung für ähnliche Apps unter 10.000 $/Monat, kein eigener Umsatz gefunden (schwach)",
+  "de_anker": "Deutsches Leitungswasser hat Härtegrade in °dH, Salzwerte und Dosierangaben oft nach DE-Händlerprodukten",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kaffee-bruhjournal-mit-rezeptrechner",
+  "name": "Kaffee-Brühjournal mit Rezeptrechner",
+  "vorbild": [
+   "Filtru"
+  ],
+  "land": "Ausland (App Store)",
+  "problem": "Brühparameter, Mahlgrad und Bohnen über Zeit vergleichen, Rezepte wiederholen",
+  "modell": "Abo, Preis nicht gefunden",
+  "beleg": "MyAppTemplates schätzt Kategorieführer mit 20.000 bis 60.000 $ MRR (Schätzung, schwach)",
+  "de_anker": "Mahlgrade von Handmühlen und Bohnen aus deutschen Röstereien, Brühmethoden wie Aeropress und V60 in DE-Community stark",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "sauerteig-starter-tracker-mit-futterungsplan",
+  "name": "Sauerteig-Starter-Tracker mit Fütterungsplan",
+  "vorbild": [
+   "Sourdough Forge: Starter"
+  ],
+  "land": "Ausland (App Store)",
+  "problem": "Anstellgut füttern, Reifezeiten und Backpläne im Blick behalten",
+  "modell": "In-App-Käufe",
+  "beleg": "AppGoblin unter 10.000 $/Monat, nur 100 Installs (schwach)",
+  "de_anker": "Deutsche Mehltypen (405, 550, 1050) und Backmehl-Angaben, Sauerteig-Community in DE stark",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "hyrox-trainingsplan-mit-ki-coach",
+  "name": "Hyrox-Trainingsplan mit KI-Coach",
+  "vorbild": [
+   "RoxHype"
+  ],
+  "land": "unbekannt",
+  "problem": "Wöchentliche Hyrox-Trainingspläne passend zu Zeitbudget und Ausrüstung",
+  "modell": "Abo (Pflicht für alle Funktionen)",
+  "beleg": "10K+ Downloads, 105 Reviews (Google Play) (schwach)",
+  "de_anker": "Hyrox-Wettkämpfe mit festen Stationen, DE-Veranstaltungen und deutsche Hyrox-Community auf Instagram/YouTube",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "hyrox-splits-und-wettkampf-tracking",
+  "name": "Hyrox-Splits und Wettkampf-Tracking",
+  "vorbild": [
+   "RoxFit"
+  ],
+  "land": "unbekannt",
+  "problem": "Zwischenzeiten und Stationsergebnisse je Wettkampf erfassen und vergleichen",
+  "modell": "Abo oder Einmalkauf (laut Listing, nicht geprüft)",
+  "beleg": "4,8 aus 216 Ratings (App Store) (schwach)",
+  "de_anker": "Hyrox-Ergebnislisten pro Veranstaltung und Altersklassen-Ranglisten, die Athleten selbst auswerten wollen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "calisthenics-progressionsplane",
+  "name": "Calisthenics-Progressionspläne",
+  "vorbild": [
+   "Calistree"
+  ],
+  "land": "unbekannt",
+  "problem": "Schrittweise Skill-Progression (Klimmzug, Muscle-up, Handstand) ohne Trainer",
+  "modell": "Freemium mit Premium-Abo",
+  "beleg": "~20.000 $/Monat, ein Gründer (Starter Story, Eigenangabe)",
+  "de_anker": "Outdoor-Calisthenics-Parks in deutschen Städten, deutsche Fachbegriffe (Klimmzug, Dips) in der Community",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "calisthenics-trainingstracker",
+  "name": "Calisthenics-Trainingstracker",
+  "vorbild": [
+   "Calitracker"
+  ],
+  "land": "unbekannt",
+  "problem": "Satz-, Wiederholungs- und Fortschrittsprotokoll für Körpergewichtstraining",
+  "modell": "Monatsabo 2,99 $, Jahresabo 24,99 $, Lifetime 69,99 $",
+  "beleg": "64 aktive Abos (TrustMRR, Stand Apr 2026)",
+  "de_anker": "Deutsche Calisthenics-Szene mit Gym-Nischen-Communities, aber kein harter Anker",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "skat-partien-und-punktelogik",
+  "name": "Skat-Partien und Punktelogik",
+  "vorbild": [
+   "Skat (Isar Interactive)"
+  ],
+  "land": "unbekannt",
+  "problem": "Skatspiel gegen Computer oder Freunde mit Reizung, Reizwerten und Punktewertung nach Turnierregeln",
+  "modell": "In-App-Käufe und Abos",
+  "beleg": "Laut Entwickler 6 Wochen Nr. 1 unter Kartenspielen im deutschen App Store; IAP (Quelle: Suchergebnis, Eigenangabe)",
+  "de_anker": "Skat-Turnierregeln des Deutschen Skatverbands und deutsche Skat-Ortsverbände mit eigenen Ranglisten",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "doppelkopf-punktelisten-fur-runden",
+  "name": "Doppelkopf-Punktelisten für Runden",
+  "vorbild": [
+   "Doppelkopf LITE"
+  ],
+  "land": "unbekannt",
+  "problem": "Punkte, Hochzeiten und Sonderspiele für Stammtischrunden mitschreiben und auswerten",
+  "modell": "Einmalkauf oder Abo (laut Listing, nicht geprüft)",
+  "beleg": "Nur App-Store-Listing, keine Zahlen (schwach)",
+  "de_anker": "Regionale Doppelkopf-Sonderregeln und Stammtisch-Runden, die eigene Punktelisten führen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "darts-scoreboard-mit-ligastatistik",
+  "name": "Darts-Scoreboard mit Ligastatistik",
+  "vorbild": [
+   "Pro Darts 2026"
+  ],
+  "land": "unbekannt",
+  "problem": "Spielstände, Averages und Checkout-Quoten für Vereinsligen erfassen",
+  "modell": "Werbung plus In-App-Käufe, Abo-Stufen vorhanden",
+  "beleg": "Tracker-Schätzung unter 10K $/Monat bei 958,5K Installs (App unbenannt) (schwach)",
+  "de_anker": "Deutsche Dart-Verbände und Ligasystem mit Spielberichten pro Verein",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "bowling-ergebnisse-und-teamstatistik",
+  "name": "Bowling-Ergebnisse und Teamstatistik",
+  "vorbild": [
+   "Bowling Fury: Ten Pin King"
+  ],
+  "land": "unbekannt",
+  "problem": "Bahnergebnisse und Teamstatistik für Bowling- und Kegelteams festhalten (Spiel-Vorbild, kein Ligatool belegt)",
+  "modell": "Werbung plus In-App-Käufe",
+  "beleg": "549K Installs, 4,8K Ratings, Tracker-Schätzung unter 10K $/Monat, IAP 47 % (AppGoblin) (schwach)",
+  "de_anker": "Kegel- und Bowlingvereine in DE mit wöchentlichen Ligaabenden und Handicap-Berechnung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "tennis-und-padel-turnierspielplan",
+  "name": "Tennis- und Padel-Turnierspielplan",
+  "land": "–",
+  "problem": "Gruppen- und KO-Spielpläne sowie Ranglisten für Vereinsturniere erstellen",
+  "modell": "Abo pro Verein",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Deutsche Vereinsturniere mit Ranglisten- und Pflichtregeln der Verbände; Padel wächst stark in DE-Vereinen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schach-vereinsturnier-und-dwz-auswertung",
+  "name": "Schach-Vereinsturnier und DWZ-Auswertung",
+  "land": "–",
+  "problem": "Vereinsturniere mit DWZ-Auswertung und Paarungslisten organisieren",
+  "modell": "Abo pro Verein",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "DWZ- und Elo-Wertung des Deutschen Schachbundes, Vereinsspielbetrieb mit Mannschaftsmeisterschaften",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "band-und-chorprobenplanung-mit-noten",
+  "name": "Band- und Chorprobenplanung mit Noten",
+  "land": "–",
+  "problem": "Probentermine, Stimmen und Noten für Bands und Chöre an einem Ort verwalten",
+  "modell": "Abo pro Gruppe",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Chöre und Blasmusikvereine in DE mit Notenarchiv-Pflicht bei GEMA-Lizenzen für Aufführungen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "groundhopping-check-in-pass",
+  "name": "Groundhopping-Check-in-Pass",
+  "vorbild": [
+   "Ground Hoppers App"
+  ],
+  "land": "unklar",
+  "problem": "Stadionbesuche, Länder und Spiele sammeln, teilen und Reisen planen",
+  "modell": "Freemium, Premium-Abo (Preis nicht gefunden)",
+  "beleg": "App-Store-Listing mit Premium-Option, keine Nutzerzahlen gefunden (schwach)",
+  "de_anker": "Bundesliga, 2. Bundesliga, 3. Liga und Regionalligen: Stadionbesuche nach DFL-/DFB-Spielplan sammeln",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "stadion-fortschritt-karte-vereinsgelande",
+  "name": "Stadion-Fortschritt-Karte Vereinsgelände",
+  "vorbild": [
+   "The 92"
+  ],
+  "land": "UK",
+  "problem": "Besuchs-Fortschritt pro Stadion auf Karte, Sammelziel mit Abzeichen",
+  "modell": "Freemium (Modell nicht geprüft)",
+  "beleg": "App-Store-Listing, keine Nutzerzahlen gefunden (schwach)",
+  "de_anker": "Bundesliga- und 3.-Liga-Stadien als Sammelkarte; DFL-Standorte statt 92 englischer Ligastadien",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "munzen-scanner-mit-sammlungsverwaltung",
+  "name": "Münzen-Scanner mit Sammlungsverwaltung",
+  "vorbild": [
+   "Coin Scanner: Collecting App"
+  ],
+  "land": "unklar (Adapty-Paywall-Daten)",
+  "problem": "Münzen scannen, bewerten und Sammlung verwalten, Werte aktuell halten",
+  "modell": "Scan-Limit frei, bezahlte Sammel-Option",
+  "beleg": "Adapty-Schätzung ca. 50.000 $ Umsatz/Monat und 10.000+ Downloads/Monat (Drittschätzung, schwach)",
+  "de_anker": "Euro-Sammlermünzen (2-€-Gedenkmünzen) und alte Pfennig-/Mark-Münzen; Bewertung nach Michel-Katalog",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "briefmarken-bestimmer-mit-wertschatzung",
+  "name": "Briefmarken-Bestimmer mit Wertschätzung",
+  "vorbild": [
+   "Stamp Identifier: Scan & Value"
+  ],
+  "land": "unklar (AppGoblin-Daten)",
+  "problem": "Briefmarken per Foto bestimmen und Wert schätzen, Sammlung ordnen",
+  "modell": "Freemium (Modell nicht geprüft)",
+  "beleg": "AppGoblin-Schätzung unter 10.000 $/Monat (schwach)",
+  "de_anker": "Michel-Katalogwerte, Deutsche-Post-Sondermarken, Briefmarkenvereine (BDPh)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "mehrkategorie-sammelkatalog-mit-tauschlisten",
+  "name": "Mehrkategorie-Sammelkatalog mit Tauschlisten",
+  "vorbild": [
+   "Colnect Collectors Community"
+  ],
+  "land": "unklar (AppBrain-Entwicklerseite)",
+  "problem": "Sammelkataloge für Briefmarken, Münzen, Karten mit Tausch- und Fehlteillisten",
+  "modell": "Freemium (Modell nicht geprüft)",
+  "beleg": "AppBrain: ca. 1 Mio. Android-Downloads über alle Apps des Entwicklers, kein Umsatz genannt (schwach)",
+  "de_anker": "Deutsche Sammlerbörsen und Tauschtreffen; Schwaneberger- und Michel-Kataloge als Referenz",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "sammlungsinventar-mit-wertubersicht",
+  "name": "Sammlungsinventar mit Wertübersicht",
+  "vorbild": [
+   "iCollect Everything"
+  ],
+  "land": "unklar (TrustMRR-Listing)",
+  "problem": "Sammlungen inventarisieren und Gesamtwert für Versicherung nachweisen",
+  "modell": "Abo",
+  "beleg": "TrustMRR: 2.059 aktive Abos, Umsatz laut Listing per RevenueCat verifiziert (Umsatzanzeige lud nicht, 2026)",
+  "de_anker": "Hausrat-Versicherung mit Sammlerwert-Nachweis; Verkauf über Ebay-Kleinanzeigen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "grill-rezepte-mit-garzeit-timer",
+  "name": "Grill-Rezepte mit Garzeit-Timer",
+  "vorbild": [
+   "Hey Grill Hey BBQ Recipes"
+  ],
+  "land": "AU (Hello TABLE)",
+  "problem": "Grillrezepte, Garzeiten und Timer, Grillfans suchen verlässliche Anleitung",
+  "modell": "Abo 1,99 $/Monat oder 19,99 $/Jahr",
+  "beleg": "AppGoblin-Schätzung ca. 48.300 Installs und 1.600 Bewertungen (Drittschätzung, schwach); Adapty-Schätzung deutlich niedriger",
+  "de_anker": "schwach: Grillkultur in DE und deutschsprachige Grillrezepte; kein starker Anker (Grenzfall)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "lego-set-bestand-mit-suche",
+  "name": "Lego-Set-Bestand mit Suche",
+  "vorbild": [
+   "Brick Search: The LEGO set app"
+  ],
+  "land": "unklar (App Store)",
+  "problem": "Lego-Sets finden und Bestand verfolgen, Sammler verlieren schnell den Überblick",
+  "modell": "Plus-Abo 3,49 $/Monat oder 24,99 $/Jahr",
+  "beleg": "App-Store-Listing mit Abo-Preisen, keine Nutzerzahlen gefunden (schwach)",
+  "de_anker": "schwach: Lego-Sammler in DE und Gebrauchtmarkt auf Ebay-Kleinanzeigen; kein starker Anker (Grenzfall)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "artenschutz-nachweise-fur-reptilienhalter",
+  "name": "Artenschutz-Nachweise für Reptilienhalter",
+  "land": "DE",
+  "problem": "Artenschutz-Nachweise (EU-Artenschutzverordnung) für Reptilien führen und verwalten",
+  "modell": "Vorschlag: Abo",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Artenschutzbescheinigung über das Bundesamt für Naturschutz (BfN) für geschützte Terrarientiere",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "freizeitpark-besuchs-und-jahreskarten-tracker",
+  "name": "Freizeitpark-Besuchs- und Jahreskarten-Tracker",
+  "land": "DE",
+  "problem": "Fahrgeschäfte und Parkbesuche sammeln, Jahreskarten-Vorteile nutzen",
+  "modell": "Vorschlag: Abo",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Europa-Park, Phantasialand: Jahreskarten mit Vorteilen und Besuchsstatistik",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "weinetiketten-prufer-und-verkostungsbuch",
+  "name": "Weinetiketten-Prüfer und Verkostungsbuch",
+  "land": "DE",
+  "problem": "Pflichtangaben, Prädikatsstufen und Herkunft auf Etiketten prüfen und Weine notieren",
+  "modell": "Vorschlag: Einmalkauf",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Deutsches Weinrecht: Prädikatsstufen (Kabinett bis Eiswein), Anbaugebiete, Amtliche Prüfnummer (A.P.Nr.)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "wanderstempel-sammelpass-mit-abzeichen",
+  "name": "Wanderstempel-Sammelpass mit Abzeichen",
+  "land": "DE",
+  "problem": "Wanderstempel und Abzeichen sammeln, Wanderwege und Stempelstellen verwalten",
+  "modell": "Vorschlag: Einmalkauf",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Wanderabzeichen des Deutschen Wanderverbands und regionale Stempelhefte",
+  "de_hinweis": "unbekannt"
+ }
+]

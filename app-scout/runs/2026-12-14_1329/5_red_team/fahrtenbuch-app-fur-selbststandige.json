@@ -1,0 +1,52 @@
+{"name": "Fahrtenbuch-App für Selbstständige",
+ "verdict": "kill",
+ "strongest_counterargument": "Die angebliche Lücke, eine reine GPS-App im Stil von MileIQ, ist in Deutschland längst besetzt: Driversnote ist faktisch der europäische MileIQ-Klon, deutsch lokalisiert, mit iBeacon und Selbstständige als Zielgruppe. Dazu kommen Driverslog Pro (ca. 2 €/Monat), 'Fahrtenbuch' von Stefan Meyer (seit Jahren im App Store, ohne Abo) und Vimcar/Lexware. Gleichzeitig kann keine App die Finanzamt-Anerkennung belegen, weil es kein App-Urteil und keine Zertifizierung gibt. Ein Neuling hätte also weder Differenzierung noch einen Vertrauensvorsprung.",
+ "verified_claims": [
+  "Es gibt keine amtliche Zertifizierung von Fahrtenbuch-Apps. Die Anerkennung entscheidet das Finanzamt im Einzelfall (heise, finanz.de, NWB).",
+  "Ein FG- oder BFH-Urteil speziell zu einer Smartphone-Fahrtenbuch-App ist weiterhin nicht auffindbar. Die Rechtsprechung ist streng: BFH VI R 64/04, BFH-Beschluss VI B 37/23 vom 12.01.2024 und FG Düsseldorf 3 K 1887/22 verlangen Unveränderbarkeit und Geschlossenheit.",
+  "Vimcar braucht weiterhin einen OBD-Stecker. Eine reine Smartphone-Variante war laut Store-Einträgen nicht auffindbar.",
+  "Das Steuerargument (Fahrtenbuch statt Pauschale) gilt grundsätzlich weiter; ob es sich lohnt, hängt vom Privatanteil ab.",
+  "Reine Smartphone-Apps verlieren Fahrten, wenn das Handy nicht dabei ist, und verbrauchen viel Akku. Vergleiche nennen das als Hauptschwäche."
+ ],
+ "refuted_claims": [
+  "Shortlist: 'Eine GoBD-sichere Auto-Erfassung für Selbstständige fehlt sichtbar'. Driversnote (automatische Smartphone-Erfassung, DE-Store, Zielgruppe Selbstständige), Driverslog Pro, Stefan Meyers 'Fahrtenbuch' mit Autostart sowie Fleetize Routes (mit veröffentlichter Konformitätserklärung) besetzen genau diese Position.",
+  "Recherche: 'Fahrtenbuch (Stefan Meyer) nicht verifizierbar'. Die App existiert im App Store (id286070473), ohne Abo, mit Autostart und GPS-Aufzeichnung als In-App-Kauf für 6,99 €.",
+  "Recherche: 'Lexware-Fahrtenbuch = Vimcar' und 'MileIQ fehlt in DE' als Zeichen einer Lücke. Die MileIQ-Rolle in Europa nimmt Driversnote ein (jährlich ca. 150 € im App Store, gratis bis 15 Fahrten), es gibt also keine Vorbild-Lücke.",
+  "Scorecard-Timing: 'Rückenwind durch E-Auto-Wachstum'. Das kehrt sich um: Für neue reine E-Firmenwagen bis 100.000 € Bruttolistenpreis (angeschafft 07/2025 bis 2030) gilt die 0,25-%-Pauschale. Damit schrumpft der Steuervorteil eines Fahrtenbuchs genau im wachsenden Segment auf wenige hundert Euro pro Jahr, und Firmenwagen-Neuzulassungen sinken (−12 % H1 2025)."
+ ],
+ "overlooked_competitors": [
+  "Driversnote: dänisch, MileIQ-Pendant in Europa, automatische Erkennung per Handy und iBeacon, DE-Lokalisierung, ca. 11 €/Monat bzw. 150 €/Jahr",
+  "Fahrtenbuch von Stefan Meyer (iOS, id286070473): langjährig im Store, ohne Abo, mit Autostart",
+  "Fleetize Routes / Routes Plus: Testsieger in einem Vergleich, mit veröffentlichter Konformitätserklärung",
+  "Hackceleration-Vergleiche nennen 8 Fahrtenbuch-Apps fürs Finanzamt plus 6 europäische Anbieter; das Feld ist also deutlich größer als in der Scorecard angenommen",
+  "Vimcar Logbook / Vimcar Fleet Geo: zusätzliche Vimcar-Apps neben dem Klassiker",
+  "Fahrzeugdaten-Anbindungen von OEMs und Fleet-Anbietern (Geotab, Sixt-/Leasing-Pakete) für Firmenwagen-Fahrer, die die Erfassung ohne Smartphone erledigen",
+  "Accountable, Qonto, Taxfix, Lexware, Finom: Selbstständigen-Finanztools mit Fahrtenbuch-Ratgebern und -Vorlagen, die den SEO-Kanal besetzen"
+ ],
+ "score_adjustments": [
+  "competition_gap: 3 -> 1, weil Driversnote das MileIQ-Modell in DE bereits umsetzt und mindestens 4 weitere hardwarefreie Apps existieren",
+  "timing: 5 -> 3, weil die 0,25-%-Regel (bis 100.000 € BLP, bis 2030) den Fahrtenbuch-Vorteil im wachsenden E-Segment entwertet und Firmenwagen-Neuzulassungen sinken",
+  "demand_de: 4 -> 3, weil die Zielgruppe schrumpft: Verbrenner-Firmenwagen mit niedrigem Privatanteil; Selbstständige mit unter 50 % betrieblicher Nutzung brauchen kein Fahrtenbuch",
+  "monetization: 5 -> 4, weil der Preisanker zwischen 0 € (Meyer, Einmalkauf) und 2 €/Monat (Driverslog) liegt und die Premium-Position mit Driversnote besetzt ist",
+  "regulatory_ease: 4 -> 4 (bestätigt): keine Zertifizierung, kein App-Urteil, strenge BFH-Linie, UWG-Risiko bei 'finanzamtsicher'"
+ ],
+ "pivot_suggestion": "Kein App-Pivot empfohlen. Am ehesten tragfähig wäre content-first: ein kostenloser Rechner 'Fahrtenbuch vs. 1 % vs. 0,25 % (E-Auto)' plus App-Vergleich als SEO- und Affiliate-Seite mit Provision von Driversnote, Vimcar usw. Das ist aber ein Nebenprojekt mit kleinem Umsatz, kein App-Business. Eine Nische, etwa Handwerker mit mehreren Baustellenfahrten pro Tag oder Pflegedienste, wäre nur mit Flottenfunktionen interessant, und dort sind Vimcar und Fleetize stark.",
+ "first_validation_step": "Eine Landingpage 'Fahrtenbuch-Rechner: Lohnt sich das Fahrtenbuch für dein (E-)Firmenauto?' mit Warteliste für eine 4,99-€-App bauen und 7 Tage lang für ca. 150 € Google Ads auf 'Fahrtenbuch App' schalten. Messen: CPC, Anmeldequote und Anteil der Verbrenner-Fahrer. Liegt die Anmeldequote unter 3 % oder der CPC über 1,50 €, ist die Idee endgültig verworfen.",
+ "sources": [
+  "https://apps.apple.com/DE/app/id924418916",
+  "https://hackceleration.com/de/labs/funktion/fahrtenbuch-app-finanzamt",
+  "https://hackceleration.com/de/labs/europaeisch/fahrtenbuch-finanzamt-anerkannt",
+  "https://apps.apple.com/be/app/fahrtenbuch/id286070473",
+  "https://www.heise.de/download/specials/Fahrtenbuch-Apps-Digitale-Fahrtenbuecher-fuer-das-Finanzamt-6613280",
+  "https://www.fuer-gruender.de/wissen/unternehmen-gruenden/unternehmensstart/geschaeftsausstattung/firmenwagen/elektronisches-fahrtenbuch",
+  "https://www.nwb-experten-blog.de/?p=3501",
+  "https://www.deutsche-handwerks-zeitung.de/?p=142103",
+  "https://www.iww.de/ak/quellenmaterial/id/239154",
+  "https://www.forvismazars.com/de/en/who-we-are/news/press-media/newsletters/newsletter-steuern/newsletter-steuern-1-2024/anforderungen-an-ein-elektronisches-fahrtenbuch",
+  "https://www.fleetize.com/data/downloads/Fleetize-ROUTES-Konformitaetserklaerung-V1-5.pdf",
+  "https://play.google.com/store/apps/details?id=com.vimcar.spots",
+  "https://apps.apple.com/app/id1665679289",
+  "https://www.vwfs.de/geschaeftskunden/magazin-flotte/elektromobilitaet/0-5-prozent-regelung.html",
+  "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/kaufen/elektroauto-firmenwagen-steuern/",
+  "https://www.accountable.de/blog/fahrtenbuch-selbststaendige/"
+ ]}

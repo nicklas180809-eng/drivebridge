@@ -1,0 +1,60 @@
+{
+  "name": "Knusper-Richter (Arbeitstitel)",
+  "one_liner": "Beiß rein, und eine übertrieben strenge Richterstimme bewertet deinen Crunch, inklusive fertigem Hochkant-Clip mit Zeitlupe und Punktzahl.",
+  "scores": {
+    "problem_severity": {"score": 3, "reasoning": "Spaß-App, bewertet wird Stärke und Häufigkeit des Wunsches. Döner-Tests sind in DE groß, aber die Reichweite gilt laut Recherche Personen und Urteilen, nicht dem Knuspern. Nachfrage nach Crunch-Messung ist nicht belegt, das sichtbare 'crunch test'-Beispiel hat nur ca. 35-57 Likes. Anlässe (Essen) sind häufig, ein Wunsch nach Wiederholung ist nicht belegt."},
+    "demand_de": {"score": 3, "reasoning": "#dönertest wird laufend bespielt, Holle21614 hat über 300.000 Abonnenten. Das belegt Interesse an Food-Urteilen, nicht an einer Crunch-App. Kein Dezibel- oder Crunch-Test bei DE-Testern gefunden, für Schnitzel keine Zahlen. Die SlapMac-Zahlen belegen nur das Muster Aktion plus freche Antwort, nicht diese Idee."},
+    "competition_gap": {"score": 6, "reasoning": "Die Kombination aus Richterstimme, Zeitlupe, Wellenform und Clip wurde nicht gefunden, ebenso kein deutsches Angebot (kein Beweis, Stores nicht direkt durchsucht). Die Kernmechanik existiert aber (Crunch-o-meter AU, Schul-Nische), dazu Marken-Aktionen und Gratis-Dezibel-Apps. Döner-Ranglisten sind mit mindestens vier Apps besetzt. Die Lücke ist vor allem Inszenierung und leicht kopierbar."},
+    "monetization": {"score": 3, "reasoning": "Einmalkauf 3,99 € bringt ca. 2,85 € vor Einkommensteuer, kein wiederkehrender Umsatz. 1.000 €/Monat bräuchten 351 Käufe, bei 2,1 % (Median für Abo-Apps, nur Behelfswert) rund 16.700 neue Downloads jeden Monat. Zahlungsbereitschaft für diese App ist nicht belegt, Imbiss- und Markenbudgets auch nicht. Gratis-Alternative: Dezibel-App plus Schnittprogramm."},
+    "vibe_codability": {"score": 7, "reasoning": "Web-Prototyp 3-5 Tage, native App mit Clip-Export 3-6 Wochen (Schätzungen), keine laufenden KI-Kosten. Abzüge: Lautstärke im iPhone-Browser unzuverlässig, MP4-Fehler unter iOS 18.4/26 berichtet, Mikrofone verschieden, Imbisslärm. Hochtonanteil und Knackserzahl sind robuster, aber am Gerät nicht geprüft."},
+    "organic_growth": {"score": 4, "reasoning": "Clip ist das Produkt, in Sekunden verständlich und mit Wasserzeichen teilbar. Ob Nutzer posten, ist unbelegt. Das nächste Muster (Fart O Meter: messen, teilen, Duell) blieb winzig (ca. 350 Installs). SlapMac ist ein Einzelfall mit Eigenangaben; Ess-Clips sind alltäglicher als ein stöhnender Laptop."},
+    "regulatory_ease": {"score": 5, "reasoning": "Keine Lizenz nötig. Aber hohes App-Review-Risiko (Apple 4.3(b) Sound-Effekt-Apps, 4.2 Unterhaltungswert). Negative Urteile über Läden sind rechtlich heikel (OLG Köln 15 U 194/10), Mitaufnahme Dritter kann unter § 201 StGB fallen. Entschärfbar: Spott auf den Biss, keine öffentliche Negativ-Rangliste, kein automatischer Ladenname, nur kurzes Biss-Fenster."},
+    "timing": {"score": 4, "reasoning": "SlapMac (2026) zeigt, dass Gag-Apps mit körperlicher Aktion gerade ziehen können, doch es gibt schon viele Klone, und ein Threads-Post (Einzelquelle) deutet auf starken Abfall. Kein Crunch- oder Dezibel-Trend gefunden. Saisonanlässe (Plätzchen, Grillen) sind möglich, aber nicht belegt; am 24.12. ist die Plätzchenzeit für eine neue App praktisch vorbei."}
+  },
+  "german_competitors": [
+    "Döner App – bewertet Läden ohne Ton, laut Anbieter 50.000+ Bewertungen; besetzt die Laden-Rangliste, nicht den Crunch-Clip",
+    "Mit alles, scharf – Döner-Bewertung mit 6 Teilnoten, kein Crunch",
+    "Dönerkritiker – Bewertung nach 7 Kriterien, kein Crunch",
+    "DIE-KebApp – Döner-App, kein Crunch",
+    "Dezibel-Apps (z. B. Decibel X, international, auch in DE nutzbar) – messen nur Lautstärke, Gratis-Ersatz zusammen mit Schnittprogramm",
+    "Direkte deutsche Crunch-Clip-App: keine gefunden (kein Beweis)"
+  ],
+  "pricing_hypothesis": "0 €/Monat (kein Abo): gratis mit Wasserzeichen, Einmalkauf 3,99 € für Richterstimmen, Clip ohne Wasserzeichen und Duell; Markenaktionen erst bei nachgewiesener Reichweite (unbelegt).",
+  "revenue_potential": "Eigene Schätzung, Annahmen unbelegt, netto ca. 2,85 € je Kauf vor Einkommensteuer. Wahrscheinlicher Fall in 12 Monaten: 2.000-10.000 Downloads, 1-3 % Käufer = 20-300 Käufe = ca. 60-850 € insgesamt. Viraler Ausreißer: 100.000 Downloads bei 2 % = 2.000 Käufe = ca. 5.700 €, überwiegend in wenigen Wochen (2-8 Wochen Aufmerksamkeit, Schätzung). 1.000 €/Monat dauerhaft unwahrscheinlich.",
+  "mvp_scope": [
+    "Vorab: 10 Clips mit nachträglich eingesprochenem Richter posten; nur weiterbauen, wenn Zuschauer nach der App fragen",
+    "Biss-Erkennung auf dem Gerät (Hochtonanteil, Knackserzahl, relative Lautstärke) als Spaßwert",
+    "Trommelwirbel und vorproduzierte Richtersprüche, die auf den Biss statt auf den Laden zielen",
+    "Hochkant-Clip-Export mit Zeitlupe, Wellenform, Punktzahl und Wasserzeichen",
+    "Duell am selben Handy",
+    "Einmalkauf für zusätzliche Stimmen und Clip ohne Wasserzeichen",
+    "Datenschutz: nur kurzes Biss-Fenster speichern, Ton außerhalb stumm, Hinweis auf Gesichter"
+  ],
+  "tech_stack": "Test als Web-Prototyp (Web Audio API, Canvas, MediaRecorder); bei Erfolg nativ für iOS (AVAudioEngine im Messmodus, AVFoundation-Export), Android später; vorab erzeugte Sprachdateien aus bezahltem Tarif; kein Backend.",
+  "growth_channels": [
+    "Eigene TikTok-, Reels- und Shorts-Clips mit Richterspruch (Döner, Schnitzel, Pommes, Plätzchen)",
+    "Gratiscodes an ca. 30 kleine deutsche Food-Creator",
+    "Geteilte Clips mit Wasserzeichen (Wirkung unbelegt)",
+    "Duell- und Challenge-Format unter Freunden",
+    "Englische Version 'Crunch Judge' von Anfang an",
+    "Saisonale Testreihen (Grillen, Plätzchen)"
+  ],
+  "kill_risks": [
+    "Zuschauer reagieren nicht auf den Crunch-Score, keine Nachfrage nach der App",
+    "Eintagsfliege ohne wiederkehrenden Umsatz",
+    "Ablehnung durch Apple nach 4.3(b) oder 4.2",
+    "Klone oder Nachbau mit Dezibel-App plus Schnittprogramm",
+    "Messwerte wirken willkürlich (Geräte, Lärm, Tütenknistern zum Schummeln)",
+    "Essgeräusche stoßen Teile des Publikums ab",
+    "Ärger durch negative Urteile über Läden oder Mitaufnahme Dritter"
+  ],
+  "open_questions": [
+    "Fragen Zuschauer bei 10 Testclips nach der App?",
+    "Unterscheidet die Erkennung Knuspern zuverlässig von Imbisslärm und Tütenknistern auf verschiedenen Handys?",
+    "Gibt es eine gleiche App in den Stores (nicht direkt durchsucht, Korea/Japan Lücke)?",
+    "Akzeptiert Apple die App trotz 4.3(b)?",
+    "Zahlt jemand 3,99 € für Stimmen und Wasserzeichenfreiheit?",
+    "Würden Food-Creator eine App-Richterstimme neben ihrem eigenen Urteil nutzen?"
+  ],
+  "confidence": "mittel"
+}

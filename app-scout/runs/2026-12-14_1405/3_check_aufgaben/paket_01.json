@@ -1,0 +1,38 @@
+[
+ {
+  "id": "pflanzenpflege-erinnerungen-fur-balkon",
+  "name": "Pflanzenpflege-Erinnerungen für Balkon",
+  "vorbild": [
+   "Planta"
+  ],
+  "land": "Schweden",
+  "problem": "Gießen und Düngen vergessen, besonders im Urlaub",
+  "modell": "Freemium-Abo (unbekannt)",
+  "beleg": "Presse: Downloads von 1 Mio. (2020) auf über 3,3 Mio., über 62.000 5-Sterne-Bewertungen (Garden Centre Magazine, Eigenangabe)",
+  "de_anker": "Balkonpflanzen bei Hitze und Trockensommer, Gießen nach Wetter",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Starkes Vorbild, aber Gardify und Garden+ in DE vorhanden"
+ },
+ {
+  "id": "jobticket-vs-deutschlandticket-rechner",
+  "name": "Jobticket-vs-Deutschlandticket-Rechner",
+  "land": "DE",
+  "problem": "Jobticket, Deutschlandticket und Pendlerpauschale je Monat vergleichen",
+  "modell": "Gratis-Rechner, Lead-Monetarisierung",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Deutschlandticket 58 €, Jobticket-Zuschuss, Pendlerpauschale: drei Töpfe",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Drei DE-Töpfe, kein Vorbild; Monetarisierung über Leads schwach"
+ },
+ {
+  "id": "trainer-fuhrungszeugnis-erinnerung",
+  "name": "Trainer-Führungszeugnis-Erinnerung",
+  "land": "unbekannt",
+  "problem": "Erweiterte Führungszeugnisse aller Trainer erfassen und Ablauf erinnern",
+  "modell": "Abo pro Verein oder kostenlos mit Werbung",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Erweitertes Führungszeugnis nach §30a BZRG für Jugendtrainer, Wiedervorlage",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Pflicht nach §30a BZRG; kein Wettbewerber belegt."
+ }
+]

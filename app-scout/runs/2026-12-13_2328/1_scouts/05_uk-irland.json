@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Leistungscheck – Welche Sozialleistungen stehen mir zu?",
+    "original_apps": ["Entitledto-Benefitrechner (eingebettet im kostenlosen Benefits Check von MoneySavingExpert)"],
+    "origin_markets": ["Vereinigtes Königreich"],
+    "problem": "Viele Menschen mit Anspruch auf Sozialleistungen wissen nicht, welche Leistungen ihnen zustehen, und beantragen sie deshalb nicht.",
+    "target_group": "Geringverdienende, Familien mit Kindern, Rentner, Menschen mit Pflegebedarf oder Behinderung; besonders Menschen, die Behördenformulare scheuen",
+    "business_model": "Freemium: kostenloser Check für Endnutzer; Einnahmen über Werbung/Partnerschaften oder Abo-Premiumfunktionen (Modell im Hinblick auf die DE-Version nicht belegt)",
+    "traction_evidence": "Schwach belegt. Der Check läuft als kostenloser Dienst auf MoneySavingExpert (große UK-Reichweite). Ein Council-Portal nennt ein Fair-Use-Limit von 10 Berechnungen pro Jahr. Nutzerzahlen oder Umsätze für Entitledto wurden nicht gefunden. Marktgröße laut HSBC-Artikel (zitiert Entitledto-Schätzung): rund 15 Mrd. GBP an nicht beanspruchten Leistungen.",
+    "why_not_in_de": "Teilweise Entsprechung vorhanden, aber fragmentiert: Bundesregierung-Wohngeldrechner, Stiftung-Warentest-Bürgergeldrechner, deutschland-rechner.de (bündelt Bürgergeld, Wohngeld, BAföG, Rente, Pflegegeld), Berlin-Wohngeldrechner, Hamburg-Wohngeld-App (nur kommunal, mit AusweisApp). Keine breit genutzte, einheitliche Consumer-App gefunden. Hinweis: Laut test.de gilt seit 1.7.2026 die Grundsicherung statt Bürgergeld; die Rechner sind teils veraltet (nicht unabhängig geprüft). Für eine fundierte DE-Entscheidung fehlt noch eine Nutzungsanalyse der bestehenden Rechner.",
+    "sources": [
+      "https://www.moneysavingexpert.com/family/benefits-check",
+      "https://www.hsbc.co.uk/financial-fitness/could-you-be-missing-out-on-unclaimed-benefits/",
+      "https://www.deutschland-rechner.de/sozialleistungen",
+      "https://www.berlin.de/sen/wohnen/service/wohngeldrechner/",
+      "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/your-housing-benefit-everything-in-one-app--1119824",
+      "https://www.test.de/Buergergeld-Antrag-Hoehe-Dauer-Kuerzungen-5622052-0/"
+    ]
+  },
+  {
+    "name": "Aufnahmeprüfung Grundschule – Übungs-App für Kinder",
+    "original_apps": ["Pip 11+ Practice (adaptive Übungs-App für die UK-Aufnahmeprüfung 11+)"],
+    "origin_markets": ["Vereinigtes Königreich"],
+    "problem": "Eltern von Grundschulkindern brauchen strukturierte, adaptive Übung für die 11+-Aufnahmeprüfung der weiterführenden Schulen (Grammar Schools), die jedes Jahr wiederkehrt.",
+    "target_group": "Eltern von Kindern im Alter von 7 bis 11 Jahren, die eine selektive weiterführende Schule anstreben",
+    "business_model": "Freemium mit Abo; zusätzlich gedruckte Übungsmaterialien (laut Founder-Bericht)",
+    "traction_evidence": "Schwach belegt. Founder-Bericht: rund 1.000 Nutzer in 3 Monaten, von einer Einzelperson betrieben. Keine Umsatz- oder MRR-Zahlen belegt.",
+    "why_not_in_de": "Nicht geprüft. Das 11+-Format ist UK-spezifisch, daher gibt es kein direktes deutsches Pendant. Ob deutsche Übertritts-/Lern-Apps die Nachfrage abdecken, wurde nicht recherchiert.",
+    "sources": [
+      "https://founderreports.com/?p=4674"
+    ]
+  }
+]

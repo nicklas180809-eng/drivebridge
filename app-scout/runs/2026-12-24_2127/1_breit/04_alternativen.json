@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Telefon-Mailbox-App mit Visual Voicemail",
+    "vorbild": ["Telekom Visual Voicemail (App)"],
+    "land": "DE",
+    "problem": "Telekom stellt Visual-Voicemail-App ein; Ersatz wird als unvollständig bewertet",
+    "modell": "unbekannt (vermutlich kostenlos, Netzbetreiber-Dienst)",
+    "beleg": "Einstellung 2026 laut GIGA; iPhone-App bis Ende 2026 nutzbar, Android laut Bericht bis dahin verfügbar; Artikel bewertet Alternative als unvollständig; keine Nutzerzahl und keine Bewertungsdaten gefunden (schwach)",
+    "url": "https://www.giga.de/tech/telekom-kunden-betroffen-praktische-app-verschwindet--01K2YAWQRP8S5EMKFAHHVDRZMN",
+    "de_anker": "Anbindung an die Telekom-Mailbox (Netzbetreiber-Dienst, nur für Telekom-Kunden nutzbar)",
+    "de_hinweis": "unbekannt; Telekom-eigene Mailbox-Funktionen als Ersatz laut Bericht unvollständig (schwach). Machbarkeit fraglich, da Carrier-Zugang nötig ist"
+  }
+]

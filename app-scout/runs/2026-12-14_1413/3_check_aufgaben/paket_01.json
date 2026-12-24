@@ -1,0 +1,46 @@
+[
+ {
+  "id": "deutsch-sprechtrainer-b1-b2-mit",
+  "name": "Deutsch-Sprechtrainer B1/B2 mit KI-Prüfer",
+  "vorbild": [
+   "Speak",
+   "IELTS Pulse"
+  ],
+  "land": "USA",
+  "problem": "Mündliche Prüfung B1/B2 mit KI-Gegenüber und Feedback üben",
+  "modell": "Abo 9,99 €/Monat (Vorschlag)",
+  "beleg": "(schwach) Speak: ca. 100 Mio. $ Jahresumsatz laut Forbes via Benzinga (sekundär, kein Deutsch-Produkt); IELTS Pulse: 51 $ in 30 Tagen",
+  "de_anker": "Deutsch-Zertifikat B1 (telc, Goethe, ÖSD) mit mündlichem Teil, Pflicht für viele Aufenthalts- und Einbürgerungswege",
+  "de_hinweis": "Kostenlos: Goethe- und telc-Musterprüfungen; Deutsche Welle Lernangebote",
+  "triage_grund": "Prüfungsformat telc/Goethe ist DE-spezifisch; Lernende zahlen eher"
+ },
+ {
+  "id": "einburgerungstest-mehrsprachig-erklart",
+  "name": "Einbürgerungstest mehrsprachig erklärt",
+  "vorbild": [
+   "Citizenry",
+   "Citizen Now"
+  ],
+  "land": "USA",
+  "problem": "Einbürgerungsfragen in Muttersprache mit Erklärung lernen",
+  "modell": "Freemium, Pro 3–5 €/Monat (Vorschlag)",
+  "beleg": "(schwach) Citizenry: 4,9 Sterne, ca. 12K Bewertungen (App Store); Citizen Now: Werbekritik in Bewertungen",
+  "de_anker": "Einbürgerungstest auf Deutsch, Antworten oft schwer zu verstehen für Neuangekommene",
+  "de_hinweis": "Kostenlos: BAMF-Fragenkatalog offiziell; Sprachmittlung über Migrationsberatung (kostenlos)",
+  "triage_grund": "BAMF-Katalog öffentlich, Mehrsprachigkeit als Lücke; Zahlungsbereitschaft gering"
+ },
+ {
+  "id": "got-kostenrechner-fur-tierarztrechnungen",
+  "name": "GOT-Kostenrechner für Tierarztrechnungen",
+  "vorbild": [
+   "ukcalculator.com Pet-Cost-Rechner"
+  ],
+  "land": "UK",
+  "problem": "Hunde-/Katzenhalter kennen GOT-Preise und Behandlungskosten vorab nicht und erleben Kostenschock",
+  "modell": "Abo 4,99 €/Monat oder Einmalkauf",
+  "beleg": "Konsultation im Schnitt £61,99 (+6 %, ManyPets-Umfrage Jan 2026); CMA: Tierarztpreise +63 % 2016–2023 (schwach)",
+  "de_anker": "GOT 2022: Gebührenfaktor 1–3,5 je Leistung, Rechnungen nach Operation oft 500–2.000 €",
+  "de_hinweis": "Tierärztliche Preislisten der Landestierärztekammern kostenlos; Verbraucherzentralen erklären GOT. Kostenlose Hilfe ist Konkurrenz.",
+  "triage_grund": "GOT-Bezug stark, aber Tierärztekammern und Verbraucherzentralen liefern Preise gratis"
+ }
+]

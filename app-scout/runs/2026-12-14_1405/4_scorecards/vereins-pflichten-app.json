@@ -1,0 +1,58 @@
+{
+  "name": "Vereins-Pflichten-App für Jugendabteilungen",
+  "one_liner": "Die App, die Jugendleitern und Trainern ihre Rechtspflichten (Führungszeugnis-Wiedervorlage, Pauschalen-Grenzen, Lizenz-Ablauf) abnimmt und rechtssicher dokumentiert.",
+  "scores": {
+    "problem_severity": {"score": 5, "reasoning": "Die Pflichten sind real und DE-spezifisch (§ 72a SGB VIII, Wiedervorlage spätestens nach 5 Jahren, Dokumentationspflicht, Pauschalen 3.300 €/960 € ab 2026). Belegt ist aber nur die Rechtslage, nicht der Schmerz: Die Recherche fand keine Forenbeiträge oder Umfragen, die Aufwand oder Fristversäumnisse beklagen. Die Pflichten sind ein Randthema neben dem allgemeinen Ehrenamtsmangel (71,5 % laut FanQ-Studie), und die Rechtslage ist selbst unscharf (keine generelle vs. verpflichtende Einsichtspflicht je nach Quelle)."},
+    "demand_de": {"score": 4, "reasoning": "Zielgruppe groß (ca. 86.000 Sportvereine, 29,3 Mio. Mitgliedschaften laut DOSB 2025), aber das ist eine Marktgröße, keine Nachfrage. Belegt sind nur Trainermangel und Forderungen nach weniger Bürokratie; keine Suchvolumina, keine Nutzerklagen, keine Zahl zu Jugendtrainern/Jugendabteilungen. Verbände (SEWOBE bei der DLRG) bilden das Thema bereits intern ab, was Bedarf andeutet, aber zugleich zeigt, dass Verbandslösungen existieren."},
+    "competition_gap": {"score": 6, "reasoning": "In den geprüften Quellen (easyVerein, Vereinsplaner, allgemeine Vereinssoftware laut OMR-Vergleich) ist keine Führungszeugnis-Ablauflogik belegt, nur Beitragserinnerungen. Aber Spond, Klubraum, SportMember, Teamplaner, DFBnet, Vereinsflieger und Netxp wurden nicht auf dieses Feature geprüft, und die Verbandssoftware SEWOBE hat Führungszeugnis-Felder. Die Lücke ist plausibel, nicht bestätigt. Zudem könnten etablierte Anbieter ein solches Modul schnell nachrüsten."},
+    "monetization": {"score": 4, "reasoning": "Das Preisband von 5–15 €/Monat entspricht den Wettbewerbern (easyVerein ab ca. 7 €, Vereinsplaner ab 8 € bzw. Gratis-Tarif für kleine Vorstände). Zahlungsbereitschaft ist aber nicht belegt (keine Studie); Preis gilt laut Befragungen als Hürde für kleine Vereine, Gratis-Konkurrenz (Spond finanziert sich über Zahlungsgebühren, die eine Pflichten-App nicht hat) setzt Druck. Förderung (Niedersachsen bis 500 €, Frist 2026 abgelaufen) ist unsicher und regional. Wahrscheinlich Gratis-Stufe nötig, Zahler eher Verband als Abteilung."},
+    "vibe_codability": {"score": 7, "reasoning": "Web-App/PWA mit Rollen, Fristenlogik und Mail-/Push-Erinnerungen ist laut Recherche mit Next.js/Expo und Supabase in 2–6 Wochen machbar. Vereinfachend: Es darf kein Zeugnis-Scan gespeichert werden, nur Datumsfelder und Wiedervorlage. Abzug wegen Rollen-/Rechtekonzept, DSGVO-Einwilligungen bei Minderjährigen und der noch ungeklärten Fachregeln (Löschfrist 3 oder 6 Monate, Intervall 3 oder 5 Jahre)."},
+    "organic_growth": {"score": 5, "reasoning": "Plausible Kanäle (Landes-/Kreissportbünde als Multiplikatoren, Verbands-Newsletter, Trainer-Gruppen, SEO zu Führungszeugnis für Trainer), aber alles Einschätzung ohne Beleg: Suchvolumen nicht geprüft, Konditionen der Verbände unklar. Kein eingebauter viraler Loop, da die Pflichtenverwaltung eher intern bei Vorstand/Jugendleitung bleibt. Der Abteilungs- und Vereinsentscheider ist schwer ohne Verbandsempfehlung zu erreichen."},
+    "regulatory_ease": {"score": 5, "reasoning": "Keine Lizenz nötig, aber Datenschutz ist heikel: Führungszeugnis-Daten sind sensibel, dürfen nur als drei Angaben gespeichert werden (Einsicht, Ausstellungsdatum, Ergebnis), Löschpflicht nach Tätigkeitsende, Daten von Minderjährigen mit Elterneinwilligung. Landes- und jugendamtsspezifische Abweichungen und die Gefahr falscher Rechtsauskunft (Haftung bei fehlerhafter Fristlogik oder Pauschalenprüfung, § 3 Nr. 26/26a EStG) erhöhen den Prüfaufwand. DSGVO-Einschätzung wurde in der Recherche nicht geprüft."},
+    "timing": {"score": 5, "reasoning": "Rückenwind: Pauschalen 2026 angehoben (Übungsleiter 3.300 €, Ehrenamt 960 €), Trainermangel, politische Debatte zu Bürokratieabbau im Ehrenamt, Digitalisierungsförderung in einigen Ländern. Aber kein belegter Auslöser, der gerade jetzt Handlungsdruck erzeugt, und das größere Förderprogramm war befristet, Neuauflage nicht belegt."}
+  },
+  "german_competitors": [
+    "easyVerein – Vereinsverwaltung ab ca. 7–19 €/Monat; Führungszeugnis-Modul nicht belegt, Preisquellen widersprüchlich",
+    "Vereinsplaner – Gratis-Tarif bis 5 Vorstandsmitglieder, danach ab 0,17 €/Mitglied; Führungszeugnis nicht belegt",
+    "Netxp-Verein – ab ca. 7,50–12,90 €/Monat, Preisangaben schwanken; Funktionsumfang bei Pflichten nicht geprüft",
+    "Spond – gratis, Team-Organisation, finanziert über Zahlungsgebühren; Führungszeugnis nicht geprüft",
+    "Klubraum, SportMember, Teamplaner, DFBnet, Vereinsflieger – nicht auf Pflichten-Funktionen geprüft, Risiko für die Lückenannahme",
+    "SEWOBE (DLRG) – Verbandssoftware mit Führungszeugnis-Feldern in der Mitgliederkartei; zeigt, dass Verbände das Thema abbilden"
+  ],
+  "pricing_hypothesis": "0 € Gratis-Stufe (Führungszeugnis-Fristen für eine Abteilung bis ca. 10 Personen), Bezahlstufe ca. 5–15 €/Monat pro Abteilung/Verein als Abo, ergänzend Lizenz über Landes-/Kreissportbünde oder Förderbudgets prüfen. Zahlungsbereitschaft unbelegt.",
+  "revenue_potential": "Sehr unsicher, Schätzung nach 12 Monaten: 50–150 zahlende Abteilungen x ca. 8 €/Monat = ca. 400–1.200 € MRR (ca. 5.000–15.000 € Jahresumsatz). Herleitung: ca. 86.000 Vereine, angenommen 0,1–0,2 % Zahleranteil nach einem Jahr ohne Werbebudget und über organische Kanäle; Konvertierung von Gratis zu zahlend nicht belegt. Mit einem Verbands-Deal wären Sprünge möglich, aber nicht belegt.",
+  "mvp_scope": [
+    "Personenverwaltung für Trainer/Jugendleiter mit Rollen (Vorstand, Jugendleitung, Trainer)",
+    "Führungszeugnis-Tracker: nur Einsichtsdatum, Ausstellungsdatum, Ergebnis ja/nein, Prüfer und Wiedervorlage; kein Scan-Upload",
+    "Fristen-Erinnerungen per Mail/Push (Führungszeugnis, Erste-Hilfe, Lizenzen) und Löschhinweis nach Tätigkeitsende",
+    "Pauschalen-Check mit Stundennachweis (Übungsleiter 3.300 €, Ehrenamt 960 € pro Jahr) und Warnung bei Grenznähe",
+    "Export/Übersicht für Vorstand und Jugendamt-Nachweis",
+    "Optional später: Fahrdienst-Koordination"
+  ],
+  "tech_stack": "Next.js oder Expo (PWA) mit Supabase (Auth, Postgres mit Row-Level-Security), Hosting in der EU, E-Mail über einen EU-Anbieter, Web-Push/Cron für Fristen.",
+  "growth_channels": [
+    "Landes- und Kreissportbünde sowie Sportjugenden als Empfehler (Förderprogramme, Digitalisierungsangebote)",
+    "SEO-Ratgeber zu Führungszeugnis für Trainer, 5-Jahres-Frist und Ehrenamtspauschale 2026",
+    "Verbands- und Vereins-Newsletter und Jugendleiter-Fortbildungen (Prävention sexualisierter Gewalt)",
+    "Facebook-/Telegram-Gruppen für Jugendtrainer",
+    "Kostenlose Vorlagen/Checklisten (Kinderschutzkonzept, Dokumentationsbogen) als Lead-Magnet"
+  ],
+  "kill_risks": [
+    "Etablierte Vereinssoftware (easyVerein, Spond, SportMember, DFBnet) baut ein Führungszeugnis-Modul nach; die Lücke wurde nicht für alle geprüft",
+    "Kein belegter Schmerz und keine Zahlungsbereitschaft: Jugendleiter lösen Fristen pragmatisch per Excel/Kalender",
+    "Rechtliche Unschärfe (Pflicht zur Einsicht, Löschfrist 3 vs. 6 Monate, Intervall 3 vs. 5 Jahre, Länderunterschiede) und Haftung bei falscher Fristlogik",
+    "DSGVO und Minderjährigendaten: hoher Compliance-Aufwand für Solo-Gründer, Vertrauensproblem bei sensiblen Daten",
+    "Entscheider (ehrenamtlicher Vorstand) hat wenig Budget und geringe Kaufdisziplin; Verbandsvertrieb ist langsam",
+    "Gebündelte Idee: Der Trichter-Score von 2,3 ist ein Mix aus drei schwächeren Einzelideen (Fahrdienst, Ehrenamtsstunden), Fokus nötig"
+  ],
+  "open_questions": [
+    "Haben Spond, SportMember, Klubraum, Teamplaner, DFBnet oder Vereinsflieger bereits Führungszeugnis-Fristen oder Pauschalen-Checks?",
+    "Besteht eine gesetzliche Pflicht zur Einsicht oder nur eine Vereinbarungspflicht je Jugendamt (§ 72a Abs. 3/4/5 SGB VIII)? Gültige Löschfristen und Wiedervorlage-Intervalle prüfen (Gesetz, Jugendamtsvereinbarungen)",
+    "Wie viele Jugendtrainer und Jugendabteilungen gibt es in DE (Sportentwicklungsbericht 2023–2025)?",
+    "Befragung von 10–20 Jugendleitern über Landessportbund-Kontakte: Wie lösen sie das heute, würden sie zahlen und wie viel?",
+    "Suchvolumen zu Führungszeugnis Trainer Verein, Ehrenamtspauschale 2026 und ähnlichen Begriffen",
+    "Lassen sich Landessportbünde als Lizenzgeber oder Multiplikatoren gewinnen, und zu welchen Konditionen?",
+    "Pauschalen-Werte (3.300 €/960 €) im Gesetzestext (§ 3 Nr. 26/26a EStG) bestätigen, da Quellen Ratgeber sind"
+  ],
+  "confidence": "niedrig"
+}

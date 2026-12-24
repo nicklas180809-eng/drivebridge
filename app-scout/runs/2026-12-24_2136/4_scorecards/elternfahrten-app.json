@@ -1,0 +1,82 @@
+{
+  "name": "elternfahrten-app",
+  "one_liner": "Die App für Familien, die ab Juli 2027 privat für den Führerschein üben: Fahrtenprotokoll bis 1.000 km per GPS vorausfüllen, offline sichern und als PDF zum Unterschreiben für die Fahrschule ausgeben.",
+  "scores": {
+    "problem_severity": {
+      "score": 5,
+      "reasoning": "Das Gesetz ist final. Laut Verordnungsentwurf mit Bundesrats-Maßgabe (noch nicht verkündet) muss ein Fahrtenprotokoll geführt und von der Fahrschule geprüft werden, bei mindestens 1.000 km. Das ist viel wiederkehrende Schreibarbeit. Das Problem trifft aber nur Teilnehmer der Laienausbildung, für eine begrenzte Zeit, und Papier löst es (amtlich geschätzt 5 €). Alle Angaben stammen aus Suchauszügen."
+    },
+    "demand_de": {
+      "score": 4,
+      "reasoning": "Für eine Protokoll-App gibt es keinen direkten Nachfragebeleg. Belegt sind nur das große Umfeld (2025 rund 1,04 Mio. praktische Klasse-B-Prüfungen, inklusive Wiederholer), Führerscheinkosten um 3.400 € und laut Civey gut die Hälfte Zustimmung zu Fahrstunden mit Eltern. Wie viele Familien teilnehmen werden, ist unbekannt. Suchvolumen wurde nicht erhoben, Foren-Treffer gab es keine."
+    },
+    "competition_gap": {
+      "score": 4,
+      "reasoning": "Das Thema ist schon vor dem Start besetzt. TheorieCoach ist in beiden Stores und bewirbt laut Suchzusammenfassung Fahrtenbuch, km bis 1.000 und PDF-Nachweis. Fahrschul-Copilot bietet GPS-Elternfahrten und ein Fahrtenbuch, daneben gibt es QualiDrive und 'Beifahrercoach' (runnersdrive.de). Die Anbieterseiten wurden nicht selbst geprüft. Die Wettbewerber wirken klein und fahrschulnah, eine reichweitenstarke Elternmarke wurde nicht gefunden. Große Theorie-Anbieter können nachziehen."
+    },
+    "monetization": {
+      "score": 3,
+      "reasoning": "Nur Einmalkauf, die Nutzung endet mit der Ausbildung, also kein wiederkehrender Umsatz. Theorie-Apps kosten 10-13 € einmalig, das Papierprotokoll etwa 5 €. TheorieCoach verlangt 19,99 € Premium und laut Suche 29,99 bis 59,99 € für ein Begleitungs-Upgrade (Zuordnung ungeprüft). Gegenüber 55-90 € je Fahrstunde wären 19 € vertretbar, die Zahlungsbereitschaft für ein Protokoll ist aber nicht belegt. Provisionen für Versicherung oder Schilder sind unbelegt."
+    },
+    "vibe_codability": {
+      "score": 7,
+      "reasoning": "Protokoll, Lernplan, Checkliste und PDF-Export sind einfach. Aufwendiger sind zuverlässige Hintergrund-GPS-Aufzeichnung, offline-sicheres Speichern und die Store-Prüfung für Hintergrundstandort. RoadReady (2,1 Sterne) zeigt Datenverlust und Abstürze als typische Fehler. Aufwand, Akkuverbrauch und Autobahn- oder Wettererkennung wurden nicht recherchiert. Zwei Wochen reichen eher für einen Prototyp als für ein verlässliches Produkt."
+    },
+    "organic_growth": {
+      "score": 5,
+      "reasoning": "Der Reformstart am 01.07.2027 ist ein plausibler Presse- und SEO-Aufhänger, und Fahrlehrer erreichen auf TikTok Publikum. Beides ist für diese App nicht mit Zahlen belegt. Jede Familie nutzt die App nur einmal, ein starker Viraleffekt ist nicht erkennbar. Die Fahrlehrerverbände lehnen die Laienausbildung ab, Fahrschulen sind daher ein unsicherer Kanal."
+    },
+    "regulatory_ease": {
+      "score": 7,
+      "reasoning": "Weder Zulassung noch Zertifizierung der App gefunden, die Form des Protokolls ist laut Entwurf offen ('in geeigneter Form'). Zu beachten sind DSGVO bei Standortdaten Minderjähriger, die Unterschriften beider Personen (PDF-Ausdruck), Start und Ziel vor Fahrtantritt, bedienfreie Nutzung während der Fahrt und die Store-Regeln zum Hintergrundstandort. Die Endfassung der Verordnung kann die Vorgaben noch ändern."
+    },
+    "timing": {
+      "score": 8,
+      "reasoning": "Gesetz verkündet (BGBl. 2026 I Nr. 356), § 2e StVG ab 01.07.2027, Bundesrat hat der Verordnung am 18.12.2026 mit Änderungen zugestimmt. Das lässt rund sechs Monate Vorlauf. Abzüge: Die Verordnung ist noch nicht verkündet, Länder können per Verordnung aussteigen (bisher keiner erklärt, nur Anbieterquelle), die Erprobungsdauer ist nicht belegt und Wettbewerber sind schon unterwegs."
+    }
+  },
+  "german_competitors": [
+    "TheorieCoach – direktester Wettbewerber: App in beiden Stores, Fahrtenbuch mit km-Fortschritt und PDF-Nachweis beworben, Premium 19,99 € und Upgrade 29,99/59,99 € (nur Suchauszüge)",
+    "Fahrschul-Copilot – GPS-Elternfahrten und Fahrtenbuch als Teilnahmenachweis, fahrschulnah, Elternpreis unbelegt",
+    "runnersdrive.de 'Beifahrercoach' – besetzt das Thema laut Rechtsrecherche, Umfang und Preis nicht geprüft",
+    "QualiDrive – zeichnet private Übungsfahrten auf, Daten an die nutzende Fahrschule",
+    "Drive – Praktische Autoprüfung – Lektionen auch für Begleitpersonen, kein Fahrtenbuch belegt",
+    "Fahrschule.de, Degener, Vogel – keine Elternfahrten-App gefunden (nicht abschließend geprüft), können jederzeit nachziehen"
+  ],
+  "pricing_hypothesis": "0 €/Monat: kostenlose Basis (manuelles Protokoll), Familienpass einmalig 14,99-19,99 € für GPS-Erfassung, PDF-Nachweis und Lernplan. Die Obergrenze von 39 € aus der Shortlist ist nicht belegt.",
+  "revenue_potential": "Grob geschätzt 3.000-40.000 € netto in den ersten 12 Monaten ab Juli 2027, Basisfall unter 10.000 €. Herleitung mit reinen Annahmen, nicht belegt: ca. 700.000 Klasse-B-Bewerber pro Jahr (aus 1,04 Mio. Prüfungen inklusive Wiederholer), davon 3-10 % im ersten Jahr in der Laienausbildung (ca. 20.000-70.000), davon 1-4 % Käufer (ca. 200-2.800) zu rund 14 € netto. Bei Länderausstieg oder starker Gratis-Konkurrenz weniger.",
+  "mvp_scope": [
+    "Fahrtenprotokoll mit den Entwurfsfeldern (Datum, km, km-Stand, Kennzeichen, Zeiten, Start und Ziel vor Fahrtbeginn)",
+    "Ein-Tipp-Start und -Stopp mit GPS-Aufzeichnung, ohne Bedienung während der Fahrt",
+    "Offline-sicheres Speichern, Entwurf bei Absturz, Backup und Export",
+    "PDF-Nachweis mit Unterschriftsfeldern für Anleiter und Teilnehmer",
+    "Fortschritt bis 1.000 km mit Stufen (Beobachtungsfahrt nach 500-600 km, davor keine Autobahn)",
+    "Checkliste Genehmigung, Schilder, Versicherung und Voraussetzungen der Begleitperson"
+  ],
+  "tech_stack": "React Native mit Expo, Hintergrund-Standort-Modul, lokale SQLite-Datenbank (offline zuerst), PDF-Erzeugung auf dem Gerät, optionales EU-Backup (z. B. Supabase), Einmalkauf über Store-IAP. Eignung für Hintergrund-GPS ist vorab zu testen.",
+  "growth_channels": [
+    "SEO-Ratgeber zu Laienausbildung, Fahrtenprotokoll und Bundesland-Status mit kostenloser PDF-Vorlage",
+    "App-Store-Optimierung auf 'Fahrtenbuch Übungsfahrten' und 'Elternfahrten'",
+    "Pressearbeit rund um Verkündung der Verordnung und Start am 01.07.2027",
+    "Kurzvideos für Eltern und Fahrschüler (TikTok, Reels)",
+    "Kooperation mit einzelnen reformfreundlichen Fahrschulen, eventuell Automobilclubs (unbelegt)"
+  ],
+  "kill_risks": [
+    "TheorieCoach, Fahrschul-Copilot oder ein großer Theorie-Anbieter liefern das Protokoll gratis oder im Paket über die Fahrschule",
+    "Die Fahrschule stellt das Muster und akzeptiert praktisch nur Papier oder ihre eigene Software",
+    "Geringe Teilnahme an der Laienausbildung (Aufwand, Versicherung ca. 342 € laut Regierungsschätzung und kaum Tarife, Ablehnung durch Fahrlehrer)",
+    "Große Länder steigen per Verordnung aus",
+    "Verkündete Verordnung weicht ab (Protokollform, Kilometer) oder verzögert sich",
+    "Datenverlust oder unzuverlässiges GPS macht den Nachweis wertlos"
+  ],
+  "open_questions": [
+    "Übernimmt und verkündet die Bundesregierung die Bundesrats-Maßgaben, und bleiben Inhalt und Form des Protokolls wie in der Ausschussempfehlung?",
+    "Akzeptieren Fahrschulen einen App-Ausdruck statt ihres eigenen Musters?",
+    "Was leisten TheorieCoach, Fahrschul-Copilot und Beifahrercoach tatsächlich und zu welchem Preis (selbst testen)?",
+    "Wie viele Familien wollen teilnehmen, und würden sie zusätzlich zum Papier zahlen (Elterninterviews, Warteliste)?",
+    "Welche Länder steigen aus?",
+    "Gibt es Versicherungstarife, die das Üben abdecken?",
+    "Funktioniert die Hintergrundaufzeichnung zuverlässig und store-konform auf iOS und Android?"
+  ],
+  "confidence": "niedrig"
+}

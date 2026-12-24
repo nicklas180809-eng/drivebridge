@@ -1,0 +1,370 @@
+[
+ {
+  "id": "pausenbild-widget-clique",
+  "name": "Pausenbild-Widget Clique",
+  "vorbild": [
+   "Locket Widget"
+  ],
+  "land": "USA",
+  "problem": "Live-Fotos der besten Freunde direkt auf dem Homescreen, ohne App öffnen",
+  "modell": "Freemium, Abo ca. 3 €/Monat plus Werbung",
+  "beleg": "80M+ Downloads, ~13,5 Mio. $ Jahresumsatz laut Eigenangabe/Schätzung 2025 (Teardown-Quellen uneinheitlich)",
+  "de_anker": "Schulhof-Clique, Klassenchat-Fotos, Dorfjugend-Stammtisch",
+  "de_hinweis": "Locket ist in DE bekannt, aber kein deutsches Original mit Clique-Fokus bekannt"
+ },
+ {
+  "id": "einwegkamera-party-film",
+  "name": "Einwegkamera-Party-Film",
+  "vorbild": [
+   "Party! by Hipstamatic",
+   "Once"
+  ],
+  "land": "USA",
+  "problem": "Gäste fotografieren per QR-Code auf einen gemeinsamen Partyfilm, Entwicklung erst am Morgen",
+  "modell": "Einmalkauf pro Film ca. 3 € oder Paket",
+  "beleg": "Party! 4,8 Sterne aus 232 Bewertungen (App Store), Umsatzzahlen fehlen (schwach)",
+  "de_anker": "Geburtstag im Vereinsheim, Abifeier, Dorffest, Polterabend",
+  "de_hinweis": "unbekannt; im Store nur englische Konkurrenz gefunden"
+ },
+ {
+  "id": "wochen-foto-challenge-gruppe",
+  "name": "Wochen-Foto-Challenge-Gruppe",
+  "vorbild": [
+   "Daily Pact"
+  ],
+  "land": "USA",
+  "problem": "Kleine Gruppen teilen täglich ein Foto zur Challenge, Streaks und Wochenranking",
+  "modell": "Abo ca. 4 €/Monat für Gruppen-Features",
+  "beleg": "Listings und Ranking-Blog, keine Download- oder Umsatzzahlen (schwach)",
+  "de_anker": "Fußballtippspiel-Clique, Stammtisch-Wetten, Fitness-Challenge im Verein",
+  "de_hinweis": "unbekannt, Habit-Tracker-Nähe: bitte prüfen, ob es als Challenge-Tool durchgeht"
+ },
+ {
+  "id": "geteiltes-clique-tagebuch",
+  "name": "Geteiltes Clique-Tagebuch",
+  "vorbild": [
+   "EeeDiary"
+  ],
+  "land": "Südkorea/International",
+  "problem": "Gruppe schreibt abwechselnd einen Tagebucheintrag, nur per Einladungscode beitretbar",
+  "modell": "Abo ca. 3 €/Monat",
+  "beleg": "Listings in mehreren Stores, keine Zahlen (schwach)",
+  "de_anker": "Klassenfahrt-Chronik, WG-Tagebuch, Abi-Jahrgang",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "song-des-tages-in-der",
+  "name": "Song des Tages in der Clique",
+  "vorbild": [
+   "Cue: Music Diary with Friends"
+  ],
+  "land": "USA",
+  "problem": "Jeder teilt täglich einen Song, am Monatsende wird die Liste zur Schallplatte",
+  "modell": "Einmalkauf Vinyl-Druck oder Abo ca. 3 €/Monat",
+  "beleg": "App-Store-Listing, keine Download- oder Umsatzzahlen (schwach)",
+  "de_anker": "Festival-Saison, Bahnfahrt-Playlist, Dorfdisco-Hits",
+  "de_hinweis": "unbekannt; Spotify-Nähe, aber kein Clique-Format bekannt"
+ },
+ {
+  "id": "freundes-status-auf-dem-sperrbildschirm",
+  "name": "Freundes-Status auf dem Sperrbildschirm",
+  "vorbild": [
+   "Vibes - Friend Live Activity",
+   "Social Widget With Friends"
+  ],
+  "land": "USA",
+  "problem": "Jeder setzt einen Status oder Emoji, den Freunde live im Widget sehen",
+  "modell": "Freemium, Abo ca. 2 €/Monat",
+  "beleg": "Social Widget nur 3 Bewertungen, Vibes ohne Zahlen (schwach)",
+  "de_anker": "Wer hängt gerade am Späti ab, wer ist schon in der Bahn",
+  "de_hinweis": "EN-Konkurrenz vorhanden, DE-Lage unklar"
+ },
+ {
+  "id": "stadtetrip-vlog-aus-handyfotos",
+  "name": "Städtetrip-Vlog aus Handyfotos",
+  "vorbild": [
+   "AI Vlog Video Maker: POV Vlogs",
+   "YouCam Video"
+  ],
+  "land": "USA/Asien",
+  "problem": "Fotos und Clips vom Trip werden automatisch zu einem 30-Sekunden-Vlog mit Musik",
+  "modell": "Abo ca. 4 €/Woche oder Einmalkauf pro Vlog",
+  "beleg": "Store-Listings mit 'viral'-Eigenangabe, keine unabhängigen Zahlen (schwach)",
+  "de_anker": "Interrail-Trip, Abifahrt nach Berlin, Festival-Wochenende",
+  "de_hinweis": "unbekannt; Editoren vorhanden, aber kein Gruppen-Fokus"
+ },
+ {
+  "id": "jahresruckblick-der-clique",
+  "name": "Jahresrückblick der Clique",
+  "vorbild": [
+   "2025 Wrapped: Year Recap"
+  ],
+  "land": "USA/International",
+  "problem": "Freunde steuern Fotos und Zitate bei, am Jahresende entsteht ein gemeinsamer Rückblick",
+  "modell": "Einmalkauf ca. 4,99 € pro Rückblick",
+  "beleg": "3,6k Installs, unter 10k $ Monatsumsatz (AppGoblin-Schätzung, schwach)",
+  "de_anker": "Klassenchat-Jahr, Vereinsjahr, Dorfjahr mit Fotos vom Sommerfest",
+  "de_hinweis": "Spotify Wrapped dominiert, Gruppen-Version unbekannt"
+ },
+ {
+  "id": "tagliches-clique-ratsel",
+  "name": "Tägliches Clique-Rätsel",
+  "vorbild": [
+   "Riddle Trivia"
+  ],
+  "land": "USA/International",
+  "problem": "Täglich ein Rätsel, Gruppe löst in einem Raum um die Wette",
+  "modell": "Abo ca. 3 €/Monat oder Werbung",
+  "beleg": "Listings mit Gruppenmodus, keine Zahlen (schwach)",
+  "de_anker": "Quizabend in der Kneipe, Rätsel im Klassenchat, Kreuzworträtsel-Tradition",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "clique-soundboard-mit-sticker",
+  "name": "Clique-Soundboard mit Sticker",
+  "vorbild": [
+   "Sounds Effects by Whatsticker",
+   "Meme Soundboard: SoundBytes"
+  ],
+  "land": "USA",
+  "problem": "Gruppe baut eigenes Soundboard aus Sprachnachrichten und Sounds, Sticker dazu",
+  "modell": "Freemium, Paket für Sound-Packs ca. 2 €",
+  "beleg": "Sounds Effects: Rang 4 bei einem von 116 Keywords, Release 2012 (schwach)",
+  "de_anker": "Schulhof-Sprüche, Fußball-Kommentar-Sounds, Dialekt-Soundboard",
+  "de_hinweis": "MyInstants ist bekannt; eigene DE-Sound-Packs nicht groß bekannt"
+ },
+ {
+  "id": "stadt-versteckspiel-kiez",
+  "name": "Stadt-Versteckspiel Kiez",
+  "vorbild": [
+   "Jet Lag: The Game",
+   "Gottcha"
+  ],
+  "land": "UK",
+  "problem": "Gruppe sucht einen Versteckten per GPS durch die Stadt; Fragen auf der Karte, Hider senden Fotos.",
+  "modell": "Einmalkauf 4,99 € oder Abo 3 €/Monat für Pakete",
+  "beleg": "(schwach) keine Download-Zahlen gefunden; Jet Lag ist ein Brettspiel mit Kultstatus, Gottcha im App Store",
+  "de_anker": "Verstecken im Berliner Kiez, Späti-Runde, S-Bahn-Linie als Spielfeldgrenze",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "revier-laufen-gebiete",
+  "name": "Revier-Laufen Gebiete",
+  "vorbild": [
+   "Zombies, Run!",
+   "Strava"
+  ],
+  "land": "USA",
+  "problem": "Läufe erobern Straßenzüge für die eigene Gruppe; Freunde sehen die Karte live und verteidigen Gebiete.",
+  "modell": "Abo 4 €/Monat",
+  "beleg": "Strava laut AppMagic über 51 Mio. Installs und 171 Mio. $ Umsatz 2026 (unverifiziert); Zombies, Run! laut Listing über 10 Mio. Läufer (schwach)",
+  "de_anker": "Stadtpark-Runde, Vereinsläufer, Bahnhofsviertel",
+  "de_hinweis": "Strava ist in DE groß; Gebietsspiel-Lauf-App in DE nicht geprüft"
+ },
+ {
+  "id": "zugruf-sammelkarten",
+  "name": "Zugruf-Sammelkarten",
+  "vorbild": [
+   "Merlin Bird ID",
+   "Lifer"
+  ],
+  "land": "USA",
+  "problem": "Handy hört Bahnansagen, Hupen, Motoren und sammelt sie als Karten mit Seltenheit.",
+  "modell": "Einmalkauf 2,99 € oder Abo 3 €/Monat",
+  "beleg": "Merlin laut Presse 12 Mio. Downloads 2026, 42 Mio. gesamt (Cornell/BBC, über Suche); Lifer sammelt Vogelkarten (UK)",
+  "de_anker": "S-Bahn-Ansage, ICE-Verspätung, Trabi-Motor, Fernbus-Hupe",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "wort-kniffel-tagesratsel",
+  "name": "Wort-Kniffel Tagesrätsel",
+  "vorbild": [
+   "Parseword",
+   "Ribbit"
+  ],
+  "land": "USA",
+  "problem": "Tägliches Worträtsel mit Freundesvergleich; Lösung erscheint nach einem Wisch als Spoiler-Video.",
+  "modell": "Abo 3 €/Monat",
+  "beleg": "(schwach) keine Zahlen gefunden; Parseword von Josh Wardle seit März 2026, Engadget und PC Gamer berichten",
+  "de_anker": "Kreuzworträtsel in der Tageszeitung, Rechtschreibung, Dativ-Fehler",
+  "de_hinweis": "Kreuzworträtsel-Apps in DE etabliert; Wordle-Klon in DE nicht geprüft"
+ },
+ {
+  "id": "ein-handy-party-runde",
+  "name": "Ein-Handy-Party Runde",
+  "vorbild": [
+   "Pass the Phone",
+   "Alias Words"
+  ],
+  "land": "USA",
+  "problem": "Ein Handy wandert durch die Runde; jeder bekommt eine Frage, am Ende ein Gruppen-Recap.",
+  "modell": "Einmalkauf 3,99 € oder Pakete 1,99 € je Fragenpaket",
+  "beleg": "(schwach) Play-Store-Listing mit 600 Prompts; TikTok-Trend 'Passing the Phone' 2026 laut Blog; Alias Words 60.000 Wörter",
+  "de_anker": "Kneipenabend, Geburtstag, Bierdeckel-Runde, Dorffest",
+  "de_hinweis": "unbekannt; Alias-artige Spiele in DE nicht geprüft"
+ },
+ {
+  "id": "stadt-fang-quest-pokemon-art",
+  "name": "Stadt-Fang-Quest Pokémon-Art",
+  "vorbild": [
+   "Pokémon GO",
+   "Questo"
+  ],
+  "land": "Japan",
+  "problem": "Ortsbasierte Sammelquests; Freunde treffen sich an Plätzen und lösen gemeinsame Aufgaben.",
+  "modell": "Freemium mit Items, Abo 4 €/Monat",
+  "beleg": "Pokémon GO über 9 Mrd. $ Umsatz in 10 Jahren (PocketGamer.biz); Juli 2026 laut AppMagic 141,5 Mio. $ (Schätzung)",
+  "de_anker": "Späti-Tour, Bahnhofsplatz, Kirchturm im Dorf, Kiez-Graffiti",
+  "de_hinweis": "Pokémon GO ist auch in DE groß; DE-Stadtquest-Apps nicht geprüft"
+ },
+ {
+  "id": "stadtquest-kumpel-tour",
+  "name": "Stadtquest Kumpel-Tour",
+  "vorbild": [
+   "Questo",
+   "Operation City Quest"
+  ],
+  "land": "unbekannt",
+  "problem": "Freunde folgen Aufgaben-Karten durch die eigene Stadt; Antworten per Foto, Auswertung im Gruppenchat.",
+  "modell": "Pakete 2,99 € je Stadt",
+  "beleg": "(schwach) Questo laut Play-Store in 1.000+ Städten; keine Download-Zahlen gefunden",
+  "de_anker": "Städtetrip Hamburg, Döner-Test-Tour, Stadtfest",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schritt-kiez-eroberung",
+  "name": "Schritt-Kiez Eroberung",
+  "vorbild": [
+   "Pikmin Bloom",
+   "CashWalk"
+  ],
+  "land": "Korea",
+  "problem": "Schritte färben Straßen der eigenen Gegend; Freunde sehen wer den Block gewinnt, ohne Geldprämie.",
+  "modell": "Einmalkauf 1,99 € oder Abo 3 €/Monat",
+  "beleg": "(schwach) Pikmin Bloom laut Presse über 1,4 Mio. Koreaner; chinesisches Gehspiel laut 36Kr rund 5 Mio. $/Monat (unverifiziert)",
+  "de_anker": "Brötchen holen, Ruhrpott-Halde, Schrebergarten-Runde",
+  "de_hinweis": "unbekannt; Pikmin Bloom in DE verbreitet"
+ },
+ {
+  "id": "minigolf-tagesratsel",
+  "name": "Minigolf-Tagesrätsel",
+  "vorbild": [
+   "Putt.day"
+  ],
+  "land": "USA",
+  "problem": "Jeden Tag ein neuer Minigolf-Platz mit Rätsel; Freunde vergleichen Schläge per Wisch-Ergebnis.",
+  "modell": "Abo 3 €/Monat oder Einmalkauf 2,99 €",
+  "beleg": "(schwach) PC Gamer nennt es im Juli 2026 als Lieblingsspiel der Redaktion; keine Zahlen gefunden",
+  "de_anker": "Minigolf-Anlage am See, Ferienpark, Kleinstadt-Platzwart",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "wecker-mit-pfand-mission",
+  "name": "Wecker mit Pfand-Mission",
+  "vorbild": [
+   "Alarmy"
+  ],
+  "land": "USA",
+  "problem": "Wecker geht erst aus, wenn du ein Foto von einem Gegenstand machst, den du am Morgen brauchst",
+  "modell": "Abo 3 €/Monat, Einmalkauf 9,99 € (Vorschlag)",
+  "beleg": "Alarmy viral durch Mission-Wecker, >50 Mio. Downloads Google Play laut Dexerto 09/2026 (Eigenangabe Alarmy: 110 Mio., widersprüchlich)",
+  "de_anker": "Pfandflasche zum Späti bringen, Bäckerei-Brötchen, Bahn um 6:12 Uhr",
+  "de_hinweis": "Alarmy ist im DE-Store verfügbar; deutsche Mission-Wecker-Konkurrenz unbekannt"
+ },
+ {
+  "id": "schnarch-kommentator",
+  "name": "Schnarch-Kommentator",
+  "vorbild": [
+   "Noxogy: Sleep & Snore Tracker",
+   "SnoreLab"
+  ],
+  "land": "USA",
+  "problem": "Nachts aufnehmen, morgens bekommst du einen Fußball-Kommentar zu deinem Schnarchen, zum Teilen",
+  "modell": "Einmalkauf 4,99 € oder Abo 3 €/Monat (Vorschlag)",
+  "beleg": "Noxogy ca. 3,2 Mio. Installs, IAP-Umsatz <10k $/Monat (AppGoblin-Schätzung, schwach)",
+  "de_anker": "Klassenfahrt-Schlafsaal, Jugendherberge, Vater schnarcht im Campingbus",
+  "de_hinweis": "Schnarch-Tracker gibt es auf Deutsch; humorige Kommentar-Variante nicht bekannt"
+ },
+ {
+  "id": "bundesliga-kommentar-fur-eigene-clips",
+  "name": "Bundesliga-Kommentar für eigene Clips",
+  "vorbild": [
+   "Epic Sports"
+  ],
+  "land": "USA",
+  "problem": "Lade ein Handyvideo hoch, eine KI kommentiert es wie ein Sportreporter, 10 Sekunden zum Teilen",
+  "modell": "Abo 4 €/Monat (Vorschlag)",
+  "beleg": "Epic Sports macht Highlights mit KI-Kommentar aus einem Foto; keine Download-Zahlen gefunden (schwach)",
+  "de_anker": "Bolzplatz-Tor, Kreisliga-Elfmeter, Bundesliga-Sonntag im Vereinsheim",
+  "de_hinweis": "unbekannt (schwach)"
+ },
+ {
+  "id": "kinderfoto-tanzvideo",
+  "name": "Kinderfoto-Tanzvideo",
+  "vorbild": [
+   "Shots: Photo & Video Generator",
+   "HUBX AI Video"
+  ],
+  "land": "USA",
+  "problem": "Ein Foto eines Menschen oder einer Zeichnung wird in 5 Sekunden zum Tanz- oder Sprechvideo",
+  "modell": "Pakete 1,99 € für 10 Videos, Abo 4,99 €/Monat (Vorschlag)",
+  "beleg": "Shots auf Platz 2 Photo & Video US App Store im 09/2026 nach TikTok-Trend (MWM, Tracker); HUBX #1 Photo & Video 05/2026 (9to5Mac)",
+  "de_anker": "Oma-Foto aus dem Familienalbum in der WhatsApp-Familiengruppe, Kinderzeichnung vom Kindergarten",
+  "de_hinweis": "Kling und PixVerse sind in DE verfügbar; Konkurrenz groß"
+ },
+ {
+  "id": "haustier-sprech-video",
+  "name": "Haustier-Sprech-Video",
+  "vorbild": [
+   "Pet Chat: Cat & Dog Translator",
+   "Pawfex AI"
+  ],
+  "land": "USA",
+  "problem": "Foto deines Haustiers, es spricht mit einem Satz, den du tippst, als Kurzvideo zum Teilen",
+  "modell": "Abo 3 €/Woche oder Einmalkauf 2,99 € (Vorschlag)",
+  "beleg": "Pet Chat ca. 15k Installs/Monat, ca. 85k $ Umsatz/Monat (Schätzung AppGoblin, schwach)",
+  "de_anker": "Hund im Plattenbau-Balkon, Katze im Schrebergarten, Dackel im ICE",
+  "de_hinweis": "unbekannt; Lip-Sync-Apps auf Deutsch vorhanden (schwach)"
+ },
+ {
+  "id": "abi-song-aus-eigenen-worten",
+  "name": "Abi-Song aus eigenen Worten",
+  "vorbild": [
+   "Suno"
+  ],
+  "land": "USA",
+  "problem": "Tippe drei Sätze oder Stichworte, die App baut daraus ein fertiges Lied mit Refrain",
+  "modell": "Abo 5 €/Monat, 3 Songs gratis (Vorschlag)",
+  "beleg": "Suno: Downloads in den USA in 1 Woche vervierfacht, kurzzeitig #1 Music in US und UK, TikTok-Trend (Shopifreaks, 04/2026)",
+  "de_anker": "Abifahrt-Song, Vereinslied, Schulhof-Rap zur Klassenfahrt",
+  "de_hinweis": "Suno und Udio sind bekannt und in DE nutzbar; Konkurrenz groß"
+ },
+ {
+  "id": "zeitreise-portrat-aus-oma-fotos",
+  "name": "Zeitreise-Porträt aus Oma-Fotos",
+  "vorbild": [
+   "Photomyne Time Travel",
+   "Past Forward"
+  ],
+  "land": "USA",
+  "problem": "Ein altes Foto wird in sechs Jahrzehnte-Porträts verwandelt, zum Teilen in der Familiengruppe",
+  "modell": "Einmalkauf 4,99 € oder Pakete 2,99 € (Vorschlag)",
+  "beleg": "Keine Download-Zahlen gefunden; Photomyne 4,8 Sterne bei 42 Bewertungen (schwach)",
+  "de_anker": "Schuhkarton-Fotos von Oma, DDR-Zeit, Schulfoto 1987, Kohlenpott-Opa",
+  "de_hinweis": "unbekannt; Ahnenforschung-Apps (MyHeritage) sind in DE groß (schwach)"
+ },
+ {
+  "id": "analog-kamera-fur-spati-nachte",
+  "name": "Analog-Kamera für Späti-Nächte",
+  "vorbild": [
+   "Not Boring Camera",
+   "Filmo"
+  ],
+  "land": "USA",
+  "problem": "iPhone-Kamera mit echten Analog-Reglern und Film-Look, nur ein Tippen zum Teilen",
+  "modell": "Freemium, Abo 4 €/Monat für Filter-Pakete (Vorschlag)",
+  "beleg": "Not Boring Camera: Apple App of the Year 2026 (Digital Camera World); Filmo, umi, RetroLens im Store (keine Zahlen)",
+  "de_anker": "Späti-Nachtfotos, Dönerbude im Regen, Berliner Hinterhof",
+  "de_hinweis": "Retro-Kamera-Apps sind in DE verbreitet; Nische bereits voll (schwach)"
+ }
+]

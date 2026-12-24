@@ -1,0 +1,45 @@
+[
+ {
+  "id": "nachhilfe-lernforderung-antrag-und-abrechnung",
+  "name": "Nachhilfe Lernförderung Antrag und Abrechnung",
+  "vorbild": [
+   "TutorBird"
+  ],
+  "land": "USA",
+  "problem": "Stunden, Ausfälle und Abrechnung mit Nachweis für Jobcenter oder Jugendamt",
+  "modell": "ab 16,95 $/Monat pro Nutzer, Zusatzplätze 4,95 $",
+  "beleg": "269 Bewertungen auf Capterra, 99% positiv laut Capterra (stark)",
+  "de_anker": "Lernförderung nach §28 Abs. 5 SGB II (Bildungs- und Teilhabepaket), Abrechnung mit Anbieter-Nachweis",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Starker Capterra-Beleg; Lernförderung nach SGB II DE-spezifisch und kaum bedient"
+ },
+ {
+  "id": "gassi-protokoll-mit-schlussel-und",
+  "name": "Gassi-Protokoll mit Schlüssel- und Tiersorgeverwaltung",
+  "vorbild": [
+   "PetHour",
+   "Pet Sitter Dashboard"
+  ],
+  "land": "USA",
+  "problem": "Gassi-Zeiten, Fotos, Schlüsselübergabe und Medikamentengaben werden per Chat dokumentiert",
+  "modell": "Abo oder Provision je Auftrag (Vorbild-Preise unklar)",
+  "beleg": "Scritches ca. 4,4 k $ Umsatz letzte 30 Tage (TrustMRR, Einzelbeispiel, schwach)",
+  "de_anker": "Erlaubnis zur gewerbsmäßigen Tierbetreuung nach § 11 TierSchG, Nachweis Tierhalterhaftpflicht",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "TrustMRR-Beleg, Hundesitter-Community wächst über Empfehlung und Social Media"
+ },
+ {
+  "id": "heimbackerei-verwaltung-mit-bestellshop",
+  "name": "Heimbäckerei-Verwaltung mit Bestellshop",
+  "vorbild": [
+   "Bakesy"
+  ],
+  "land": "USA",
+  "problem": "Bestellungen, Rezepte und Lieferungen für Heimbäckereien organisieren",
+  "modell": "Abo (Preis nicht geprüft)",
+  "beleg": "App Store 4.9 aus 4.9K Ratings (Store-Angabe)",
+  "de_anker": "Registrierung als Lebensmittelunternehmer nach Art. 6 VO (EG) 852/2004 und Gewerbeanmeldung für Heimbäckerei",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Starkes Store-Signal, Heimbäckerei-Szene teilt organisch; Lebensmittel-Registrierung als DE-Anker"
+ }
+]

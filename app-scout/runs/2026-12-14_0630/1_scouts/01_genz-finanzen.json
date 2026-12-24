@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Abo-Killer DE: Abo-Check mit Kündigungs-Assistent",
+    "original_apps": ["Rocket Money (ehemals Truebill)"],
+    "origin_markets": ["USA"],
+    "problem": "Viele Menschen zahlen unbemerkt für vergessene Abos und scheitern beim Kündigen, weil Store-Abos, Direktverträge und Kündigungsfristen getrennt laufen und App-Löschen das Abo nicht beendet.",
+    "target_group": "Gen Z und junge Erwachsene (Azubis, Studis, Erstjobber) mit vielen App- und Streaming-Abos",
+    "business_model": "Freemium: Abo-Erkennung über Kontoanbindung oder manuelles Eintragen gratis, Kündigungs-Assistent (Schreiben, Einschreiben-Muster, Fristen-Erinnerung) als Pro-Abo",
+    "traction_evidence": "Rocket Money: Google Play 10M+ Downloads (Store-Angabe, Suche Dez. 2026); Anbieter nennt über 880 Mio. USD gekündigter Abos (Eigenangabe, Bruttowert, nicht unabhängig geprüft). Trustpilot 3,9/5 laut Suchergebnis.",
+    "why_not_in_de": "Teilkonkurrenz, keine dedizierte starke DE-Abo-App in der Suche gefunden: Verbraucherzentrale und EVZ bieten nur Ratgeber und Musterbriefe; Banking-Apps wie Outbank haben Abo-Funktionen (biallo-Listung). Vertrauensproblem bei Abo-Apps ist belegt: Verbraucherzentrale Niedersachsen warnt im Juli 2025 vor der Fastic-App wegen nicht korrekt angezeigter Kosten. Deutsche Besonderheit als Differenzierung: Kündigungsbutton-Pflicht nach § 312k BGB und Einschreiben-Muster (Vorwissen, im Lauf nicht quellengeprüft).",
+    "sources": [
+      "https://onboarding.rocketmoney.com/subscriptions",
+      "https://play.google.com/store/apps/details?id=com.truebill",
+      "https://verbraucherzentrale-niedersachsen.de/vorsicht-falle/fastic-app-vorsicht-vor-verstecktem-abo",
+      "https://www.biallo.de/anbieter/banking-app-outbank/",
+      "https://www.schieb.de/abofallen-vermeiden-bei-android-und-ios",
+      "https://www.evz.de/aktuelles/pressemitteilungen/vertrag-beenden/"
+    ]
+  },
+  {
+    "name": "Spar-Challenge-Tracker (No-Spend, Loud Budgeting)",
+    "original_apps": ["NoBuy: No Spend Challenge Game", "NoSpend - Save Money Challenge", "HonestSpend"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Impulskäufe und Konsumdruck; Nutzer wollen spielerisch Streaks halten und zeigen, dass sie nicht ausgeben (Loud Budgeting).",
+    "target_group": "Gen Z, 18 bis 34, die über TikTok von No-Spend-Challenges erfahren",
+    "business_model": "Gratis-Streak-Tracker mit Abo für Challenge-Pakete, Sparziel-Visualisierung und Community-Challenges",
+    "traction_evidence": "Kategorie-Traktion über Medien: Fast Company (No-Buy-Bewegung auf TikTok), Dazed (Loud Budgeting), Salon (2024 viral). Französischer Bericht: Revival zum Schulstart 2026; eine Plum-Umfrage (sekundär zitiert) nennt 56 % der 18- bis 34-Jährigen mit Bereitschaft zum Mitmachen im Sept. 2026. Vorbild-Apps ohne veröffentlichte Download-Zahlen. BELEG SCHWACH: keine Nutzerzahlen zu den Apps gefunden.",
+    "why_not_in_de": "Keine deutsche Streak-App in der Suche gefunden, die den Trend abdeckt. Die Vorbild-Apps sind englischsprachig und kennen keine deutschen Händler. Eigenständiger Ansatz wäre die Anbindung an Kassenbons (dm, Lidl, Rewe); diese Idee ist nicht recherchiert, nur Hypothese.",
+    "sources": [
+      "https://www.fastcompany.com/91377108/not-spending-is-trending",
+      "https://www.fastcompany.com/91256384/no-buy-movement-is-making-waves-on-tiktok",
+      "https://www.dazeddigital.com/life-culture/article/61699/1/no-spend-challenges-are-taking-over-tiktok-loud-budgeting",
+      "https://www.economiematin.fr/no-spend-challenge-le-defi-tiktok-qui-met-les-depenses-au-regime",
+      "https://apps.apple.com/app/id6786423515",
+      "https://apps.apple.com/us/app/id6760283408"
+    ]
+  },
+  {
+    "name": "Gehalts-Coach ohne Vorschuss (Azubi- und Studi-Budget)",
+    "original_apps": ["Cleo"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Monatsende vor dem Gehalt: Junge Leute wissen nicht, wie viel nach Fixkosten übrig bleibt, und greifen auf teure Vorschüsse oder Dispo zurück.",
+    "target_group": "Gen Z, Azubis und Studierende mit unregelmäßigem oder niedrigem Einkommen",
+    "business_model": "Abo für Coaching, Budgetplan und Gehaltstag-Modus. Ohne Vorschuss-Funktion, weil das Kreditgeschäft Lizenz- und Regulierungsfragen aufwirft.",
+    "traction_evidence": "Cleo 2025 Umsatz 254,1 Mio. USD (+87 % ggü. 2024), laut Sacra (Schätzung); Abos 89,8 Mio. USD (35,3 %); 1,3 Mio. zahlende Abonnenten Ende 2025 (Sacra). Cleo-TikTok-Ads-Fallstudie (Anbieterangabe): +71 % Zahlungen durch Influencer-Creatives. Der größte Umsatzanteil (61,7 %) stammt aus Vorschüssen, die hier bewusst nicht kopiert werden.",
+    "why_not_in_de": "Finanzguru (etablierte DE-Lösung, Vorwissen, in dieser Suche nicht geprüft) und Banking-Apps mit Budget-Funktionen sind die Konkurrenz. Der Azubi-/Studi-Fokus mit Ausbildungsvergütung, Kindergeld und BAföG-Zahlungsterminen ist in diesen Apps nicht spezifisch gelöst (nicht geprüft).",
+    "sources": [
+      "https://sacra.com/c/cleo",
+      "https://sacra.com/research/cleo-at-150m-arr/",
+      "https://ads.tiktok.com/business/en/inspiration/cleo-smart-plus-case-study",
+      "https://www.biallo.de/anbieter/banking-app-outbank/"
+    ]
+  },
+  {
+    "name": "BAföG-Geld-Planer für Studierende",
+    "original_apps": ["Cleo (Budget-Logik als Vorbild, kein direktes BAföG-Vorbild)"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "BAföG-Auszahlung, Wohnpauschale, Semesterbeitrag und Rückzahlungsrisiko passen schlecht zu Monatsbudgets; Studierende kennen Termine und Höchstsätze nicht zuverlässig.",
+    "target_group": "Studierende mit BAföG (Gen Z, 18 bis 25)",
+    "business_model": "Gratis-Rechner und Budget-Planung, Abo für Fristen-Erinnerungen und Antrags-Checkliste",
+    "traction_evidence": "Kein Umsatz- oder Download-Beleg. Schwaches Signal: Offizielle BAföG-Digital-App hat im App Store 1,2/5 bei 286 Bewertungen (Vorgängerversion, Stand Suche); Rechner-App studierenplus mit nur einer Bewertung. Die Regelungen sind in dieser Quelle für 2025 angegeben, nicht für 2026. BELEG SCHWACH.",
+    "why_not_in_de": "Starke Lücke in der Nutzererfahrung: offizielle App schlecht bewertet, Rechner verstreut (bafoeg-rechner.de, Studierendenwerk Göttingen, bafög.de). Die Konkurrenz ist staatlich oder rechnerbasiert, es gibt aber keinen Budget-Begleiter, der BAföG-Logik einbindet. Das Vorbild liefert nur die Budget-Logik; die DE-Besonderheit ist der Kern.",
+    "sources": [
+      "https://apps.apple.com/DE/app/id6476621382",
+      "https://apps.apple.com/de/app/baf%C3%B6g-rechner/id6754601449",
+      "https://www.giga.de/tech/bafoeg-digital-so-funktioniert-der-antrag-und-das-muesst-ihr-beachten--01KPQZE96SNYWYQXQ7A733J4ND",
+      "https://www.test.de/presse/pressemitteilungen/Bafoeg-Antrag-Private-Online-Antragsassistenten-muessen-nicht-sein-5891105-0/",
+      "https://finanztip.de/bafoeg/"
+    ]
+  },
+  {
+    "name": "Nebenjob-Grenzen-Wächter (Minijob 603 €, Midijob, Jahresdeckel)",
+    "original_apps": ["Keine Vorbild-App gefunden; generische Einkommens-Tracker als Analogie"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Erstjobber und Studis überschreiten unbemerkt die Minijob-Verdienstgrenze (Durchschnittsregel), verlieren Versicherungsstatus oder zahlen Sozialabgaben, und verstehen Midijob-Übergangsbereich und Zuständigkeit (Minijob-Zentrale vs. Krankenkasse) nicht.",
+    "target_group": "Studierende, Schüler und Erstjobber mit mehreren Nebenjobs",
+    "business_model": "Gratis-Rechner, Pro-Abo für Mehrarbeitgeber-Tracking und Warnungen vor Grenzüberschreitung",
+    "traction_evidence": "Kein Nutzer- oder Download-Beleg gefunden. Regelbelege: Verdienstgrenze 2026 = 603 €/Monat (Minijob-Zentrale); Durchschnittsregel und Ausnahme 1.206 € bei unvorhersehbarer Vertretung; Midijob 603 bis 2.000 €; 2027 voraussichtlich 633 € (Finanztip). BELEG SCHWACH, weil nur Rechtsrahmen belegt, kein Marktsignal.",
+    "why_not_in_de": "In der Suche keine DE-Nebenjob-Tracker-App gefunden, nicht vollständig geprüft. Die Regelung ist eine typisch deutsche Besonderheit, die globale Klone nicht abbilden. Risiko: Die Zielgruppe ist klein und die App-Nutzung wohl gering, weil es eher ein Feature in Budget-Apps als eine eigene App ist.",
+    "sources": [
+      "https://www.minijob-zentrale.de/DE/meta/faq-bereich/lohn/18_mehr_als_556euro_verdienen/faq_18_mehr_als_603_euro_verdienen",
+      "https://www.minijob-zentrale.de/DE/01_minijobs/02_gewerblich/01_grundlagen/01_450_euro_gewerbe/node.html",
+      "https://finanztip.de/minijobs/"
+    ]
+  }
+]

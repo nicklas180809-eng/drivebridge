@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch",
+      "Read(./runs/**)",
+      "Edit(./runs/**)",
+      "Bash(python3 scripts/score.py:*)",
+      "Bash(mkdir -p runs/:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}

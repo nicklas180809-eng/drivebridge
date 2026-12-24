@@ -1,0 +1,52 @@
+{
+  "name": "Hochzeits-Stickeralbum",
+  "one_liner": "Digitales Gästespiel im Browser: Gäste werden per Selfie zu Stickern und kommen beim Tauschen per QR miteinander ins Gespräch, das Brautpaar behält das volle Album.",
+  "scores": {
+    "problem_severity": {"score": 4, "reasoning": "Dass sich Gästegruppen nicht kennen, behandeln viele Ratgeber; das sind Anbieterinhalte, kein Nachfragevolumen. Es gibt Gratis-Lösungen (Bingo-Vorlage, Wäscheklammer). Für den Käufer ist es ein einmaliges, verzichtbares Extra. Laut Carinokarten-Studie 2018 finden 95 % Spiele grundsätzlich gut, 93 % haben aber auch Negatives erlebt."},
+    "demand_de": {"score": 4, "reasoning": "Das Tauschspiel wird gedruckt in DE angeboten (Stickerstars seit Jahren, Klebealbum, PartyPrints), ein Hinweis auf Zahlungsbereitschaft. Stückzahlen, Suchvolumen und Foren-Stimmen fehlen. Für die digitale Variante gibt es keinen Beleg."},
+    "competition_gap": {"score": 5, "reasoning": "Digital im Browser mit QR-Tausch wurde nicht gefunden. Stickerstars bietet aber dasselbe Erlebnis gedruckt, inklusive Tauschen am Hochzeitstag, und könnte digital nachziehen. Viele QR-Fotoalben und Gästespiele konkurrieren um dasselbe Budget, die Mechanik ist leicht kopierbar. Stores wurden nicht direkt geprüft."},
+    "monetization": {"score": 4, "reasoning": "Gästespiele werden für 29 bis 59 € angeboten, gedruckte Alben für mehrere hundert Euro; Verkaufszahlen fehlen, der digitale Preis ist nicht belegt. Nur Einmalkauf, kein wiederkehrender Umsatz. Zahlungsverifizierte kleine QR-Event-Apps zeigen Kleinstumsätze (z. B. 71 $ in 30 Tagen)."},
+    "vibe_codability": {"score": 6, "reasoning": "Browser-MVP ohne Hardware, geschätzt 4 bis 6 Wochen plus 2 bis 3 Wochen Härtung und Testfeiern (Einschätzung, unbelegt). Schwierig sind Funklöcher, In-App-Browser, Tausch ohne Netz und dass ein Ausfall nicht nachholbar ist."},
+    "organic_growth": {"score": 4, "reasoning": "Jede Feier zeigt das Produkt rund 80 Gästen, von denen aber nur wenige bald heiraten. Keine Empfehlungsrate belegt. SEO zu Hochzeitsspielen ist besetzt, Social-Wachstum für Gästespiele nicht belegt."},
+    "regulatory_ease": {"score": 6, "reasoning": "Keine Lizenz nötig. Selfies werden an andere Gäste verteilt: Einwilligung, AVV, EU-Hosting, Löschfristen und eine Regel für Kinder sind erforderlich. Gratis-Tütchen ohne Einsatz sind nach Einschätzung unkritisch."},
+    "timing": {"score": 4, "reasoning": "Kein belegter besonderer Anlass. QR-Lösungen auf Hochzeiten sind verbreitet, was auch mehr Konkurrenz bedeutet. Eheschließungen 2025 auf Tiefststand (348.800). Saisongeschäft, erste echte Umsätze frühestens Sommer 2027."}
+  },
+  "german_competitors": [
+    "Stickerstars – direktester Gegner: gedrucktes Gäste-Stickeralbum mit Tauschen am Hochzeitstag, ab 5 bzw. 13 € je Gast (widersprüchlich), mindestens 3 Wochen Vorlauf",
+    "Klebealbum – gedrucktes Gästealbum mit Foto-Upload per Link, Beispiel 676,60 €",
+    "PartyPrints – gedrucktes Gäste-Stickeralbum, Beispiel 800 €, evtl. veraltet",
+    "QR-Fotoalben (weddies, AlbumQR, qrFotos u. a.) – anderes Produkt, gleiches Budget, teils Gratisstufen",
+    "Fotari / FotoBingo – digitale Foto-Aufgaben mit Punkten, ohne Gästetausch"
+  ],
+  "pricing_hypothesis": "39 € einmalig pro Feier (bis 59 € nur mit sichtbarem Mehrwert), Druck später über Partner als Aufpreis; kein Abo. Preis nicht validiert.",
+  "revenue_potential": "Reine Annahme: im ersten Jahr 20 bis 100 Feiern x 39 € = ca. 800 bis 3.900 € brutto, überwiegend ab der Saison 2027. Für 1.000 € Deckungsbeitrag pro Monat im Jahresmittel wären ca. 400 Feiern pro Jahr nötig (ca. 30 € je Feier).",
+  "mvp_scope": [
+    "Feier anlegen mit Albumseiten (Tische, Gruppen), Seitengröße passt sich an die Teilnehmerzahl an",
+    "Beitritt per QR im Browser mit Selfie und Einwilligung",
+    "Tütchen mit Stickern anderer Gäste und Albumansicht mit Lücken",
+    "Tausch per QR von Person zu Person, robust bei schlechtem Netz",
+    "Leinwand mit Rangliste (nur mit Zustimmung)",
+    "Album-Export für das Paar, Löschen einzelner Sticker und Auto-Löschung"
+  ],
+  "tech_stack": "PWA (z. B. Next.js oder SvelteKit), Supabase in EU-Region (Datenbank, Storage), signierte Tausch-QR, lokaler Cache mit Upload-Wiederholung, Stripe",
+  "growth_channels": [
+    "QR-Seite und Abschlussalbum mit dezentem Hinweis für die ca. 80 Gäste je Feier",
+    "Kurzvideos von Testfeiern auf TikTok, Instagram und Pinterest",
+    "SEO auf „Hochzeit Stickeralbum“ und „Hochzeitsspiel zum Kennenlernen“ mit kostenloser Bingo-Vorlage",
+    "DJs, Trauzeugen-Communities und Hochzeitsplaner mit Affiliate-Provision"
+  ],
+  "kill_risks": [
+    "Zu wenige Gäste machen mit (Handys unerwünscht, ältere Gäste), Seiten bleiben leer",
+    "Netzausfall in der Location am großen Tag",
+    "Paare bevorzugen das gedruckte Album als Andenken",
+    "Stickerstars oder ein QR-Album-Anbieter baut die digitale Variante",
+    "Einmalkauf und Saison ergeben zu wenig Umsatz ohne Werbebudget"
+  ],
+  "open_questions": [
+    "Kaufen Paare oder Trauzeugen die digitale Variante für 39 € (Landingpage mit Vorbestellung)?",
+    "Wie hoch ist die Beteiligung bei 3 Testfeiern?",
+    "Was bieten Stickerstars, The Wedding Token und Mikii genau (manuell ansehen)?",
+    "Wie viele Alben verkauft der gedruckte Markt?"
+  ],
+  "confidence": "niedrig"
+}

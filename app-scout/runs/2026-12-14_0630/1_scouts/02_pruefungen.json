@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Schul-Foto-Löser nach deutschem Lehrplan (Abi/Berufsschule)",
+    "original_apps": ["Gauth", "Question.AI"],
+    "origin_markets": ["USA"],
+    "problem": "Schüler und Azubis haben Hausaufgaben und Aufgabenblätter, deren Lösungsweg sie nicht verstehen, und wollen per Foto eine erklärte Lösung.",
+    "target_group": "Schüler Klasse 7-13 und Berufsschüler, Eltern als Sekundärzielgruppe",
+    "business_model": "Freemium mit Wochen-Abo; Gratis-Kontingent an Fragen",
+    "traction_evidence": "Gauth: Platz 1 aller Bildungs-Apps-Downloads in den USA an sechs aufeinanderfolgenden Tagen im Q3 2025 (nach Angaben in Sekundärquelle foxdata.com, 2025); laut SensorTower-Angabe ca. 12 Mio. Installationen. Question.AI: laut SensorTower-Angabe ca. 6 Mio. US-Downloads seit 2023 (Quelle: Sekundärartikel, Stand 2026, Primärquelle nicht geprüft). Quellen: https://foxdata.com/en/blogs/bytedances-gauth-ai-study-companion-dominates-2025-us-education-charts-as-top-ai-homework-helper/ und https://ucstrategies.com/news/gauth-ai-review-can-this-tool-really-help-you-study-like-a-real-teacher/",
+    "why_not_in_de": "Keine deutsche Lösung, die Foto-Lösung mit Bundesland-Lehrplan kombiniert, im Ergebnis gefunden. ABER: Deutsche Konkurrenz ist breit vorhanden (StudySmarter mit Abituraufgaben, simpleclub, Studeez als KI-Lernapp mit 4,6 Sternen bei 512 Bewertungen). Der Gap ist nicht belegt; Gauth-Nachweis stammt aus den USA und sagt nichts über DE-Downloads. Nur wahrscheinlich, nicht gesichert. Risiko: DS-GVO bei Schülerfotos, Schul-Compliance, Abo-Akzeptanz unter Minderjährigen.",
+    "sources": [
+      "https://foxdata.com/en/blogs/bytedances-gauth-ai-study-companion-dominates-2025-us-education-charts-as-top-ai-homework-helper/",
+      "https://ucstrategies.com/news/gauth-ai-review-can-this-tool-really-help-you-study-like-a-real-teacher/",
+      "https://www.studysmarter.de/schule/abituraufgaben/",
+      "https://apps.apple.com/DE/app/id1658976227"
+    ]
+  },
+  {
+    "name": "Abitur-Simulator pro Bundesland (Zentralabitur-Aufgaben, Timer, Notenrechner)",
+    "original_apps": ["Abiunity (DE, kostenlos mit In-App-Käufen)", "Abitur Prüfungsvorbereitung (iOS, 9,99 USD, nicht bundeslandspezifisch)"],
+    "origin_markets": ["USA (SAT/AP-Prüfungssimulatoren als Mechanik-Vorbild; kein Download-Beleg aus dieser Suche)"],
+    "problem": "Abiturienten wissen nicht, welche Aufgaben ihr Bundesland im Zentralabitur stellt, und haben keine Simulation unter Prüfungsbedingungen mit Bundesland-Vorgaben.",
+    "target_group": "Abiturienten der Jahrgangsstufe 12/13, nach Bundesland segmentiert",
+    "business_model": "Freemium; Bundesland-Pakete als In-App-Käufe oder Jahres-Abo",
+    "traction_evidence": "Keine belastbare Download-Zahl gefunden. Belegt sind nur Bewertungs- und Angebotsdaten: Abiunity ist kostenlos mit In-App-Käufen und bietet Zentralabitur-Vorbereitung je Bundesland (App Store); Bildungsserver listet Prüfungsaufgaben je Bundesland, teils nur mit Schul-Zugang (NRW) oder Passwort (Sachsen). Quellen: https://www.bildungsserver.de/pruefungsvorbereitung-fuer-das-abitur-638-de.html und https://apps.apple.com/de/app/abiunity/id1488270332",
+    "why_not_in_de": "Starke deutsche Konkurrenz für genau diesen Anwendungsfall: Abiunity deckt Bundesländer ab, StudySmarter gibt an, Abitur-Aufgaben für alle Bundesländer zu haben. Die Lücke bestünde nur, wenn Simulation plus Bundesland-Filter besser sind als Abiunity; das ist nicht geprüft. Lizenz-Risiko: Bundesländer geben Aufgaben teils nur eingeschränkt frei (NRW, Sachsen). Eher verwerfen, außer Positionierung ist klar besser.",
+    "sources": [
+      "https://www.bildungsserver.de/pruefungsvorbereitung-fuer-das-abitur-638-de.html",
+      "https://apps.apple.com/de/app/abiunity/id1488270332",
+      "https://www.studysmarter.de/schule/abituraufgaben/",
+      "https://apps.apple.com/us/app/-/id6753809902"
+    ]
+  },
+  {
+    "name": "IHK-Abschlussprüfungs-Trainer für Ausbildungsberufe (ein Katalog statt Einzel-Apps)",
+    "original_apps": ["Keine Vorbild-App aus dem Ausland gefunden. Vergleichsobjekte in DE: Prozubi, Industriemechaniker Trainer, Logistikmeister Prüfungen, Handelsfachwirt Trainer, Büromanagement Trainer, AEVO-Held"],
+    "origin_markets": ["Deutschland (kein ausländisches Vorbild belegt)"],
+    "problem": "Azubis brauchen Multiple-Choice-Übung für die IHK-Abschlussprüfung ihres konkreten Ausbildungsberufs, finden aber nur einzelne Berufs-Apps, je eine pro Beruf, meist kostenpflichtig oder mit Herstellerbindung.",
+    "target_group": "Auszubildende in der Abschlussprüfungsphase (Industrie-, Kaufmanns-, Handwerks- und Dienstleistungsberufe)",
+    "business_model": "Abo pro Beruf oder Ausbildungsjahr; Azubi-Tarif über Ausbildungsbetriebe",
+    "traction_evidence": "simpleclub (Azubi-Tarif): 4,4 Sterne bei rund 13.146 Bewertungen im App Store (Momentaufnahme, Datum unbekannt). Einzel-Berufs-Apps: meist unter 10 Bewertungen (z. B. azubi:web mit 2 Bewertungen, Azubi-App Konditorenhandwerk mit 6). Keine Download-Zahlen, kein Umsatz. Quellen: https://apps.apple.com/DE/app/id1089299986 und https://apps.apple.com/us/app/id984995143",
+    "why_not_in_de": "Ausdrücklich nicht verworfen, weil die Fragmentierung nach Beruf die Lücke ist. Aber: simpleclub hat die größte Nutzerbasis und deckt Berufsschule ab; IHK-Angebote und Ausbildungsbetriebe vergeben Lizenzen (Kostenträger-Problem). Keine ausländische Vorlage gefunden, daher nicht nach Mission-Vorgabe belegt. Empfehlung: nur weiter prüfen, wenn ein ausländisches Vorbild (z. B. UK-Apprenticeship-Trainer) nachgewiesen wird.",
+    "sources": [
+      "https://apps.apple.com/DE/app/id1089299986",
+      "https://apps.apple.com/us/app/id6745185088",
+      "https://apps.apple.com/us/app/id984995143",
+      "https://apps.apple.com/us/app/id1363301523"
+    ]
+  }
+]

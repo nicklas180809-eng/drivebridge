@@ -1,0 +1,1132 @@
+[
+ {
+  "name": "Stromnachzahlung-Prüfer",
+  "vorbild": [
+   "ACCC/Choice-Verfahren (Origin-Fall)"
+  ],
+  "land": "Australien",
+  "problem": "Prüft Strom-Nachzahlungen und Abrechnungsfehler, bereitet Einwand vor",
+  "modell": "Gratis-Prüfung, Abo 3 €/Monat",
+  "beleg": "ACCC: Origin zahlt 270.000 $ an 4.500+ Kunden zurück (Lexology, 2026) (schwach)",
+  "url": "https://www.lexology.com/library/detail.aspx?g=6e1e6572-3694-419d-8083-9dea556b93f0",
+  "de_anker": "Stromrechnung mit Nachforderung nach Jahresabrechnung, Einwendungsfristen",
+  "de_hinweis": "unbekannt",
+  "quelle": "07_vertraege",
+  "id": "stromnachzahlung-prufer"
+ },
+ {
+  "name": "Treuetarif-Wechsel-Check",
+  "vorbild": [
+   "Choice Energy-Tarifcheck"
+  ],
+  "land": "Australien",
+  "problem": "Findet teure Bestandstarife und zeigt den Wechselpfad",
+  "modell": "Abo 4 €/Monat oder Provision",
+  "beleg": "Choice: 64 gleichnamige Tarife in ~400 Rechnungen, ~300 $/Jahr Ersparnis (The New Daily, 2026) (schwach)",
+  "url": "https://www.thenewdaily.com.au/finance/consumer/2026/02/25/energy-bills-loyalty-tax-shocking",
+  "de_anker": "Grundversorgung und Bestandskunden-Preise, Sonderkündigung bei Preiserhöhung",
+  "de_hinweis": "Check24/Verivox-Tarifrechner (aus Wissen, nicht geprüft)",
+  "quelle": "07_vertraege",
+  "id": "treuetarif-wechsel-check"
+ },
+ {
+  "name": "Schlichtungs-Wegweiser Verbraucher",
+  "vorbild": [
+   "Resolver"
+  ],
+  "land": "UK",
+  "problem": "Findet zuständige Schlichtungsstelle und erstellt Beschwerdebrief",
+  "modell": "Gratis, Spende oder Abo",
+  "beleg": "Resolver: Eigenangabe 5 Mio. Nutzer, 7,8 Mio. Fälle (Vergleichsseite) (schwach)",
+  "url": "https://www.resolver.co.uk/companies/next-complaints",
+  "de_anker": "Viele Schlichtungsstellen (Versicherung, Energie, Post) mit eigenen Anträgen",
+  "de_hinweis": "unbekannt",
+  "quelle": "07_vertraege",
+  "id": "schlichtungs-wegweiser-verbraucher"
+ },
+ {
+  "name": "Inkasso-Brief-Check",
+  "vorbild": [
+   "DoNotPay-Nachfolger (Dispute-Tools)"
+  ],
+  "land": "USA",
+  "problem": "Prüft Inkasso-Forderungen auf Zusatzkosten, Verjährung und fehlenden Titel",
+  "modell": "Einmalgebühr 9,99 €",
+  "beleg": "Dispute Panda und Pine AI als Dispute-Tools gelistet, keine Zahlen (schwach)",
+  "url": "https://ailawyer.pro/blog/donotpay-alternatives",
+  "de_anker": "Inkassoschreiben mit Zusatzgebühren, 3-jährige Verjährung, Mahnbescheid",
+  "de_hinweis": "unbekannt; Schuldnerberatung kostenlos",
+  "quelle": "07_vertraege",
+  "id": "inkasso-brief-check"
+ },
+ {
+  "name": "Widerrufsfrist-Rechner",
+  "vorbild": [
+   "Resolver"
+  ],
+  "land": "UK",
+  "problem": "Berechnet Widerrufsfrist und prüft fehlerhafte Belehrung",
+  "modell": "Gratis-Rechner, Pro 2 €",
+  "beleg": "Resolver-Trustpilot-Berichte zu Erstattungen (Shein, Currys) (schwach)",
+  "url": "https://uk.trustpilot.com/review/resolver.co.uk",
+  "de_anker": "Widerrufsbelehrung: fehlerhaft heisst 12 Monate und 14 Tage Frist",
+  "de_hinweis": "unbekannt",
+  "quelle": "07_vertraege",
+  "id": "widerrufsfrist-rechner"
+ },
+ {
+  "name": "Gewährleistung-vs-Garantie-Assistent",
+  "vorbild": [
+   "Consumentenbond"
+  ],
+  "land": "Niederlande",
+  "problem": "Unterscheidet Garantie und Gewährleistung, erstellt Mängelbrief",
+  "modell": "Gratis mit Premium",
+  "beleg": "Consumentenbond-App 100k+ Downloads (Google Play, 2026)",
+  "url": "https://play.google.com/store/apps/details?id=nl.consumentenbond.app&hl=en_US",
+  "de_anker": "2 Jahre Gewährleistung, Beweislastumkehr im ersten Jahr",
+  "de_hinweis": "Verbraucherzentrale-Ratgeber; App unbekannt",
+  "quelle": "07_vertraege",
+  "id": "gewahrleistung-vs-garantie-assistent"
+ },
+ {
+  "name": "Fluggast-Ausgleich-Rechner",
+  "vorbild": [
+   "AirHelp (aus Wissen, nicht geprüft)"
+  ],
+  "land": "Global",
+  "problem": "Prüft EU261-Ausgleich bei Verspätung und Annullierung",
+  "modell": "Erfolgsprovision 25 %",
+  "beleg": "aus Wissen, nicht verifiziert (schwach)",
+  "url": "https://www.bundesnetzagentur.de",
+  "de_anker": "EU-Fluggastrechte: 250–600 € Ausgleich, Antrag bei Airline",
+  "de_hinweis": "unbekannt",
+  "quelle": "07_vertraege",
+  "id": "fluggast-ausgleich-rechner"
+ },
+ {
+  "name": "Pauschalreise-Minderungsrechner",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Berechnet Minderungsquote bei Reisemängeln",
+  "modell": "Einmal 9,90 €",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.verbraucherzentrale.de",
+  "de_anker": "Pauschalreise-Minderung nach § 651m BGB, Mängelanzeige-Pflicht vor Ort",
+  "de_hinweis": "unbekannt",
+  "quelle": "07_vertraege",
+  "id": "pauschalreise-minderungsrechner"
+ },
+ {
+  "name": "Internet-Minderleistungs-Beleg",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Sammelt Messprotokolle und erstellt Minderungsschreiben bei zu niedriger Bandbreite",
+  "modell": "Abo 2,99 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.bundesnetzagentur.de",
+  "de_anker": "Breitbandmessung der BNetzA, Minderung bei Abweichung vom Vertrag",
+  "de_hinweis": "Speedtest-Apps, Telekom-Hilfe (aus Wissen)",
+  "quelle": "07_vertraege",
+  "id": "internet-minderleistungs-beleg"
+ },
+ {
+  "name": "Kautionsrückforderungs-Assistent",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Prüft Kautionsabrechnung und Fristen, erstellt Rückforderung",
+  "modell": "Einmal 14,90 €",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.verbraucherzentrale.de",
+  "de_anker": "Kaution: Abrechnung meist binnen 3–6 Monaten nach Auszug (BGH)",
+  "de_hinweis": "unbekannt",
+  "quelle": "07_vertraege",
+  "id": "kautionsruckforderungs-assistent"
+ },
+ {
+  "name": "Telekom-Preiserhöhungs-Kündiger",
+  "vorbild": [
+   "Rocket Money Bill Negotiation"
+  ],
+  "land": "USA",
+  "problem": "Erkennt Preiserhöhungen bei Handy-/Internetverträgen, bereitet Sonderkündigung vor",
+  "modell": "Erfolgsprovision 30 %",
+  "beleg": "Rocket Money: Bill-Negotiation-Funktion mit Hilfeseite, keine Zahlen (schwach)",
+  "url": "https://help.rocketmoney.com/en/articles/9744492-how-to-cancel-a-bill-negotiation",
+  "de_anker": "Preiserhöhung im Mobilfunk-/DSL-Vertrag: Sonderkündigungsrecht nach TKG",
+  "de_hinweis": "Check24-Tarifcheck (aus Wissen, nicht geprüft)",
+  "quelle": "07_vertraege",
+  "id": "telekom-preiserhohungs-kundiger"
+ },
+ {
+  "name": "Sammelklage-Teilnahme-Check",
+  "vorbild": [
+   "Stichting Consumer Justice (Apple-Verfahren)"
+  ],
+  "land": "Niederlande",
+  "problem": "Prüft Teilnahmeberechtigung an Verbandsklagen und sammelt Belege",
+  "modell": "Gratis, Erfolgsprovision",
+  "beleg": "Consumer Justice: Apple-Verfahren zugelassen, Teilnahme per Web-Formular (Presse 2025/2026) (schwach)",
+  "url": "https://www.consumerjustice.eu/en/apple-claim",
+  "de_anker": "Musterfeststellungs- und Verbandsklagen mit Anmeldung im Klageregister",
+  "de_hinweis": "Klageregister/Verbraucherzentrale (aus Wissen)",
+  "quelle": "07_vertraege",
+  "id": "sammelklage-teilnahme-check"
+ },
+ {
+  "name": "Fitnessstudio-Kündigungs-Assistent",
+  "vorbild": [
+   "Hiatus"
+  ],
+  "land": "USA",
+  "problem": "Erstellt Einschreiben-Kündigung und prüft Mindestlaufzeit",
+  "modell": "Abo 4 $/Monat",
+  "beleg": "Hiatus: Konzierge-Kündigung, Anbieter-Eigenangabe, keine Zahlen (schwach)",
+  "url": "https://www.contractofframp.com/compare/donotpay-alternatives",
+  "de_anker": "Fitnessstudio: Kündigung nur schriftlich, Verlängerung um volle Laufzeit",
+  "de_hinweis": "unbekannt",
+  "quelle": "07_vertraege",
+  "id": "fitnessstudio-kundigungs-assistent"
+ },
+ {
+  "name": "Abfuhrkalender-Erinnerung je Kommune",
+  "vorbild": [
+   "Binformation"
+  ],
+  "land": "UK",
+  "problem": "Abfuhrtermine vergessen; Erinnerung abends vor der Leerung",
+  "modell": "kostenlos, Werbung (Pro-Version laut Konkurrenz)",
+  "beleg": "Store-Eintrag: 334 Councils abgedeckt, keine Download-Zahlen (schwach)",
+  "url": "https://play.google.com/store/apps/details?id=app.binformation",
+  "de_anker": "Abfuhrkalender je Stadt, Restmüll und Gelber Sack im 14-Tage-Rhythmus",
+  "de_hinweis": "Abfall-Apps einzelner Kommunen, überregional unbekannt",
+  "quelle": "08_muell-pfand",
+  "id": "abfuhrkalender-erinnerung-je-kommune"
+ },
+ {
+  "name": "Sperrmüll- und Wertstoffhof-Planer",
+  "vorbild": [
+   "Rd4 Milieu App"
+  ],
+  "land": "NL",
+  "problem": "Sperrmülltermin und Wertstoffhof-Öffnungszeiten an einem Ort finden, digitaler Hofpass",
+  "modell": "kostenlos",
+  "beleg": "Store-Listing, Update Okt. 2026, keine Zahlen (schwach)",
+  "url": "https://play.google.com/store/apps/details?id=nl.rd4.droid",
+  "de_anker": "Sperrmüll-Anmeldung über Kommunalportal, Termine oft Wochen im Voraus",
+  "de_hinweis": "unbekannt",
+  "quelle": "08_muell-pfand",
+  "id": "sperrmull-und-wertstoffhof-planer"
+ },
+ {
+  "name": "Pfandrückgabe-Nachweis-App",
+  "vorbild": [
+   "BottleDrop"
+  ],
+  "land": "USA",
+  "problem": "Pfandgebinde sammeln, nächste Rückgabestelle finden, Gutschrift nachvollziehen",
+  "modell": "kostenlos, getragen von Pfanderlösen",
+  "beleg": "Oregon-Kooperative, App kostenlos; keine Nutzerzahlen (schwach)",
+  "url": "https://apps.apple.com/us/app/id1276690586",
+  "de_anker": "Einweg-Pfand 25 Cent, Pfandautomaten, verlorene Pfandbons",
+  "de_hinweis": "unbekannt, Pfand-Apps einzelner Händler",
+  "quelle": "08_muell-pfand",
+  "id": "pfandruckgabe-nachweis-app"
+ },
+ {
+  "name": "Pfandbon-Ersatz per Handy",
+  "vorbild": [
+   "MeCycle"
+  ],
+  "land": "Schweden",
+  "problem": "Pfandbon geht verloren; Pfandgutschrift nicht belegbar",
+  "modell": "kostenlos laut Store",
+  "beleg": "Store-Listing Schweden, keine Zahlen (schwach)",
+  "url": "https://apps.apple.com/se/app/mecycle/id1545575416",
+  "de_anker": "Pfandbon-Verlust, Rückgabe am Automaten vs. an der Kasse",
+  "de_hinweis": "unbekannt",
+  "quelle": "08_muell-pfand",
+  "id": "pfandbon-ersatz-per-handy"
+ },
+ {
+  "name": "Pfand-Automaten-Finder mit Gutschrift",
+  "vorbild": [
+   "myTOMRA"
+  ],
+  "land": "Norwegen (Konzern, Skandinavien)",
+  "problem": "Pfandautomat finden, Gutschrift aufs Handy statt Bon",
+  "modell": "kostenlos, Industrie-finanziert",
+  "beleg": "Eigenangabe 10 Mio. Nutzersitzungen, TOMRA-Pressemitteilung 2022 (schwach, alt)",
+  "url": "https://www.tomra.com/reverse-vending/media-center/news/2022/mytomra-milestone",
+  "de_anker": "Einweg-Pfand Getränkekisten, Rücknahmepflicht im Einzelhandel",
+  "de_hinweis": "unbekannt",
+  "quelle": "08_muell-pfand",
+  "id": "pfand-automaten-finder-mit-gutschrift"
+ },
+ {
+  "name": "Reparatur-Café-Finder mit Bonus-Check",
+  "vorbild": [
+   "Repair Café Vejle (kommunales Dänemark-Projekt)"
+  ],
+  "land": "Dänemark",
+  "problem": "Defekte Geräte reparieren statt wegwerfen; Reparaturtermin und Förderung finden",
+  "modell": "kostenlos, kommunal",
+  "beleg": "Vejle-Testphase: 160 Besucher, 65 Reparaturen in zwei Tagen (schwach, Kommunalbericht)",
+  "url": "https://govlaunch.com/governments/vejle-syddanmark/projects/vejle-dk-launched-a-repair-cafe-scheme-to-reduce-waste-by-helping-residents-repair-their-items",
+  "de_anker": "Reparaturbonus Berlin seit 09/2024, Antrag in Thüringen und Sachsen je Land anders",
+  "de_hinweis": "unbekannt",
+  "quelle": "08_muell-pfand",
+  "id": "reparatur-cafe-finder-mit-bonus"
+ },
+ {
+  "name": "Reparatur-Vermittlung Nachbarschaft",
+  "vorbild": [
+   "Schwedische P2P-Reparatur-App (ungenannt)"
+  ],
+  "land": "Schweden",
+  "problem": "Defekte Gegenstände finden keinen Reparateur in der Nähe",
+  "modell": "provisionsfrei, Zahlung per Swish",
+  "beleg": "Eigenangabe in LinkedIn-Beitrag, kein Produktbeleg (schwach)",
+  "url": "https://se.linkedin.com/in/vanya-merc-71661767",
+  "de_anker": "Reparaturbonus nur bei registriertem Fachbetrieb einlösbar (aus Wissen)",
+  "de_hinweis": "unbekannt",
+  "quelle": "08_muell-pfand",
+  "id": "reparatur-vermittlung-nachbarschaft"
+ },
+ {
+  "name": "Essensteilen in der Nachbarschaft",
+  "vorbild": [
+   "Olio"
+  ],
+  "land": "UK",
+  "problem": "Überschüssige Lebensmittel im Viertel verschenken oder abholen",
+  "modell": "kostenlos, Werbung",
+  "beleg": "Store-Angabe 7 Mio. Nutzer; Drittschätzung 53k Installs (schwach, widersprüchlich)",
+  "url": "https://apps.apple.com/gb/app/olio/id1008237086",
+  "de_anker": "Mindesthaltbarkeitsdatum-Verwirrung, starke Foodsharing-Szene in DE",
+  "de_hinweis": "foodsharing.de (Verein, aus Wissen)",
+  "quelle": "08_muell-pfand",
+  "id": "essensteilen-in-der-nachbarschaft"
+ },
+ {
+  "name": "Krumme Ware Abo-Box",
+  "vorbild": [
+   "Misfits Market"
+  ],
+  "land": "USA",
+  "problem": "Krumme Gemüse-Ware retten statt im Supermarkt aussortiert werden",
+  "modell": "Abo-Box, Preis unbekannt",
+  "beleg": "In VisionVix-Liste 2026 genannt, keine Zahlen (schwach)",
+  "url": "https://visionvix.com/9-best-apps-like-too-good-to-go-for-2026/",
+  "de_anker": "Handelsklassen und Gemüsenormen des Handels",
+  "de_hinweis": "unbekannt, Bio-Kisten-Anbieter bekannt",
+  "quelle": "08_muell-pfand",
+  "id": "krumme-ware-abo-box"
+ },
+ {
+  "name": "Second-Hand- und Spendenfinder",
+  "vorbild": [
+   "Rd4 Milieu App (Second-Hand-Läden)"
+  ],
+  "land": "NL",
+  "problem": "Sozialkaufhäuser, Kleiderspenden und Tauschläden in der Nähe finden",
+  "modell": "kostenlos",
+  "beleg": "Store-Listing mit Second-Hand-Funktion, keine Zahlen (schwach)",
+  "url": "https://play.google.com/store/apps/details?id=nl.rd4.droid",
+  "de_anker": "Kleiderspende-Container, Sozialkaufhaus-Annahmezeiten, Sperrmüll-Abholung",
+  "de_hinweis": "Kleinanzeigen-Verschenken (aus Wissen)",
+  "quelle": "08_muell-pfand",
+  "id": "second-hand-und-spendenfinder"
+ },
+ {
+  "name": "Verpackungs-Scanner Gelber Sack",
+  "vorbild": [
+   "EcoScan"
+  ],
+  "land": "NL",
+  "problem": "Unklar, ob Verpackung in Gelben Sack oder Restmüll gehört; Foto- oder Barcode-Scan",
+  "modell": "Freemium, Abo 4,99 €/Monat",
+  "beleg": "Store-Listing mit In-App-Abo, keine Nutzerzahlen (schwach)",
+  "url": "https://apps.apple.com/nl/app/ecoscan-recycle-afvalwijzer/id1348219437",
+  "de_anker": "Gelber Sack vs. Wertstofftonne, Verpackungsregister LUCID, regional unterschiedlich",
+  "de_hinweis": "unbekannt",
+  "quelle": "08_muell-pfand",
+  "id": "verpackungs-scanner-gelber-sack"
+ },
+ {
+  "name": "Sperrmüll-Termin und Mängelmeldung",
+  "vorbild": [
+   "Southend Resident recycling app"
+  ],
+  "land": "UK",
+  "problem": "Sperrmüll-Abholung buchen und Tonnenprobleme direkt melden",
+  "modell": "kostenlos, kommunal",
+  "beleg": "Kommunale App mit Launch-Meldung 2026 (schwach)",
+  "url": "https://www.southend.gov.uk/news/article/3370/managing-your-bin-collections-just-got-easier-with-southend-s-new-resident-friendly-app",
+  "de_anker": "Fehlbefüllte Tonnen, Mängelmeldung an Entsorger, Sperrmüll-Termine",
+  "de_hinweis": "unbekannt",
+  "quelle": "08_muell-pfand",
+  "id": "sperrmull-termin-und-mangelmeldung"
+ },
+ {
+  "name": "Abfall-ABC mit Kommunal-Kalender",
+  "vorbild": [
+   "Gomi Navi (Shizuoka)"
+  ],
+  "land": "Japan",
+  "problem": "Entsorgungsregeln und Abfuhrkalender in einer App, Stichwortsuche für Gegenstände",
+  "modell": "kostenlos, kommunal",
+  "beleg": "Kommunale App im Store, keine Zahlen (schwach)",
+  "url": "https://apps.apple.com/us/app/%E9%9D%99%E5%86%88%E5%B8%82%E5%9E%83%E5%9C%BE%E5%88%86%E7%B1%BB%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F-%E5%9E%83%E5%9C%BE%E5%88%86%E7%B1%BB%E6%8C%87%E5%8D%97/id1449947017",
+  "de_anker": "Gelbe Tonne und Restmüll-Regeln je Stadt, Abfall-ABC der Kommune",
+  "de_hinweis": "Abfall-Apps je Kommune, überregional unbekannt",
+  "quelle": "08_muell-pfand",
+  "id": "abfall-abc-mit-kommunal-kalender"
+ },
+ {
+  "name": "Arbeitseinsatz-Planer Vereinsfest",
+  "vorbild": [
+   "SignUpGenius"
+  ],
+  "land": "USA",
+  "problem": "Helfer für Kuchen, Grill und Aufbau per Link eintragen lassen statt Excel-Listen",
+  "modell": "Abo oder Gratis-Stufe, Vereinsbeitrag",
+  "beleg": "Anbieter-Eigenangabe, keine Nutzerzahlen (schwach)",
+  "url": "https://www.signupgenius.com/nonprofits",
+  "de_anker": "Kuchenspende und Thekendienst beim Sommerfest, Helferlisten im Verein",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "arbeitseinsatz-planer-vereinsfest"
+ },
+ {
+  "name": "Fahrdienst-Koordination Jugendturniere",
+  "vorbild": [
+   "TeamSnap"
+  ],
+  "land": "USA",
+  "problem": "Fahrgemeinschaften zu Auswärtsspielen organisieren, Sitzplätze und Rückfahrt planen",
+  "modell": "Abo pro Team, Stufen ab ca. 10 $/Monat",
+  "beleg": "Eigenangabe: 19.000 Organisationen, 30 Mio. Nutzer; Umsatz laut Adapty-Schätzung 200 Tsd. $/Monat (schwach)",
+  "url": "https://teamsnap.com/pricing",
+  "de_anker": "Fahrdienst Jugendtraining, Aufsichtspflicht bei Minderjährigen im Auto",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "fahrdienst-koordination-jugendturniere"
+ },
+ {
+  "name": "Ehrenamtsstunden-Nachweis mit Pauschalen-Check",
+  "vorbild": [
+   "Better Impact"
+  ],
+  "land": "USA",
+  "problem": "Ehrenamtsstunden erfassen und gegen Ehrenamts- oder Übungsleiterpauschale prüfen",
+  "modell": "Abo pro Organisation",
+  "beleg": "Anbieter-Eigenangabe zu Stundenerfassung, keine Zahlen (schwach)",
+  "url": "https://www.betterimpact.com/volunteer-management-software",
+  "de_anker": "Ehrenamtspauschale 840 € und Übungsleiterpauschale 3.300 € pro Jahr, Grenzen prüfen",
+  "de_hinweis": "unbekannt; Lohnsteuer-Tools wie Finanzamt-Rechner decken Teile ab",
+  "quelle": "09_vereine",
+  "id": "ehrenamtsstunden-nachweis-mit-pauschalen-check"
+ },
+ {
+  "name": "SEPA-Beitragseinzug mit Mandatsverwaltung",
+  "vorbild": [
+   "ClubSpark"
+  ],
+  "land": "UK",
+  "problem": "Mitgliedsbeiträge per Lastschrift einziehen, Mandate und Fälligkeiten verwalten",
+  "modell": "Gebühr pro Transaktion plus Grundgebühr",
+  "beleg": "Nutzerstimme auf Capterra: Beitragseinzug genutzt, aber Transaktionsgebühren (schwach)",
+  "url": "https://www.capterra.com.au/software/184024/clubspark",
+  "de_anker": "SEPA-Lastschrift mit Mandatsreferenz und Vorabinformation an Mitglieder",
+  "de_hinweis": "unbekannt in dieser Form; Vereinsverwaltungssoftware mit Beitragsmodul existiert in DE",
+  "quelle": "09_vereine",
+  "id": "sepa-beitragseinzug-mit-mandatsverwaltung"
+ },
+ {
+  "name": "Spendenquittung-Assistent für Kleinspenden",
+  "vorbild": [
+   "Bloomerang"
+  ],
+  "land": "USA",
+  "problem": "Zuwendungsbestätigungen und vereinfachte Nachweise bis 300 € automatisch erstellen",
+  "modell": "Abo, Preis nach Spendervolumen",
+  "beleg": "Blogartikel mit Anbieterliste, keine Zahlen (schwach)",
+  "url": "https://bloomerang.com/blog/best-volunteer-apps",
+  "de_anker": "Zuwendungsbestätigung, vereinfachter Nachweis bis 300 € per Kontoauszug, Freistellungsbescheid",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "spendenquittung-assistent-fur-kleinspenden"
+ },
+ {
+  "name": "Einwilligungs-Manager für Jugendabteilung",
+  "vorbild": [
+   "PlayHQ"
+  ],
+  "land": "Australien",
+  "problem": "DSGVO-Einwilligungen, Fotoerlaubnis und Elternkontakte je Kind verwalten",
+  "modell": "Lizenz pro Verein",
+  "beleg": "Anbieter-Eigenangabe GDPR-konform, ISO27001 (schwach)",
+  "url": "https://get.playhq.com/",
+  "de_anker": "DSGVO-Einwilligung Minderjähriger, Fotos auf Vereinswebsite, Elternzustimmung",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "einwilligungs-manager-fur-jugendabteilung"
+ },
+ {
+  "name": "Vorstandsübergabe-Wissensordner",
+  "vorbild": [
+   "Club.Vrijwilligers (KNVB)"
+  ],
+  "land": "Niederlande",
+  "problem": "Aufgaben, Passwörter und Fristen für Nachfolger strukturiert übergeben",
+  "modell": "Abo pro Verein, Jahresbeitrag",
+  "beleg": "Verbandsmodul KNVB, Nutzerzahl nicht belegt (schwach)",
+  "url": "https://www.knvb.nl/node/70888",
+  "de_anker": "Vorstandswechsel mit Vereinsregister-Anmeldung und Ämterwechsel beim Amtsgericht",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "vorstandsubergabe-wissensordner"
+ },
+ {
+  "name": "Einladungs- und Abstimmungs-Assistent Mitgliederversammlung",
+  "vorbild": [
+   "AllUnited ClubApp"
+  ],
+  "land": "Niederlande",
+  "problem": "Einladungsfristen laut Satzung prüfen, Abstimmung und Protokoll digital führen",
+  "modell": "Abo pro Verein",
+  "beleg": "App-Store-Listing, keine Download- oder Umsatzzahlen (schwach)",
+  "url": "https://apps.apple.com/nl/app/clubapp/id1136583337",
+  "de_anker": "Einladungsfrist laut Satzung, Beschlussfähigkeit, Protokollpflicht, Vereinsrecht BGB",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "einladungs-und-abstimmungs-assistent-mitgliederversammlung"
+ },
+ {
+  "name": "Elternarbeitsstunden-Tauschbörse",
+  "vorbild": [
+   "RosterHub"
+  ],
+  "land": "Australien",
+  "problem": "Arbeitsdienst-Stunden der Eltern eintragen, tauschen und nachhalten",
+  "modell": "Abo pro Team",
+  "beleg": "Anbieter-Listing für Jugendteams, keine Zahlen (schwach)",
+  "url": "https://www.capterra.com.au/software/1109526/RosterHub",
+  "de_anker": "Elternarbeitsdienst als Pflicht im Jugendverein, Stundenkonto je Familie",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "elternarbeitsstunden-tauschborse"
+ },
+ {
+  "name": "Trainer-Führungszeugnis-Erinnerung",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Erweiterte Führungszeugnisse aller Trainer erfassen und Ablauf erinnern",
+  "modell": "Abo pro Verein oder kostenlos mit Werbung",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.capterra.com.au/directory/30215/club-management/software?page=3",
+  "de_anker": "Erweitertes Führungszeugnis nach §30a BZRG für Jugendtrainer, Wiedervorlage",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "trainer-fuhrungszeugnis-erinnerung"
+ },
+ {
+  "name": "Kassenbuch und Belegarchiv für Vereinsfinanzen",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Belege fotografieren, zuordnen und Kassenbuch für Kassenprüfer führen",
+  "modell": "Abo pro Verein",
+  "beleg": "kein Vorbild gefunden",
+  "url": "https://www.capterra.com.au/directory/30523/club-management/software",
+  "de_anker": "Kassenprüfung und Belegpflicht in der Vereinsbuchhaltung, Einnahmen-Überschuss-Rechnung",
+  "de_hinweis": "unbekannt; DE-Vereinssoftware mit Buchhaltung existiert",
+  "quelle": "09_vereine",
+  "id": "kassenbuch-und-belegarchiv-fur-vereinsfinanzen"
+ },
+ {
+  "name": "Hallenbelegungsplan für Trainingszeiten",
+  "vorbild": [
+   "Pitchero"
+  ],
+  "land": "UK",
+  "problem": "Trainingszeiten und Hallenslots zwischen Mannschaften und Vereinen abstimmen",
+  "modell": "Abo pro Verein",
+  "beleg": "Capterra-Listing, wenige Bewertungen (schwach)",
+  "url": "https://www.capterra.com/p/148390/Pitchero/",
+  "de_anker": "Hallenvergabe durch Kommune und Sportamt, Belegungspläne per Anfrage",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "hallenbelegungsplan-fur-trainingszeiten"
+ },
+ {
+  "name": "Satzungs-Check und Vereinsregister-Assistent",
+  "vorbild": [
+   "Clubforce"
+  ],
+  "land": "Australien",
+  "problem": "Satzungspflichten, Fristen und Anmeldungen beim Vereinsregister als Checkliste führen",
+  "modell": "Abo pro Verein",
+  "beleg": "Anbieter-Listing ohne Zahlen (schwach)",
+  "url": "https://www.capterra.com.au/software/197462/clubforce",
+  "de_anker": "Vereinsregisteranmeldung, Satzung nach BGB, Rechtsberatung nur als Checkliste (RDG)",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "satzungs-check-und-vereinsregister-assistent"
+ },
+ {
+  "name": "Ehrenamtler-Versicherungsnachweis für Vereinsfeste",
+  "vorbild": [
+   "Better Impact"
+  ],
+  "land": "USA",
+  "problem": "Helfer, Versicherungsschutz und Einsatzzeiten für Veranstaltungen dokumentieren",
+  "modell": "Abo pro Organisation",
+  "beleg": "Anbieter-Eigenangabe, keine Zahlen (schwach)",
+  "url": "https://www.betterimpact.com/solutions-volunteer-impact",
+  "de_anker": "Unfallversicherung für Ehrenamtler über Landesversicherung, Nachweis bei Veranstaltungen",
+  "de_hinweis": "unbekannt",
+  "quelle": "09_vereine",
+  "id": "ehrenamtler-versicherungsnachweis-fur-vereinsfeste"
+ },
+ {
+  "name": "Spond-Lücke: Termin-Zusage für Kinder-Mannschaften in DE",
+  "vorbild": [
+   "Spond"
+  ],
+  "land": "Norwegen/UK",
+  "problem": "Termine mit Zu- und Absagen für Eltern und Kinder ohne Gruppenchat-Chaos",
+  "modell": "kostenlos, Werbung oder Premium",
+  "beleg": "G2: 4,8 Sterne bei 41 Bewertungen (Snapshot, 2026)",
+  "url": "https://www.capterra.com/p/181253/Spond/",
+  "de_anker": "Kinder-Mannschaften im Verein, Terminkoordination über WhatsApp-Gruppen",
+  "de_hinweis": "unbekannt; in DE-Verbreitung von Spond nicht belegt, Lücke prüfen",
+  "quelle": "09_vereine",
+  "id": "spond-lucke-termin-zusage-fur"
+ },
+ {
+  "name": "Kleingarten-Warteliste per App",
+  "vorbild": [
+   "AllotMe"
+  ],
+  "land": "UK",
+  "problem": "Lange Wartelisten für Kleingärten, keine Transparenz über Platz in der Schlange",
+  "modell": "Warteliste kostenlos für Bewerber, Gebühr für Vereine/Gemeinden (unbekannt)",
+  "beleg": "(schwach) über 1.000 Anmeldungen in London in der ersten Woche (Positive News, Anmeldungen, keine Downloads)",
+  "url": "https://www.positive.news/?p=360049",
+  "de_anker": "Kleingarten-Wartelisten über Jahre, Bewerbung pro Verein getrennt",
+  "de_hinweis": "unbekannt",
+  "quelle": "10_garten",
+  "id": "kleingarten-warteliste-per-app",
+  "auch_gefunden_von": [
+   "10_garten"
+  ]
+ },
+ {
+  "name": "Drittelregel-Rechner für Parzellen",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Unklar, wie viel Fläche Nutzgarten, Ziergarten und Erholung sein darf",
+  "modell": "Kostenlose Rechner-App mit Checkliste",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Kleingarten-Drittelregel: Nutzung von Obst und Gemüse, Erholung, Gemeinschaftsflächen",
+  "de_hinweis": "unbekannt",
+  "quelle": "10_garten",
+  "id": "drittelregel-rechner-fur-parzellen"
+ },
+ {
+  "name": "Gemeinschaftsstunden-Tracker für Vereine",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Pflicht-Arbeitsstunden im Verein werden per Zettel erfasst und gehen verloren",
+  "modell": "Vereins-Abo (unbekannt)",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Gemeinschaftsstunden und Arbeitsdienst pro Jahr im Kleingartenverein",
+  "de_hinweis": "unbekannt",
+  "quelle": "10_garten",
+  "id": "gemeinschaftsstunden-tracker-fur-vereine"
+ },
+ {
+  "name": "Aussaat-Kalender nach Region",
+  "vorbild": [
+   "Seedtime"
+  ],
+  "land": "USA",
+  "problem": "Wann säen, pflanzen, ernten, je nach Klimazone und Frostrisiko",
+  "modell": "Free mit In-App-Käufen (Store-Angabe)",
+  "beleg": "(schwach) App-Store-Listing, Download- und Umsatzzahlen nicht öffentlich",
+  "url": "https://apps.apple.com/us/app/-/id6496536815",
+  "de_anker": "Gartenkalender nach Frostterminen und Mai-Eisheiligen",
+  "de_hinweis": "Fryd (Gartenplaner) und Plantura decken Teile ab",
+  "quelle": "10_garten",
+  "id": "aussaat-kalender-nach-region"
+ },
+ {
+  "name": "Pflanzen-ID für Balkon-Anfänger",
+  "vorbild": [
+   "PlantSnap"
+  ],
+  "land": "USA",
+  "problem": "Unbekannte Balkonpflanze benennen und Pflegeplan erhalten",
+  "modell": "Abo (Store-Angabe)",
+  "beleg": "(schwach) Store-Listing: über 600.000 Pflanzenarten, keine Downloadzahlen",
+  "url": "https://apps.apple.com/us/app/-/id1451054346",
+  "de_anker": "Balkonkästen in Mietwohnungen mit wechselnden Sorten",
+  "de_hinweis": "PlantNet als kostenlose Alternative",
+  "quelle": "10_garten",
+  "id": "pflanzen-id-fur-balkon-anfanger"
+ },
+ {
+  "name": "Pflanzenpflege-Erinnerungen für Balkon",
+  "vorbild": [
+   "Planta"
+  ],
+  "land": "Schweden",
+  "problem": "Gießen und Düngen vergessen, besonders im Urlaub",
+  "modell": "Freemium-Abo (unbekannt)",
+  "beleg": "Presse: Downloads von 1 Mio. (2020) auf über 3,3 Mio., über 62.000 5-Sterne-Bewertungen (Garden Centre Magazine, Eigenangabe)",
+  "url": "https://www.gardencentermag.com/news/how-this-swedish-plant-care-app-planta-can-help-plant-parents-at-any-stage",
+  "de_anker": "Balkonpflanzen bei Hitze und Trockensommer, Gießen nach Wetter",
+  "de_hinweis": "unbekannt",
+  "quelle": "10_garten",
+  "id": "pflanzenpflege-erinnerungen-fur-balkon"
+ },
+ {
+  "name": "Gießplan nach Klimazone und PLZ",
+  "vorbild": [
+   "Garden Planner: Raised Beds"
+  ],
+  "land": "USA/UK",
+  "problem": "Gießen und Pflanzen nach Wetter der eigenen Region planen",
+  "modell": "Free mit Premium (Store-Angabe)",
+  "beleg": "(schwach) Store-Listing mit 31 Klimazonen, keine Zahlen",
+  "url": "https://www.coddykit.com/de/apps/garden-planner",
+  "de_anker": "Trockensommer-Gießregeln und regionale Klimaunterschiede",
+  "de_hinweis": "Gardify und Garden+ (DE) bieten Teile an",
+  "quelle": "10_garten",
+  "id": "giessplan-nach-klimazone-und-plz"
+ },
+ {
+  "name": "Baumschutzsatzung-Checker",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Unklar, ob Fällen oder Rückschnitt genehmigungspflichtig ist",
+  "modell": "Rechner und Checkliste, Einmalkauf",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Baumschutzsatzungen der Städte mit Stammumfang-Grenzen",
+  "de_hinweis": "unbekannt",
+  "quelle": "10_garten",
+  "id": "baumschutzsatzung-checker"
+ },
+ {
+  "name": "Grenzabstand- und Heckenrechner",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Abstand zu Nachbargrenze für Pflanzen je nach Landesrecht unklar",
+  "modell": "Rechner, Einmalkauf",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Nachbarrecht: Grenzabstände für Hecken und Bäume nach Landesnachbarrecht",
+  "de_hinweis": "unbekannt",
+  "quelle": "10_garten",
+  "id": "grenzabstand-und-heckenrechner"
+ },
+ {
+  "name": "Gartenteilen zwischen Nachbarn",
+  "vorbild": [
+   "Landshare"
+  ],
+  "land": "UK",
+  "problem": "Ungenutzte Gartenflächen und Gärtner ohne Fläche zusammenbringen",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Projektseite einer Produktionsfirma, Werbeaussage, keine Zahlen",
+  "url": "https://keofilms.com/projects/landshare-app",
+  "de_anker": "Kleingarten-Wartezeiten bewegen Menschen zu Zwischenlösungen",
+  "de_hinweis": "unbekannt",
+  "quelle": "10_garten",
+  "id": "gartenteilen-zwischen-nachbarn"
+ },
+ {
+  "name": "Mond-Aussaatkalender",
+  "vorbild": [
+   "Mond & Garten"
+  ],
+  "land": "Österreich/DE-Store",
+  "problem": "Aussaat und Ernte nach Mondphasen planen",
+  "modell": "App mit Abo (Store-Angabe)",
+  "beleg": "(schwach) App-Store-Listing, keine Downloadzahlen",
+  "url": "https://apps.apple.com/us/app/mond-garten/id1038475934?l=de",
+  "de_anker": "Mondkalender-Aussaat ist im Kleingarten verbreitet",
+  "de_hinweis": "Gardenate (AT) und Gardify (DE) vorhanden",
+  "quelle": "10_garten",
+  "id": "mond-aussaatkalender"
+ },
+ {
+  "name": "Pflanzenschutz-Sachkunde-Checkliste",
+  "vorbild": [
+   "Plant Identifier (TrustMRR)"
+  ],
+  "land": "unbekannt",
+  "problem": "Welche Mittel, Wartezeiten und Abstände gelten im Kleingarten",
+  "modell": "Einmalkauf oder Abo (unbekannt)",
+  "beleg": "(schwach) 45 $ MRR, 4 aktive Abos (TrustMRR, Nov 2026)",
+  "url": "https://trustmrr.com/startup/plant-identifier-1",
+  "de_anker": "Pflanzenschutzmittel-Regeln und Anwendungsverbote in Kleingärten",
+  "de_hinweis": "unbekannt, keine Rechtsberatung",
+  "quelle": "10_garten",
+  "id": "pflanzenschutz-sachkunde-checkliste"
+ },
+ {
+  "name": "Kassenbon-Scanner mit Punkte-Cashback",
+  "vorbild": [
+   "Fetch Rewards"
+  ],
+  "land": "USA",
+  "problem": "Kassenbons manuell erfassen, Bonuspunkte gehen verloren",
+  "modell": "Werbefinanziert (Marken zahlen pro Scan/Aktion)",
+  "beleg": "500 Mio $ Run-Rate, 12,5 Mio MAU (Firmenangabe), später 700 Mio $ genannt",
+  "url": "https://cashprior.com/fetch-500-million-run-rate-bonuses/",
+  "de_anker": "Payback-/DeutschlandCard-Punkte, Bons je Markt getrennt",
+  "de_hinweis": "Payback-App deckt Punkte ab, reine Bon-Scanner unbekannt",
+  "quelle": "11_haendler",
+  "id": "kassenbon-scanner-mit-punkte-cashback"
+ },
+ {
+  "name": "Produkt-Cashback per Kassenbon-Foto",
+  "vorbild": [
+   "Shopmium"
+  ],
+  "land": "Frankreich",
+  "problem": "Herstellerrabatte per Papierkupon und Bon-Nachweis umständlich",
+  "modell": "Cashback-Provision je Aktion, werbefinanziert",
+  "beleg": "in FR- und UK-Vergleichslisten geführt (schwach, Affiliate-Reviews)",
+  "url": "https://www.herm.io/shopping-tips/best-coupon-apps-for-european-countries-france-germany-uk-comparison/",
+  "de_anker": "Herstellerrabatte in Filialen, Abschnitt im Kassenbon nötig",
+  "de_hinweis": "unbekannt",
+  "quelle": "11_haendler",
+  "id": "produkt-cashback-per-kassenbon-foto"
+ },
+ {
+  "name": "Einkaufs-Cashback für Rewe, Edeka, dm",
+  "vorbild": [
+   "Ibotta"
+  ],
+  "land": "USA",
+  "problem": "Bonushefte und Coupons je Händler getrennt pflegen",
+  "modell": "Provision je Einlösung, Abo optional",
+  "beleg": "23,6 Mio Einlöser, 116,4 Mio Einlösungen Q3 2026 (Firmen-IR; eigene App schrumpft)",
+  "url": "https://investors.ibotta.com/news-events/press-releases/detail/152/ibotta-reports-third-quarter-2026-financial-results",
+  "de_anker": "Bonusheft- und Prospekt-Coupons mit Aktionsbedingungen je Markt",
+  "de_hinweis": "Payback und Marktguru teils ähnlich",
+  "quelle": "11_haendler",
+  "id": "einkaufs-cashback-fur-rewe-edeka"
+ },
+ {
+  "name": "Mieterhöhungs-Rechner nach § 558 BGB",
+  "vorbild": [
+   "Augusta",
+   "Latch",
+   "Rentdocs"
+  ],
+  "land": "UK",
+  "problem": "Zulässigkeit einer Mieterhöhung und Fristen unklar",
+  "modell": "Gratis-Rechner, Abo für Schreiben-Vorlagen",
+  "beleg": "mehrere Anbieter mit Rechnern, keine Nutzerzahlen gefunden (schwach)",
+  "url": "https://www.augustapp.com/calculators/rent-increase-calculator",
+  "de_anker": "Mieterhöhung nach § 558 BGB, Kappungsgrenze, Mietspiegel-Frist",
+  "de_hinweis": "unbekannt; Mietvereins-Portale mit Rechnern",
+  "quelle": "11_haendler",
+  "id": "mieterhohungs-rechner-nach-558-bgb"
+ },
+ {
+  "name": "Wohngeld-Anspruchsrechner Kompakt",
+  "vorbild": [
+   "UK Benefits Calculator"
+  ],
+  "land": "UK",
+  "problem": "Wohngeld-Anspruch vorab schwer abschätzbar",
+  "modell": "Kostenlos, Werbung",
+  "beleg": "Rechner-Sites zu Miete und Sozialleistungen (schwach, keine Zahlen)",
+  "url": "https://ukbenefitscalculator.co.uk/what-if/what-if-my-rent-goes-up",
+  "de_anker": "Wohngeld-Antrag, Mietstufe, Einkommensgrenzen",
+  "de_hinweis": "offizielle Rechner existieren; App-Konkurrenz unbekannt",
+  "quelle": "11_haendler",
+  "id": "wohngeld-anspruchsrechner-kompakt"
+ },
+ {
+  "name": "Webshop-Gutschein und Kassenbon-Sparen",
+  "vorbild": [
+   "Scoupy"
+  ],
+  "land": "Niederlande",
+  "problem": "Gutscheincodes für Onlineshops finden, Rabatte verpassen",
+  "modell": "Provision je Kauf, kostenlos",
+  "beleg": "als Top-Empfehlung in NL-Ratgeberliste (schwach)",
+  "url": "https://www.expatica.com/nl/working/self-employment/best-apps-to-make-money-in-the-netherlands-2174906/",
+  "de_anker": "Online-Gutscheine und Versandkosten-Schwellen in DE-Shops",
+  "de_hinweis": "Honey-artige Gutschein-Plugins; DE-App unbekannt",
+  "quelle": "11_haendler",
+  "id": "webshop-gutschein-und-kassenbon-sparen"
+ },
+ {
+  "name": "Cashback-Tracker für Bonuspunkte und Gutscheine",
+  "vorbild": [
+   "iGraal"
+  ],
+  "land": "Frankreich",
+  "problem": "Cashback-Quoten und Bonuspunkte je Shop unübersichtlich",
+  "modell": "Provision, kostenlos",
+  "beleg": "Hauptplattform in FR, Quoten 3–15 % (Vergleichsseite, schwach)",
+  "url": "https://en.wikipedia.org/wiki/IGraal",
+  "de_anker": "Payback-, DeutschlandCard- und Bonusprogramme mit Ablauffristen",
+  "de_hinweis": "Payback-App selbst; DE-Cashback-Portale bekannt (z. B. Qipu)",
+  "quelle": "11_haendler",
+  "id": "cashback-tracker-fur-bonuspunkte-und"
+ },
+ {
+  "name": "MHD-Abschrift-Alarm für Filialen",
+  "vorbild": [],
+  "land": "offen",
+  "problem": "Reduzierte Lebensmittel am MHD-Tag in Filialen verpassen",
+  "modell": "Abo 2–3 €/Monat oder Provision",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Mindesthaltbarkeitsdatum vs. Verbrauchsdatum, Abschriften am Abend",
+  "de_hinweis": "unbekannt",
+  "quelle": "11_haendler",
+  "id": "mhd-abschrift-alarm-fur-filialen"
+ },
+ {
+  "name": "Lieferdienst-Gebühren-Vergleich",
+  "vorbild": [],
+  "land": "offen",
+  "problem": "Liefergebühren, Mindestbestellwert und Aufschläge schwer vergleichbar",
+  "modell": "Kostenlos, Werbung",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Lieferando, Wolt, Flink mit Liefergebühren und Mindestbestellwert",
+  "de_hinweis": "unbekannt",
+  "quelle": "11_haendler",
+  "id": "lieferdienst-gebuhren-vergleich"
+ },
+ {
+  "name": "Kassenbon-Archiv für Garantie und Rückgabe",
+  "vorbild": [],
+  "land": "offen",
+  "problem": "Thermopapier-Bons verblassen, Garantiebelege fehlen",
+  "modell": "Kostenlos oder Abo 2 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Kassenbon-Pflicht für Rückgaben, Thermopapier verblasst",
+  "de_hinweis": "unbekannt",
+  "quelle": "11_haendler",
+  "id": "kassenbon-archiv-fur-garantie-und"
+ },
+ {
+  "name": "Steuerbeleg-Scanner für Freelancer",
+  "vorbild": [
+   "UK-Receipt-Apps (Scrimpr-Liste)"
+  ],
+  "land": "UK",
+  "problem": "Belege für Steuer sammeln, Aufbewahrung 10 Jahre",
+  "modell": "Abo 5 €/Monat",
+  "beleg": "mehrere UK-Receipt-Apps gelistet, aber nicht als Steuer-Tool (schwach, Übertrag)",
+  "url": "https://scrimpr.co.uk/save-money/receipt-scanning-cashback-apps-uk/",
+  "de_anker": "GoBD-Aufbewahrung 10 Jahre, Vorsteuer-Belege, Kassenbon-Pflicht",
+  "de_hinweis": "Belegscan-Funktionen in Buchhaltungs-Apps bekannt",
+  "quelle": "11_haendler",
+  "id": "steuerbeleg-scanner-fur-freelancer"
+ },
+ {
+  "name": "Baumarkt-Angebotsalarm mit Herstellerrabatt",
+  "vorbild": [],
+  "land": "offen",
+  "problem": "Baumarkt-Aktionen und Herstellerrabatte schwer zu verfolgen",
+  "modell": "Kostenlos, Werbung",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "OBI, Hornbach, Bauhaus mit wöchentlichen Prospekten und Aktionen",
+  "de_hinweis": "Marktguru deckt Prospekte ab",
+  "quelle": "11_haendler",
+  "id": "baumarkt-angebotsalarm-mit-herstellerrabatt"
+ },
+ {
+  "name": "DB-Entschädigungs-Assistent",
+  "vorbild": [
+   "Railiable",
+   "Delay Repay (UK)"
+  ],
+  "land": "UK",
+  "problem": "Verspätungsentschädigung erkennen und Antrag vorausfüllen",
+  "modell": "Abo 3 €/Monat oder Erfolgsprovision",
+  "beleg": "Trainline-Umfrage: 29% fordern Entschädigung nicht ein, >80 Mio £/Jahr (2026); Railiable ohne Bewertungen (schwach)",
+  "url": "https://www.gbnews.com/money/trainline-rail-passengers-delay-refunds",
+  "de_anker": "DB-Entschädigung ab 60 Min., nur auf Antrag, unter 4 € keine Auszahlung",
+  "de_hinweis": "DB Navigator 'Entschädigung beantragen' (kostenlos)",
+  "quelle": "12_bahn",
+  "id": "db-entschadigungs-assistent",
+  "auch_gefunden_von": [
+   "12_bahn"
+  ]
+ },
+ {
+  "name": "Mobilitätsgarantie-Antrag Regionalverkehr",
+  "vorbild": [
+   "Northern Smartcard-Automatik"
+  ],
+  "land": "UK",
+  "problem": "Regionale Verspätungsansprüche nach Verbund-Regeln automatisch prüfen",
+  "modell": "Abo 2 €/Monat",
+  "beleg": "Northern plant automatische Auszahlung für Smartcard-Nutzer (Betreiber-Ankündigung, schwach)",
+  "url": "https://www.northernrailway.co.uk/delay-repay-performance-and-continuous-improvement-report",
+  "de_anker": "Mobilitätsgarantie der Verbünde: je Verbund andere Regeln, Antrag nötig",
+  "de_hinweis": "unbekannt",
+  "quelle": "12_bahn",
+  "id": "mobilitatsgarantie-antrag-regionalverkehr"
+ },
+ {
+  "name": "Sparpreis-Split-Finder DE",
+  "vorbild": [
+   "TrainSplit"
+  ],
+  "land": "UK",
+  "problem": "Günstigere Teilstrecken-Tickets finden, wo der Tarif es erlaubt",
+  "modell": "Provision pro Buchung oder Abo",
+  "beleg": "TrainSplit-Eigenangabe: 'tausende Nutzer', bis 40% günstiger (schwach)",
+  "url": "https://trainsplit.com/",
+  "de_anker": "Sparpreise nur mit Zugbindung, Split-Optionen unklar",
+  "de_hinweis": "unbekannt",
+  "quelle": "12_bahn",
+  "id": "sparpreis-split-finder-de"
+ },
+ {
+  "name": "Jobticket-vs-Deutschlandticket-Rechner",
+  "vorbild": [],
+  "land": "DE",
+  "problem": "Jobticket, Deutschlandticket und Pendlerpauschale je Monat vergleichen",
+  "modell": "Gratis-Rechner, Lead-Monetarisierung",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Deutschlandticket 58 €, Jobticket-Zuschuss, Pendlerpauschale: drei Töpfe",
+  "de_hinweis": "unbekannt",
+  "quelle": "12_bahn",
+  "id": "jobticket-vs-deutschlandticket-rechner"
+ },
+ {
+  "name": "Jobticket-Zuschuss-Abrechnung",
+  "vorbild": [],
+  "land": "DE",
+  "problem": "Arbeitgeber-Zuschuss zum Deutschlandticket monatlich berechnen und belegen",
+  "modell": "SaaS für KMU, 15 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Arbeitgeberzuschuss zum Jobticket mit steuerlicher Sonderregel",
+  "de_hinweis": "unbekannt",
+  "quelle": "12_bahn",
+  "id": "jobticket-zuschuss-abrechnung"
+ },
+ {
+  "name": "Erstattungs-Tracker Zugausfall",
+  "vorbild": [
+   "Connexxion Erstattungsservice (NL)"
+  ],
+  "land": "NL",
+  "problem": "Erstattungsanträge für Zugausfälle und Fahrtabbruch verfolgen",
+  "modell": "Gratis, Premium-Erinnerung 3 €",
+  "beleg": "Connexxion-Erstattungsseite, kein Traktionsnachweis (schwach)",
+  "url": "https://www.connexxion.nl/en/customer-service/refund",
+  "de_anker": "Fahrgastrechte-Antrag mit Frist, Online-Konto oder Papierformular",
+  "de_hinweis": "DB-Kundenkonto-Antrag (eigener Weg)",
+  "quelle": "12_bahn",
+  "id": "erstattungs-tracker-zugausfall"
+ },
+ {
+  "name": "Pendlerpauschale-Rechner mit Tageskilometern",
+  "vorbild": [],
+  "land": "DE",
+  "problem": "Entfernungspauschale aus Wohnort-Arbeitsort-Strecke und Arbeitstagen berechnen",
+  "modell": "Gratis-Rechner, Affiliate",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Entfernungspauschale mit höherem Satz ab km 21",
+  "de_hinweis": "unbekannt, Steuer-Apps existieren",
+  "quelle": "12_bahn",
+  "id": "pendlerpauschale-rechner-mit-tageskilometern"
+ },
+ {
+  "name": "Verbund-Pendelplaner mit Tarifgrenzen",
+  "vorbild": [
+   "MTA TrainTime"
+  ],
+  "land": "USA",
+  "problem": "Pendelwege über Verbundgrenzen mit Tarifvergleich planen",
+  "modell": "Freemium 2 €/Monat",
+  "beleg": "MTA TrainTime im App Store, Ranking nicht geprüft (schwach)",
+  "url": "https://www.mta.info/traintime",
+  "de_anker": "Verbund-Tarifgrenzen: Ticket je Verbund, Umstieg teuer",
+  "de_hinweis": "DB Navigator und Verbund-Apps, Abdeckung unbekannt",
+  "quelle": "12_bahn",
+  "id": "verbund-pendelplaner-mit-tarifgrenzen"
+ },
+ {
+  "name": "Sitzplatz-Auslastungsanzeige Regionalzug",
+  "vorbild": [
+   "Caltrain Commuter"
+  ],
+  "land": "USA",
+  "problem": "Auslastung und Wagenreihung für Pendelzüge live anzeigen",
+  "modell": "Abo 2 €/Monat",
+  "beleg": "Caltrain Commuter zeigt Verspätungstrends, keine Auslastung (schwach)",
+  "url": "https://apps.apple.com/app/id6451088085",
+  "de_anker": "Überfüllte Regionalzüge ohne verlässlichen Sitzplatz-Hinweis",
+  "de_hinweis": "unbekannt",
+  "quelle": "12_bahn",
+  "id": "sitzplatz-auslastungsanzeige-regionalzug"
+ },
+ {
+  "name": "Fahrradmitnahme-Checker",
+  "vorbild": [],
+  "land": "DE",
+  "problem": "Fahrradmitnahme-Regeln und Zeitfenster je Zug prüfen",
+  "modell": "Gratis, Werbung",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Fahrradmitnahme mit Zeitfenstern, Reservierung und Sperrzeiten",
+  "de_hinweis": "unbekannt",
+  "quelle": "12_bahn",
+  "id": "fahrradmitnahme-checker"
+ },
+ {
+  "name": "Deutschlandticket-Abo-Übersicht",
+  "vorbild": [
+   "NS Travel Planner"
+  ],
+  "land": "NL",
+  "problem": "Deutschlandticket-Abo, Abbuchungen und Fahrten an einem Ort",
+  "modell": "Gratis, Premium 2 €/Monat",
+  "beleg": "NS Travel Planner laut App Store über 2 Mio. Nutzer (Eigenangabe, schwach)",
+  "url": "https://apps.apple.com/us/app/ns-travel-planner/id370362301",
+  "de_anker": "Deutschlandticket-Abo, Kündigung und Abbuchung verstreut",
+  "de_hinweis": "DB Navigator zeigt Abo (Konkurrenz)",
+  "quelle": "12_bahn",
+  "id": "deutschlandticket-abo-ubersicht"
+ },
+ {
+  "name": "Bahncard-Kosten-Rechner",
+  "vorbild": [
+   "Trainline SplitSave"
+  ],
+  "land": "UK",
+  "problem": "Bahncard 25/50/100 gegen Einzeltickets im Jahresvergleich rechnen",
+  "modell": "Gratis-Rechner, Affiliate",
+  "beleg": "Trainline SplitSave als Preisvergleichs-Feature, TechRadar (schwach)",
+  "url": "https://techradar.com/news/trainlines-new-splitsave-option-could-save-you-a-fortune-on-train-travel",
+  "de_anker": "Bahncard 25/50/100 Preisstaffel, Sparpreise mit Zugbindung",
+  "de_hinweis": "bahn.de hat eigene Rechner",
+  "quelle": "12_bahn",
+  "id": "bahncard-kosten-rechner"
+ }
+]

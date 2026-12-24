@@ -1,0 +1,60 @@
+{
+  "name": "kleinvermieter",
+  "one_liner": "Die Vermieter-App für Privatvermieter mit 1–10 Wohnungen: Mieter melden Mängel per Foto, du behältst Dokumente und Fristen im Griff und siehst per Checkliste, ob deine Nebenkostenabrechnung formell stimmt.",
+  "scores": {
+    "problem_severity": {"score": 5, "reasoning": "Belegt: Haus-&-Grund-Befragung 2026 (ca. 26.000 Eigentümer, Verbandsmitglieder, nicht repräsentativ): Konflikte bei Betriebskostenabrechnung 29,5 %, Mängel 27,9 %; rechtliche/bürokratische Hürden 35 %/30 %. Aber Nutzungsfrequenz niedrig (Abrechnung 1x/Jahr), Mängel selten, viele Vermieter kommen mit Excel/Gratis-Vorlagen zurecht. Echter Schmerz, aber kein täglicher."},
+    "demand_de": {"score": 5, "reasoning": "Markt groß (ca. 5,2–5,5 Mio. private Vermieter, 957.000 Haus-&-Grund-Mitglieder), aber kein Suchvolumen, keine Forum-/Reddit-Treffer, nur eine Einzelstimme (mydealz). Belegt ist indirekt Nachfrage durch Existenz mehrerer zahlender Anbieter (WISO ~377 Bewertungen, immocloud ~270). Nachfrage nach der konkreten mobile-first-Lösung nicht belegt; nur 13 % der Mieter nutzen eine Mieter-App."},
+    "competition_gap": {"score": 3, "reasoning": "Etablierte DE-Konkurrenz im Zielsegment: WISO Vermieter 365, objego (Basics gratis), immocloud, Vermietet.de (gratis Einstieg, ImmoScout24-nah, AXA/Springer-Investoren), dazu Gratis-Vorlagen. Schwächen nur aus Einzelrezensionen. Mobile-Lücke/Foto-Mängelmeldung ist 'nicht als eigenständiges Produkt belegt', aber auch nicht als echte Lücke verifiziert; Store-Bewertungen, Casavi, Domus und Mietz (kostenlos für Privatvermieter) nicht geprüft."},
+    "monetization": {"score": 4, "reasoning": "Preisanker niedrig: WISO ca. 35–50 €/Jahr, objego 0–8 €/Monat, immocloud ab ~11 €/Monat, Vermietet.de und Mietz gratis. Über 60 % der Kleinvermieter haben unter 7.500 € Gewinn/Jahr. Zahlungsbereitschaft für Abrechnung belegt, für reine Verwaltung 'eher gering'. Abo 7–19 €/Monat ist plausibel (Landlord Studio PRO ca. 12 $), aber nicht in DE validiert. Wiederkehrend ja, Preisniveau gedrückt."},
+    "vibe_codability": {"score": 7, "reasoning": "Recherche: MVP (Objekte, Mieter, Dokumente, Foto-Mängelmeldung, Fristen, Stripe) in 3–6 Wochen realistisch, also über 2 Wochen. Ein enger Scope (CSV-Import, keine Bankanbindung, keine Abrechnungserstellung) ist in ca. 2–3 Wochen machbar. Mandantenrechte, Mieter-Login und Dokumentenzugriff sind die Stolpersteine."},
+    "organic_growth": {"score": 4, "reasoning": "Hebel: Mieter-Einladung zur Mängelmeldung (Mieter ohne Abo) als Viralität, aber nur Einschätzung, ohne Nutzungsdaten, und die Mieter sind nicht die Käufer. SEO: Indexmiete-Rechner Massenware (Finanztip, Haus & Grund, ImmoScout24), Nebenkostenvorlagen dicht besetzt. Checklisten/Vorlagen als Lead-Magnet denkbar, Haus-&-Grund-Kooperation unbelegt. Kreator-/Forenkanäle nicht geprüft."},
+    "regulatory_ease": {"score": 5, "reasoning": "DSGVO mit EU-Hosting und AV-Verträgen beherrschbar. Hohes Haftungsrisiko bei Nebenkostenabrechnung (§ 556 BGB, Formfehler kosten Nachforderung; Heizkostenverordnung nicht geprüft); im MVP vermeidbar durch Checkliste statt Abrechnungserstellung. Bankanbindung PSD2 vermeidbar via CSV. Mieterdaten und Fotos sind datenschutzsensibel."},
+    "timing": {"score": 5, "reasoning": "Rückenwind: Bürokratiedruck, 60 % der Vermieter erwägen Aufgabe (Verbandsbefragung), Bitkom: 82 % der Mieter kontaktieren Vermieter noch telefonisch, wenig Digitalisierung. Gegenwind: Buena (58 Mio. $) und Scalara zielen auf Profis, keine belegten Runden für Privatvermieter-Apps seit 2024, was Nische oder Desinteresse bedeuten kann. Kein klarer Auslöser (Gesetzesänderung o. ä.) belegt."}
+  },
+  "german_competitors": [
+    "WISO Vermieter 365 (Buhl) – ab ca. 35 €/Jahr bis 5 Einheiten, 4,0 bei 377 Bewertungen, Fokus Abrechnung/Steuer, keine Kommunikationsfeatures, starker Marken-Anker",
+    "objego – Basics gratis, Verwaltung 7,95 €/Monat, Nebenkosten 0,95 €/Einheit; gut getestet (trusted 1,2), direkt auf private Kleinvermieter zielend, nächster Konkurrent",
+    "immocloud – ab ca. 11 €/Monat, ca. 4,1/5 bei ca. 270 Bewertungen, starke Kommunikationstools, eher bis ca. 30 Einheiten",
+    "Vermietet.de / Vermieten+ (ImmoScout24) – Einstieg gratis, Reichweite und Investoren (AXA, Springer), Service-Kritik in kleiner Stichprobe",
+    "Mietz – für Privatvermieter kostenlos, Mieter-Seite; Stand der Nutzerzahlen unklar",
+    "Gratis-Excel-/PDF-Vorlagen (Immowelt, WHK u. a.) – kostenloser Status quo, den es zu schlagen gilt",
+    "Nicht geprüft: Casavi, Allthings, Domus, Nebenkosten-Guru (Einmalkauf 39,95 €)"
+  ],
+  "pricing_hypothesis": "Gratis bis 2 Einheiten; Basis ca. 7–9 €/Monat (bis 5 Einheiten, Jahresplan ca. 79–99 €); Pro ca. 15–19 €/Monat (bis 10 Einheiten) mit Mieter-Portal, Mängel-Fotos, Fristen, Anlage-V-Export. Freemium-Abo, Mieter kostenlos.",
+  "revenue_potential": "Eigene Annahme, nicht belegt: Bei ca. 5 Mio. Privatvermietern und ohne Werbebudget realistisch 150–500 zahlende Kunden nach 12 Monaten. Bei Ø ca. 8 €/Monat (Mix Basis/Pro, Rabatt für Jahrespläne) ergibt das ca. 1.200–4.000 € MRR, also ca. 15.000–48.000 € ARR. Konservativ eher unteres Ende, weil Konkurrenten Gratis-Stufen haben und Nutzung saisonal ist (Churn nach der Abrechnung wahrscheinlich).",
+  "mvp_scope": [
+    "Objekte, Einheiten und Mieter verwalten (Mandantenfähigkeit, EU-Hosting)",
+    "Mieteingangsliste mit CSV/MT940-Import und Offene-Posten-Hinweis (keine PSD2-Anbindung)",
+    "Mieter-Einladung per Link: Mängelmeldung mit Foto, Status-Tracking, ohne Mieter-Abo",
+    "Dokumentenablage mit Zugriffskontrolle (Verträge, Protokolle, Belege)",
+    "Fristen-Erinnerungen (Abrechnungsfrist § 556 BGB, Indexmiete, Kautionsfristen) per Mail/Push",
+    "Nebenkosten-Pflichtangaben-Checkliste und Plausibilitätscheck statt Abrechnungserstellung",
+    "Stripe-Abo mit Gratis-Stufe"
+  ],
+  "tech_stack": "PWA (Next.js/React) oder Flutter-App, Supabase (EU-Region) für Auth/DB/Storage mit Row-Level-Security, Stripe für Abos, Transaktionsmails per EU-Anbieter, Hosting in EU; AV-Verträge mit allen Dienstleistern.",
+  "growth_channels": [
+    "Mieter-Einladungslink zur Mängelmeldung mit dezentem 'Powered by'-Hinweis (Mieter-zu-Vermieter-Schleife)",
+    "SEO-Lead-Magneten: Pflichtangaben-Checkliste Nebenkostenabrechnung, Fristenrechner, Prüfer für Mieterhöhung/Mietvertrag (Indexmiete-Rechner nicht, da Massenware)",
+    "Haus-&-Grund-Ortsvereine (ca. 840): Vorträge, Verlinkung, Vereinskonditionen (Kooperation unbelegt)",
+    "Vermieter-Communities und Foren, Beiträge zu Abrechnungsfehlern (Kanäle nicht geprüft)",
+    "Kurze Erklärvideos/YouTube zu Vermieterpflichten (Wirkung nicht geprüft)"
+  ],
+  "kill_risks": [
+    "Zahlungsbereitschaft zu niedrig: Gratis-Tarife (objego, Vermietet.de, Mietz) und Gratis-Vorlagen, Mehrheit der Vermieter mit geringen Gewinnen",
+    "Niedrige Nutzungsfrequenz: Abo wird nach der jährlichen Abrechnung gekündigt (saisonaler Churn)",
+    "Etablierte Konkurrenz mit Marke und Reichweite (WISO, ImmoScout24-Umfeld); Differenzierung 'mobile + Mängelfoto' könnte nur Feature statt Produkt sein",
+    "Mieter-Adoption gering (nur 13 % nutzen Mieter-Apps; 82 % rufen an); Viralitätshebel unbelegt",
+    "Haftung/Rechtsrisiko bei Abrechnungsfunktionen; ohne Abrechnung fehlt der stärkste Kaufgrund",
+    "Datenschutz: sensible Mieterdaten und Fotos, AV-Verträge, Löschkonzepte als Dauerlast für Solo-Gründer"
+  ],
+  "open_questions": [
+    "Würden Kleinvermieter für Mängel-/Dokumenten-/Fristenfunktionen zahlen, wenn die Abrechnung fehlt? (Interviews mit 15–20 Vermietern, Smoke-Test mit Zahlungsabsicht)",
+    "Wie gut sind objego und immocloud mobil und bei Mängelmeldung wirklich? (App-Store-Bewertungen, Funktionsvergleich)",
+    "Casavi, Allthings, Domus und Mietz im Detail ungeprüft",
+    "Reale Suchvolumina für Checklisten-/Fristen-Keywords",
+    "Nutzen Mieter eine Einladung zur Mängelmeldung wirklich?",
+    "Ist eine Kooperation mit Haus & Grund Ortsvereinen möglich?",
+    "Heizkostenverordnung und Anforderungen an rechtssichere Vorlagen nicht geprüft; juristische Prüfung nötig"
+  ],
+  "confidence": "mittel"
+}

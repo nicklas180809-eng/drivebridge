@@ -1,0 +1,496 @@
+[
+ {
+  "id": "elterngeld-antragsassistent-mit-rechner",
+  "name": "Elterngeld-Antragsassistent mit Rechner",
+  "vorbild": [
+   "UK Benefits Calculator"
+  ],
+  "land": "UK",
+  "problem": "Elterngeld-Anspruch berechnen und Antrag korrekt ausfüllen",
+  "modell": "Abo z. B. 3 €/Monat",
+  "beleg": "(schwach) App-Store-Listing mit wenigen Bewertungen (appgoblin.info)",
+  "de_anker": "Elterngeldantrag, 20+ Seiten",
+  "de_hinweis": "offizieller Elterngeldrechner des Bundes; sonst unbekannt"
+ },
+ {
+  "id": "wohngeld-check-mit-nachweisliste",
+  "name": "Wohngeld-Check mit Nachweisliste",
+  "vorbild": [
+   "Universal Credit 2025 Guide"
+  ],
+  "land": "UK",
+  "problem": "Wohngeld-Anspruch prüfen und Einkommensnachweise je Person sammeln",
+  "modell": "Einmalkauf oder Abo 3 €/Monat",
+  "beleg": "(schwach) App-Store-Listing, wenige Bewertungen; Hinweis: nicht regierungsverbunden",
+  "de_anker": "Wohngeldantrag, Einkommensnachweise für jedes Haushaltsmitglied",
+  "de_hinweis": "offizieller Wohngeldrechner; sonst unbekannt"
+ },
+ {
+  "id": "kindergeld-wegweiser-mit-empfehlungsprufung",
+  "name": "Kindergeld-Wegweiser mit Empfehlungsprüfung",
+  "vorbild": [
+   "Entitledto"
+  ],
+  "land": "UK",
+  "problem": "Kindergeld-Ansprüche finden und vergessene Leistungen aufdecken",
+  "modell": "kostenlos, Premium-Abo",
+  "beleg": "(schwach) von Which? als empfohlenes Tool genannt; keine Nutzerzahlen",
+  "de_anker": "Kindergeld, Antrag auf Formular KG1 und Nachweise",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kinderzuschlag-screener",
+  "name": "Kinderzuschlag-Screener",
+  "vorbild": [
+   "Maryland Unified Benefits Screener"
+  ],
+  "land": "USA",
+  "problem": "Kinderzuschlag-Anspruch vorab prüfen, Bürokratie vermeiden",
+  "modell": "Freemium, Abo z. B. 5 €/Monat",
+  "beleg": "(schwach) staatliches Screening-Tool; 65 % fanden One Application leicht (Umfrage über 3.600 Kunden)",
+  "de_anker": "Kinderzuschlag, Wechselwirkung mit Wohngeld und Bürgergeld",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "mietanderungs-meldung-fur-wohngeld",
+  "name": "Mietänderungs-Meldung für Wohngeld",
+  "vorbild": [
+   "Toeslagen App (Belastingdienst)"
+  ],
+  "land": "NL",
+  "problem": "Mietänderung dem Amt melden, ohne Formular und Fristenstress",
+  "modell": "kostenlos, optional Abo",
+  "beleg": "(schwach) offizielle App; seit 2025 Mietänderung meldbar; Store-Bewertungen sehr klein",
+  "de_anker": "Wohngeld, Mietänderung muss dem Amt gemeldet werden",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "unterhaltsvorschuss-fristen-tracker",
+  "name": "Unterhaltsvorschuss-Fristen-Tracker",
+  "land": "-",
+  "problem": "Fristen und Mitwirkungspflichten beim Unterhaltsvorschuss im Blick behalten",
+  "modell": "Abo z. B. 2 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Unterhaltsvorschuss, Antrag beim Jugendamt, Mitwirkungspflicht gegenüber Unterhaltspflichtigem",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "bafog-antragsassistent-mit-checkliste",
+  "name": "BAföG-Antragsassistent mit Checkliste",
+  "vorbild": [
+   "Caf - Mon Compte"
+  ],
+  "land": "FR",
+  "problem": "BAföG-Formblätter und Nachweise verteilt auf viele Stellen",
+  "modell": "Freemium, Abo z. B. 4 €/Monat",
+  "beleg": "(schwach) kostenlose Behörden-App mit Antragsbezug; keine Nutzerzahlen gefunden",
+  "de_anker": "BAföG-Antrag mit mehreren Formblättern und Einkommensnachweisen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "dokumenten-sammler-fur-behordenantrage",
+  "name": "Dokumenten-Sammler für Behördenanträge",
+  "vorbild": [
+   "DokuTrak"
+  ],
+  "land": "unbekannt",
+  "problem": "Nachweise per Link einsammeln und automatisch prüfen lassen",
+  "modell": "Abo z. B. 9 €/Monat",
+  "beleg": "(schwach) TrustMRR-Listung, MRR 0,00 $",
+  "de_anker": "Antrag verlangt Kopien in bestimmter Form (Wohngeld, BAföG)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "jobcenter-termin-und-mitwirkungs-erinnerer",
+  "name": "Jobcenter-Termin- und Mitwirkungs-Erinnerer",
+  "vorbild": [
+   "Your Texas Benefits"
+  ],
+  "land": "USA",
+  "problem": "Meldetermine und Mitwirkungspflichten beim Jobcenter verpassen",
+  "modell": "kostenlos oder Abo 2 €/Monat",
+  "beleg": "(schwach) offizielle Staats-App mit Fallstatus und Dokumenten-Upload; keine Nutzerzahlen",
+  "de_anker": "Bürgergeld, Mitwirkungspflicht und Meldetermine",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "einkommensmeldung-assistent-fur-wohngeld",
+  "name": "Einkommensmeldung-Assistent für Wohngeld",
+  "vorbild": [
+   "Express Plus Centrelink"
+  ],
+  "land": "AU",
+  "problem": "Jährliche Einkommensnachweise sammeln und fristgerecht einreichen",
+  "modell": "Abo z. B. 4 €/Monat",
+  "beleg": "(schwach) offizielle App; Einkommensmeldung in fünf Sprachen; keine Zahlen",
+  "de_anker": "Wohngeld, Bewilligungszeitraum mit jährlichem Einkommensnachweis",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "bescheid-ubersetzer-fur-amtsdeutsch",
+  "name": "Bescheid-Übersetzer für Amtsdeutsch",
+  "vorbild": [
+   "Healthy Together"
+  ],
+  "land": "USA",
+  "problem": "Behördenbescheide für Menschen mit Sprachbarriere verständlich machen",
+  "modell": "Abo z. B. 5 €/Monat",
+  "beleg": "(schwach) Store-Listing einer Mehrprogramm-App; keine Nutzerzahlen gefunden",
+  "de_anker": "Bescheide in Amtsdeutsch, Widerspruchsfrist von einem Monat",
+  "de_hinweis": "allgemeine Übersetzer decken Sprache ab, nicht Fristen"
+ },
+ {
+  "id": "widerspruchsfristen-rechner",
+  "name": "Widerspruchsfristen-Rechner",
+  "land": "-",
+  "problem": "Widerspruchsfrist nach Bescheid unbemerkt verstrichen",
+  "modell": "Einmalkauf z. B. 4,99 €",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Widerspruchsfrist von einem Monat nach Bekanntgabe (§ 70 VwGO)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "vermieterbescheinigungs-vorlagen-fur-wohngeld",
+  "name": "Vermieterbescheinigungs-Vorlagen für Wohngeld",
+  "land": "-",
+  "problem": "Mietbescheinigung korrekt vom Vermieter ausfüllen lassen",
+  "modell": "Einmalkauf z. B. 2,99 €",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Wohngeldantrag mit Vermieterbescheinigung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kindergeld-auslandsbezug-check",
+  "name": "Kindergeld-Auslandsbezug-Check",
+  "land": "-",
+  "problem": "Auslandsbezug bei Kindergeld (EU-Kinder, Wohnsitz) unklar",
+  "modell": "Abo z. B. 3 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Kindergeld, Auslandsbezug und Antragsformular",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "grundsteuer-einspruch-helfer",
+  "name": "Grundsteuer-Einspruch-Helfer",
+  "vorbild": [
+   "Ownwell",
+   "AppealFile"
+  ],
+  "land": "USA",
+  "problem": "Grundsteuerbescheid prüfen, Einspruchsfrist und Belege in einer Checkliste",
+  "modell": "Abo oder Einmalgebühr, Einspruch als Vorlage",
+  "beleg": "Ownwell 50 Mio $ Series B, 74 Mio $ gesamt (Inman, Feb 2026)",
+  "de_anker": "Grundsteuer-Feststellungsbescheid nach Reform, Einspruchsfrist 1 Monat",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "betriebskosten-abrechnungs-checker",
+  "name": "Betriebskosten-Abrechnungs-Checker",
+  "vorbild": [
+   "Trim"
+  ],
+  "land": "USA",
+  "problem": "Nebenkostenabrechnung Zeile für Zeile auf Umlagefehler prüfen",
+  "modell": "Einmalgebühr 9-19 € pro Abrechnung",
+  "beleg": "(schwach) Trim: über 8 Mio $ Ersparnis, Eigenangabe (FinanceBuzz, 2026)",
+  "de_anker": "Betriebskostenabrechnung, Einwendungsfrist 12 Monate nach Ende des Abrechnungszeitraums",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "heizkosten-verteilschlussel-rechner",
+  "name": "Heizkosten-Verteilschlüssel-Rechner",
+  "vorbild": [
+   "Trim"
+  ],
+  "land": "USA",
+  "problem": "Heizkostenanteil nach Verbrauch und Fläche nachrechnen, Vorauszahlung anpassen",
+  "modell": "Abo 4 €/Monat",
+  "beleg": "(schwach) Trim: über 8 Mio $ Ersparnis, Eigenangabe (FinanceBuzz, 2026)",
+  "de_anker": "Heizkostenverordnung, Verteilung 50-70 % nach Verbrauch",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "rundfunkbeitrag-befreiungs-assistent",
+  "name": "Rundfunkbeitrag-Befreiungs-Assistent",
+  "land": "keins",
+  "problem": "Befreiung oder Ermäßigung beim Rundfunkbeitrag prüfen und Antrag vorbereiten",
+  "modell": "Kostenlos, Abo für Antragshilfe 3 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Rundfunkbeitrag, Befreiung bei BAföG, Wohngeld oder Grundsicherung, Nachweis jährlich",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "azubi-lohnsteuer-erstattung",
+  "name": "Azubi-Lohnsteuer-Erstattung",
+  "vorbild": [
+   "Rebate My Tax"
+  ],
+  "land": "UK",
+  "problem": "Lohnsteuer-Erstattung für Azubis über Pauschalen und Fahrtkosten berechnen",
+  "modell": "Erfolgsprovision 20 % der Erstattung",
+  "beleg": "(schwach) ca. 2,7k Installs, ca. 309 MAU (AppGoblin)",
+  "de_anker": "Ausbildungsvergütung, Werbungskosten-Pauschale 1.230 € und Fahrtkosten Berufsschule",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "studi-steuererklarung-erststudium",
+  "name": "Studi-Steuererklärung Erststudium",
+  "vorbild": [
+   "Max Refunds (TaxFox)"
+  ],
+  "land": "Australien",
+  "problem": "Studienkosten, Erststudium und Werbungskosten für Studis sortieren",
+  "modell": "Erfolgsprovision am Erstattungsbetrag",
+  "beleg": "(schwach) ca. unter 10k $ Monatsumsatz (AppGoblin, Nov 2025)",
+  "de_anker": "Erststudium ohne Ausbildungsdienstverhältnis, Kosten nur als Sonderausgaben",
+  "de_hinweis": "Taxfox und Steuer-Apps, DE-Steuer-Apps allgemein, unbekannt speziell"
+ },
+ {
+  "id": "handwerkerbonus-tracker",
+  "name": "Handwerkerbonus-Tracker",
+  "vorbild": [
+   "TurboTax"
+  ],
+  "land": "USA",
+  "problem": "Handwerkerrechnungen sammeln und den Lohnanteil für die Steuerermäßigung markieren",
+  "modell": "Abo 3 €/Monat, saisonal",
+  "beleg": "(schwach) TurboTax verliert nach Frist 90 % Downloads in 72 h (MWM, Apr 2026)",
+  "de_anker": "Handwerkerleistungen §35a EStG, 20 % auf den Lohnanteil bis 1.200 €",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "rentner-steuer-checker",
+  "name": "Rentner-Steuer-Checker",
+  "vorbild": [
+   "TaxMate AU"
+  ],
+  "land": "Australien",
+  "problem": "Rentenbesteuerung und Krankenversicherungsbeiträge für die Anlage R prüfen",
+  "modell": "Einmalkauf 9 €",
+  "beleg": "(schwach) App-Store-Listing, keine Zahlen verfügbar",
+  "de_anker": "Anlage R, Rentenfreibetrag und Basiskranken­versicherung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "azubi-werbungskosten-assistent",
+  "name": "Azubi-Werbungskosten-Assistent",
+  "vorbild": [
+   "Tax App Australia"
+  ],
+  "land": "Australien",
+  "problem": "Arbeitsmittel, Berufskleidung und Fachliteratur für Azubis erfassen",
+  "modell": "Erfolgsprovision am Erstattungsbetrag",
+  "beleg": "(schwach) ca. 5k Installs, ca. 1,3k MAU (AppGoblin)",
+  "de_anker": "Werbungskosten-Pauschale 1.230 € und Belegpflicht für Mehraufwand",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "einspruchsfrist-wachter-steuerbescheid",
+  "name": "Einspruchsfrist-Wächter Steuerbescheid",
+  "vorbild": [
+   "TaxSauce"
+  ],
+  "land": "UK",
+  "problem": "Einkommensteuerbescheid auf Fristen prüfen und Einspruchsvorlage erzeugen",
+  "modell": "Einmalgebühr pro Bescheid",
+  "beleg": "(schwach) Trustpilot-Bewertungen in UK und AU (Trustpilot)",
+  "de_anker": "Einspruch gegen Steuerbescheid, Frist 1 Monat nach Bekanntgabe",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "behorden-antragsstatus-monitor",
+  "name": "Behörden-Antragsstatus-Monitor",
+  "vorbild": [
+   "Toeslagen-App (Belastingdienst)"
+  ],
+  "land": "Niederlande",
+  "problem": "Status laufender Anträge und Fristen bei Behörden an einer Stelle sehen",
+  "modell": "Kostenlos, Pro-Version 4 €/Monat",
+  "beleg": "ca. 100.000 wöchentliche Nutzer, über 1 Mio aktive Nutzer 2025 (Tweede Kamer, Juli 2026)",
+  "de_anker": "Elterngeld, Wohngeld und Kindergeld, Antragsstand meist über Post",
+  "de_hinweis": "ELSTER und Behörden-Portale, Eigenlösung vorhanden"
+ },
+ {
+  "id": "nebenkosten-widerspruchsfrist-erinnerer",
+  "name": "Nebenkosten-Widerspruchsfrist-Erinnerer",
+  "vorbild": [
+   "AppealFile"
+  ],
+  "land": "USA",
+  "problem": "Widerspruchs- und Zahlungsfristen für Nebenkosten und Steuerbescheide erinnern",
+  "modell": "Kostenlos, In-App-Käufe",
+  "beleg": "(schwach) kostenlose iPhone-App mit In-App-Käufen (App Store)",
+  "de_anker": "Widerspruchsfrist Nebenkostenabrechnung 12 Monate, Einwendung schriftlich",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "mieterhohungs-check-nach-mietspiegel",
+  "name": "Mieterhöhungs-Check nach Mietspiegel",
+  "vorbild": [
+   "TenantCloud"
+  ],
+  "land": "USA",
+  "problem": "Prüft, ob Mieterhöhung über Kappungsgrenze oder Mietspiegel liegt",
+  "modell": "Freemium, Abo ca. 5 €/Monat (Annahme)",
+  "beleg": "(schwach) TenantCloud-Ratgeber zu Mieterhöhungen 2026, keine App-Zahlen",
+  "de_anker": "Mieterhöhung §558 BGB, Kappungsgrenze 20 % in 3 Jahren (15 % in angespannten Märkten)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "mietpreisbremsen-rugecheck",
+  "name": "Mietpreisbremsen-Rügecheck",
+  "land": "NL",
+  "problem": "Prüft Miete gegen Vergleichsmiete plus 10 % und erstellt Rügeschreiben",
+  "modell": "Einmalzahlung 9 €",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Mietpreisbremse §556d BGB, Rüge nach §556g BGB mit Ausnahmen Neubau und Modernisierung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kautionsfristen-tracker-mit-ruckforderung",
+  "name": "Kautionsfristen-Tracker mit Rückforderung",
+  "vorbild": [
+   "Let Proof"
+  ],
+  "land": "UK",
+  "problem": "Erinnert an Kautionsabrechnung und hilft beim Einfordern von Abzügen",
+  "modell": "Abo 4 €/Monat (Annahme)",
+  "beleg": "(schwach) App-Store-Listing vorhanden, keine Bewertungszahl sichtbar",
+  "de_anker": "Kaution max. drei Nettokaltmieten §551 BGB, getrenntes Konto, Abrechnung nach Auszug",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "mangelanzeige-generator-mit-fotos",
+  "name": "Mängelanzeige-Generator mit Fotos",
+  "vorbild": [
+   "TenantDesk"
+  ],
+  "land": "USA",
+  "problem": "Erstellt datierte Mängelanzeige mit Fotos und Fristsetzung",
+  "modell": "Freemium, Einmalkauf oder Abo (Annahme)",
+  "beleg": "(schwach) App-Store-Listing mit Zeitstempel-Fotos, keine Zahlen",
+  "de_anker": "Mängelanzeige an Vermieter, Minderung §536 BGB, Fristsetzung zur Mängelbeseitigung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "wohnungsubergabeprotokoll-mit-fotos",
+  "name": "Wohnungsübergabeprotokoll mit Fotos",
+  "vorbild": [
+   "MoveProof"
+  ],
+  "land": "USA",
+  "problem": "Führt Raum für Raum durch Übergabe und erstellt PDF-Protokoll",
+  "modell": "Freemium mit In-App-Käufen",
+  "beleg": "(schwach) App-Store-Listing mit In-App-Käufen, keine Zahlen",
+  "de_anker": "Wohnungsübergabeprotokoll bei Ein- und Auszug, Schönheitsreparatur-Klauseln",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "gegenseitig-unterschriebenes-ubergabeprotokoll",
+  "name": "Gegenseitig unterschriebenes Übergabeprotokoll",
+  "vorbild": [
+   "Tenant Trace"
+  ],
+  "land": "USA",
+  "problem": "Vermieter und Mieter unterschreiben Protokoll per Apple-ID",
+  "modell": "Freemium, Pro-Abo (Annahme)",
+  "beleg": "(schwach) App-Store-Listing, iPhone-only, keine Zahlen",
+  "de_anker": "Übergabeprotokoll als Beweis bei Kautionsstreit, unterschriftsfähige Form",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schufa-auskunft-verstandlich-erklart",
+  "name": "Schufa-Auskunft verständlich erklärt",
+  "vorbild": [
+   "Credit Karma"
+  ],
+  "land": "USA",
+  "problem": "Erklärt Score-Faktoren und zeigt Schritte zur Verbesserung",
+  "modell": "Kostenlos mit Werbung (Annahme)",
+  "beleg": "(schwach) Eigenwissen, nicht im Suchergebnis belegt",
+  "de_anker": "Kostenlose Schufa-Selbstauskunft nach Art. 15 DSGVO, Score-Einordnung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "bewerbungsmappe-fur-wohnungssuche",
+  "name": "Bewerbungsmappe für Wohnungssuche",
+  "land": "UK",
+  "problem": "Stellt Unterlagen für Wohnungsbewerbung zusammen und verschickt sie",
+  "modell": "Abo 3 €/Monat (Annahme)",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Mieterselbstauskunft plus Schufa, Einkommensnachweis, Mietschuldenfreiheit",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "mietspiegel-abfrage-nach-plz",
+  "name": "Mietspiegel-Abfrage nach PLZ",
+  "vorbild": [
+   "Zillow Rentals"
+  ],
+  "land": "USA",
+  "problem": "Zeigt ortsübliche Miete pro Wohnung und Vergleich",
+  "modell": "Werbefinanziert (Annahme)",
+  "beleg": "(schwach) Zillow-Mietdaten in Presseberichten 2026, keine App-Zahlen",
+  "de_anker": "Qualifizierter Mietspiegel §558d BGB, ortsübliche Vergleichsmiete",
+  "de_hinweis": "Mietspiegel-Portale, unbekannt"
+ },
+ {
+  "id": "nebenkostenabrechnung-prufer",
+  "name": "Nebenkostenabrechnung-Prüfer",
+  "land": "NL",
+  "problem": "Prüft Nebenkostenabrechnung auf Fristen und Umlageschlüssel",
+  "modell": "Einmalzahlung 15 € (Annahme)",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Nebenkostenabrechnung-Frist 12 Monate §556 Abs. 3 BGB, Umlageschlüssel",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "wg-kostenrechner-mit-kaution",
+  "name": "WG-Kostenrechner mit Kaution",
+  "vorbild": [
+   "Splitwise"
+  ],
+  "land": "USA",
+  "problem": "Teilt Miete, Nebenkosten und Kaution in der WG fair auf",
+  "modell": "Freemium, Pro-Abo (Annahme)",
+  "beleg": "(schwach) Eigenwissen, nicht im Suchergebnis belegt",
+  "de_anker": "WG-Mietvertrag mit Gesamtschuldnerhaftung, Kautionsaufteilung, Internetvertrag",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kundigungs-und-sonderfristen-kalender",
+  "name": "Kündigungs- und Sonderfristen-Kalender",
+  "vorbild": [
+   "August"
+  ],
+  "land": "UK",
+  "problem": "Erinnert an Kündigungs- und Widerspruchsfristen im Mietverhältnis",
+  "modell": "Kostenlos für Mieter (Annahme)",
+  "beleg": "(schwach) August-Ratgeber listet App unter Top-6, keine Zahl",
+  "de_anker": "Mieter-Kündigungsfrist §573c BGB, Widerspruch gegen Mieterhöhung binnen zwei Monaten",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schimmel-mangel-assistent",
+  "name": "Schimmel-Mängel-Assistent",
+  "land": "UK",
+  "problem": "Führt durch Schimmel-Dokumentation und Mietminderung",
+  "modell": "Abo 4 €/Monat (Annahme)",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Schimmel als Mangel, Mietminderung §536 BGB, Beweisführung gegen Lüftungsargument",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "staffel-und-indexmiete-prufer",
+  "name": "Staffel- und Indexmiete-Prüfer",
+  "vorbild": [
+   "RentFlow"
+  ],
+  "land": "Kanada",
+  "problem": "Prüft Mieterhöhungsklauseln gegen gesetzliche Grenzen",
+  "modell": "Kostenlos, Web-Rechner (Annahme)",
+  "beleg": "(schwach) Web-Rechner mit Mietrecht-Übersicht, keine App-Zahlen",
+  "de_anker": "Staffelmiete und Indexmiete §557a und §557b BGB, Klauselprüfung",
+  "de_hinweis": "unbekannt"
+ }
+]

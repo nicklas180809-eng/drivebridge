@@ -1,0 +1,54 @@
+{"name": "Wohnmobil-Gewichtsmanager",
+ "one_liner": "Packliste mit Gewichten, die deutschen Wohnmobilfahrern Restzuladung und geschätzte Achslasten zeigt und vor Überladung und Bußgeld warnt.",
+ "scores": {
+  "problem_severity": {"score": 6, "reasoning": "Überladung hat reale Folgen: laut ADAC (zitiert bei Auto Zeitung) 40 bis rund 1.700 Euro Bußgeld und möglicherweise Untersagung der Weiterfahrt. Ein Leser nennt 3.160 kg nach dem Kauf. Die Häufigkeit ist nicht belegt, weil die promobil-Umfrage keine sichtbaren Prozentwerte liefert. Das Problem tritt vor allem vor Reisen auf, nicht täglich."},
+  "demand_de": {"score": 4, "reasoning": "Die Zielgruppe ist groß (über 1 Mio. registrierte Wohnmobile im April 2025, KBA laut mobiflip), und es gibt mehrere Ratgeber und Rechner. Die Nachfrage nach einer App ist aber nicht belegt: Suchvolumen und Foren-Diskussionen wurden nicht gemessen, die Umfrageergebnisse fehlen."},
+  "competition_gap": {"score": 4, "reasoning": "Es gibt kostenlose Alternativen: LoadMate (laut eigenem Listing mit Zuladung, Achslasten und Motorhome-Modus, nicht geprüft), den MotorhomeFun-Rechner, in DE Rechner und Ratgeber von TÜV Nord, PiNCAMP und promobil sowie CamperManager (iOS, zu wenige Bewertungen). Eine starke deutsche Spezial-App wurde nicht gefunden. ADAC, Hersteller-Apps und Versicherer wurden nicht gezielt geprüft."},
+  "monetization": {"score": 3, "reasoning": "Für einen Gewichtsmanager gibt es keinen Umsatz- oder Preisvergleich. park4night+ kostet 9,99 Euro pro Jahr, löst aber ein anderes Problem und wird für den Wechsel zur Bezahlung kritisiert. Die Grundrechnung ist kostenlos verfügbar, und die Nutzung ist saisonal und anlassbezogen, was gegen ein Abo spricht."},
+  "vibe_codability": {"score": 8, "reasoning": "Packliste, Summenrechnung und Warnschwellen sind einfache Logik. Die Recherche hält ein MVP mit Expo/Supabase in 2 bis 6 Wochen für plausibel (unbelegt). Aufwendiger sind die Gewichtsdatenbank und die Achslastschätzung, die Radstand und Ladepositionen braucht. Die App misst nichts selbst."},
+  "organic_growth": {"score": 4, "reasoning": "SEO rund um Zuladung und Bußgeld ist denkbar, wird aber von promobil, PiNCAMP und TÜV Nord besetzt. Konkrete YouTube-Kanäle oder Facebook-Gruppen wurden nicht gefunden. Ein viraler Mechanismus ist nicht erkennbar."},
+  "regulatory_ease": {"score": 7, "reasoning": "Es ist keine Lizenz oder Zulassung erkennbar. Ein Haftungsrisiko besteht, wenn falsche Eingaben oder Schätzwerte zu Bußgeld oder Unfallteilschuld führen. Disclaimer und rechtliche Prüfung sind nötig, der Umfang ist offen."},
+  "timing": {"score": 5, "reasoning": "Der Bestand hat sich seit 2017 mehr als verdoppelt, und die Neuzulassungen sind laut ungeprüftem Suchauszug im Q1 2026 um 30,1 % gestiegen. Die Richtlinie (EU) 2025/2205 erlaubt bis spätestens November 2028 unter Bedingungen 4,25 t mit Klasse B und schwächt damit den 3,5-t-Haken. Zuladung und Achslasten bleiben relevant. Ein besonderer Anlass gerade jetzt ist nicht belegt."}
+ },
+ "german_competitors": [
+  "CamperManager – iOS, Zuladung nur eine Funktion neben Checklisten und Reisedokumentation, zu wenige Bewertungen; Sprache und Funktionstiefe nicht ermittelt",
+  "LoadMate – iOS/Android, laut Android-Listing kostenlos mit Zuladung, Achslasten und Motorhome-Modus; deutsche Lokalisierung nicht belegt",
+  "TÜV Nord Beladungsrechner – kostenloser Web-Rechner von vertrauenswürdigem Absender",
+  "PiNCAMP und promobil – Ratgeber und Zuladungs-Special mit SEO-Stärke",
+  "Berger CaravoPro – Waage mit App, Hardware-Ergänzung und kein direkter Konkurrent"
+ ],
+ "pricing_hypothesis": "0,83 €/Monat (9,99 €/Jahr) oder alternativ 9,99 € einmalig; Grundrechnung kostenlos, bezahlt für mehrere Reiseprofile, Gewichtsdatenbank, Achslastschätzung und PDF-Dokumentation (nicht validiert)",
+ "revenue_potential": "Grobe Annahme ohne Belege: 3.000 bis 10.000 Downloads nach 12 Monaten, 2 bis 4 % zahlend, also 60 bis 400 Käufer zu 9,99 €. Das ergibt rund 600 bis 4.000 € brutto pro Jahr vor Store-Gebühr und Steuern.",
+ "mvp_scope": [
+  "Fahrzeugprofil mit zulässiger Gesamtmasse (F.1), Achslasten (7.1/7.2) und Leergewicht, mit Erklärung der Felder",
+  "Packliste mit anpassbaren typischen Gewichten, inklusive Wasser, Gas, Kraftstoff und Personen",
+  "Live-Anzeige der Restzuladung mit Ampelwarnung",
+  "Vereinfachte Achslastschätzung nach Stauraumposition, klar als Schätzung gekennzeichnet",
+  "Eintrag eines Wiegeergebnisses (öffentliche Waage) zur Kalibrierung",
+  "Bußgeld-Hinweis für DE, weitere Länder erst nach geprüfter Quellenlage"
+ ],
+ "tech_stack": "Expo (React Native) mit lokaler Speicherung, offline nutzbar; Supabase nur optional für Sync und Gewichtsdatenbank; RevenueCat für In-App-Käufe",
+ "growth_channels": [
+  "SEO-Webrechner und Long-Tail-Seiten je Basisfahrzeug oder Modell zur Zuladung (Suchvolumen nicht gemessen)",
+  "App-Store-Suche nach deutschen Begriffen wie Zuladung und Wohnmobil-Gewicht",
+  "Teilbare PDF-Packliste",
+  "Ansprache von Camper-Foren, YouTube-Kanälen und Facebook-Gruppen (bisher keine konkreten belegt)",
+  "Kooperation mit Betreibern von Waagen oder Wohnmobilvermietern (Hypothese)"
+ ],
+ "kill_risks": [
+  "Kostenlose Rechner und Apps (LoadMate, TÜV Nord, MotorhomeFun) reichen den meisten Nutzern",
+  "Ohne Waage bleiben die Werte Schätzungen, was Nutzen und Vertrauen begrenzt",
+  "Niedrige und unbelegte Zahlungsbereitschaft bei seltener, saisonaler Nutzung",
+  "Haftungsrisiko bei falschen Werten",
+  "Die 4,25-t-Regelung bis 2028 schwächt den 3,5-t-Aufhänger",
+  "Kein belegter organischer Wachstumskanal"
+ ],
+ "open_questions": [
+  "Wie hoch ist das deutsche Suchvolumen für Zuladungsrechner und verwandte Begriffe?",
+  "Ist LoadMate auf Deutsch nutzbar, und was kann es tatsächlich?",
+  "Gibt es Zuladungsfunktionen bei ADAC, Herstellern oder Versicherern?",
+  "Würden Wohnmobilfahrer dafür zahlen, und lieber einmalig oder jährlich?",
+  "Wie genau lässt sich die Achslast ohne Waage schätzen?",
+  "Wie setzt Deutschland die 4,25-t-Regelung um?"
+ ],
+ "confidence": "niedrig"}

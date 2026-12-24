@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Eine Minute Bühne",
+    "vorbild": ["Vocal Image", "Imprie", "Unprompted"],
+    "land": "Estland/USA",
+    "problem": "Wöchentlich eine Sprechaufgabe mit deutschem Anlass (Bahn-Durchsage, Trauzeugenrede, Späti-Verhandlung); Freunde antworten per Link, alte Takes zeigen Fortschritt.",
+    "modell": "Abo 6 €/Monat oder 40 €/Jahr. Wiederkehr: neue Aufgaben aus Wochenlage und Saison, Freund ist dran. Bezahlgrund: Fortschrittsarchiv, Aufgabenpakete, Feedback zu Füllwörtern und Tempo.",
+    "beleg": "Vocal Image: 12 Mio. $ ARR, ca. 50.000 Zahlende (Firmenangabe/Sacra, Aug. 2025); AppGoblin schätzt den App Store weit niedriger (<10k $/Monat)",
+    "url": "https://sacra.com/c/vocal-image",
+    "de_anker": "Trauzeugenrede, Referat, mündliches Abi, Bahn-Durchsage, Stammtisch, Dialekt-Runde",
+    "de_hinweis": "In 2 Suchen keine deutsche App mit Wochenaufgabe + Aufnahme + Freunden gefunden; nah: KonterBUNT (gratis, Parolen), app4speech (Wissen), ClashBack (Prototyp). Vocal Image selbst ist international, deutsche Fassung nicht geprüft. Kein Beweis, dass es nichts gibt."
+  },
+  {
+    "name": "Skizze, was gerade blüht",
+    "vorbild": ["Sketch a Day", "Finch"],
+    "land": "USA",
+    "problem": "Zeichenmotiv der Woche aus DWD-Blühdaten deiner Region; Foto der Skizze füllt ein Jahresrad, Freunde zeichnen dasselbe Motiv.",
+    "modell": "Abo 4 €/Monat oder 30 €/Jahr. Wiederkehr: Natur gibt das Motiv vor, es läuft mit der Blüte ab; Winter braucht Ersatzmotive. Bezahlgrund: schönes Jahresbuch/Poster, Archiv, Mini-Lektionen.",
+    "beleg": "(schwach) Kein Umsatz für eine Zeichen-App dieses Musters gefunden; verwandtes Muster Finch ca. 1 Mio. $/Monat (Drittschätzung Adapty, ohne Jahresangabe)",
+    "url": "https://adapty.io/paywall-library/finch/",
+    "de_anker": "DWD-Phänologie (offene Daten), Hasel, Forsythie, Holunder; Baumblütenfest Werder, Urban-Sketching-Treffen",
+    "de_hinweis": "In 3 Suchen (DE+EN) keine App mit ortsabhängigem Blüh-Motiv gefunden; es gibt Bücher, Druckvorlagen, BUND/NAJU-Naturtagebücher, Sketch a Day (ohne Ortsbezug). Kein Beweis, dass es nichts gibt. Zahlungsbereitschaft ungeprüft."
+  },
+  {
+    "name": "Abschreibheft (ein Satz, Handschrift)",
+    "vorbild": ["Fillsa (필사)", "Dalpil", "Pilsa-Bücher Korea"],
+    "land": "Südkorea",
+    "problem": "Täglich ein Satz (Gedicht, Liedgut gemeinfrei, Mundart) von Hand abschreiben, fotografieren; wöchentliche Heftseite und Vorher-Nachher der eigenen Schrift.",
+    "modell": "Abo 3,50 €/Monat oder 25 €/Jahr. Wiederkehr: Textreihen folgen Jahreszeit und Gedenktagen, Freundin schreibt dieselbe Zeile. Bezahlgrund: Sammlungen, gedrucktes Jahresheft, Schriftvergleich.",
+    "beleg": "(schwach) Verkauf koreanischer Abschreib-Bücher +692,8 % in einem Jahr (Seoulz, zitiert Herald, um 2025); Apps nur 500+ bis 1.000+ Downloads, kein Abo-Umsatz belegt",
+    "url": "https://www.seoulz.com/korea-pilsa-trend/",
+    "de_anker": "Schreibschrift-Debatte, Poesiealbum, Gedicht auswendig, Mundart, Füller",
+    "de_hinweis": "In 2 Suchen kein deutsches Pilsa-Angebot als App gefunden; Handschrift-Übungs-Apps gibt es (Schöne Schrift Lernen & Üben, Writey). Kein Beweis, dass es nichts gibt."
+  },
+  {
+    "name": "Kann ich noch (Lieder-Tagebuch)",
+    "vorbild": ["Modacity"],
+    "land": "USA",
+    "problem": "Jedes Lied, das du spielst oder singst, verwelkt ohne Wiederholung; monatliche Neuaufnahme macht Fortschritt hörbar, Lagerfeuer-Liste zeigt, was sitzt.",
+    "modell": "Abo 4 €/Monat oder 30 €/Jahr. Wiederkehr: Lieder laufen ab, Saisonanlässe (Grillen, Weihnachten, Vorspiel). Bezahlgrund: Klangarchiv über Jahre, teilbarer Damals-Heute-Clip.",
+    "beleg": "(schwach) Modacity 12,99 $/Monat; Umsatz widersprüchlich: LeadIQ 1–10 Mio. $/Jahr (2026), Sensor Tower <5k $/Monat (Juli 2024)",
+    "url": "https://app.sensortower.com/overview/1351617981?country=ES",
+    "de_anker": "Lagerfeuer, Weihnachten bei Oma, Musikschul-Vorspiel, Musikverein, Kirmes",
+    "de_hinweis": "In 2 Suchen keine App mit Repertoire-Status + Aufnahmen auf Deutsch gefunden; nur Teillösungen (Simply Guitar, Hobbyprojekte, Sprachmemos). Modacity deckt Übeprotokoll international ab. Kein Beweis, dass es nichts gibt."
+  },
+  {
+    "name": "Unser Figurenbuch (Tanzkurs-Paare)",
+    "vorbild": ["DanceMe", "DanceLog", "Steezy"],
+    "land": "USA",
+    "problem": "Nach jeder Kursstunde filmt das Paar seine Figur; gemeinsames Buch plant die Küchen-Tanzprobe im passenden Tempo bis Abiball oder Hochzeit.",
+    "modell": "Abo 4 €/Monat oder 30 €/Jahr pro Paar. Wiederkehr: wöchentliche Kursstunde, Countdown zum Ball, Partner ist dran. Bezahlgrund: Videoarchiv, Probenplan, Erinnerungsfilm.",
+    "beleg": "(schwach) Kein Umsatz oder Zahlendenzahl gefunden; nur Preisangabe Steezy 19,99 $/Monat (Listicle 2026)",
+    "url": "https://freeappsforme.com/apps-to-learn-k-pop-dance/",
+    "de_anker": "Tanzschule im Abschlussjahr, Abiball, Hochzeitstanz, Discofox auf Dorffest und Fasching",
+    "de_hinweis": "Konkurrenz vorhanden: Das Tanzbuch (Figurennotizen + BPM), DanceMe, DanceLog (Salsa); dazu Discofox-Videokurse. Freier Raum höchstens beim Paar-/Anlass-Dreh, eher eng."
+  }
+]

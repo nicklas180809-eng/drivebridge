@@ -1,0 +1,164 @@
+[
+ {
+  "name": "Saal-Zauberer",
+  "vorbild": [
+   "Mentalist/Zauberer live",
+   "Hottrix Panda QR"
+  ],
+  "land": "DE",
+  "problem": "Gastgeber wird Mentalist: Handys aller Gäste liefern vorbereitete Gedankenlese-Tricks, Finale leuchtet synchron im Saal. Regieanweisungen geheim aufs Gastgeber-Handy.",
+  "modell": "Einmalkauf 29 € pro Feier; Extra-Akte (Geburtstag, Hochzeit, Silvester) 9 €",
+  "beleg": "Zauberer Hochzeit 590-1.490 €, Geburtstag 490-1.490 € (listando/sommer-jan, Anbieterangaben 2026); mehrere Buchungsportale belegen Verbreitung",
+  "url": "https://www.listando.com/de-de/zauberer/zauberer-kosten",
+  "de_anker": "Runde Geburtstage, Silvester, Weihnachten: Onkel zaubert plötzlich",
+  "de_hinweis": "2 Suchen: keine deutsche Web-App für Gäste-Handys gefunden, nur Online-/Zoom-Shows und Zauberer-Apps (Obsidian) für Profis. EN: Hottrix-Effekte, keine komplette Show.",
+  "quelle": "01_privat",
+  "id": "saal-zauberer"
+ },
+ {
+  "name": "Kachelbild: Alle malen das Jubelpaar",
+  "vorbild": [
+   "Live-Hochzeitsmalerei",
+   "Gäste-Mitmach-Leinwand (Graffiti Coach)"
+  ],
+  "land": "DE",
+  "problem": "Jeder Gast malt blind eine Kachel per Handy; um Mitternacht setzt der Beamer daraus das Porträt zusammen. Druckdatei als Erinnerung.",
+  "modell": "Einmalkauf 39 € pro Feier; Leinwand-/Posterdruck als Aufpreis",
+  "beleg": "Live-Hochzeitsmalerei ca. 1.050-3.250 € (bvents); Gäste-Mitmach-Leinwand ab 500 € (graffiticoachworld, Stuttgart); viele Anbieter",
+  "url": "https://bvents.de/live-painting",
+  "de_anker": "Hochzeit, 50. Geburtstag, Vereinsjubiläum (Vereinswappen, Kirchturm, Maibaum)",
+  "de_hinweis": "DE+EN-Suchen: nur Foto-Mosaike und Gästefoto-Alben (Knipsfest, everlense u. a.), kein gemeinsames Kachel-Malen gefunden.",
+  "quelle": "01_privat",
+  "id": "kachelbild-alle-malen-das-jubelpaar"
+ },
+ {
+  "name": "Saal-Hörspiel: Kutschfahrt 2.0",
+  "vorbild": [
+   "Kutscherspiel / Mitmach-Sketch",
+   "Drei Nüsse für Hermann (Live-Hörspiel)"
+  ],
+  "land": "DE",
+  "problem": "Eigene Gästenamen und Anekdoten werden zum Live-Hörspiel: jedes Handy zeigt Einsatz, Satz oder Geräuschknopf, Erzähler läuft über Boxen, Aufnahme bleibt.",
+  "modell": "Einmalkauf 25-35 € pro Stück/Anlass; Aufnahme inklusive",
+  "beleg": "Gedruckter Geburtstags-Sketch 32 € (theaterkomoedien.de); Improtheater privat ab 300-400 € (Improsprotten Kiel), Portale 350-2.500 €",
+  "url": "https://www.theaterkomoedien.de/produkt/sketch-fuer-einen-maennlichen-geburtstag/",
+  "de_anker": "Kutscherspiel kennt jede Hochzeit; Dorffest-Dialekt, Polterabend, Weihnachten",
+  "de_hinweis": "DE+EN-Suchen: keine App mit Rollen auf Gästehandys gefunden. 3KäseHoch (DKH-Verlag) macht Live-Hörspiele für Theatergruppen auf einem Gerät; Sketch-PDFs viele.",
+  "quelle": "01_privat",
+  "id": "saal-horspiel-kutschfahrt-2-0"
+ },
+ {
+  "name": "Dorfderby: Gäste als Rennpferde",
+  "vorbild": [
+   "Pferdederby-Verleih",
+   "Track Night"
+  ],
+  "land": "DE",
+  "problem": "Gäste werden mit Name und Foto zu Pferden, Freunde setzen Spielgeld, Handy-Anfeuern beschleunigt, Kommentator ruft Insider. Keine echten Einsätze.",
+  "modell": "Einmalkauf 29-49 € pro Abend nach Gästezahl",
+  "beleg": "Pferderennen-Verleih ca. 250-950 € zzgl. Lieferung/Personal (spass-events, EVS, Spassmacher, MSE); viele Verleiher DE/CH",
+  "url": "https://www.spass-events.de/produkt/pferde-derby-mieten/",
+  "de_anker": "Vereinsfest, Karneval, Dorffest, Silvester; Kirmes-Pferderennen",
+  "de_hinweis": "DE: QuizXpress hat Pferderennen als Quiz-Modul (Profi-Software), sonst Trinkspiele. EN: Track Night (QR, ca. 1 £/Person) und GitHub-Projekte; Konkurrenz vorhanden, Vorsprung nur deutsch/Gäste als Pferde.",
+  "quelle": "01_privat",
+  "id": "dorfderby-gaste-als-rennpferde"
+ },
+ {
+  "name": "Taschenorchester: Der Saal spielt Ständchen",
+  "vorbild": [
+   "Trommelworkshop/Mitmach-Konzert",
+   "Human Orchestra (GitHub)"
+  ],
+  "land": "DE",
+  "problem": "Jedes Handy wird ein Instrument; das Geburtstagskind dirigiert, nach fünf Minuten Probe spielt der Saal ein Ständchen, Ton über die Anlage.",
+  "modell": "Einmalkauf 29 € pro Feier; Liedpakete 5 € (nur gemeinfreie/eigene Musik)",
+  "beleg": "Trommelworkshop 135-850 € (trommelworkshop-sauerland.de); Business Drums AT 400-3.500 €. Belegt Mitmach-Musik, nicht speziell private Feiern (schwach)",
+  "url": "https://trommelworkshop-sauerland.de/preise/",
+  "de_anker": "Runde Geburtstage, Familientreffen, Musikverein, Kirmeskapelle",
+  "de_hinweis": "DE-Suche: keine Web-App gefunden. EN: nur Prototypen (Human Orchestra, Pocket Orchestra), Boomwhackers Online für Schulen. Risiko: Latenz, Bluetooth.",
+  "quelle": "01_privat",
+  "id": "taschenorchester-der-saal-spielt-standchen",
+  "auch_gefunden_von": [
+   "02_gruppen"
+  ]
+ },
+ {
+  "name": "Mitternachts-Extrablatt",
+  "vorbild": [
+   "Hochzeitszeitung-Druckdienste (Hochzeit-Extrablatt)"
+  ],
+  "land": "DE",
+  "problem": "Gäste liefern während der Feier per Handy Schlagzeilen, Zeugenaussagen, Fotos; um Mitternacht erscheint die Boulevard-Sonderausgabe auf Beamer und Drucker.",
+  "modell": "Einmalkauf 39 € pro Feier; Nachdruck per Druckpartner gegen Aufpreis",
+  "beleg": "Gedruckte Hochzeitszeitung: 15,50 € Einzelstück, 3,29 €/Stück bei 25 Expl. à 8 Seiten (hochzeit-extrablatt.de, Eigenangabe); Hochzeitszeitung ist etablierter Brauch (Preis eher niedrig, schwach)",
+  "url": "https://hochzeit-extrablatt.de/hochzeitszeitung.html",
+  "de_anker": "Hochzeitszeitung und Abizeitung sind deutsche Bräuche; Lokalblatt-Sprache",
+  "de_hinweis": "DE+EN-Suchen: kein Live-Extrablatt aus Gästeeingaben gefunden; aber Druckvorlagen-Anbieter und viele QR-Gästebücher (Eventoly u. a.) sind nah dran.",
+  "quelle": "01_privat",
+  "id": "mitternachts-extrablatt"
+ },
+ {
+  "name": "Kritzel-Derby",
+  "vorbild": [
+   "Pferde-Derby-Mietmodul",
+   "Race Night Kits (race-night.com)"
+  ],
+  "land": "DE/UK/USA",
+  "problem": "Jeder kritzelt am Handy sein eigenes Renntier; alle rennen live auf der Leinwand, Teams feuern per Tippen an. Ohne Wetten, ohne Geld.",
+  "modell": "Einmalig 39/79/129 € je Abend (30/80/150 Gäste). (b) Wiederkehr: Jahresfeier, Pokal und Siegertier bleiben (schwach). (c) Kauf: ein Zehntel der Verleihmiete, Firmenlogo, Urkunden.",
+  "beleg": "Pferderennen-Modul in DE: ab 720 € (spass-events.de), ab 800 € netto (crypton-event.de), 995 € inkl. Betreuung (herzbluttigerevents.de); mehrere Verleiher. Race-Night-Kits 79-199 $.",
+  "url": "https://www.spass-events.de/produkt/pferde-derby-mieten/",
+  "de_anker": "Kirmes-Pferderennen, Schützenfest, Kommentator mit Dorf- und Abteilungssprüchen",
+  "de_hinweis": "2 Suchen DE/EN: kein deutscher Anbieter mit gemalten Figuren gefunden. AVMS hat QR-Rennspiel für Messen; race-night.com/HOST Events (EN) ohne Handy-Gäste bzw. per Zoom. Nicht abschliessend geprüft.",
+  "quelle": "02_gruppen",
+  "id": "kritzel-derby"
+ },
+ {
+  "name": "Handy-Lichtermeer",
+  "vorbild": [
+   "LED-Funkarmbänder-Verleih",
+   "Luma Crowd",
+   "Wave2.club"
+  ],
+  "land": "DE/international",
+  "problem": "Ein QR-Code macht alle Handys zur Choreo: Farbwellen, Teamduelle, Wörter quer durch den Saal. DJ steuert, mit fertigen deutschen Party-Momenten.",
+  "modell": "Einmalig 29-99 € je Abend nach Gästezahl. (b) Wiederkehr: DJs und Vereine nutzen es je Fest, Choreo-Pakete. (c) Kauf: Wow-Moment statt ab 3-4 € je Armband, Logo-Effekt.",
+  "beleg": "LED-Armbänder DE: ab ca. 3 € p. P. (eventportal.de), ab 3,90 € netto (BraceLED), ab 4 € netto plus Basisstation (wirkung.wristlink).",
+  "url": "https://www.eventportal.de/eventmodule/led-funkarmbaender/",
+  "de_anker": "Abiball, Kirmeszelt, Fankurven-Choreo, Stadtfest, Jugendherbergs-Disco",
+  "de_hinweis": "Kein deutscher Anbieter gefunden. EN: Luma Crowd, Wave2 (ab 99 $), Lightr, Open Source crowd-light-show, SyncLight-App. Reale Konkurrenz; Synchronität im Saal-WLAN ist Risiko.",
+  "quelle": "02_gruppen",
+  "id": "handy-lichtermeer"
+ },
+ {
+  "name": "Wandbild aus allen",
+  "vorbild": [
+   "Team-Mosaik-Painting-Events",
+   "Snapbar Live Photo Mosaic"
+  ],
+  "land": "DE/USA",
+  "problem": "Jeder malt blind eine Kachel am Handy; am Ende enthüllt die Leinwand das geheime Gesamtmotiv (Chef, Vereinswappen, Kirchturm) als Poster.",
+  "modell": "Einmalig 49-149 € je Anlass, Posterdruck extra. (b) Wiederkehr: jährliches Bild für Flur oder Vereinsheim. (c) Kauf: Erinnerungsstück und Gruppe, jeder findet seine Kachel.",
+  "beleg": "Team-Mosaik in DE: ab 39 € p. P. netto (slf-events.de), Teampainting ab 69-97 € p. P. (gruppenausflug.com), mydays ab 189 € p. P.; viele Anbieter.",
+  "url": "https://www.slf-events.de/angebote/team-mosaik-das-grosse-ganze-im-blick-kreatives-teambuilding-mit-bleibendem-eindruck/",
+  "de_anker": "Vereinsheim, Abschlussklasse, Betriebsjubiläum, Dorfjubiläum",
+  "de_hinweis": "2 Suchen: digital nur Foto-Mosaike (Snapbar, MosaicLive, MosaicPulse; EN), die als Foto-Album-Muster gelten. Gezeichnete Kacheln nicht gefunden; deutsche Foto-Mosaik-Anbieter nicht gezielt geprüft.",
+  "quelle": "02_gruppen",
+  "id": "wandbild-aus-allen"
+ },
+ {
+  "name": "Alle zeichnen alle",
+  "vorbild": [
+   "Schnellzeichner zum Mieten"
+  ],
+  "land": "DE",
+  "problem": "Jeder bekommt heimlich einen Gast zugelost und zeichnet ihn in 60 Sekunden; die Galerie auf der Leinwand wird Stück für Stück enthüllt.",
+  "modell": "Einmalig 25-59 € je Abend. (b) Wiederkehr: neue Stile und Aufgaben je Feier (schwach). (c) Kauf: jeder nimmt sein Porträt mit, Druckheft der Galerie.",
+  "beleg": "Schnellzeichner DE: 199-249 € pro Stunde, Pauschalen 370 € (2 h) bzw. ab 399 € (mietmeile.de, rentinorio.de); Angebote in vielen Städten.",
+  "url": "https://www.mietmeile.de/kuenstler/schnellzeichner-mieten",
+  "de_anker": "Weihnachtsfeier, Azubi-Kennenlernen, Erstsemester, Klassenfahrt",
+  "de_hinweis": "Nur 1 Suche (Suchlimit): digitale Version nicht widerlegt (schwach). Nahe Muster: Gartic Phone, KI-Karikatur-Walls (eventclicks.de, SmileSketch). Vor Bau prüfen.",
+  "quelle": "02_gruppen",
+  "id": "alle-zeichnen-alle"
+ }
+]

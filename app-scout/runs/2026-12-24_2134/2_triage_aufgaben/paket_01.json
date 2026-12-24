@@ -1,0 +1,247 @@
+[
+ {
+  "id": "ki-lied-als-geschenk",
+  "name": "KI-Lied als Geschenk",
+  "vorbild": [
+   "Wishsong",
+   "SongFor"
+  ],
+  "land": "USA",
+  "problem": "Personalisiertes Lied aus Geschichte und Namen als Geschenk für Geburtstag, Hochzeit, Jubiläum",
+  "modell": "Einzellied ca. 29 $ (SongFor), Abo ab 39 $/Monat für 3 Lieder",
+  "beleg": "Wishsong nur ca. 103 $ Gesamtumsatz laut TrustMRR (schwach); 'custom song' ca. 1.600 Suchen/Monat USA, Quartal +88% (Viberate, 2026) (schwach)",
+  "de_anker": "Geburtstag, Hochzeit, Jubiläum; runde Geburtstage",
+  "de_hinweis": "unbekannt (keine DE-Suche durchgeführt)"
+ },
+ {
+  "id": "whatsapp-chat-als-buch",
+  "name": "WhatsApp-Chat als Buch",
+  "vorbild": [
+   "Zapptales",
+   "My Forever Books"
+  ],
+  "land": "UK/USA",
+  "problem": "Chatverlauf von Freunden oder Partner als gedrucktes Buch zum Jahrestag oder Abschied",
+  "modell": "Gedrucktes Softcover/Hardcover (DIN A5), Preis im Quelltext nicht gefunden",
+  "beleg": "Gründer My Forever Books ca. 4.000 $/Monat laut Goodreads-Autorenblog (Sekundärquelle, schwach); Zapptales 250k Kunden (Eigenangabe)",
+  "de_anker": "Jahrestag, Abschied, Freundschaftsbuch; Chats von Verstorbenen als Erinnerung (ohne Lebensbuch-Fokus)",
+  "de_hinweis": "unbekannt (keine DE-Suche durchgeführt)"
+ },
+ {
+  "id": "gruppen-videogruss-zum-geburtstag",
+  "name": "Gruppen-Videogruß zum Geburtstag",
+  "vorbild": [
+   "VidDay",
+   "Tribute"
+  ],
+  "land": "USA",
+  "problem": "Freunde und Familie senden per Link kurze Videos, die zu einem Geburtstagsvideo zusammengeschnitten werden",
+  "modell": "Einmalkauf pro Video, Preis nicht gefunden",
+  "beleg": "VidDay: 8 Mio. Nutzer in 180 Ländern (Eigenangabe, schwach); Tribute: 15–30 Clips pro Gruppenvideo (Eigenangabe, schwach)",
+  "de_anker": "Geburtstag, runde Geburtstage, Abschied von Kollegen",
+  "de_hinweis": "unbekannt (keine DE-Suche durchgeführt)"
+ },
+ {
+  "id": "krimi-dinner-spiel-mit-eigenen",
+  "name": "Krimi-Dinner-Spiel mit eigenen Freunden",
+  "vorbild": [
+   "Mysteria",
+   "Whodunnit",
+   "Murdered by Midnight"
+  ],
+  "land": "USA/UK",
+  "problem": "Eigene Krimi-Geschichte mit Freunden-Namen als Spiel für Party oder JGA",
+  "modell": "Freie Basis-App mit Zusatzpaketen 3,99 $ (Mysteria) bzw. Einzelkrimi 8,99 $ (Whodunnit)",
+  "beleg": "Keine Umsatzzahlen gefunden, nur Store-Listings und Preise (schwach)",
+  "de_anker": "JGA, Geburtstag, Polterabend",
+  "de_hinweis": "unbekannt (keine DE-Suche durchgeführt)"
+ },
+ {
+  "id": "schnitzeljagd-im-eigenen-ort",
+  "name": "Schnitzeljagd im eigenen Ort",
+  "vorbild": [
+   "Scavlandia",
+   "Questovery",
+   "Huntzz (Orange, CA)"
+  ],
+  "land": "USA/UK",
+  "problem": "Eigene Rätsel-Route durch die eigene Stadt mit GPS-Stationen für Geburtstag oder Junggesellenabschied",
+  "modell": "Stadt-Hunt als In-App-Kauf 7,99 $ (Scavlandia); Abo/Lizenz nicht gefunden",
+  "beleg": "Keine Umsatzzahlen; Stadt-Projekte (Glasgow, Orange CA) genannt, ohne Zahlen (schwach)",
+  "de_anker": "Stadtfest, Geburtstag, JGA; Orts- und Vereinsbezug",
+  "de_hinweis": "unbekannt (keine DE-Suche durchgeführt)"
+ },
+ {
+  "id": "audio-gastebuch-per-telefon",
+  "name": "Audio-Gästebuch per Telefon",
+  "vorbild": [
+   "Dial Moments",
+   "Guestbook Go",
+   "Mariage Audio"
+  ],
+  "land": "USA",
+  "problem": "Gäste sprechen per Telefonnummer Wünsche ein, die zu einem fertigen Audio-Gästebuch werden",
+  "modell": "Einmal-Käufe 24,99 $ (bis 100 Gäste) bzw. 49,99 $ (unbegrenzt); Jahrespässe 59,99–299 $",
+  "beleg": "Keine Umsatzzahlen; Preise aus Drittanbieter-Profil (schwach)",
+  "de_anker": "Hochzeit, Polterabend, Geburtstag (Gästebuch-Tradition)",
+  "de_hinweis": "unbekannt (keine DE-Suche durchgeführt)"
+ },
+ {
+  "id": "abibuch-abizeitung-mit-schul-fotos",
+  "name": "Abibuch/Abizeitung mit Schul-Fotos",
+  "vorbild": [
+   "Picaboo Yearbooks",
+   "TreeRing",
+   "FC Yearbooks"
+  ],
+  "land": "USA",
+  "problem": "Jahrbuch der Abschlussklasse mit Fotos und Texten, Bestellung über Eltern-Shop",
+  "modell": "Print-Bestellung über Schul-Storefront, Preis pro Buch nicht gefunden; Schule erhält Anteile",
+  "beleg": "Picaboo: 413.000+ $ für Schulen 2025 (Eigenangabe, schwach); Markt eher schulgebunden",
+  "de_anker": "Abi, Einschulung, Abschlussklasse",
+  "de_hinweis": "unbekannt (keine DE-Suche durchgeführt)"
+ },
+ {
+  "id": "geburtstagszeitung-im-originaldesign",
+  "name": "Geburtstagszeitung im Originaldesign",
+  "vorbild": [
+   "Historic Newspapers",
+   "Wonderbly",
+   "Uncommon Goods"
+  ],
+  "land": "USA/UK",
+  "problem": "Zeitung mit dem eigenen Geburtsdatum als Originalausgabe oder personalisiertes Buch",
+  "modell": "Originalzeitung ab 39,99 $, personalisiertes Buch ab 74,99–99,99 $ (Historic Newspapers)",
+  "beleg": "Keine Umsatzzahlen; ein Sharper-Image-Produkt als ausverkauft gelistet (schwach)",
+  "de_anker": "Runde Geburtstage, Rente, Geburtsjahr-Bezug",
+  "de_hinweis": "unbekannt (keine DE-Suche durchgeführt)"
+ },
+ {
+  "id": "erinnerungsbox-fur-haustier",
+  "name": "Erinnerungsbox für Haustier",
+  "vorbild": [
+   "Etsy-Shops (Holz-Gedenkkasten)",
+   "Pearhead Pet Memory Box"
+  ],
+  "land": "USA",
+  "problem": "Personalisierte Box mit Gravur, Fotos und Halsband als Andenken an ein verstorbenes Haustier",
+  "modell": "Holz-Box ca. 50 $ (Etsy), Pearhead ca. 34,99 $ (Chewy); Fertigung 5–14 Tage",
+  "beleg": "Ein einzelner Etsy-Shop laut FindNiche-Schätzung 22.217 $ Gesamtumsatz (Drittanbieter, schwach)",
+  "de_anker": "Haustier-Gedenken; Tierarzt-/Tierfriedhof-Bezug",
+  "de_hinweis": "unbekannt (keine DE-Suche durchgeführt)"
+ },
+ {
+  "id": "reisetagebuch-buch-aus-reisedaten",
+  "name": "Reisetagebuch-Buch aus Reisedaten",
+  "vorbild": [
+   "Polarsteps (Travel Book)"
+  ],
+  "land": "Niederlande",
+  "problem": "Reisen automatisch als gedrucktes Buch festhalten, ohne Gestaltungsaufwand",
+  "modell": "Buch-Bestellung nach der Reise, Preis je Buch (nicht ermittelt)",
+  "beleg": "Gedruckte Travel Books sind laut Peecho-Fallstudie der größte Umsatzanteil; keine Zahl (schwach)",
+  "de_anker": "keiner gefunden (schwach)",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "laufstrecke-als-strava-poster",
+  "name": "Laufstrecke als Strava-Poster",
+  "vorbild": [
+   "PathPosters",
+   "routeart",
+   "Active Maps"
+  ],
+  "land": "unbekannt",
+  "problem": "Lauf- oder Radstrecke aus Strava als gedrucktes Poster zum Verschenken",
+  "modell": "Einzelposter per Bestellung (Preis nicht ermittelt)",
+  "beleg": "Mehrere Route-Art-Apps in den Stores, keine Umsatz- oder Kundenzahlen; Active Maps hat 3 Follower auf Product Hunt (schwach)",
+  "de_anker": "keiner gefunden, Laufveranstaltungen wären Anlass (schwach)",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "gute-nacht-geschichte-mit-elternstimme",
+  "name": "Gute-Nacht-Geschichte mit Elternstimme",
+  "vorbild": [
+   "Fabler Rhymes Voiced by Parent",
+   "Bond By Voice",
+   "Snugroo"
+  ],
+  "land": "USA",
+  "problem": "Geschichten mit der eigenen Stimme für das Kind, ohne selbst vorlesen zu müssen",
+  "modell": "Abo oder Einmalkauf (Preise nicht ermittelt)",
+  "beleg": "Rund 18 App-Store-Listings mit Stimmklon-Funktion; keine Umsatzzahlen (schwach). Kein physisches Hörfigur-Produkt gefunden",
+  "de_anker": "Gute-Nacht-Ritual, Sprache Deutsch (kein konkreter Anlass)",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "kinderzeichnung-als-pluschtier",
+  "name": "Kinderzeichnung als Plüschtier",
+  "vorbild": [
+   "Budsies",
+   "Crayola Imaginables",
+   "Child's Own"
+  ],
+  "land": "USA",
+  "problem": "Kinderzeichnung wird als individuelles Kuscheltier gefertigt",
+  "modell": "Einzelanfertigung, Crayola 2016 um 89–118 $ je Plüschtier",
+  "beleg": "Presseberichte zu Budsies (ABC7); Crayola-Preise aus 2016, aktueller Status unklar; keine Umsatzzahlen (schwach)",
+  "de_anker": "Kinderzeichnung, Geburtstag oder Einschulung (kein spezifischer Anlass belegt)",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "familienrezepte-als-gedrucktes-kochbuch",
+  "name": "Familienrezepte als gedrucktes Kochbuch",
+  "vorbild": [
+   "ReciScan",
+   "Vinst"
+  ],
+  "land": "unbekannt",
+  "problem": "Familienrezepte sammeln und als gedrucktes Kochbuch bestellen",
+  "modell": "App-Abo plus Druck-Bestellung (Preise nicht ermittelt)",
+  "beleg": "ReciScan laut AppGoblin um 10k $ Monatsumsatz (Schätzung, schwach); Vinst als Print-Service (Presse)",
+  "de_anker": "Familienfeiern, Weihnachten, Omas Rezepte (kein Anlass belegt)",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "alte-vhs-kassetten-per-ki",
+  "name": "Alte VHS-Kassetten per KI beleben",
+  "vorbild": [
+   "VideoProc Converter AI",
+   "Picsart Video Restore"
+  ],
+  "land": "unbekannt",
+  "problem": "Alte Familienvideos auf VHS hochskalieren und bereinigen",
+  "modell": "Einmallizenz bzw. Online-Tool; Dienstleister 15–40 $ je Kassette (Preisbenchmark)",
+  "beleg": "Keine Umsatzzahlen; Preisbenchmark klassischer Dienstleister (Legacybox, iMemories) aus Ratgeber (schwach)",
+  "de_anker": "Familienarchiv, Geburtstags-Videos (kein Anlass belegt)",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "gedenkseite-mit-erinnerungsbuch",
+  "name": "Gedenkseite mit Erinnerungsbuch",
+  "vorbild": [
+   "QuickMemorial",
+   "Ever Loved"
+  ],
+  "land": "USA",
+  "problem": "Erinnerungen an Verstorbene sammeln und als Seite oder Buch bewahren",
+  "modell": "Einmalzahlung je Gedenkseite, Lizenz für Bestatter; Ever Loved über Trauerbedarf-Handel",
+  "beleg": "QuickMemorial TrustMRR: 53 $ Gesamtumsatz, Daten veraltet; Ever Loved Querfinanzierung über Handel (schwach)",
+  "de_anker": "Trauerfall, Bestattung (Bestatter als Vertriebsweg)",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "panini-sticker-album-fur-vereinsmannschaft",
+  "name": "Panini-Sticker-Album für Vereinsmannschaft",
+  "vorbild": [
+   "Panini",
+   "Figuritas"
+  ],
+  "land": "Italien/UK",
+  "problem": "Eigenes Sticker-Album mit Fotos der Vereinsmannschaft als Sammelalbum",
+  "modell": "Album plus Sticker-Packs; Figuritas-Abo 1,99 $/Monat (App)",
+  "beleg": "Panini-Umsatz fiel laut City AM nach Verlust der Premier-League-Lizenz (schwach); keine Zahlen zu individuellen Vereinsalben",
+  "de_anker": "Kinderfußball, Verein, Mannschaftsfoto",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ }
+]

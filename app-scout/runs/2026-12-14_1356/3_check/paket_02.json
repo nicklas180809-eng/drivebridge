@@ -1,0 +1,66 @@
+[
+ {
+  "id": "pflegegrad-antrag-begleiter",
+  "de_konkurrenz": [
+   "edith.care (kostenlos, Antragsweiterleitung auf Website)",
+   "DAK Pflege-App (nur DAK-Versicherte)",
+   "ich pflege (Basisversion kostenlos)",
+   "Pflegeberatung der Krankenkassen (kostenloser Anspruch nach Antragstellung)"
+  ],
+  "de_konkurrenz_staerke": 3,
+  "beleg_bestaetigt": "nein",
+  "nachfrage_signal": 2,
+  "luecke": "Keine; kostenlose Kassenberatung und mehrere kostenlose Apps vorhanden",
+  "urteil": "stop",
+  "grund": "Gratis Kassenberatung und kostenlose Apps decken den Bedarf ab",
+  "quellen": [
+   "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegegrad-beantragen-so-gehts-13413",
+   "https://apps.apple.com/de/app/ich-pflege/id1634026149",
+   "https://apps.apple.com/de/app/dak-pflege-app/id6503693968",
+   "https://apps.apple.com/de/app/edithcare/id94a70dda",
+   "https://www.aerzteblatt.de/archiv/edithcare-hilfe-bei-der-organisation-von-pflege-94a70dda-9ec8-40c1-94fc-0e62fd8843f1"
+  ]
+ },
+ {
+  "id": "kautionsfristen-tracker-mit-ruckforderung",
+  "de_konkurrenz": [
+   "Berliner Mieterverein Musterschreiben Kautionsrückzahlung (kostenlos)",
+   "Kautionskasse Vorlage Rückzahlung (kostenlos, mit Produktwerbung)",
+   "LTO Muster Rückforderung Mietkaution (kostenlos)",
+   "Keine deutsche Kautions-App gefunden"
+  ],
+  "de_konkurrenz_staerke": 2,
+  "beleg_bestaetigt": "nein",
+  "nachfrage_signal": 1,
+  "luecke": "Kein deutsches App-Angebot mit Fristenerinnerung und Rückforderungsschreiben nach §551 BGB",
+  "urteil": "weiter",
+  "grund": "Nur kostenlose PDF/Word-Vorlagen, keine App mit Fristen-Tracking gefunden",
+  "quellen": [
+   "https://www.berliner-mieterverein.de/musterschreiben/kaution-rueckzahlung-der-kaution-vom-vermieter-fordern",
+   "https://www.kautionskasse.de/_documents/Vorlage-Rueckzahlung-Mietkaution.pdf",
+   "https://www.lto.de/juristen/muster-dokumente/miet-und-weg-recht/rueckforderung-der-mietkaution",
+   "https://www.immowelt.de/ratgeber/news/umzug-solange-musst-du-auf-deine-mietkaution-warten"
+  ]
+ },
+ {
+  "id": "mangelanzeige-generator-mit-fotos",
+  "de_konkurrenz": [
+   "Mieterverein-Musterbriefe Mängelanzeige (kostenlos, u. a. Berlin, Hamburg, München)",
+   "Immowelt und Fachanwalt.de Word-Vorlagen (kostenlos)",
+   "Wohn-Manko (2014, laut Hinweis nicht mehr in App-Stores auffindbar)"
+  ],
+  "de_konkurrenz_staerke": 2,
+  "beleg_bestaetigt": "nein",
+  "nachfrage_signal": 1,
+  "luecke": "Keine aktuelle DE-App für datierte Mängelanzeige mit Fotos und Fristsetzung an Vermieter",
+  "urteil": "weiter",
+  "grund": "Kostenlose Vorlagen dominieren, keine aktuelle App gefunden",
+  "quellen": [
+   "https://www.berliner-mieterverein.de/musterschreiben/maengelanzeige-mit-fristsetzung-erklaerung-der-vorbehaltszahlung",
+   "https://www.immowelt.de/ratgeber/mieten/maengelanzeige",
+   "https://www.fachanwalt.de/magazin/mietrecht/maengelanzeige",
+   "https://www.baulinks.de/webplugin/2014/1928.php4",
+   "https://bmgev.de/mietrecht/musterbriefe/maengel-maengelanzeige"
+  ]
+ }
+]

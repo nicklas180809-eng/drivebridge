@@ -1,0 +1,35 @@
+[
+ {
+  "id": "ummeldungs-checkliste-fur-alle-stellen",
+  "de_konkurrenz": ["Kommunale Online-Ummeldung (kostenlos, keine App)", "wg-gesucht Umzugs-Checkliste (kostenlos, nur Webseite)"],
+  "de_konkurrenz_staerke": 2,
+  "beleg_bestaetigt": "teilweise",
+  "nachfrage_signal": 1,
+  "luecke": "Keine App bündelt Ummeldung und Adressänderung bei Bank, Versicherung, Rentenversicherung und Finanzamt.",
+  "urteil": "weiter",
+  "grund": "Gratis-Checklisten existieren, aber kein Tool; Vorbild nur US-Markt.",
+  "quellen": ["https://wohnglueck.de/artikel/richtig-ummelden-checkliste-35462", "https://www.wg-gesucht.de/service/umzug-und-wohnen/umzug-neue-anschrift-bekanntgeben-checkliste-and-wichtige-stellen", "https://www.heidelberg.de/-/Lebenslagen/checkliste-zum-umzug/leb5001434", "https://apps.apple.com/us/app/mymove/id6702028344", "https://updater.com/download"]
+ },
+ {
+  "id": "hauskauf-kfw-antrag-vor-vertrag",
+  "de_konkurrenz": ["KfW-Infoseiten und Checklisten (kostenlos, keine App)", "Check24 Checkliste Hauskauf 2026 (kostenlos, Baufinanzierer-Werbung)"],
+  "de_konkurrenz_staerke": 2,
+  "beleg_bestaetigt": "nein",
+  "nachfrage_signal": 0,
+  "luecke": "Keine Checkliste verbindet KfW-Antrag, Vertragsreihenfolge und Grunderwerbsteuer je Bundesland.",
+  "urteil": "weiter",
+  "grund": "Keine App gefunden, nur verstreute KfW-PDFs; kein Vorbild, kein Nachfragesignal.",
+  "quellen": ["https://www.kfw.de/inlandsfoerderung/Privatpersonen/Neubau/F%C3%B6rderprodukte/Klimafreundlicher-Neubau-Wohngeb%C3%A4ude-(297-298)/", "https://www.kfw.de/partner/KfW-Partnerportal/Multiplikatoren/F%C3%B6rderprodukte/Wohngeb%C3%A4ude-Kredit-%28261%29/index.jsp", "https://static.baufinanzierung.check24.de/downloads/Checkliste-Hauskauf_2026.pdf"]
+ },
+ {
+  "id": "auslandstier-import-checkliste",
+  "de_konkurrenz": ["EU Your Europe Heimtier-Reisen (kostenlos, Behörde)", "ADAC Einreisebestimmungen Tiere (kostenlos, nur Webseite)"],
+  "de_konkurrenz_staerke": 3,
+  "beleg_bestaetigt": "teilweise",
+  "nachfrage_signal": 0,
+  "luecke": "Keine erkennbare Lücke: EU- und Behördeninfos zu Titer und Einreise sind gratis.",
+  "urteil": "stop",
+  "grund": "Gratis EU- und ADAC-Infos decken Titer-Regeln ab; BringFido ist Reise-App.",
+  "quellen": ["https://europa.eu/youreurope/citizens/travel/carry/animal-plant/index_de.htm", "https://www.adac.de/reise-freizeit/ratgeber/reisetipps/einreisebestimmung-tiere/", "https://apps.apple.com/de/app/bringfido/id682820712"]
+ }
+]

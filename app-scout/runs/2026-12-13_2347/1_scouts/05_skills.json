@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Schnelllesen-Trainer (RSVP)",
+    "original_apps": ["RSVP Reader - Speed Reading App", "The Read Time (Chrome-Erweiterung)"],
+    "origin_markets": ["USA/international (App Store, Chrome Web Store)"],
+    "problem": "Lesetempo steigern und Texte schneller erfassen, z. B. für Studium und Beruf.",
+    "target_group": "Studierende, Berufstätige und Vielleser, Gen Z und Millennials",
+    "business_model": "Freemium mit Abo: Pro Monatlich 4,99 USD, Jahres 39,99 USD, Lifetime 119 USD (RSVP Reader, laut TrustMRR-Listing)",
+    "traction_evidence": "RSVP Reader: laut TrustMRR-Listing ca. 445 USD MRR, ca. 5.009 USD Gesamtumsatz, 90 bis 118 aktive Abos (Snapshot unklar datiert). The Read Time: ca. 7,2k USD MRR, ca. 57k USD Gesamtumsatz, 28 aktive Abos (TrustMRR, Snapshot unklar datiert). Die Zahlen widersprechen sich teilweise, daher nur grobe Indikatoren.",
+    "why_not_in_de": "Nicht vollständig geprüft. In der Suche fand sich keine deutschsprachige RSVP-Speed-Reading-App mit starker Verbreitung. Vorhanden sind aber Reading Trainer (HeKu IT, kostenlos mit In-App-Käufen) und Spreeder (in der DE-App-Store-Liste), sowie ein Stiftung-Warentest-Vergleich von 2015 (veraltet). Die Lokalisierung der Hauptkandidaten ist unklar. Die Lücke ist also eher klein und muss vor dem Bau geprüft werden.",
+    "tiktok_angle": "Vorher-Nachher-Lesegeschwindigkeit: Buchseite oder Schulbuchkapitel wird in 60 Sekunden per RSVP-Blitztext gelesen, danach Verständnisquiz mit Ergebnis. Format: Screen-Recording mit Timer-Overlay und Hook wie Ich lese 3x schneller als vorher.",
+    "sources": [
+      "https://trustmrr.com/startup/rsvp-reader-speed-reading-app",
+      "https://trustmrr.com/startup/the-read-time-llc",
+      "https://apps.apple.com/hk/app/reading-trainer/id416814366",
+      "https://apps.apple.com/de/app/id1556368352",
+      "https://www.test.de/Lesetrainings-im-Test-Wie-Sie-zum-Schnellleser-werden-4817442-4819452/"
+    ]
+  },
+  {
+    "name": "KI-Dating-Profil-Coach",
+    "original_apps": ["ELO AI: Dating App Optimizer", "RizzGPT (Your AI Dating Coach)"],
+    "origin_markets": ["USA/international"],
+    "problem": "Dating-Profil und erste Nachrichten verbessern, damit mehr Matches entstehen.",
+    "target_group": "Singles 18 bis 35, Dating-App-Nutzer (Tinder, Hinge, Bumble)",
+    "business_model": "Abo oder Einmalzahlung mit KI-Feedback zu Fotos, Bio und Chat-Antworten (Details auf den Listings nicht vollständig sichtbar)",
+    "traction_evidence": "ELO AI (TrustMRR, Stand April 2026): verifizierter Monatsumsatz ca. 100 USD (Jan), 917 USD (Feb), 871 USD (Mär), 800 USD (Apr 2026); Gesamtumsatz 3.803 USD. RizzGPT: TrustMRR-Seite ohne sichtbare Umsatzzahlen. Eine Drittquelle schätzt einen KI-Flirtassistenten auf 190.000 USD/Monat (2024, unverifiziert).",
+    "why_not_in_de": "Nicht geprüft. Die Suche lieferte nur englischsprachige Listings. Es ist nicht geklärt, ob eine deutschsprachige KI-Dating-Coach-App mit Fokus auf deutsche Sprache und Dating-Kultur existiert. Die Lücke muss vor dem Bau gesondert geprüft werden.",
+    "tiktok_angle": "Vorher-Nachher-Profil: Gleiches Foto, zwei Bios, KI bewertet beide, dann Matchrate-Vergleich. Hook: Mein Dating-Profil wurde von einer KI zerlegt.",
+    "sources": [
+      "https://trustmrr.com/startup/elo-ai-dating-app-optimizer.md",
+      "https://trustmrr.com/startup/rizzgpt?metric=mrr"
+    ]
+  },
+  {
+    "name": "Visuelles Micro-Learning (Wissen in Bildkarten)",
+    "original_apps": ["Imprint: Visual Micro Learning", "Headway (Vergleich)"],
+    "origin_markets": ["USA/Europa (App Store, Google Play)"],
+    "problem": "Wissen in kurzen, visuellen Lerneinheiten täglich aufnehmen, ohne langes Lesen.",
+    "target_group": "Gen Z und Millennials, die Wissen oder Skills nebenbei lernen wollen",
+    "business_model": "Abo plus Werbung (Appgoblin: Umsatzaufteilung IAP 47 %, Werbung 53 %)",
+    "traction_evidence": "Appgoblin (Stand unklar datiert): geschätzt über 10.000 USD monatlicher Umsatz, ca. 75.400 monatlich aktive Nutzer, ca. 2,5 Mio. Installationen, rückläufiger Install-Trend. Keine verifizierte MRR-Zahl gefunden. Eine Marktseite schätzt Imprint, Headway und Bookey zusammen auf 300.000 bis 2 Mio. USD MRR (Methodik unklar).",
+    "why_not_in_de": "Grenzfall, eher verwerfen. Imprint ist englischsprachig und nicht auf deutsche Inhalte zugeschnitten. Blinkist stammt aus Berlin und deckt deutsche Sachbuch-Zusammenfassungen ab. Das ist eine starke deutsche Alternative für den Kernfall Sachbuchwissen. Die Lücke ist nur bei rein visuellen Themen-Lernkarten (nicht Bücher) gegeben. Blinkist-Abdeckung aus Erfahrung, nicht per Suche belegt.",
+    "tiktok_angle": "Lernen in 30 Sekunden: Ein Thema wird in drei Bildkarten erklärt, Ende mit Quiz-Frage in den Kommentaren. Format: Carousel-artige Vertikalvideos mit Serientitel.",
+    "sources": [
+      "https://appgoblin.info/apps/1482780647",
+      "https://screensdesign.com/apps/imprint-learn-visually/",
+      "https://myapptemplates.pages.dev/app-ideas/micro-lesson-player"
+    ]
+  },
+  {
+    "name": "Schach-Lern-Coach",
+    "original_apps": ["Chess It Up", "Svetlana Chess School", "Chess: Learn & Play Puzzles (Duolingo-Stil)"],
+    "origin_markets": ["USA/international (iOS)"],
+    "problem": "Schach strukturiert und spielerisch lernen, ohne Vereinsbesuch.",
+    "target_group": "Anfänger und Hobbyspieler 16 bis 40, Gen Z",
+    "business_model": "Abo, teils mit Lifetime-Option (Details je App unterschiedlich)",
+    "traction_evidence": "Chess It Up (TrustMRR): ca. 80 USD MRR, 25 aktive Abos, Monatsumsatz-Peak 136 USD im Mai 2026, 30-Tage-Trend negativ. Svetlana: ca. 35 USD MRR, 15 Abos, 30-Tage-Wachstum ca. 192 %, Verkaufspreis 4.500 USD. Chess: Learn & Play Puzzles: 168 USD MRR laut Gründer. Die Umsätze sind klein.",
+    "why_not_in_de": "Nicht geprüft. Chess.com und Chessable sind international und auf Deutsch lokalisiert, daher ist die Lücke bei Lern-Coaches mit deutschem Fokus fraglich. Deutschsprachige Schach-Lernangebote wurden nicht gesucht.",
+    "tiktok_angle": "Schach-Partie mit Mini-Lektion: Eröffnungsfalle in 30 Sekunden erklärt, Viewer raten den nächsten Zug. Format: Brett-Screen-Recording mit Fragen-Overlay.",
+    "sources": [
+      "https://trustmrr.com/startup/chess-it-up",
+      "https://trustmrr.com/startup/svetlana",
+      "https://trustmrr.com/startup/ajedrez-learn-chess"
+    ]
+  },
+  {
+    "name": "Tipp-Trainer (Zehnfingersystem)",
+    "original_apps": ["TypeLab"],
+    "origin_markets": ["USA/international"],
+    "problem": "Tippen schnell und fehlerfrei lernen, besonders für Schule und Büro.",
+    "target_group": "Schüler, Studierende, Berufseinsteiger",
+    "business_model": "Gemischt: TrustMRR-Listing nennt kostenloses Modell (Details unklar)",
+    "traction_evidence": "TypeLab (TrustMRR): widersprüchliche Snapshots, einmal 74k USD MRR und einmal 13k USD MRR mit 309k USD Gesamtumsatz, dazu nur 1 aktives Abo. Die Zahlen gehören vermutlich nicht sicher zu dieser App. Beleg daher unsicher.",
+    "why_not_in_de": "Nicht geprüft. Deutschsprachige Tipp-Trainer existieren vermutlich, wurden aber nicht gesucht. Die Lokalisierung der Haupt-Apps ist unklar.",
+    "tiktok_angle": "Speed-Challenge: Tippe diesen Satz schneller als ich, Overlay mit WPM und Fehlerquote. Format: Bildschirmaufnahme mit Countdown.",
+    "sources": [
+      "https://trustmrr.com/startup/typelab",
+      "https://trustmrr.com/startup/typelab?metric=mrr"
+    ]
+  },
+  {
+    "name": "Rhetorik-Coach (KI-Sprechtraining)",
+    "original_apps": ["Orai - Improve Public Speaking"],
+    "origin_markets": ["USA/international (App Store)"],
+    "problem": "Öffentlich sprechen und Präsentieren mit KI-Feedback zu Füllwörtern, Tempo und Ausdruck üben.",
+    "target_group": "Studierende, Berufseinsteiger, Menschen mit Redeangst",
+    "business_model": "Abo: Monatlich 12,99 USD, Jährlich 49,99 USD, Lifetime 99,99 USD (US-App-Store)",
+    "traction_evidence": "Verifizierte Umsatzzahlen nicht gefunden. Beleg: Ranking Platz 19 von 25 in der Kategorie AI Speech Coaching (Drittverzeichnis, Datum unklar). Ältere App-Store-Analyse: 562 Bewertungen mit 4,56 Sternen (Stand Ende 2025). Yoodli ist kein Konsumenten-Beleg (Enterprise-Fokus, 300 Mio. USD Bewertung).",
+    "why_not_in_de": "Nicht geprüft. Orai ist englischsprachig, ein deutschsprachiger KI-Rhetorik-Coach wurde nicht gesucht. Die Lücke ist unbelegt.",
+    "tiktok_angle": "Vorher-Nachher-Rede: Gleicher Text, erster Versuch mit Füllwörtern, zweiter mit KI-Feedback. Format: Selbstaufnahme mit Einblendung der Füllwort-Zähler.",
+    "sources": [
+      "https://apps.apple.com/app/id1203178170",
+      "https://appgoblin.info/apps/1203178170"
+    ]
+  }
+]

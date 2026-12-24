@@ -1,0 +1,93 @@
+[
+ {
+  "id": "nebenkostenabrechnung-fur-privatvermieter",
+  "name": "Nebenkostenabrechnung für Privatvermieter",
+  "vorbild": [
+   "WISO Vermieter 365"
+  ],
+  "land": "DE",
+  "problem": "Jährliche Nebenkostenabrechnung für Privatvermieter erstellen",
+  "modell": "Jahresabo, verlängert sich laut Anbieter automatisch um 365 Tage",
+  "beleg": "Einzelne Beschwerde (mydealz): Programmfehler bei Mietvertragserstellung, Support über Monate ohne Antwort, Abo lief aus (schwach, 1 Stimme). Gegenstimme: Nutzer seit 2004 zufrieden. Keine Store-Bewertungszahl gefunden (schwach)",
+  "de_anker": "Betriebskostenabrechnung nach Betriebskostenverordnung und Mietrecht, Umlageschlüssel, Abrechnungsfrist",
+  "de_hinweis": "hellohousing gilt in einem Test bei der Nebenkostenabrechnung als stark; vermietet.de und weitere Programme in Vergleichen. Alternativen vorhanden, Idee nur mit Vorbehalt"
+ },
+ {
+  "id": "einstellungstest-trainer-polizei-bundeswehr",
+  "name": "Einstellungstest-Trainer Polizei/Bundeswehr (Abo)",
+  "vorbild": [
+   "Plakos Prüfungstrainer"
+  ],
+  "land": "DE",
+  "problem": "Einstellungstests Polizei, Bundeswehr, Zoll, Öffentlicher Dienst: Abo-Pflicht für volle Nutzung",
+  "modell": "Abo 29 €/Monat, 49 €/3 Monate, 149 €/Jahr (App-Store-Listing); Einzelkauf Polizei 7,99 €",
+  "beleg": "Preise laut App-Store-Listing; Store-Bewertung und -Anzahl nicht gefunden; keine konkreten Beschwerden gefunden (schwach)",
+  "de_anker": "Eignungstests der DE-Behörden und Bundeswehr mit behördenspezifischen Aufgaben",
+  "de_hinweis": "TestHelden: Einmalzahlung (Polizei-Paket 69 € laut Anbieter, Trustpilot 4,6 nur Eigenangabe); Konkurrenz also vorhanden, Triage prüfen"
+ },
+ {
+  "id": "heilpraktiker-psychotherapie-prufungs-abo",
+  "name": "Heilpraktiker Psychotherapie Prüfungs-Abo",
+  "vorbild": [
+   "HPP – Heilpraktiker für Psych. (HPP Cleverle)"
+  ],
+  "land": "unklar (Store-Listing US)",
+  "problem": "Heilpraktiker-Psychotherapie-Prüfung: Üben nur per Abo",
+  "modell": "Monatsabo 40,99 $ bzw. 3-Monats-Abo 109,99 $ (App-Store-Listing, USD)",
+  "beleg": "Preise laut App-Store-Listing; keine Bewertung und keine Beschwerden gefunden (schwach)",
+  "de_anker": "Heilpraktiker-Überprüfung für Psychotherapie ist eine DE-Prüfung beim Gesundheitsamt",
+  "de_hinweis": "Heilpraktiker Psychotherapie (Freemium, Einzelprüfungen 0,99 $, alle 17,99 $ laut Listing); Ikreawi 2.0 kostenlos mit In-App-Käufen"
+ },
+ {
+  "id": "tms-trainer-app-mit-premium",
+  "name": "TMS-Trainer-App mit Premium-Abo",
+  "vorbild": [
+   "TMS HERO"
+  ],
+  "land": "DE",
+  "problem": "TMS-Medizinertest-Vorbereitung: Premium-Zugang nur kostenpflichtig, Kurse insgesamt teuer",
+  "modell": "Freemium, Premium 19,99 $ (App-Store-Listing)",
+  "beleg": "Preis laut App-Store-Listing; keine Nutzerbewertungen gefunden; DocCheck-Artikel nennt TMS-Vorbereitungskurse allgemein zu teuer (Preis-Leistung), App nicht genannt (schwach)",
+  "de_anker": "TMS ist DE-Zulassungstest für Medizinstudium mit Hochschul-Auswahlverfahren",
+  "de_hinweis": "TestHelden Produktbox (einmal zahlen, kein Abo, laut Anbieter); Numerus Clausus App ($6,99, zu wenig Bewertungen)"
+ },
+ {
+  "id": "bautagebuch-fur-private-bauherren",
+  "name": "Bautagebuch für private Bauherren",
+  "vorbild": [
+   "iNeo - Bautagebuch Bauberichte"
+  ],
+  "land": "DE",
+  "problem": "Bautagebuch-Apps sind auf Bauleitung zugeschnitten, Bauherren zahlen Abo",
+  "modell": "Abo 8,99 €/Monat bzw. 84,99 €/Jahr (laut App-Store-Seite)",
+  "beleg": "(schwach) Abo-Preise belegt; keine Store-Bewertungszahl und keine konkreten Beschwerden gefunden",
+  "de_anker": "Bautagebuch-Pflicht liegt laut ImmoScout24-Ratgeber bei Bauleitung/Architekt, nicht beim Bauherrn; Bauherr dokumentiert freiwillig (Mängel, Handwerkerstunden)",
+  "de_hinweis": "pro-Report, Bautagebuch Mobile, Baumemo; einige Anbieter nennen Bauherren als kostenlos (Herstellerangabe, nicht geprüft)"
+ },
+ {
+  "id": "haushaltsbuch-mit-bankanbindung-und-abo",
+  "name": "Haushaltsbuch mit Bankanbindung und Abo-Statistik",
+  "vorbild": [
+   "Finanzguru"
+  ],
+  "land": "DE",
+  "problem": "Monatsübersicht, Kontostandprognose und Budgets nur im kostenpflichtigen Plus-Paket",
+  "modell": "Abo 0,99 €/Woche (ca. 51 €/Jahr, laut Reisetopia-Guide)",
+  "beleg": "(schwach) Trustpilot ca. 3,9 bei knapp 400 Bewertungen, davon 17 % 1-Stern (Stand Okt. 2026, laut Reisetopia-Guide); Paywall-Kritik aus Testseite",
+  "de_anker": "Deutsche Banken-Anbindung und Kontoführung über Bankzugang; Rechts-/Zulassungsfragen bei Bankdaten ungeklärt (nicht geprüft)",
+  "de_hinweis": "Outbank, Budget Flow, Zenmoney (Abo bzw. Einmalkauf), finanzblick von Buhl (Herstellerangabe: kostenlos); Bankanbindung ist hier die Hürde, nicht das Haushaltsbuch selbst"
+ },
+ {
+  "id": "telefon-mailbox-app-mit-visual",
+  "name": "Telefon-Mailbox-App mit Visual Voicemail",
+  "vorbild": [
+   "Telekom Visual Voicemail (App)"
+  ],
+  "land": "DE",
+  "problem": "Telekom stellt Visual-Voicemail-App ein; Ersatz wird als unvollständig bewertet",
+  "modell": "unbekannt (vermutlich kostenlos, Netzbetreiber-Dienst)",
+  "beleg": "Einstellung 2026 laut GIGA; iPhone-App bis Ende 2026 nutzbar, Android laut Bericht bis dahin verfügbar; Artikel bewertet Alternative als unvollständig; keine Nutzerzahl und keine Bewertungsdaten gefunden (schwach)",
+  "de_anker": "Anbindung an die Telekom-Mailbox (Netzbetreiber-Dienst, nur für Telekom-Kunden nutzbar)",
+  "de_hinweis": "unbekannt; Telekom-eigene Mailbox-Funktionen als Ersatz laut Bericht unvollständig (schwach). Machbarkeit fraglich, da Carrier-Zugang nötig ist"
+ }
+]

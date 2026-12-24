@@ -1,0 +1,83 @@
+{
+  "name": "umgangsplaner",
+  "one_liner": "Der faire Umgangsplaner für getrennte Eltern: gemeinsamer Kalender, Kostenteilung mit Belegen und sachlicher, zeitgestempelter Nachrichtenverlauf als PDF – der zweite Elternteil nutzt kostenlos mit.",
+  "scores": {
+    "problem_severity": {
+      "score": 7,
+      "reasoning": "Sehr großer, akuter Schmerz: 2024/2025 je ca. 65.000-67.000 Scheidungen mit minderjährigen Kindern (ca. 110.000-115.000 betroffene Minderjährige/Jahr, Destatis), plus nicht verheiratete Eltern. Nur ein Teil hat echten Streit über Umgang; Wechselmodell nur 4-12 %. Belegte Umgangsverfahren-Zahl nur aus Interessenverband (ca. 148.600 Umgang/Sorge, ungeprüft). Problem plausibel gravierend, aber konkrete Streitquote in DE nicht belegt."
+    },
+    "demand_de": {
+      "score": 3,
+      "reasoning": "Es gibt keinen DE-Beleg für gezielte Nachfrage: keine Foren-/Reddit-/Facebook-Treffer, keine Suchvolumina, keine Nutzerrezensionen zur staatlichen App. Einziger Nachfrageindikator ist ca. 31.300 Android-Installationen der kostenlosen App Getrennt-Gemeinsam (indirekt) und die US-Größe von OFW (>1 Mio. Nutzer Eigenangabe, Drittschätzung nur ca. 196.000 MAU). Lücke, kein Gegenbeleg, aber ohne Evidenz vorsichtig bewertet."
+    },
+    "competition_gap": {
+      "score": 4,
+      "reasoning": "Kein deutscher kommerzieller Anbieter mit Kostenteilung/gerichtsfesten Protokollen gefunden, OFW/AppClose nicht lokalisiert. Aber: Getrennt-Gemeinsam (kostenlos, staatlich, seit 2020, Kalender+Chat+Dokumente+Änderungsverlauf), WeParent (10,99 EUR Familienabo, DE-Store), Custody Calendar, BeNice, Keep in Touch. Basisbedarf ist kostenlos abgedeckt; Lücke nur bei Zusatznutzen. Kanzleisoftware und Großanbieter nicht geprüft."
+    },
+    "monetization": {
+      "score": 5,
+      "reasoning": "Leidensdruck hoch, Vergleich Mediation ca. 160 EUR/h, Anwalt 100-300 EUR/h macht 5-8 EUR/Monat klein; US-Vorbilder 6-25 USD/Monat belegen Abo-Zahlungsbereitschaft, WeParent DE 10,99 EUR/Monat. Dagegen: kostenlose staatliche App senkt Preisanker, Zahlungsbereitschaft in DE nicht geprüft, beide Elternteile müssen mitmachen, Abo-Frust bei AppClose. Wiederkehrend, aber churn-anfällig (Nutzung endet, wenn Konflikt endet)."
+    },
+    "vibe_codability": {
+      "score": 7,
+      "reasoning": "Kern (Kalender, Nachrichten mit Zeitstempel, PDF-Export, Ausgaben mit Belegupload, Einladungslink) mit Expo/Next.js + Supabase + Stripe in 2-4 Wochen machbar; 2 Wochen für solide Version knapp. Größtes Risiko ist Datenschutz (Verschlüsselung, Löschkonzept, AVV), nicht Code. Tonfilter per LLM später. Einschätzung ohne externen Beleg."
+    },
+    "organic_growth": {
+      "score": 4,
+      "reasoning": "Einladungslink an den zweiten Elternteil ist ein eingebauter Viralkanal (Einschätzung), aber nur 1:1 und im Konflikt, kein breites Weiterempfehlen. SEO (Umgangsplan Vorlage, Wechselmodell Kalender) nicht mit Volumen geprüft, starke Ratgeber-Konkurrenz (Kanzleien, STARK, finanztip) und kostenlose Musterdokumente. Community-Reichweiten nicht belegt. Familienanwälte/Mediatoren als Empfehler plausibel, aber Vertrieb mühsam ohne Budget."
+    },
+    "regulatory_ease": {
+      "score": 4,
+      "reasoning": "Kinder- und Konfliktdaten, ggf. Gesundheitsdaten (Art. 9 DSGVO, Einwilligung nötig), AVV/Verschlüsselung/Löschkonzept erforderlich. RDG-Abgrenzung einzelfallabhängig, darf keine Rechtsberatung oder Gerichtsverwertbarkeit versprechen. Gerichtliche Anerkennung von Protokollen in DE nicht geprüft. Beherrschbar, aber deutlich über Standard-App."
+    },
+    "timing": {
+      "score": 5,
+      "reasoning": "Kein belegter Trigger oder Zeitfenster: Scheidungszahlen stabil (ca. 130.000/Jahr), OFW startet 2026 in Frankreich (internationale Expansion könnte DE näherrücken), BestInterest bietet freien Basisplan, Staat fördert Familienmediation eher als Apps. KI-Tonfilter ist neu, aber kein belegter DE-Nachfrageschub."
+    }
+  },
+  "german_competitors": [
+    "Getrennt - Gemeinsam (Bayern/Monks) – kostenlos, staatlich gefördert (ca. 119.000 EUR laut Sekundärquelle), Kalender, Chat, Dokumente, seit 2020, ca. 31.300 Android-Installs; stärkster Gegner im Basissegment, Bewertungen unbekannt",
+    "WeParent (SupportPay/FamTerra) – in DE-Store, Familienabo 10,99 EUR/Monat, erster Elternteil zahlt; Funktionsumfang für DE nicht geprüft",
+    "Custody Calendar / BeNice / coParenter – schwache DE-Präsenz, meist englisch, Kalender/Elternplan",
+    "Keep in Touch (Uni Antwerpen) – kostenlos, Belgien, laut BR auch für DE-Publikum berichtet",
+    "STARK-Familie.info (BMFSFJ) – kostenlos, nur Info/Training/Mustervereinbarung, kein Tool",
+    "OurFamilyWizard / AppClose / TalkingParents – US, nicht lokalisiert; OFW expandiert (Frankreich 2026), DE-Eintritt möglich"
+  ],
+  "pricing_hypothesis": "Freemium: Kalender kostenlos; Premium (PDF-Protokolle, Kostenteilung mit Belegen) 5,99 EUR/Monat bzw. ca. 49 EUR/Jahr pro zahlendem Elternteil, zweiter Elternteil kostenlos (Modell wie WeParent); B2B Kanzlei/Mediator 29-59 EUR/Monat (unbelegte Einschätzung).",
+  "revenue_potential": "Sehr unsicher, 12 Monate: ca. 100-400 zahlende Eltern x ca. 5 EUR/Monat = 500-2.000 EUR MRR, plus 0-10 Kanzleien/Mediatoren x 40 EUR = 0-400 EUR. Herleitung: ca. 65.000 Trennungsfamilien/Jahr, Annahme 0,5-1 % Zielreichweite ohne Budget und ca. 10-20 % Zahlkonversion; keine Daten zu Konversion oder DE-Zahlungsbereitschaft. Realistisch eher unteres Ende wegen kostenloser Staats-App.",
+  "mvp_scope": [
+    "Gemeinsamer Umgangskalender (Residenz- und Wechselmodell, Ferien, Änderungsanfragen mit Verlauf)",
+    "Nachrichten mit Zeitstempel, unveränderbar, PDF-Export",
+    "Ausgabenerfassung mit Belegupload und Kostenteilung",
+    "Einladung des zweiten Elternteils per Link (kostenlose Mitnutzung)",
+    "Stripe-Abo für Premium (PDF-Protokolle, Kostenbelege)",
+    "Datenschutz-Basis: Einwilligung, Verschlüsselung, Löschfunktion"
+  ],
+  "tech_stack": "Expo (React Native) oder Next.js PWA, Supabase (Auth, Postgres, Storage, EU-Region), Stripe, PDF-Generierung serverseitig, später LLM-API für Tonfilter; EU-Hosting wegen DSGVO.",
+  "growth_channels": [
+    "Einladungslink an den zweiten Elternteil (eingebauter Loop)",
+    "SEO-Landingpages und kostenlose Vorlagen: Umgangsplan Vorlage, Umgangskalender, Wechselmodell Kalender",
+    "Kooperation mit Familienanwälten und Mediatoren (Empfehlung bei Erstberatung)",
+    "Beiträge in Trennungs- und Alleinerziehenden-Communities (Facebook-Gruppen, Foren) ohne Werbebudget",
+    "Verbände für Alleinerziehende/Väter (VAMV, Väteraufbruch) als Multiplikatoren"
+  ],
+  "kill_risks": [
+    "Kostenlose, staatlich empfohlene App Getrennt-Gemeinsam deckt Basisbedarf ab und drückt die Zahlungsbereitschaft",
+    "Keine belegte DE-Nachfrage (keine Suchvolumina, keine Forendaten)",
+    "Netzwerkeffekt: beide Eltern müssen mitmachen, im Konflikt schwer erreichbar",
+    "Datenschutz bei Kinder- und Konfliktdaten (Art. 9, AVV, Haftung bei Leak)",
+    "RDG-Grauzone und unklare Anerkennung der Protokolle vor DE-Familiengerichten",
+    "Churn: Nutzungsdauer endet mit Beilegung des Konflikts",
+    "Vertrauen: Solo-Gründer ohne Marke bei hochsensiblem Thema; OFW-Eintritt in DE möglich"
+  ],
+  "open_questions": [
+    "Wie viele deutsche Eltern suchen nach Umgangsplan/Umgangskalender (Suchvolumen)?",
+    "Wie wird Getrennt-Gemeinsam bewertet und genutzt, welche Schwächen nennen Nutzer?",
+    "Sind deutsche Eltern bereit, 5-8 EUR/Monat zu zahlen (10-20 Interviews)?",
+    "Akzeptieren Familiengerichte exportierte App-Protokolle als Beleg?",
+    "Wollen Familienanwälte/Mediatoren so ein Tool empfehlen oder bezahlen?",
+    "Welche DSGVO-Auflagen konkret (Art. 9, Kinderdaten, AVV)?",
+    "Bieten Kanzleisoftware oder OFW bald Vergleichbares in DE?"
+  ],
+  "confidence": "niedrig"
+}

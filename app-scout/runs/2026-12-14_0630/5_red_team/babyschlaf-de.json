@@ -1,0 +1,52 @@
+{"name": "babyschlaf-de",
+ "verdict": "pivot",
+ "strongest_counterargument": "Die Lücke 'Huckleberry auf Deutsch' gibt es praktisch nicht mehr: Napper (DE-Store laut Suchauszug ca. 11.700–13.400 Bewertungen, 4,6–4,9 Sterne) und Happy Baby von der VC-finanzierten Berliner Aumio GmbH (ca. 1.457 Bewertungen, 4,5 Sterne, von Apple als 'Apps We Love' gefeatured) bieten auf Deutsch genau den MVP (Tracking, Wachfenster, täglicher Schlafplan). Ein Solo-Gründer ohne Werbebudget bringt mit einer weiteren gleichartigen App in einem schrumpfenden Markt (654.000 Geburten, kurze Nutzungsdauer) keinen Grund zum Wechsel mit.",
+ "verified_claims": [
+  "Huckleberry hat laut Suchauszügen weiterhin nur Englisch als Store-Sprache (US/LU/FR/JP), eine deutsche Oberfläche ist nicht belegt (ungeprüft, apps.apple.com war gesperrt). Die Sprachlücke bei Huckleberry selbst besteht formal, ist aber durch andere Apps geschlossen.",
+  "Napper ist auf Deutsch im DE-Store mit sehr vielen Bewertungen (ca. 11.700–13.400, Suchauszug, ungeprüft), Nutzer loben die Genauigkeit der Vorhersagen und kritisieren den Preis (Jahresabo bis ca. 129,99 $)",
+  "Happy Baby: Schlaf & Sprünge (Aumio GmbH, Berlin) ist auf Deutsch, 4,5 Sterne bei ca. 1.457 DE-Bewertungen, Abo ca. 14,99 €/Monat, DreamTimer erstellt täglich Schlafplan (Suchauszug, ungeprüft)",
+  "Zahlungsbereitschaft für menschliches Schlafcoaching ist hoch (z. B. Starterpaket 450 € bei einer Berliner Schlafberaterin), Coaches betreiben eigene Instagram-Kanäle",
+  "Kritik der Fachleute an Schlaf-Tracking-Apps (Heidelberg24/Echo24) ist real und wird von der Scorecard korrekt als Risiko geführt"
+ ],
+ "refuted_claims": [
+  "SleepyAI als etablierter direkter Konkurrent: Laut Store-Auszug Version 1.0 vom Juni 2026 mit 0 Bewertungen, also kaum Marktmacht; die Scorecard überschätzt diesen Konkurrenten, unterschätzt aber Happy Baby und Napper",
+  "Implizite Annahme, die DE-Konkurrenz sei klein oder nischig: Napper hat im DE-Store eine Bewertungszahl, die eher auf sechsstellige DE-Downloads hindeutet, und Happy Baby hat VC-Geld (3 Mio. € Seed 2022) und Apple-Featuring",
+  "Revenue-Benchmark 'Napper ca. 300.000 $ bei 60.000 Downloads' ist mit über 11.000 DE-Bewertungen allein kaum vereinbar; die Adapty-Zahl ist wahrscheinlich veraltet oder zu niedrig und taugt nicht als Obergrenze"
+ ],
+ "overlooked_competitors": [
+  "Oje, ich wachse! – deutsche Baby-App mit ca. 37.858 Bewertungen (4,6), besetzt Entwicklungssprünge und Elternaufmerksamkeit",
+  "SNUGL – Baby Tracker Tagebuch, neuer Eintrag im DE-Store (2025/26)",
+  "Baby Sleep Doctors – im DE-Store als 'digitaler Schlafcoach, evidenzbasiert'",
+  "Lullaai Baby Sleep Trainer, Kulala, Sleepy App – weitere Schlaf-Apps in EU-Stores",
+  "Schlafberaterinnen mit eigener Instagram-Reichweite und Kursen (z. B. Childsleep/Katharina Schmidt mit Podcast, Kingababy, Julia Beroleit), die das Vertrauen der Zielgruppe bereits besitzen",
+  "Krankenkassen-Ratgeber (z. B. Mobil Krankenkasse zu Schlaf- und Wachzeiten) und Rossmann-Babywelt liefern die Wachfenster-Inhalte kostenlos"
+ ],
+ "score_adjustments": [
+  "competition_gap: 3 -> 2, weil Happy Baby (VC-finanziert, deutsch, Apple-Featuring) und Napper (über 11.000 DE-Bewertungen) den MVP vollständig abdecken",
+  "organic_growth: 5 -> 4, weil die deutschen Schlafcoach-Accounts die Reichweite schon besitzen und eine weitere App ohne Alleinstellung keinen Hook für virale Inhalte hat",
+  "demand_de: 5 -> 6, weil die Bewertungszahlen von Napper und Oje, ich wachse! echte Nachfrage nach Baby-Apps in DE belegen (Nachfrage ja, Lücke nein)",
+  "monetization: 5 -> 4, weil Napper und Happy Baby den Premium-Preis bereits setzen und ein Neuling nur über den Preis konkurrieren könnte"
+ ],
+ "pivot_suggestion": "Erst Reichweite, dann App: ein deutscher TikTok/Instagram-Kanal 'Wachfenster-Rechner' plus kostenloser Web-Rechner (Alter eingeben, nächstes Schlaffenster sehen, Partner-Link teilen), monetarisiert über ein Einmalprodukt (z. B. 19–29 € Schlafplan-PDF oder 14-Tage-Programm nach Alter) oder Affiliate. Engere Alternative mit echter Lücke: 'Schlaf rund um die Kita-Eingewöhnung bzw. für Väter/Partner im Schichtdienst', also eine Zielgruppe, die Napper und Happy Baby nicht explizit ansprechen. Eine native App kommt erst bei über 5.000 Followern und belegten Verkäufen.",
+ "first_validation_step": "7 Tage: Am Tag 1 einen kostenlosen Wachfenster-Rechner als Landingpage bauen (Carrd oder eine Seite mit Vibe-Code) mit E-Mail-Feld und einem Fake-Door-Button 'Persönlicher Schlafplan, 19 €, vorbestellen'. Tag 2–7: täglich 2 TikToks/Reels (z. B. 'Wachfenster mit 4 Monaten – darum schläft dein Baby nicht'), dazu 5 Posts in Eltern-Facebook-Gruppen und r/Eltern. Erfolg: über 300 Rechner-Nutzungen, über 50 E-Mails und mindestens 5 Klicks auf den Kaufen-Button, sonst kill.",
+ "sources": [
+  "https://apps.apple.com/us/app/huckleberry-baby-child/id1169136078",
+  "https://apps.apple.com/lu/app/id1169136078?l=en-gb",
+  "https://apps.apple.com/de/app/napper-schlafplan-ger%C3%A4usche/id1491340863",
+  "https://www.techradar.com/computing/websites-apps/napper",
+  "https://uk.trustpilot.com/review/napper.app",
+  "https://apps.apple.com/DE/app/id6450744756",
+  "https://apps.apple.com/ee/ipad/story/id1843367445",
+  "https://apps.apple.com/de/app/oje-ich-wachse/id529815782",
+  "https://apps.apple.com/de/app/snugl/id6755032017",
+  "https://www.startbase.de/news/aumio-sammelt-drei-millionen-euro-ein/",
+  "https://partechpartners.com/news/aumio-raises-3m-to-become-the-disney-for-mental-health",
+  "https://www.coddykit.com/de/apps/sleepyai",
+  "https://appshunter.io/ios/app/sleepyai-baby-sleep-coach/id6761265059",
+  "https://apps.apple.com/DE/app/id1616824897",
+  "https://apps.apple.com/de/app/baby-sleep-doctors/id6752562656?l=en-GB",
+  "https://www.tagesspiegel.de/erste-hilfe-fur-elterliche-nerven-die-gute-nacht-fee-8715109.html",
+  "https://www.podcast.de/episode/691024084/babyschlaf-was-die-wissenschaft-sagt-und-was-eltern-wirklich-hilft-mit-schlafberaterin-katharina-schmidt",
+  "https://mobil-krankenkasse.de/Familienwelt/Elternalltag/schlaf-und-wachzeiten-bei-babys.html",
+  "https://www.rossmann.de/de/guides-inspiration/babywelt/alltag-mit-baby/schlafberatung"
+ ]}

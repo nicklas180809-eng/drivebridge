@@ -1,0 +1,214 @@
+[
+ {
+  "name": "Oma-Kommentar für Fotos",
+  "vorbild": [
+   "RoastedAI",
+   "SnapRoast"
+  ],
+  "land": "USA",
+  "problem": "Foto von Späti, Bahnsteig oder Kleingarten bekommt Kommentar in Oma- oder Hausmeister-Stimme zum Teilen",
+  "modell": "Abo 3 €/Monat, Pakete mit Stimmen",
+  "beleg": "SnapRoast 1K+ Downloads, RoastedAI 50+ (Google Play Store-Listings, schwach)",
+  "url": "https://play.google.com/store/apps/details?id=com.snaproast.app&hl=en-US",
+  "de_anker": "Hausmeister, Oma, Kleingarten, Späti, Bahnsteig",
+  "de_hinweis": "unbekannt; englische Roast-Apps vorhanden, deutsche Stimmen-Variante nicht geprüft (schwach)",
+  "quelle": "01_humor",
+  "id": "oma-kommentar-fur-fotos"
+ },
+ {
+  "name": "Dialekt-Sprachclip-Übersetzer",
+  "vorbild": [
+   "Schweizerdeutsch Übersetzer"
+  ],
+  "land": "DE",
+  "problem": "Sprachnachricht wird in Schwäbisch, Bairisch oder Kölsch übersetzt und als lustiger Clip geteilt",
+  "modell": "Einmalkauf 4 € oder Abo 3 €/Monat",
+  "beleg": "kein starkes Auslandsvorbild; DE-Dialekt-Apps vorhanden (schwach)",
+  "url": "https://schweizerdeutsch-uebersetzen.ch/",
+  "de_anker": "Schwäbisch, Bairisch, Kölsch, Mundart in WhatsApp-Sprachnachrichten",
+  "de_hinweis": "Deutsch Schwäbisch Übersetzer (Google Play, letztes Update 2016), Bayrisch Übersetzer (Android, veraltet), Schweizerdeutsch Übersetzer mit Dialekten; Konkurrenz vorhanden",
+  "quelle": "01_humor",
+  "id": "dialekt-sprachclip-ubersetzer"
+ },
+ {
+  "name": "Bahn-Bingo Mitfahrer-Duell",
+  "vorbild": [
+   "Bahn Bingo (Lies Game Studio)",
+   "Bahnhof-Bingo"
+  ],
+  "land": "DE",
+  "problem": "Bingo-Karte für die Zugfahrt, Freunde spielen per Code gegen dich bei Verspätung",
+  "modell": "Einmalkauf 2 € oder Werbefrei-Abo 2 €/Monat",
+  "beleg": "Bahn Bingo 100+ Downloads (Google Play, schwach); Bahnhof-Bingo als kostenlose Tippspiel-App",
+  "url": "https://play.google.com/store/apps/details?id=io.lies.bahnbingo&hl=de",
+  "de_anker": "Deutsche Bahn, Verspätung, Mitfahrer, Bahnsteig-Ansagen",
+  "de_hinweis": "Bahn Bingo und Bahnhof-Bingo existieren schon auf Deutsch; Differenzierung nur über Mechanik oder Video-Clip",
+  "quelle": "01_humor",
+  "id": "bahn-bingo-mitfahrer-duell"
+ },
+ {
+  "name": "Tatort-Tippspiel-Clique",
+  "vorbild": [
+   "Tippspiel für Freunde",
+   "Kicktipp"
+  ],
+  "land": "DE",
+  "problem": "Freunde tippen Tatort-Täter und Fußball-Ergebnisse, Clip vom Verlierer-Abspann wird geteilt",
+  "modell": "Abo 2 €/Saison oder Einmalkauf 3 €",
+  "beleg": "Tippspiel für Freunde 8955 Bewertungen, 4,4 Sterne (App Store, Eintrag vermutlich veraltet, schwach)",
+  "url": "https://apps.apple.com/de/app/tippspiel-f%C3%BCr-freunde/id875268306",
+  "de_anker": "Tatort, Bundesliga, Stammtisch-Wette, Freundesgruppe",
+  "de_hinweis": "stark besetzt: Kicktipp, Tippspiel für Freunde, TippBlitz, TippDerby, Tippmates; Tatort-Fokus nicht gefunden",
+  "quelle": "01_humor",
+  "id": "tatort-tippspiel-clique"
+ },
+ {
+  "name": "Festival-Zeltfinder mit Freunden",
+  "vorbild": [
+   "Crewbeam"
+  ],
+  "land": "unbekannt",
+  "problem": "Freunde auf Festival-Karte sehen, Weg zurück zum eigenen Zelt finden, Gruppenfoto teilen",
+  "modell": "Freemium, Festival-Pass 4 € pro Festival",
+  "beleg": "keine Download-Zahlen; Festival-App mit kostenlosem Start laut Anbieterseite (schwach)",
+  "url": "https://crewbeam.app/",
+  "de_anker": "Festival, Zelt, Campingplatz, Wiese, Oktoberfest-Zelt",
+  "de_hinweis": "unbekannt; Standort-Teilen nur mit Zustimmung der Freunde, Datenschutz prüfen",
+  "quelle": "01_humor",
+  "id": "festival-zeltfinder-mit-freunden"
+ },
+ {
+  "name": "Späti-Sammelkarten-Kiezrunde",
+  "vorbild": [
+   "Döner App"
+  ],
+  "land": "DE",
+  "problem": "Fotos von Spätis und Dönerläden werden zu Sammelkarten mit Seltenheit, Freunde tauschen sie",
+  "modell": "Pakete 1,99 € pro Kartenset, Abo 3 €/Monat",
+  "beleg": "Döner App: über 10.000 Läden laut Eigenangabe (App Store/Google Play, schwach)",
+  "url": "https://apps.apple.com/de/app/d%C3%B6ner-app/id6502548418",
+  "de_anker": "Späti, Döner, Currywurst-Bude, Kiez, Berlin-Ecke",
+  "de_hinweis": "Döner App mit Ladenkarte und Preisindex existiert; Sammelkarten-Mechanik nicht gefunden",
+  "quelle": "01_humor",
+  "id": "spati-sammelkarten-kiezrunde"
+ },
+ {
+  "name": "Reaktions-Duell Schulhof",
+  "vorbild": [
+   "Reaction Duel - 2 Player",
+   "Pops: Viral Filter Games"
+  ],
+  "land": "KR",
+  "problem": "Zwei Freunde reagieren auf Schulhof-Situationen, das Duell wird als Reaktions-Clip geteilt",
+  "modell": "Einmalkauf 2 €, Werbefrei 1 €",
+  "beleg": "Reaction Duel nur wenige hundert Downloads (Google Play, schwach); Pops als Video-Reaktionsspiel",
+  "url": "https://play.google.com/store/apps/details?id=kr.co.soho.quickness&hl=en",
+  "de_anker": "Schulhof, Pause, Klassenfahrt, Abi-Streich",
+  "de_hinweis": "unbekannt; Schnelligkeitsspiele in DE vorhanden, Video-Reaktion mit Schul-Kontext nicht geprüft",
+  "quelle": "01_humor",
+  "id": "reaktions-duell-schulhof"
+ },
+ {
+  "name": "Frenzy-Freundeskreis-Packs DE",
+  "vorbild": [
+   "Frenzy"
+  ],
+  "land": "USA",
+  "problem": "Kleine Freundesgruppe bekommt täglich Packs mit Fragen und Foto-Ritualen, Ergebnis als Ritual-Clip",
+  "modell": "Abo 4 €/Monat, Packs einzeln 1 €",
+  "beleg": "ca. 1,2 Mio. Downloads seit Dez. 2025 laut Sensor Tower (Business Insider, Anbieterangaben), #3 US App Store",
+  "url": "https://www.newsminimalist.com/articles/frenzy-app-for-close-friends-goes-viral-tops-app-store-charts-3041fc08",
+  "de_anker": "WG-Gruppenchat, Dorfclique, Vereinsfreunde, Stammtisch",
+  "de_hinweis": "unbekannt in DE; Frenzy-Markt-Präsenz in Deutschland nicht geprüft",
+  "quelle": "01_humor",
+  "id": "frenzy-freundeskreis-packs-de"
+ },
+ {
+  "name": "Stammtisch-Lautsprecher-Ranking",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Stammtisch-Sprüche per Stimme aufnehmen, Ranking-Clip mit Dorf-Kommentar, Freunde voten",
+  "modell": "Einmalkauf 3 €",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Stammtisch, Dorfkneipe, Dorfjugend, Traktor-Treffen",
+  "de_hinweis": "unbekannt",
+  "quelle": "01_humor",
+  "id": "stammtisch-lautsprecher-ranking"
+ },
+ {
+  "name": "Halbe-Halbe Späti-Duell",
+  "vorbild": [
+   "Half & Half (Browser-Duo-Spiel)"
+  ],
+  "land": "USA (Presse)",
+  "problem": "Zwei Fremde raten abwechselnd Sätze aus dem Alltag; Ergebnis als Clip teilen.",
+  "modell": "Gratis mit Abo 3 €/Monat (Vorschlag)",
+  "beleg": "Fast Company 22.12.2026: Start 12.12., Creator-Post 48 Mio. X-Views (Eigenangabe, Dez. 2026)",
+  "url": "https://fastcompany.com/91661598/these-viral-games-randomly-connect-strangers-across-the-world-the-internet-is-obsessed",
+  "de_anker": "Späti-Sprüche, Pfand-Diskussion, Bahn-Verspätung, Kiosk-Tratsch",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_charts",
+  "id": "halbe-halbe-spati-duell"
+ },
+ {
+  "name": "Wartesemester-Brief",
+  "vorbild": [
+   "Korean Student Simulator"
+  ],
+  "land": "Korea",
+  "problem": "Foto auf einen Uni-Brief legen, Freunde raten Fach und Wartesemester, Clip teilen.",
+  "modell": "Einmalkauf 1,99 € oder Paket (Vorschlag)",
+  "beleg": "App-Store-Listing mit Foto-Brief-Mechanik, kein Rang belegt (schwach)",
+  "url": "https://apps.apple.com/us/app/id6739276949",
+  "de_anker": "Numerus clausus, Wartesemester, Bewerbung über hochschulstart.de",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_charts",
+  "id": "wartesemester-brief"
+ },
+ {
+  "name": "Winterdienst-Rodeln",
+  "vorbild": [
+   "Sledding Game (Solo-Entwickler)"
+  ],
+  "land": "unklar",
+  "problem": "Kleine Rodel-Welt mit Freunden per Sprachchat, Stürze als Clips teilen.",
+  "modell": "Einmalkauf 4,99 € (Vorschlag)",
+  "beleg": "Eigenangabe Solo-Entwickler: über 100.000 Verkäufe in 5 Tagen, Early Access April 2026 (außerhalb Zeitraum, schwach)",
+  "url": "keine URL im Suchergebnis",
+  "de_anker": "Winterdienst-Pflicht: Gehweg räumen, Schneeschieben vor dem Haus",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_charts",
+  "id": "winterdienst-rodeln"
+ },
+ {
+  "name": "Schulhof-Ausscheidungsquiz",
+  "vorbild": [
+   "Trivia Royale"
+  ],
+  "land": "unklar",
+  "problem": "Quiz-Battle unter Freunden: Wer falsch antwortet, fliegt raus; Deutschwissen als Runde.",
+  "modell": "Gratis mit Werbung oder 2,99 € Einmalkauf (Vorschlag)",
+  "beleg": "TechCrunch: 2,5 Mio. Downloads in 3 Wochen (Datum unklar, schwach)",
+  "url": "https://techcrunch.com/?p=2012132",
+  "de_anker": "Bundesländer, Städte, Mundart, Bundesliga-Fragen",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_charts",
+  "id": "schulhof-ausscheidungsquiz"
+ },
+ {
+  "name": "Pendler-Frosch Bahnwarter",
+  "vorbild": [
+   "Travel Frog (Idle-Spiel, Japan)"
+  ],
+  "land": "Japan",
+  "problem": "Idle-Frosch wartet auf die Bahn; Verspätungen bringen Münzen, Freunde sehen den Stand.",
+  "modell": "Einmalkauf 2,99 € oder Werbung (Vorschlag)",
+  "beleg": "Japan-Hit 2017/2018 laut Analyse, außerhalb Zeitraum, Kein Datum belegt (schwach)",
+  "url": "keine URL im Suchergebnis",
+  "de_anker": "Deutsche Bahn Verspätungen, Pendeln, Regionalexpress-Ausfall",
+  "de_hinweis": "unbekannt",
+  "quelle": "02_charts",
+  "id": "pendler-frosch-bahnwarter"
+ }
+]

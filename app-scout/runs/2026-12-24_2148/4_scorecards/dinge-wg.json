@@ -1,0 +1,28 @@
+{
+  "name": "Dinge-WG",
+  "one_liner": "Fotografiere zwei Dinge in deiner Wohnung, gib ein Stichwort ein und lass sie in deutschem Dialekt über dich streiten, als fertigen Clip für TikTok und WhatsApp.",
+  "scores": {
+    "problem_severity": {"score": 4, "reasoning": "Bewertet als Spaßwunsch: 'AI talking objects' wird als Kurzvideo-Format beschrieben, die Belege stammen aber fast nur von Anbietern. Ein Anlass, selbst Clips zu bauen, ist eher gelegentlich. Ein Wiederkehr-Wunsch (feste Mitbewohner) ist nicht belegt."},
+    "demand_de": {"score": 3, "reasoning": "Keine deutschen Accounts, Reichweiten, Hashtag- oder Downloadzahlen gefunden. Die Dialekt-Nachfrage stützt sich auf allgemeine Blogaussagen ohne Zahlen."},
+    "competition_gap": {"score": 4, "reasoning": "Viele Web-Tools machen aus eigenem Foto sprechende Objekte, TalkGen laut Anbieter auch mit 2 bis 4 Objekten im Dialog. Dazu Pareido und Pareidol ohne Stimme. Die Lücke (native One-Tap-App, Deutsch, Dialekt) ist schmal und leicht zu schließen."},
+    "monetization": {"score": 3, "reasoning": "Videomodelle kosten ca. 1 bis 4 EUR je 10-s-Clip, ein Wochenabo mit Kling 3.0 verliert ab ca. 4 Clips Geld. Wochenabos haben ca. 1,2 % Jahres-Retention (RevenueCat). Die Billigroute (wenige Cent bis 0,10 EUR) ist nur geschätzt und qualitativ ungetestet. Keine belegte Umsatzzahl für das Konzept."},
+    "vibe_codability": {"score": 7, "reasoning": "Foto, Bildbearbeitung, TTS und Videoausgabe sind als APIs bzw. einfache Animation baubar. Offen sind der Bastel-Look, die Dialektqualität (nur Bairisch halbwegs belegt, Sächsisch und Schwäbisch hängen an einzelnen Stimmen) und der Aufwand, der nicht recherchiert ist."},
+    "organic_growth": {"score": 6, "reasoning": "Das Ergebnis ist selbst teilbarer Content mit Wasserzeichen. Es gibt aber keine Reichweitenzahlen, nur eine Creator-Anekdote und Marketingblogs. Dialektwitz als Teilanlass ist eine Hypothese."},
+    "regulatory_ease": {"score": 6, "reasoning": "Fotos gehen an KI-Anbieter (Personen im Bild, EXIF), KI-Kennzeichnung nach Art. 50 KI-VO vorsorglich nötig, Logos möglichst entfernen. Keine Lizenz oder Zulassung."},
+    "timing": {"score": 5, "reasoning": "Das Format ist 2026 sichtbar (u. a. Fruit Love Island, neue Meme-Ableger), aber ob es wächst oder kippt, ist unbelegt. Kostenlose Werkzeugketten und große Anbieter verkürzen das Fenster."}
+  },
+  "german_competitors": [
+    "Keine deutsche oder Dialekt-App gefunden (Suche schwach bei TikTok-Inhalten)",
+    "Talkpix – deutsche Seite und Stimmen, Dialekt nicht belegt, Credit-Pakete",
+    "TalkGen, Hooked, ClipTrend, Media.io – Browser-Tools, teils Dialog, Deutsch nicht belegt",
+    "Pareidol (Android) / Pareido (iOS) – Gesichter in Dingen, ohne Sprachausgabe"
+  ],
+  "pricing_hypothesis": "1 bis 2 Clips gratis mit Wasserzeichen, dann Clip-Paket ca. 2,99 bis 4,99 €; nur mit Billigroute rechenbar, Wochenabo nur mit hartem Clip-Limit.",
+  "revenue_potential": "Reine Annahmerechnung ohne Belege: 20.000 Nutzer im Jahr x 2 % Zahler x 5 € = ca. 2.000 € Umsatz; ein viraler Treffer könnte deutlich mehr bringen, ist aber nicht planbar.",
+  "mvp_scope": ["Ein bis zwei Objekte fotografieren, EXIF entfernen", "Augen und Mund per Bildbearbeitung", "Stichwort zu kurzem Streitdialog", "TTS mit zunächst Bairisch und Hochdeutsch", "Mundbewegung nach Lautstärke, Untertitel", "Clip-Export mit Wasserzeichen und KI-Hinweis"],
+  "tech_stack": "Web-App (PWA), Bild-Edit-API, LLM für Dialog, ElevenLabs-TTS, Canvas/ffmpeg für Animation und Export, Kosten-Limit pro Nutzer",
+  "growth_channels": ["Eigener TikTok/Reels/Shorts-Kanal mit fortlaufender Dinge-WG-Serie", "Wasserzeichen auf geteilten Clips", "WhatsApp-Weiterleitung", "Stichwort-Einsendungen und Dialekt-Wettbewerbe aus den Kommentaren", "Regionale Communities"],
+  "kill_risks": ["Cartoon-Mund-Look wirkt billig, Videomodelle sind zu teuer", "Dialekte klingen wie Hochdeutsch mit Akzent", "Trend verpufft", "CapCut, Meta oder andere große Apps bauen es ein", "Einmal-Spaß ohne Wiederkehr"],
+  "open_questions": ["Finden Testpersonen Billigclips witzig genug zum Teilen?", "Wie gut sind die Dialektstimmen nach Urteil von Muttersprachlern?", "Echte Kosten je Clip laut offiziellen Preislisten?", "Wie viele Views erreichen 10 bis 20 Testvideos auf Deutsch?"],
+  "confidence": "niedrig"
+}

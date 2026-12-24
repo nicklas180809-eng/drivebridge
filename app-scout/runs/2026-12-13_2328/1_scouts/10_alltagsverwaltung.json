@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Nachlassmappe – digitaler Vorsorge- und Nachlass-Tresor",
+    "original_apps": ["Trust & Will", "Everplans"],
+    "origin_markets": ["USA"],
+    "problem": "Familien haben Vorsorgevollmacht, Testament, Zugangsdaten und Konten verstreut; im Todesfall oder bei Pflegefall weiß niemand, wo was liegt, und es fehlen verbindliche Dokumente.",
+    "target_group": "Erwachsene 35 bis 65 Jahre mit Kindern oder pflegebedürftigen Eltern, insbesondere Menschen, die ihre Vorsorge digital ordnen wollen",
+    "business_model": "Freemium: kostenlose Dokumentenablage, Abo oder Einmalzahlung für geführte Vorsorge-Checkliste, Vorlagen und Notfallzugriff für Vertrauenspersonen",
+    "traction_evidence": "Trust & Will: Series-C-Finanzierung über 25 Mio. USD, gemeldet am 12.03.2025 (ThinkAdvisor); Unternehmensrückblick 2025 nennt insgesamt über 33 Mio. USD Series C. Everplans: laut TechCrunch rund 10.000 Nutzer und 6,2 Mio. USD Finanzierung, Datum nicht angegeben, daher veraltet.",
+    "why_not_in_de": "Grenzfall, eher nicht verworfen: Die deutschen Apps (ERITAJ, Mein Vorsorge-Center, DigitalWill, Willbox) haben kaum oder keine Bewertungen. Testament-Online-Dienste (Afilio, Janolaw u. a.) sind Rechtsdienstleister, keine Apps, und wurden von Stiftung Warentest getestet. Eine große, gut bewertete deutsche Vorsorge-App habe ich nicht gefunden. Risiko: Die Erstellung von Testamenten oder Vollmachten kann unter das Rechtsdienstleistungsgesetz fallen; der Tresor ohne Rechtsberatung ist unproblematisch.",
+    "sources": [
+      "https://www.thinkadvisor.com/amp/2025/03/12/trust--will-secures-another-25m-in-venture-capital-investments/",
+      "https://trustandwill.com/learn/2025-year-in-review",
+      "https://techcrunch.com/?p=1097584",
+      "https://apps.apple.com/de/app/digitalwill/id1660319549",
+      "https://apps.apple.com/de/app/willbox/id1513290427",
+      "https://apps.apple.com/us/app/id6466260648",
+      "https://www.test.de/Testament-So-gut-helfen-Onlinedienste-beim-Verfassen-5364600-0/"
+    ]
+  },
+  {
+    "name": "Umgangsplaner – Co-Parenting-Organizer für getrennte Eltern",
+    "original_apps": ["OurFamilyWizard", "AppClose", "WeParent"],
+    "origin_markets": ["USA", "Kanada", "UK", "Australien"],
+    "problem": "Getrennte Eltern koordinieren Umgangstermine, Kosten, Schulthemen und Kommunikation über Ex-Partner-Chats, die eskalieren und vor Gericht als Beweis dienen.",
+    "target_group": "Getrennt lebende Eltern mit gemeinsamen Kindern, Familienanwälte und Jugendamtsberater als Zweitnutzer",
+    "business_model": "Abo pro Elternteil (ca. 10 bis 20 EUR/Monat) mit Protokollfunktion, Kostenteilung und Dokumentenexport; Lizenzmodell für Familienrechts-Kanzleien",
+    "traction_evidence": "OurFamilyWizard: App-Store-Bewertung 4,5 bei rund 30.200 Ratings (Store-Stand, undatiert); Unternehmensangabe über 1 Mio. Nutzer (undatiert). 2025: Kommunikations-KI ToneMeter gestartet am 04.11.2025, Clio-Integration für Kanzleien angekündigt am 01.12.2025 (Unternehmenspressemitteilungen).",
+    "why_not_in_de": "Grenzfall: Mit Getrennt – Gemeinsam gibt es ein kostenloses, öffentlich gefördertes Angebot für getrennte Eltern, dessen Bewertungszahl ich nicht ermitteln konnte. OurFamilyWizard ist in Deutschland präsent, aber mit schwachen Trustpilot-Werten (3/5 bei 92 Bewertungen). Eine starke, gut bewertete kostenpflichtige deutsche Alternative habe ich nicht gefunden. Prüfen: Abgrenzung zu Getrennt – Gemeinsam und Datenschutz bei Kinderdaten.",
+    "sources": [
+      "https://apps.apple.com/us/app/id497405393",
+      "https://www.ourfamilywizard.com/press",
+      "https://www.clio.com/about/press/ourfamilywizard-announces-integration-with-clio-to-simplify-family-law-practice/",
+      "https://de.trustpilot.com/review/www.ourfamilywizard.com",
+      "https://gemeinsam-getrennt.monks.de/pages/download_pdf",
+      "https://apps.apple.com/us/app/id1441850251?l=en-us"
+    ]
+  },
+  {
+    "name": "Pflegekreis – Familienkoordination für Pflege der Eltern",
+    "original_apps": ["Lotsa Helping Hands", "Caring Village", "Caily"],
+    "origin_markets": ["USA", "Kanada"],
+    "problem": "Geschwister und Freunde pflegen einen Angehörigen gemeinsam, aber Fahrten, Besuche, Mahlzeiten, Arzttermine und Aufgabenverteilung laufen über Telefon und WhatsApp, sodass Lücken entstehen.",
+    "target_group": "Erwachsene Kinder pflegebedürftiger Eltern, Geschwister-Gruppen mit mehreren Helfern, Pflegende Angehörige in Deutschland",
+    "business_model": "Freemium: Basis kostenlos, Abo für Dokumentenablage, Pflegetagebuch und Premium-Kreise (Caily: ca. 9 bis 280 USD/Jahr; ClanCare Pro ca. 25 USD)",
+    "traction_evidence": "Lotsa Helping Hands: Unternehmensseite nennt über 1 Mio. Nutzer, eine andere Seite über 2 Mio. (widersprüchlich, undatiert), Finanzierung durch Sponsoren. Caring Village: Nutzerbewertungen vorhanden, Caring.com-Ratgeber vom 09/2025. Keine belastbaren Download-Zahlen gefunden.",
+    "why_not_in_de": "Grenzfall: Deutsche Pflege-Apps (fabel 4,7 bei 44 Bewertungen; ich pflege 4,6 bei 27; DAK Pflege-App 7 Bewertungen) sind Pflegetagebuch- oder Beratungs-Apps ohne Familien-Koordination; sie sind klein. Medikamenten-Apps (mediteo, MyTherapy) decken das Thema Medikation ab, nicht Familienkoordination. Die Lücke ist also eher der gemeinsame Helferkreis.",
+    "sources": [
+      "https://ha.lotsahelpinghands.com/sponsors/",
+      "https://www.caring.com/articles/best-caregiving-apps////",
+      "https://apps.apple.com/us/app/id6746203787",
+      "https://apps.apple.com/de/app/fabel/id1637888434",
+      "https://apps.apple.com/de/app/ich-pflege/id1634026149",
+      "https://apps.apple.com/de/app/id6503693968"
+    ]
+  },
+  {
+    "name": "Familienrunde – Haushalts- und Aufgabenplaner",
+    "original_apps": ["Cozi", "OurHome"],
+    "origin_markets": ["USA", "Australien"],
+    "problem": "Familien verteilen Haushaltsaufgaben, Einkäufe und Termine über mehrere Chats und Zettel; wiederkehrende Aufgaben werden vergessen und Streit entsteht.",
+    "target_group": "Familien mit Kindern zwischen 6 und 16 Jahren, berufstätige Paare mit geteilter Haushaltsführung",
+    "business_model": "Freemium: Kalender und Listen kostenlos, Werbefreiheit und Premium-Funktionen als Abo; Belohnungsmodell für Kinder optional",
+    "traction_evidence": "Cozi: App-Store-Listing mit rund 18.000 Bewertungen (Australien, 4,7/5, Stand bei Abruf); Cozi Chores gestartet im April 2025 (Unternehmensblog). OurHome: in 2026-Ratgebern als führende Chore-App genannt; keine Nutzerzahlen gefunden.",
+    "why_not_in_de": "Grenzfall, eher verworfen: Deutsche Familienplaner sind breit vorhanden (FamilyWall, FamilyManager, FAMANICE, MomPlan 4,99 EUR/Monat, Chore Monster, BusyKid). Bewertungszahlen habe ich nicht belastbar prüfen können, deshalb keine sichere Aussage zur Stärke der Konkurrenz. Die Kategorie ist gesättigt; ein Angriff braucht ein klares Alleinstellungsmerkmal.",
+    "sources": [
+      "https://cozi.com/?p=40227",
+      "https://apps.apple.com/app/id407108860",
+      "https://www.parentmap.com/home-life/best-apps-help-busy-families-stay-organized/",
+      "https://apps.apple.com/de/app/momplan/id6755446969",
+      "https://apps.apple.com/DE/app/id496889629"
+    ]
+  },
+  {
+    "name": "Belegtresor – Garantie- und Haushaltsinventar",
+    "original_apps": ["Warrantify", "iTems – Home Inventory Tracker", "Itemtopia"],
+    "origin_markets": ["USA", "Kanada"],
+    "problem": "Garantien, Rechnungen und Inventar für Versicherungsfälle sind über Papier, Mails und Fotos verteilt; Garantieabläufe werden verpasst und Schadensnachweise fehlen.",
+    "target_group": "Hausbesitzer und Familien mit größerem Hausrat, Mieter bei Umzug und Versicherungsfällen",
+    "business_model": "Einmalkauf oder Jahresabo (Warrantify: Lifetime 24,99 USD oder 14,99 USD/Jahr); Export als PDF für Versicherer",
+    "traction_evidence": "Itemtopia: 4,4/5 bei 29 Bewertungen (Store, Stand bei Abruf). Warrantify und iTems: Store-Einträge ohne belastbare Bewertungszahl in den Ergebnissen. Keine Download-Zahlen oder Finanzierungen gefunden. Traction ist schwach belegt.",
+    "why_not_in_de": "Grenzfall, eher verworfen: Deutsche Apps decken Teile ab (epap als digitaler Kassenbon mit Garantie-Export, Anybill mit Garantietracker, neatly, Garantimer, Garantie-App). Ich konnte deren Bewertungszahlen nicht vollständig prüfen. Haushaltsinventar mit Versicherungsexport habe ich in Deutschland nicht gefunden, die Lücke ist also eher das Inventar als die Garantie allein.",
+    "sources": [
+      "https://apps.apple.com/us/app/id6749649028",
+      "https://apps.apple.com/us/app/-/id6741023658",
+      "https://apps.apple.com/ca/app/itemtopia/id952405279",
+      "https://apps.apple.com/de/app/epap/id1473098028",
+      "https://apps.apple.com/app/id1305665528",
+      "https://apps.apple.com/mx/app/neatly/id6504286735"
+    ]
+  }
+]

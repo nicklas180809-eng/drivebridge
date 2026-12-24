@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Legionellen-Nachweis für Ferienvermieter",
+    "vorbild": [],
+    "land": "DE",
+    "problem": "Probenahme-, Frist- und Aufbewahrungsnachweis für Trinkwasseranlagen in Ferienwohnungen",
+    "modell": "unbekannt",
+    "beleg": "(schwach) Kein Vorbild und kein belastbares Software-Gesuch gefunden. Viele Ratgeber von Dienstleistern zeigen Informationsbedarf; Ferienwohnungen sind laut Quelle unklar geregelt. https://www.bayern-im-web.de/legionellen-in-ferienwohnungen-wasserhygiene-nach-leerstand-in-bayern-metatitle/",
+    "url": "https://www.bayern-im-web.de/legionellen-in-ferienwohnungen-wasserhygiene-nach-leerstand-in-bayern-metatitle/",
+    "de_anker": "TrinkwV: Pflichtprobe alle 3 Jahre bei zentralem Warmwasserspeicher/Durchlauferhitzer über 400 l; Aufbewahrung der Berichte 10 Jahre (§ 51 TrinkwV). Quellen: https://www.immobilienscout24.de/wissen/vermieten/legionellen.html und https://www.likka-immobilien.de/magazin-legionellen-befund",
+    "de_hinweis": "AssetApp (Werbeaussage 'revisionssicher', Mieter-Zugang). Weitere Anbieter nicht geprüft, daher unbekannt, ob 3 oder mehr etablierte Anbieter bestehen."
+  },
+  {
+    "name": "KI-Kompetenz-Nachweis für Kleinbetriebe",
+    "vorbild": [],
+    "land": "DE",
+    "problem": "Werkzeugliste und Schulungsprotokoll für die im Betrieb genutzte KI, als Nachweis nach Art. 4",
+    "modell": "unbekannt",
+    "beleg": "(schwach) Kein Vorbild gefunden. Viele kostenlose Vorlagen und Schulungsanbieter, aber keine etablierte Software gefunden. Quelle: https://www.e-commerce-owl.de/ratgeber/ki-verordnung-kleine-firmen/",
+    "url": "https://diel-ki.de/vorlagen/ki-schulungsnachweis",
+    "de_anker": "KI-VO Art. 4 (Pflicht seit 2. Feb. 2025): Maßnahmen zur KI-Kompetenz, Umfang angemessen, Nachweisform nicht vorgeschrieben. Quelle: https://www.kikosys.de/ki-kompetenz-artikel-4",
+    "de_hinweis": "Vorlagen von Schulungsanbietern (diel-ki.de, sectorlens.de, produktiver-mit-ki.de), die teils selbst Schulungen verkaufen. Keine Software gefunden."
+  }
+]

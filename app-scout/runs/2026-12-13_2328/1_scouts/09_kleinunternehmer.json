@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Kundenreaktivierung fuer Handwerker (KI-Nachfass-Assistent)",
+    "original_apps": ["UpSmith"],
+    "origin_markets": ["USA"],
+    "problem": "Handwerksbetriebe verlieren Umsatz, weil ehemalige Kunden in ihrer eigenen Datenbank liegen bleiben; eine KI schreibt und versendet Reaktivierungs-Nachrichten und bucht Anfragen.",
+    "target_group": "Solo-Handwerker und kleine Handwerksbetriebe (Elektro, Sanitaer, Heizung, Dach) mit 200 bis 3.000 Altkunden",
+    "business_model": "Monatliches Abo (B2B), gestaffelt nach Kundenzahl, optional Erfolgsbonus pro gebuchtem Auftrag",
+    "traction_evidence": "Series-A-Runde ueber 10 Mio. USD, Bericht vom 19.01.2026 (uktech.news); Dallas-basiert, Fokus auf Home-Service-Betriebe. Kunden- oder Umsatzzahlen nicht gefunden.",
+    "why_not_in_de": "Keine deutsche Loesung gefunden, die genau diese KI-Reaktivierung bewirbt. Vorhanden sind Handwerkersoftware und CRMs mit KI-Angebotsfunktionen (STREIT, das Programm, Meisterwerk) sowie generische CRMs wie HubSpot mit Kampagnenfunktion; diese sind aber nicht auf Altkunden-Reaktivierung zugeschnitten. Pruefung oberflaechlich, nicht erschoepfend.",
+    "sources": [
+      "https://www.uktech.news/ai/ai-platform-for-the-trades-raises-10m-series-a-round-20260119",
+      "https://pulse2.com/upsmith-raises-10-million-series-a/amp/",
+      "https://dealroom.co/news/159994-upsmith-raises-10m-to-turn-idle-contractor-databases-into-booked-jobs/",
+      "https://www.drweb.de/handwerkersoftware-vergleich/",
+      "https://www.streit-software.de/wissen/ki-handwerk"
+    ]
+  },
+  {
+    "name": "Hundesitter-Verwaltung fuer Solo-Sitter (Kalender, Erinnerungen, Abrechnung)",
+    "original_apps": ["Time To Pet"],
+    "origin_markets": ["USA/UK (laut Listing vermutlich, nicht sicher belegt)"],
+    "problem": "Freiberufliche Hundesitter verwalten Kunden, Termine, Gassi-Routen und Rechnungen ueber Chat und Zettel; eine App buendelt Buchung, Erinnerungen und Rechnung.",
+    "target_group": "Freiberufliche Hundesitter und Gassi-Services mit 10 bis 80 Stammkunden",
+    "business_model": "Monatliches Abo fuer Sitter (Staffelung nach Kundenzahl), kein Provisionsmodell",
+    "traction_evidence": "Capterra: 4,9/5 bei 307 Bewertungen (Abruf 2026); Software Advice: 4,9/5. Keine Nutzer- oder Umsatzzahlen gefunden.",
+    "why_not_in_de": "Teilweise besetzt. Buchungssoftware fuer Tierbetreuung existiert (Anolla, EasyWeek mit 4,7/5 bei 88 Bewertungen auf Capterra). Die grossen deutschen Marktplaetze (Gudog, Petbnb, Patzo) sind Vermittlungs-Apps, keine Verwaltungstools fuer Solo-Sitter. Kein klar starkes, gut bewertetes DE-Produkt fuer genau diesen Anwendungsfall gefunden.",
+    "sources": [
+      "https://capterra.com/p/144329/Time-To-Pet/reviews/",
+      "https://www.softwareadvice.com/pet-sitting/time-to-pet-profile/reviews/",
+      "https://anolla.com/de/tiersittersoftware",
+      "https://www.capterra.com.de/directory/30924/pet-sitting/software",
+      "https://apps.apple.com/de/app/gudog-hundepension/id964470204"
+    ]
+  },
+  {
+    "name": "Mietverwaltung fuer Kleinvermieter (Mieterkommunikation, Mangelmeldung, Dokumente)",
+    "original_apps": ["Landlord Studio", "Innago"],
+    "origin_markets": ["UK", "USA (Innago, vermutlich)"],
+    "problem": "Privatvermieter mit 2 bis 10 Wohnungen organisieren Mieter-Kommunikation, Maengelmeldungen und Dokumente ueber WhatsApp und E-Mail; eine App bildet Mieterportal und Ticketing ab.",
+    "target_group": "Privatvermieter mit wenigen Einheiten, die keine Hausverwaltung beauftragen",
+    "business_model": "Monatliches Abo nach Anzahl Einheiten, Freemium-Einstieg moeglich",
+    "traction_evidence": "Capterra UK: Innago 4,9/5 bei 521 Bewertungen, Landlord Studio 4,9/5 bei 149 Bewertungen (Vendor-Blog landlordstudio.com, 2026). Keine Nutzer- oder Umsatzzahlen gefunden.",
+    "why_not_in_de": "Mittel besetzt. Vorhanden sind WISO Vermieter 365 (ab 34,99 EUR laut Hersteller Buhl, nur bis 5 Einheiten fuer Abrechnung), objego mit kostenloser Starter-Edition (heise-Test) und hellohousing (trusted.de). Ein klar starkes, gut bewertetes DE-Produkt mit Mieterportal fuer Kleinvermieter nicht gefunden; Maengel-Apps existieren nur gebunden an Hausverwaltungen (Wonario, HausBuddy, Portal24).",
+    "sources": [
+      "https://www.landlordstudio.com/uk-blog/property-management-apps-uk",
+      "https://www.landlordstudio.com/uk-blog/best-property-management-software-for-uk-landlords",
+      "https://www.buhl.de/produkte/wiso-vermieter",
+      "https://www.heise.de/download/specials/objego-im-Test-Immobilien-einfach-verwalten-und-vermieten-9163013",
+      "https://trusted.de/hellohousing"
+    ]
+  },
+  {
+    "name": "Nachhilfe-Verwaltung fuer Solo-Nachhilfelehrer (Termine, Erinnerungen, Rechnung)",
+    "original_apps": ["TutorBird"],
+    "origin_markets": ["USA (vermutlich, nicht durch Quelle belegt)"],
+    "problem": "Freiberufliche Nachhilfelehrer verwalten Schueler, Terminverschiebungen und Zahlungen per Chat und Tabelle; eine App uebernimmt Terminbuchung, Erinnerungen und Rechnungsstellung.",
+    "target_group": "Freiberufliche Nachhilfelehrer und kleine Nachhilfe-Einzelunternehmen mit 10 bis 40 Schuelern",
+    "business_model": "Monatliches Abo, gestaffelt nach Schuelerzahl; Einstieg kostenlos moeglich",
+    "traction_evidence": "Capterra: TutorBird 4,8/5 bei 268 Bewertungen; TutorCruncher 4,6/5 bei 246 Bewertungen (Capterra DE, 2026). Keine Nutzer- oder Umsatzzahlen gefunden. Traction schwach.",
+    "why_not_in_de": "Teilweise besetzt, aber schwach. Vorhanden sind Koalendar (Terminbuchung mit Stripe), EasyWeek (Stundenplan), Clark und Sprachschul-Admin (Rechnungen mit ZUGFeRD/XRechnung, eher fuer Sprachschulen). Keine DE-Loesung mit hoher Bewertungszahl fuer Solo-Nachhilfe gefunden. Ein G2-Nutzer vermisst Rechnungsfunktion bei manchen Tools.",
+    "sources": [
+      "https://www.capterra.com.de/directory/30849/tutoring/software",
+      "https://koalendar.com/de/terminbuchungssoftware-fuer/nachhilfelehrer",
+      "https://www.softguide.de/programm/sprachschul-admin",
+      "https://www.g2.com/de/products/learnspeed/reviews/learnspeed-review-1948250",
+      "https://apps.apple.com/app/id6756996116"
+    ]
+  }
+]

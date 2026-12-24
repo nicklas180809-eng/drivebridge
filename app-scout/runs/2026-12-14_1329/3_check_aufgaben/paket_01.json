@@ -1,0 +1,41 @@
+[
+ {
+  "id": "fahrtenbuch-app-fur-selbststandige",
+  "name": "Fahrtenbuch-App für Selbstständige",
+  "vorbild": [
+   "MileIQ"
+  ],
+  "land": "USA",
+  "problem": "Geschäftsfahrten automatisch erfassen für Steuer",
+  "modell": "Abo ca. 6 $/Monat",
+  "beleg": "#1 US iOS Finance Top-Grossing (Marlvel, 16.03.2026); auch im Aug-2026-Snapshot oben",
+  "de_hinweis": "Fahrtenbuch-Apps existieren, Konkurrenz unbekannt",
+  "triage_grund": "Deutsche Finanzamt-Regeln für Fahrtenbuch sind Kern; Konkurrenz existiert, Nische offen."
+ },
+ {
+  "id": "ski-und-snowsport-app",
+  "name": "Ski- und Snowsport-App",
+  "vorbild": [
+   "Slopes"
+  ],
+  "land": "USA",
+  "problem": "Wintersport-Erfassung für Skifahrer (Details im Interview)",
+  "modell": "Abo",
+  "beleg": "1 Mio $ ARR, solo (RevenueCat, Interview)",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Vorbild stark; DACH-Skigebiete sind DE-spezifisch, Nische aber klein."
+ },
+ {
+  "id": "paar-tagesritual-app",
+  "name": "Paar-Tagesritual-App",
+  "vorbild": [
+   "Flame"
+  ],
+  "land": "unbekannt",
+  "problem": "Gemeinsame tägliche Rituale für Paare in der App",
+  "modell": "Abo (vermutlich)",
+  "beleg": "3k auf 10k $ MRR in unter 8 Monaten, ~58 Mio. organische Views (YouTube-Video, Gründer-Angabe)",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Organische Reichweite laut Gründer belegt; DE-Besonderheit fehlt."
+ }
+]

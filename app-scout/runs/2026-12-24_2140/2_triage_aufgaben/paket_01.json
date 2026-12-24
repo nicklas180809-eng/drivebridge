@@ -1,0 +1,58 @@
+[
+ {
+  "id": "ersatzpflege-budget-und-belegbuch",
+  "name": "Ersatzpflege-Budget und Belegbuch",
+  "vorbild": [
+   "Jointly (Carers UK; aus Modellwissen, ungeprüft)"
+  ],
+  "land": "UK",
+  "problem": "Stunden, Belege, Restbudget der Verhinderungspflege über das Jahr festhalten",
+  "modell": "ca. 5 €/Monat oder 30 € einmalig (Annahme)",
+  "beleg": "PNOG: Bundesrat 18.12.2026, überwiegend ab 01.01.2027, Verkündung offen; neuer § 39b, 1.100-3.000 € je Pflegegrad (Ratgeber, widersprüchlich)",
+  "de_anker": "Erstattung nur gegen Belege, Beträge nach Pflegegrad",
+  "de_hinweis": "Suche zeigte viele Rechner (deutschland-rechner, pflegekosten-berechnen), pflegewaechter-Blog; Tagebuch-App nicht gesehen, nicht abschließend geprüft"
+ },
+ {
+  "id": "teilkrankschreibung-stufen-und-stundenprotokoll",
+  "name": "Teilkrankschreibung: Stufen- und Stundenprotokoll",
+  "land": "Norwegen/Schweden (Teil-Krankschreibung; keine App geprüft)",
+  "problem": "Reduzierte Stunden bei 25/50/75 % für Arbeitnehmer und Kleinbetrieb dokumentieren",
+  "modell": "ca. 10 €/Monat je Betrieb (Annahme)",
+  "beleg": "Gesetz beschlossen 10.07.2026; Start widersprüchlich: 01.01.2027, 01.01.2028 oder 01.07.2028; G-BA-Richtlinie offen",
+  "de_anker": "Neues erlaubt: Teilarbeitsunfähigkeit für GKV-Versicherte",
+  "de_hinweis": "nicht gesucht; Zeiterfassungs-Anbieter könnten es abdecken"
+ },
+ {
+  "id": "krankengeld-wochenkonto-78-wochen",
+  "name": "Krankengeld-Wochenkonto 78 Wochen",
+  "land": "kein Vorbild gefunden",
+  "problem": "AU-Zeiten über Jahre gegen gemeinsame 78-Wochen-Frist protokollieren",
+  "modell": "ca. 20 € einmalig (Annahme)",
+  "beleg": "ab 2027 sollen alle Krankheiten in dieselbe Frist zählen (nur eine Quelle, gegen-hartz; prüfen). RDG-Vorsicht, nur Protokoll",
+  "de_anker": "Krankengeld-Blockfrist",
+  "de_hinweis": "nicht gesucht. Schwacher Kandidat"
+ },
+ {
+  "id": "musterungs-fitnessplan-fur-jahrgang-2008",
+  "name": "Musterungs-Fitnessplan für Jahrgang 2008+",
+  "vorbild": [
+   "ready #teamarmee (Schweizer Armee, gratis; aus Modellwissen, ungeprüft)"
+  ],
+  "land": "Schweiz",
+  "problem": "Über Wochen für Musterung und freiwilligen Wehrdienst trainieren",
+  "modell": "ca. 20 € einmalig (Annahme)",
+  "beleg": "Gesetz seit 01.01.2026; Pflichtmusterung ab 01.07.2027 für Männer ab Jahrgang 2008; kein Fitnessnachweis vorgeschrieben",
+  "de_anker": "Neue verpflichtende Musterung",
+  "de_hinweis": "nicht gesucht; allgemeine Fitness-Apps zahlreich. Schwacher Kandidat"
+ },
+ {
+  "id": "familien-bonusheft-mit-zahnarzt-fristen",
+  "name": "Familien-Bonusheft mit Zahnarzt-Fristen",
+  "land": "kein Vorbild gefunden",
+  "problem": "Jährliche Zahnkontrollen der Familie lückenlos nachweisen",
+  "modell": "ca. 20 € einmalig (Annahme)",
+  "beleg": "GKV-Festzuschüsse Zahnersatz ab 01.01.2027 um 10 Punkte gekürzt, Bonusstufen bleiben (Ratgeberquellen)",
+  "de_anker": "Bonusheft über 5/10 Jahre",
+  "de_hinweis": "nicht gesucht; Kassen-Apps mit Vorsorge-Erinnerung wahrscheinlich. Schwacher Kandidat"
+ }
+]

@@ -1,0 +1,62 @@
+{
+  "name": "Verspätungsschal (Arbeitstitel)",
+  "verdict": "pivot",
+  "strongest_counterargument": "Es ist eine Aktion, kein Produkt: Der Witz ist nach einem geteilten Bild erzählt, der Kauf fällt höchstens einmal im Jahr an, und der einzige Nachfragebeleg ist ein handgestricktes Unikat von 2019, dessen Reiz gerade in der echten Handarbeit lag. Als App mit Abo: kill.",
+  "verified_claims": [
+    "Original belegt: Claudia Weber, Strecke im Raum München, grau unter 5 Minuten, rosa 5 bis 30, rot darüber; 7.550 € bei eBay, Käufer Deutsche Bahn, Erlös für die Bahnhofsmission.",
+    "Weltweites Medienecho 2019 (u. a. CNN, NPR, Colossal, My Modern Met).",
+    "Kein digitaler Schal-Generator, kein Bestelldienst und keine Nachahmer-App gefunden (3 weitere Suchen, nicht erschöpfend).",
+    "Verspätung bleibt ein großes Thema: rund 6,2 Mio. Entschädigungsanträge und über 156 Mio. € Auszahlung 2025. Das belegt Ärger, nicht Kauflust; 2024 waren es fast 197 Mio. €."
+  ],
+  "refuted_claims": [
+    "Tägliche Wiederkehr trägt ein Abo: unbelegt und unplausibel. Im Regionalverkehr waren 2025 88,7 % der Züge pünktlich, viele Pendler-Schals wären also überwiegend grau.",
+    "Automatische Erfassung ist einfach: Ein Träwelling-Nutzer beschreibt fehlende oder unzuverlässige Echtzeitdaten; die DB-Schnittstellen liefern keine A-nach-B-Verbindungen."
+  ],
+  "overlooked_competitors": [
+    "viaduct: importiert Träwelling-Fahrten und erstellt Statistiken, deckt den Jahresbilanz-Teil ab, ohne Schal",
+    "Deutsche Bahn selbst: besitzt laut Presse das Original und könnte die Aktion jederzeit selbst machen",
+    "Eigenes Stricken: Die naheliegende Zielgruppe kann die drei Farben ohne App umsetzen"
+  ],
+  "best_form": {
+    "conclusion": "Ja: kostenlose Web-App als Jahresaktion, keine Store-App, kein Abo.",
+    "design": [
+      "Rückblick statt Tagebuch: Strecke, Pendeltage und grobe Verspätungen in 60 Sekunden eintragen, Schal entsteht sofort. Geschätzte Schals klar als 'nach Erinnerung' kennzeichnen.",
+      "Teilbild und Strickanleitung gratis; Poster ca. 24 €, echter Schal ca. 79 € nur auf Vorbestellung.",
+      "Zeitplan: Strickfertigung dauert laut Anbieter 2 bis 3 Wochen. Weihnachtsgeschenke brauchen Bestellschluss Ende November, der Jahresrückblick läuft Mitte Dezember bis Anfang Januar.",
+      "Für Weihnachten 2026 ist es zu spät; der Jahreswechsel taugt aber als Test. Die eigentliche Aktion wäre November 2027."
+    ]
+  },
+  "claudia_weber": [
+    "Vor jeder Veröffentlichung kontaktieren, am besten über ihre Tochter Sara Weber, die den Schal bekannt gemacht hat. Eine Absage respektieren.",
+    "Anbieten: sichtbare Nennung ('nach einer Idee von Claudia Weber'), Freigabe von Name und Text und eine feste Beteiligung, z. B. 10 % vom Umsatz oder eine Spende an die Bahnhofsmission nach ihrer Wahl.",
+    "Bis zur Zusage: ihren Namen, Fotos und Zitate nicht werblich nutzen, keine Verbindung andeuten, eigene Farben und eigenen Namen wählen.",
+    "Die bloße Idee ist nach allgemeinem Verständnis nicht urheberrechtlich geschützt, Name, Fotos und konkrete Gestaltung können es sein. Vor dem Verkauf rechtlich prüfen lassen (hier nicht geprüft).",
+    "Stimmt sie nicht zu: nicht starten. Der Presse-Wert hängt an ihrer Geschichte, und ein Abkupfer-Vorwurf wäre die erste Schlagzeile."
+  ],
+  "score_adjustments": [
+    "monetization: 3 -> 2, weil nur ein seltener Einmalkauf bleibt",
+    "demand_de: 4 -> 3, weil kein Beleg nach 2019 gefunden wurde",
+    "vibe_codability: 8 -> 9, weil eine Web-App ohne Datenanbindung in wenigen Tagen baubar ist",
+    "timing: 5 -> 4, weil das Fenster nur einmal im Jahr offen ist und Weihnachten 2026 verpasst ist"
+  ],
+  "revenue_year1": {
+    "note": "Eigene Annahmen, keine Belege. Eine Jahresaktion, Schal 79 € mit ca. 20 € Deckungsbeitrag, Poster 24 € mit ca. 10 €, vor Steuern, Beteiligung/Spende und Retouren.",
+    "low": "3.000 Besucher, 3 Schals, 6 Poster = ca. 400 € Umsatz, ca. 120 € Deckungsbeitrag",
+    "base": "20.000 Besucher, 20 Schals, 60 Poster = ca. 3.000 € Umsatz, ca. 1.000 € Deckungsbeitrag",
+    "high": "150.000 Besucher (Presse-Durchbruch), 225 Schals, 600 Poster = ca. 32.000 € Umsatz, ca. 10.500 € Deckungsbeitrag"
+  },
+  "pivot_suggestion": "Als kleine Jahresaktion mit Claudia Weber bauen und als Reichweiten- und Lernprojekt verbuchen, nicht als Geschäft. Alternativ gleich einem Partner anbieten (Bahnhofsmission, Fahrgastverband, Strickmagazin), der Reichweite mitbringt.",
+  "first_validation_step": "Vorbedingung: Zusage von Claudia Weber, erst dann beginnt die Uhr. Danach 7 Tage: Tag 1 bis 2 einfache Web-Seite (Eingabe, Schalbild, Teilen), Tag 3 bis 7 je ein Beitrag in Bahn-, Pendler- und Strick-Communities, soweit deren Regeln es erlauben, und 10 persönliche Pressemails. Echter Schal und Poster als unverbindliche Reservierung mit Preis, ohne Zahlung. GO: mindestens 2.000 erstellte Schals, mindestens 15 % davon geteilt, mindestens 40 Reservierungen zu 79 € und mindestens 1 Pressezusage. KLEIN HALTEN: 500 bis 1.999 Schals oder 10 bis 39 Reservierungen; nur Gratis-Seite und Poster. KILL: unter 500 Schals und unter 10 Reservierungen. Schwellen sind gesetzte Entscheidungsregeln, keine Branchenwerte.",
+  "limits": "Preise der Strickanbieter und Marge nicht nachgeprüft (Suchauszüge aus der Recherche). Marken- und Verbraucherrecht nicht geprüft. Deutsche App-Stores nicht direkt durchsucht.",
+  "sources": [
+    "https://ru.muenchen.de/amp/aktuell/2019-01/deutsche-bahn-ersteigert-verspaetungs-schal.html",
+    "https://www.abendzeitung-muenchen.de/muenchen/gestrickte-bahn-kritik-verspaetungsschal-wird-versteigert-art-461296",
+    "https://www.cnn.com/2019/01/07/europe/woman-knitting-train-delay-scarf-intl-scli/index.html",
+    "https://mymodernmet.com/claudia-weber-rail-delay-scarf/",
+    "https://www.npr.org/transcripts/683144143",
+    "https://www.frankenpost.de/inhalt.verspaetungen-so-viel-entschaedigung-zahlte-die-bahn-2025-an-reisende.72f99bca-b6e0-4671-9346-97a89226e94a.html",
+    "https://www.karinakarinosa.de/lohnt-sich-eine-bahncard100/",
+    "https://eisenbahn.de/geramond-vgb/jahresbilanz-2025-puenktlichkeit-der-deutschen-bahn-sinkt-weiter_17653",
+    "https://www.wildemasche.com/en/Design-scarf/"
+  ]
+}

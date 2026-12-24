@@ -1,0 +1,117 @@
+[
+ {
+  "id": "wanderbuch-junk-journal-reihum",
+  "name": "Wanderbuch: Junk Journal reihum",
+  "vorbild": [
+   "JunkJournal",
+   "Freundebuch",
+   "Locket (Muster Freundeskreis)"
+  ],
+  "land": "USA",
+  "problem": "Ein gemeinsames Buch wandert unter 2-5 Freunden: nur wer dran ist, klebt ausgeschnittene Bons, Tickets, Fotos ein. Seiten bleiben verdeckt.",
+  "modell": "(b) Wiederkehr: 'Du bist dran', Buch läuft nach 48 h weiter, Überraschung beim Zurückkommen. (c) Bezahlen: Papiere, Tapes, Stempel, Einbände; volles Buch gedruckt als Erinnerung. Abo 3 €/Monat oder Pakete. Freistellen auf dem Gerät, kein KI-Video.",
+  "beleg": "Faire: Suchen nach 'junk journaling' +317 %; Michaels: Site-Suchen 'junk journal' +153 % (Modern Retail 2026). App-Umsatz des Vorbilds nicht belegt (schwach).",
+  "de_anker": "Freundebuch und Wanderbuch aus der Grundschule; Pfandbon, Bahnticket, Späti-Quittung, Festivalbändchen als Material",
+  "de_hinweis": "2 Suchen (EN+DE): digitale Junk-Journal-Apps gibt es (JunkJournal, JuJo), geteilte Tagebücher auch (Waffle, Lugelo); reihum wanderndes Buch nicht gefunden. Deutsche Version von JunkJournal nicht geprüft."
+ },
+ {
+  "id": "faltblatt-monatszine-der-freunde",
+  "name": "Faltblatt: Monatszine der Freunde",
+  "vorbild": [
+   "Letterloop",
+   "Dirty Little Zine"
+  ],
+  "land": "USA",
+  "problem": "Freunde werfen monatlich Fotos und Antworten ein; am Stichtag erscheint ein 8-Seiten-Heft zum Falten aus einem A4-Blatt.",
+  "modell": "(b) Wiederkehr: Redaktionsschluss, verdeckt bis Erscheinen, Ausgabennummern wachsen. (c) Bezahlen: Layouts, Jahresband, Druck per Post; Gruppen-Abo 3-5 €/Monat (Letterloop: 5 $/Monat). Kosten Cent.",
+  "beleg": "Michaels: Suchen nach Analog-Hobbys +136 % in 6 Monaten (PR Newswire 2026); Zine-Zahl nicht gefunden. Letterloop laut AppGoblin-Schätzung ca. 3.600 MAU, unter 10.000 $/Monat (schwach).",
+  "de_anker": "Abizeitung und Bierzeitung als Gewohnheit; Fernbeziehung, Auslandsjahr, weggezogene Clique",
+  "de_hinweis": "2 Suchen (EN+DE): Zine-Editoren sind Einzelnutzer-Tools (zinemaker, fanzines.app); Letterloop sammelt Gruppenantworten, auf Englisch, Faltdruck dort nicht belegt. Nichts Deutsches gefunden."
+ },
+ {
+  "id": "stempelfreund-eigener-stempel-je-person",
+  "name": "Stempelfreund: eigener Stempel je Person",
+  "vorbild": [
+   "Harzer Wandernadel (analog)",
+   "Stamp Rally Maker",
+   "Custom Stamp Rally Maker"
+  ],
+  "land": "DE/JP (analog: Eki-Stempel)",
+  "problem": "Jeder schnitzt aus einem Foto seinen Linoldruck-Stempel; man bekommt ihn nur beim echten Treffen per QR ins Heft.",
+  "modell": "(b) Wiederkehr: jedes Treffen gibt einen Stempel, Saisonseiten laufen ab, fehlende Freunde bleiben als Lücke. (c) Bezahlen: Tintenfarben, Heft-Einbände, echter Holzstempel vom eigenen Motiv, Jahresheft gedruckt. Einmalkauf 3-5 €.",
+  "beleg": "Harzer Wandernadel: 222 Stempelstellen, 2015 waren es 2.900 'Wanderkaiser' (Wikipedia; alte Zahl). Aktuelle Verkaufszahlen nicht gefunden (schwach).",
+  "de_anker": "Harzer Wandernadel, Stempelheft, Kerwe/Kirmes, Festival, 'Hast du meinen Stempel schon?'",
+  "de_hinweis": "2 Suchen (EN+DE) zu selbst erstellten Stempelpässen: Ortsrallyes gibt es (Stamp Rally Maker, StampGo), deutsche Treffer sind Treuekarten (Stempely). Der Dreh 'Stempel pro Person' wurde nicht eigens gesucht (schwach)."
+ },
+ {
+  "id": "omas-anrufdecke",
+  "name": "Omas Anrufdecke",
+  "vorbild": [
+   "Temperature Blanket (Strick-/Häkeltrend)",
+   "Tempestry Project"
+  ],
+  "land": "USA",
+  "problem": "Jedes Telefonat mit Oma tippst du ein: eine Reihe, Farbe nach Thema, Breite nach Dauer. Zu Weihnachten liegt die Gesprächsdecke unterm Baum.",
+  "modell": "(b) Wiederkehr: Decke wächst je Anruf, leere Wochen sieht man, sonntags Erinnerung; Geschwister stricken an derselben Decke mit. (c) Bezahlgrund: maschinengestrickte Decke ca. 60-150 € oder Schal ca. 35 € (Preise geschätzt), alternativ Strickanleitung als Einmalkauf 4 €. Kosten je Eintrag ca. 0.",
+  "beleg": "(schwach) Temperature-Blanket-Kits werden für 60-320 $ verkauft, Tempestry-Starterset 114 $; keine Absatz- oder Views-Zahl gefunden",
+  "de_anker": "'Ruf mal wieder die Oma an', Weihnachten bei Oma, selbstgestrickte Socken",
+  "de_hinweis": "2 Suchen (DE+EN): keine App gefunden, die Telefonate in ein Strickobjekt verwandelt. Anrufliste ist auf iOS nicht auslesbar, daher manueller Eintrag. Strickdienstleister für Einzelstücke noch ungeprüft."
+ },
+ {
+  "id": "anbaden-eigene-seen-nadel",
+  "name": "Anbaden: Eigene Seen-Nadel",
+  "vorbild": [
+   "Harzer Wandernadel",
+   "NOWCA Wild Sub10 Club"
+  ],
+  "land": "UK",
+  "problem": "Jeder Badesee-Sprung gibt deinem Abzeichen eine neue Welle mit Wassertemperatur. Am Saisonende bestellst du deinen persönlichen Aufnäher, nur mit deinen Seen.",
+  "modell": "(b) Wiederkehr: Abzeichen wächst je See, Saison läuft ab (Anbaden bis Eisbaden), Freunde sammeln im selben Sommer. (c) Bezahlgrund: individueller Stickaufnäher ca. 12-18 € oder Saisonposter ca. 25 € (Preise geschätzt). Kein GPS nötig, Foto plus See-Name.",
+  "beleg": "Harzer Wandernadel: über 1 Mio. Wanderpässe seit Start (Neue Presse Coburg); Outdoor Swimming Society: über 200.000 Mitglieder (Eigenangabe laut Wikipedia, undatiert)",
+  "de_anker": "Baggersee, Anbaden, Seepferdchen-Aufnäher auf der Badehose, Stempelpass-Kultur",
+  "de_hinweis": "Nicht leer: 'Freizeitticket Tracker' führt Bäder/Badeseen mit Stempelpass und digitalen Abzeichen (AT-Store). Ein selbst gestaltetes, physisch bestellbares Seen-Abzeichen fand sich in 2 Suchen nicht. NOWCA verkauft Stoffabzeichen, aber nur feste Temperaturstufen."
+ },
+ {
+  "id": "zu-dir-medaille-fur-fernbeziehungen",
+  "name": "Zu-dir-Medaille für Fernbeziehungen",
+  "vorbild": [
+   "The Conqueror",
+   "Walk the Distance",
+   "Outstep"
+  ],
+  "land": "UK",
+  "problem": "Beide tragen Kilometer ein und laufen auf der echten Strecke Wohnung zu Wohnung aufeinander zu. Am Treffpunkt: zwei halbe Medaillen, die zusammenpassen.",
+  "modell": "(b) Wiederkehr: die andere Figur rückt täglich näher, Zwischenorte schalten Zettelchen frei. (c) Bezahlgrund: zweiteilige Medaille oder Anhänger ca. 30-40 € je Paar (geschätzt), danach neue Strecke. Schritte manuell oder per normalem Health-Zugriff.",
+  "beleg": "Conqueror verkauft Teilnahme mit Medaille für 37,99 $ (Shop); keine Absatzzahl gefunden (schwach)",
+  "de_anker": "Fernbeziehung zwischen Unistädten, ICE-Strecke Hamburg-München, Zwischenhalte wie Kassel-Wilhelmshöhe",
+  "de_hinweis": "Muster existiert: Outstep hat ein 'Walk to each other'-Format, Steps Club Paar-Walking. Neu wäre nur die teilbare Medaille; in DE keine Paar-App mit Medaille gefunden. Mittlerer Neuheitsgrad."
+ },
+ {
+  "id": "stammtisch-deckel-jahr-in-bierdeckeln",
+  "name": "Stammtisch-Deckel: Jahr in Bierdeckeln",
+  "vorbild": [
+   "Pivník",
+   "Pub Collector"
+  ],
+  "land": "Tschechien",
+  "problem": "Jeder Kneipenabend mit der Clique erzeugt einen gestalteten Deckel mit Strichen, Spruch und Datum. An Silvester kommt der echte Deckelstapel per Post.",
+  "modell": "(b) Wiederkehr: wöchentlicher Stammtisch, jeder Abend ein neues Motiv, Lücken im Stapel. (c) Bezahlgrund: Jahressatz bedruckter Deckel ca. 20-30 € für die Gruppe; Druck ab 10 Stück ab ca. 10 € (je nach Anbieter, gleiches Motiv; Einzelmotive teurer, ungeprüft).",
+  "beleg": "(schwach) Kein Umsatz belegt; Bierdeckeldruck in Kleinauflage wird von mehreren Anbietern angeboten (PrintPlanet ab 10 Stück ab 9,90 €)",
+  "de_anker": "Stammtisch, Strichliste auf dem Deckel, Eckkneipe, Späti-Bank",
+  "de_hinweis": "Digitale Strichlisten gibt es reichlich (Bierdeckel: Strichliste, Deckl, Getränke-Zähler). Pivník schaltet digitale Deckel frei. Gedruckte Erinnerungs-Deckel aus Abenden: in 2 Suchen nicht gefunden. Ohne Trink-Wettbewerb gestalten."
+ },
+ {
+  "id": "jahresbild-zum-selbersticken",
+  "name": "Jahresbild zum Selbersticken",
+  "vorbild": [
+   "Year in Pixels",
+   "A Year in Stitches (Latch Farm Studios)"
+  ],
+  "land": "UK",
+  "problem": "Jeden Tag ein Lacher, Film oder See als Farbkästchen; monatlich kommt daraus die Stickvorlage, am Ende hängt dein Jahr gestickt an der Wand.",
+  "modell": "(b) Wiederkehr: ein Kästchen pro Tag, Monatsvorlage wartet. (c) Bezahlgrund: Stickpackung mit genau deinen Garnfarben ca. 20-30 € oder fertiger Druck ca. 20 € (geschätzt). Kosten je Eintrag ca. 0; Garnversand muss organisiert werden.",
+  "beleg": "(schwach) Year-in-a-Pixel- und Mood-Kreuzstich-Vorlagen werden auf Etsy und bei Spezialshops verkauft; keine Verkaufszahl gefunden",
+  "de_anker": "Stickbild in Omas Flur, Spruch-Sampler neu gedacht",
+  "de_hinweis": "Schwächster Kandidat: Stitchmio bietet bereits kostenlos 'Year in pixels 2027' als Kreuzstichmuster. Eine App mit passender Stickpackung wurde nicht gefunden; DE-Suche ergab nur klassische Stickpackungen."
+ }
+]

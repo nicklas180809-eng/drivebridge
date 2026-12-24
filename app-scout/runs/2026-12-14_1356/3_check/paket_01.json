@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ihk-fachwirt-prufungstrainer",
+    "de_konkurrenz": [
+      "PractiPrep (Bewertungen unbekannt/Preis unbekannt)",
+      "TestHelden Fachwirt-Trainer (Bewertungen unbekannt/kostenpflichtig, einmalig)",
+      "Handelsfachwirt Trainer, Quizacademy (Bewertungen unbekannt/Preis unbekannt)"
+    ],
+    "de_konkurrenz_staerke": 2,
+    "beleg_bestaetigt": "nein",
+    "nachfrage_signal": 1,
+    "luecke": "KI-Auswertung freier IHK-Fallaufgaben mit Feedback im deutschen Fachwirt-Markt nicht erkennbar",
+    "urteil": "weiter",
+    "grund": "Mehrere DE-Trainer ohne KI-Feedback; Oncourse-Beleg nicht bestätigt.",
+    "quellen": [
+      "https://apps.apple.com/us/app/practiprep/id6757763222",
+      "https://testhelden.com/collections/ihk",
+      "https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/tipps-zur-ausbildung/ki-pruefungen-6785896"
+    ]
+  },
+  {
+    "id": "vera-vorbereitung-3-und-8",
+    "de_konkurrenz": [
+      "Offizielle VERA-Materialien der Länder (kostenlos, Behörde)",
+      "VERA-App im App Store (Bewertungen unbekannt/Preis unbekannt)"
+    ],
+    "de_konkurrenz_staerke": 3,
+    "beleg_bestaetigt": "teilweise",
+    "nachfrage_signal": 1,
+    "luecke": "Verständliche Erklärung des VERA-Ergebnisbriefs und der Förderempfehlung fehlt nicht; Behördenmaterial vorhanden",
+    "urteil": "stop",
+    "grund": "Gratis Behördeninfos zu VERA-3/8 vorhanden; Vorbild Adapt ohne VERA-Bezug.",
+    "quellen": [
+      "https://www.qua-lis.nrw.de/system/files/media/document/file/elterninformation_vera.pdf",
+      "https://zepf.rptu.de/en/forschung-1/vera/vera3/vera3-elterninformationen",
+      "https://getadapt.co.uk/revision-content/gcse/german",
+      "https://apps.apple.com/ro/app/vera/id1326058216"
+    ]
+  },
+  {
+    "id": "betriebskosten-abrechnungs-checker",
+    "de_konkurrenz": [
+      "NebenkostenPro (Trustpilot ca. 3,5-4 von 5/KI-Check, Preis nicht geprüft)",
+      "NebenkostenKlar (App, Basisfunktionen gratis, 5,99 € In-App-Kauf)",
+      "Mineko (Einmalpreis 49-89 €)",
+      "Wohnen+ ImmobilienScout24 (kostenpflichtig)"
+    ],
+    "de_konkurrenz_staerke": 3,
+    "beleg_bestaetigt": "nein",
+    "nachfrage_signal": 2,
+    "luecke": "Kein Lückenbefund; mehrere gratis oder günstige deutsche Checker vorhanden",
+    "urteil": "stop",
+    "grund": "Mehrere DE-Checker, teils gratis; Trim-Beleg nicht auffindbar.",
+    "quellen": [
+      "https://www.finanztip.de/daily/web/nebenkosten-pruefen-was-kann-der-ki-check/",
+      "https://www.appgefahren.de/?p=398288",
+      "https://apps.apple.com/de/app/nebenkostenabrechnung-wohnung/id6461533527",
+      "https://www.test.de/Betriebskostenabrechnung-Das-muessen-Sie-nicht-zahlen-4347892-4347897/"
+    ]
+  }
+]

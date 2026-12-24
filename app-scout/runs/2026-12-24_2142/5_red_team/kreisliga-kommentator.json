@@ -1,0 +1,76 @@
+{
+  "name": "Kreisliga-Kommentator",
+  "verdict": "pivot",
+  "strongest_counterargument": "Der automatische Spaß-Kommentar ist keine Lücke mehr, sondern eine Funktion: StoryShort, CommentaryShorts, Narrify und Vidwip schauen laut Anbieter- oder Vergleichsseiten das Video an und schreiben den Kommentar selbst, teils ausdrücklich im Stil 'lustig'. Übrig bleibt nur 'besserer deutscher Humor', und dafür ist weder Zahlungsbereitschaft noch Wiedernutzung belegt. Bei organischem Wachstum fressen die Gratis-Clips im mittleren Szenario fast den ganzen Nettoumsatz auf.",
+  "verified_claims": [
+    "Keine deutschsprachige App gefunden, die eigene Handyclips automatisch im lustigen Reporterstil kommentiert (8 weitere Suchen, 7 davon gründlich). Nicht gefunden heißt nicht, dass es keine gibt.",
+    "CapCut: laut einem Vergleich von 2026 (Quelle ist ein Konkurrent) kein automatisches Skript, der Nutzer schreibt jede Zeile selbst. Deutsche Stimmen sind vorhanden. Für einen TikTok-Effekt, der das automatisch macht, gab es keinen Beleg.",
+    "Technisch machbar: Das Hobbyprojekt GOLAZO (dev.to) erzeugt überdrehten WM-Kommentar zu Alltagsmomenten mit Gemini für den Text und ElevenLabs für die Stimme. Das belegt zugleich, wie leicht die Idee nachzubauen ist.",
+    "Kreisliga-Videos können groß werden: Der Clip Barendorf gegen Barskamp kam laut Landeszeitung auf über 2 Mio. Aufrufe. Er lief aber ohne KI-Kommentar; gezogen haben die Fouls.",
+    "Schwache Haltbarkeit von KI-Apps: Laut RevenueCat 2026 (über TechCrunch) halten KI-Apps ihre Abonnenten monatlich und jährlich schlechter als andere Apps."
+  ],
+  "refuted_claims": [
+    "'Die Lücke ist real' (competition_gap 6): nur für Deutsch plus Humor plus Kreisliga haltbar. International gibt es die Kernfunktion mehrfach, auch für Alltagsvideos. StoryShort hat zudem eine deutschsprachige Seite; ob die Sprachausgabe gutes Deutsch ist, ist offen.",
+    "'KI-Kommentar-Shorts wachsen' (timing 6): für Deutschland nicht belegt. Zwei gründliche Suchen fanden keinen deutschen Trend 'KI kommentiert mein Video' und keinen viralen Kreisliga-Clip mit KI-Kommentar. Ob der Trend vorbei ist oder nie begonnen hat, lässt sich daraus nicht ableiten: TikTok und Instagram sind über die Websuche nur schlecht einsehbar.",
+    "Umsatz bis 20.000 € in Jahr 1: als Obergrenze zu freundlich. Eigene Rechnung unten ergibt rund 200 bis 15.000 € brutto, mittleres Szenario rund 1.800 €."
+  ],
+  "overlooked_competitors": [
+    "CommentaryShorts (commentaryshorts.com): schreibt Skript, 10+ KI-Stimmen, Wort-Untertitel, 9:16-Export, Stile humorvoll/dramatisch/Reaktion. Deutsch und Preis nicht gefunden.",
+    "Vidwip: bezeichnet sich im eigenen Vergleich als Werkzeug, das das Material ansieht und den Kommentar schreibt. Deutsch und Preis nicht geprüft.",
+    "Sparki AI Commentary: Kommentar-Funktion im Videoeditor, kein Live-Kommentar. Deutsch und Preis nicht geprüft.",
+    "FanFun: Anleitung und KI-Stimmen für Sportkommentar-Parodien, Ausgabe auf Deutsch nicht geprüft.",
+    "StoryShort AI Video Commentator (bekannt, jetzt genauer): Stile dokumentarisch, lustig, dramatisch; 10 Credits pro Video, Credits nur im Bezahltarif. Preise je nach Quelle 19 bis 39 $/Monat; eine Quelle nennt 23 $ für 400 Credits, das wären rund 40 Clips zu je etwa 0,58 $. Achtung: Quellen vermischen möglicherweise storyshort.ai und storyshort.app.",
+    "Pippit: deutsche Seite zu 'AI Football Highlights'. Ob es automatisch deutsch kommentiert, war nicht prüfbar.",
+    "Für den Vereins-Pivot: Clubshare (Liveticker mit KI-Spielberichten, Pro-Paket ab 99,95 €/Monat), Veo (KI-Kamera markiert Tore, Spieler bauen eigene Clips), Dein Treffpunkt (kostenlose Amateurfußball-App mit Upload von Tor-Videos), FuPa."
+  ],
+  "score_adjustments": [
+    "competition_gap: 6 -> 4, weil mehrere Werkzeuge die Kernfunktion schon haben und nur Sprache und Humor als Unterschied bleiben",
+    "monetization: 3 -> 2, weil Gratis-Clips im mittleren Szenario fast den ganzen Nettoumsatz kosten und KI-Apps schlechter halten",
+    "timing: 6 -> 4, weil kein deutscher Trend belegt ist und die Winterpause die Spieltag-Routine unterbricht",
+    "demand_de: 4 bleibt, weiterhin nur Interesse an Kreisliga-Humor belegt, nicht am eigenen KI-Kommentar",
+    "vibe_codability: 7 bleibt, Umsetzung ist bestätigt machbar; offen bleibt, ob es lustig ist"
+  ],
+  "answers_to_questions": {
+    "1_gibt_es_das_schon": "Auf Deutsch, fertig und lustig: nicht gefunden. Als englisches oder mehrsprachiges Web-Werkzeug: ja, mehrfach. Hooked nennt Deutsch ab 29 $/Monat (Herstellerangabe aus der Recherche), OpusClip widersprüchlich, StoryShort etwa 19 bis 39 $/Monat. Die Qualität auf Deutsch konnte ich nicht testen: Die Anbieterseiten waren aus dieser Umgebung nicht erreichbar. Das muss vor jedem Bau von Hand passieren (Tag 1 des Tests).",
+    "2_viral_oder_vorbei": "Unbelegt in beide Richtungen. Kein deutscher Treffer in zwei gründlichen Suchen; Trendübersichten zum Sommer 2026 nennen KI-Fußballhymnen und Stadion-Selfies, keinen KI-Kommentator. Nur ein eigener Posting-Test klärt das.",
+    "3_umsatz_jahr_1": {
+      "hinweis": "Reine Annahmenrechnung, keine Marktdaten für dieses Format. Brutto inklusive Mehrwertsteuer. Paket 4,99 €, Verein 9,99 €/Monat.",
+      "pessimistisch": "1.500 Nutzer x 1 % Zahler x 1,2 Pakete = ca. 90 €, plus 2 Vereine x 4 Monate = ca. 80 €. Zusammen ca. 170 €.",
+      "mittel": "8.000 Nutzer x 2 % x 1,5 Pakete = ca. 1.200 €, plus 10 Vereine x 6 Monate = ca. 600 €. Zusammen ca. 1.800 €. Nach 19 % MwSt. und 15 % Store-Gebühr ca. 1.280 €. API-Kosten bei 2 Gratis-Clips je Nutzer und 6,5 Cent pro Clip ca. 1.040 €, plus Clips der Zahler ca. 160 €. Es bleibt praktisch nichts.",
+      "optimistisch": "Ein bis zwei virale Treffer: 50.000 Nutzer x 2,4 % x 1,8 Pakete = ca. 10.800 €, plus 50 Vereine x 8 Monate = ca. 4.000 €. Zusammen ca. 14.800 €.",
+      "einordnung": "2,4 % entspricht dem Median der KI-Apps beim Weg vom Download zum Zahler (RevenueCat 2026, über TechCrunch). Das gilt für Abo-Apps, nicht für Einmalpakete. Nur 17 % der neuen Abo-Apps erreichten 2025 überhaupt 1.000 $ Monatsumsatz."
+    },
+    "4_was_macht_es_bleibend": [
+      "Am stärksten: fester Termin statt Werkzeug. 'Tor des Monats' der Mannschaft: Clips einreichen, kommentiert zurück, Team stimmt ab, Sieger-Video mit Vereinswappen und Sponsor-Einblendung. Das gibt einen Grund wiederzukommen und jemanden, der zahlen könnte (Vereinssponsor). Nachfrage unbelegt.",
+      "Laufende Gags: Die KI merkt sich Spitznamen und alte Fehlschüsse ('schon der dritte Pfosten der Saison'). Das kann ein allgemeines Werkzeug schlecht nachmachen. Nur mit Zustimmung der Genannten.",
+      "Saisonende und Weihnachtsfeier: Saisonrückblick als Einmalprodukt, zum Beispiel 29 bis 49 €. Klarer Anlass, seltener Kauf.",
+      "WhatsApp statt App: Hürde sinkt deutlich, weil die Clips dort schon liegen. Vor dem Bau die Meta-Regeln für KI-Bots und Gruppenchats prüfen (hier nicht recherchiert). Für den Test reicht ein normales Handy mit Handarbeit.",
+      "Stimmen Oma, Hausmeister, Beamter: gut für Reichweite außerhalb der Saison und gegen die Winterpause. Allein lösen sie das Problem nicht, denn sie machen aus einem Fußball-Gag einen allgemeinen Gag, näher an StoryShort und CommentaryShorts."
+    ]
+  },
+  "pivot_suggestion": "Keine Verbraucher-App bauen. Stattdessen zuerst ein Humor-Kanal ('Schick uns dein Tor', dazu Oma, Hausmeister und Beamter für Alltagsclips) als Nachfragetest und Reichweite. Bezahltes Produkt ist das Mannschaftspaket 'Tor des Monats': Clips per WhatsApp oder Upload-Link, kommentierte Clips zurück, Abstimmung, Sieger-Video mit Sponsor. Preis zum Testen: 19 €/Monat pro Mannschaft oder 39 € für den Saisonrückblick. Zunächst nur Erwachsenenteams, Zustimmung der Gezeigten, fiktive Stimmen, sichtbarer KI-Hinweis. Eine kleine Web-App erst nach bestandenem Test. Scheitert der Test: beenden.",
+  "first_validation_step": "7 Tage ohne App, Budget bis 50 €. Tag 1: 5 gleiche Clips durch StoryShort, Hooked und CommentaryShorts auf Deutsch schicken und mit eigenem Ablauf vergleichen (Gemini schreibt, ElevenLabs spricht, CapCut schneidet). 10 Außenstehende blind wählen lassen; liegt ein fertiges Werkzeug gleichauf, STOPP. Tage 2 bis 6: 20 Clips posten (10 Fußball aus Archiv oder Hallenturnieren, 10 Alltag mit Oma/Hausmeister/Beamter), auf TikTok und Instagram, nur mit Einwilligung, KI-Hinweis im Clip. Parallel 40 Mannschaften oder Vereine anschreiben: ein Clip gratis, danach Paket für 19 € per Vorkasse. WEITER nur wenn alle drei erfüllt sind: (a) mindestens 2 von 20 Clips über 10.000 Aufrufe oder mindestens 5 über 2.000, (b) mindestens 15 fremde Personen schicken unaufgefordert oder auf den Aufruf einen eigenen Clip, davon mindestens 5 einen zweiten, (c) mindestens 3 Mannschaften zahlen 19 €. STOPP bei keinem Clip über 2.000 Aufrufen, weniger als 5 eingesandten Clips oder 0 Zahlern. Dazwischen: genau einmal um 7 Tage verlängern, am besten zum Rückrundenstart. Schwellen sind gesetzte Werte, keine Branchendaten. Wichtiger als Aufrufe sind (b) und (c). Weil gerade Winterpause ist, ist ein schwaches Fußball-Ergebnis weniger aussagekräftig als ein schwaches Alltags-Ergebnis.",
+  "limitations": "8 Suchen (7 extended, 1 standard). WebFetch auf storyshort.ai, hooked.so, vidwip.com und pippit.ai schlug fehl (Host nicht erreichbar); alle Angaben zu diesen Anbietern stammen aus Suchausschnitten. Kein Werkzeug wurde selbst getestet. Winterpause ist Allgemeinwissen, nicht recherchiert.",
+  "confidence": "mittel beim Urteil, niedrig bei Umsatz und Trend",
+  "sources": [
+    "https://storyshort.ai/tools/ai-video-commentator",
+    "https://storyshort.ai/de/tools/ai-video-commentator",
+    "https://inite.ai/en/atlas/storyshort.app",
+    "https://www.stork.ai/en/storyshort",
+    "https://commentaryshorts.com/ai-commentary-generator",
+    "https://vidwip.com/blog/ai-commentary-generator-free",
+    "https://sparki.io/features/ai-commentary",
+    "https://www.producthunt.com/products/narrify-ai",
+    "https://www.hooked.so/tools/ai-sports-commentary-generator",
+    "https://blog.fanfun.ai/sports-commentary-parody-ai-voices/",
+    "https://dev.to/arya_koste_5845807df94776/i-built-an-ai-commentator-that-screams-about-your-sourdough-like-its-the-world-cup-final-34o2",
+    "https://www.pippit.ai/de-de/blog/world-cup/ai-football-highlights-generator",
+    "https://clubshare.io/produkt/liveticker",
+    "https://dein-treffpunkt-amateurfussball.de/fussball-app/",
+    "https://www.nwzonline.de/wesermarsch/sg-lehmden-jaderberg-ki-haelt-einzug-beim-amateurfussball-neue-tools-fuer-spielanalyse_a_4,3,1047233252.html",
+    "https://www.landeszeitung.de/sport/regional/barendorf-gegen-barskamp-zwei-millionen-klicks-fuer-die-kreisliga-UYFHFNWR4NBW5B3FTSXNN5HTEQ.html",
+    "https://playfulmedia.de/blog/tiktok-trends-juni-2026",
+    "https://techcrunch.com/2026/03/10/ai-powered-apps-struggle-with-long-term-retention-new-report-shows/?type=AI",
+    "https://www.revenuecat.com/state-of-subscription-apps-2026/"
+  ]
+}

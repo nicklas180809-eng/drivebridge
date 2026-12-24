@@ -1,0 +1,450 @@
+[
+ {
+  "id": "spond-lucke-termin-zusage-fur",
+  "name": "Spond-Lücke: Termin-Zusage für Kinder-Mannschaften in DE",
+  "vorbild": [
+   "Spond"
+  ],
+  "land": "Norwegen/UK",
+  "problem": "Termine mit Zu- und Absagen für Eltern und Kinder ohne Gruppenchat-Chaos",
+  "modell": "kostenlos, Werbung oder Premium",
+  "beleg": "G2: 4,8 Sterne bei 41 Bewertungen (Snapshot, 2026)",
+  "de_anker": "Kinder-Mannschaften im Verein, Terminkoordination über WhatsApp-Gruppen",
+  "de_hinweis": "unbekannt; in DE-Verbreitung von Spond nicht belegt, Lücke prüfen"
+ },
+ {
+  "id": "kleingarten-warteliste-per-app",
+  "name": "Kleingarten-Warteliste per App",
+  "vorbild": [
+   "AllotMe"
+  ],
+  "land": "UK",
+  "problem": "Lange Wartelisten für Kleingärten, keine Transparenz über Platz in der Schlange",
+  "modell": "Warteliste kostenlos für Bewerber, Gebühr für Vereine/Gemeinden (unbekannt)",
+  "beleg": "(schwach) über 1.000 Anmeldungen in London in der ersten Woche (Positive News, Anmeldungen, keine Downloads)",
+  "de_anker": "Kleingarten-Wartelisten über Jahre, Bewerbung pro Verein getrennt",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "drittelregel-rechner-fur-parzellen",
+  "name": "Drittelregel-Rechner für Parzellen",
+  "land": "unbekannt",
+  "problem": "Unklar, wie viel Fläche Nutzgarten, Ziergarten und Erholung sein darf",
+  "modell": "Kostenlose Rechner-App mit Checkliste",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Kleingarten-Drittelregel: Nutzung von Obst und Gemüse, Erholung, Gemeinschaftsflächen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "gemeinschaftsstunden-tracker-fur-vereine",
+  "name": "Gemeinschaftsstunden-Tracker für Vereine",
+  "land": "unbekannt",
+  "problem": "Pflicht-Arbeitsstunden im Verein werden per Zettel erfasst und gehen verloren",
+  "modell": "Vereins-Abo (unbekannt)",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Gemeinschaftsstunden und Arbeitsdienst pro Jahr im Kleingartenverein",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "aussaat-kalender-nach-region",
+  "name": "Aussaat-Kalender nach Region",
+  "vorbild": [
+   "Seedtime"
+  ],
+  "land": "USA",
+  "problem": "Wann säen, pflanzen, ernten, je nach Klimazone und Frostrisiko",
+  "modell": "Free mit In-App-Käufen (Store-Angabe)",
+  "beleg": "(schwach) App-Store-Listing, Download- und Umsatzzahlen nicht öffentlich",
+  "de_anker": "Gartenkalender nach Frostterminen und Mai-Eisheiligen",
+  "de_hinweis": "Fryd (Gartenplaner) und Plantura decken Teile ab"
+ },
+ {
+  "id": "pflanzen-id-fur-balkon-anfanger",
+  "name": "Pflanzen-ID für Balkon-Anfänger",
+  "vorbild": [
+   "PlantSnap"
+  ],
+  "land": "USA",
+  "problem": "Unbekannte Balkonpflanze benennen und Pflegeplan erhalten",
+  "modell": "Abo (Store-Angabe)",
+  "beleg": "(schwach) Store-Listing: über 600.000 Pflanzenarten, keine Downloadzahlen",
+  "de_anker": "Balkonkästen in Mietwohnungen mit wechselnden Sorten",
+  "de_hinweis": "PlantNet als kostenlose Alternative"
+ },
+ {
+  "id": "pflanzenpflege-erinnerungen-fur-balkon",
+  "name": "Pflanzenpflege-Erinnerungen für Balkon",
+  "vorbild": [
+   "Planta"
+  ],
+  "land": "Schweden",
+  "problem": "Gießen und Düngen vergessen, besonders im Urlaub",
+  "modell": "Freemium-Abo (unbekannt)",
+  "beleg": "Presse: Downloads von 1 Mio. (2020) auf über 3,3 Mio., über 62.000 5-Sterne-Bewertungen (Garden Centre Magazine, Eigenangabe)",
+  "de_anker": "Balkonpflanzen bei Hitze und Trockensommer, Gießen nach Wetter",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "giessplan-nach-klimazone-und-plz",
+  "name": "Gießplan nach Klimazone und PLZ",
+  "vorbild": [
+   "Garden Planner: Raised Beds"
+  ],
+  "land": "USA/UK",
+  "problem": "Gießen und Pflanzen nach Wetter der eigenen Region planen",
+  "modell": "Free mit Premium (Store-Angabe)",
+  "beleg": "(schwach) Store-Listing mit 31 Klimazonen, keine Zahlen",
+  "de_anker": "Trockensommer-Gießregeln und regionale Klimaunterschiede",
+  "de_hinweis": "Gardify und Garden+ (DE) bieten Teile an"
+ },
+ {
+  "id": "baumschutzsatzung-checker",
+  "name": "Baumschutzsatzung-Checker",
+  "land": "unbekannt",
+  "problem": "Unklar, ob Fällen oder Rückschnitt genehmigungspflichtig ist",
+  "modell": "Rechner und Checkliste, Einmalkauf",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Baumschutzsatzungen der Städte mit Stammumfang-Grenzen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "grenzabstand-und-heckenrechner",
+  "name": "Grenzabstand- und Heckenrechner",
+  "land": "unbekannt",
+  "problem": "Abstand zu Nachbargrenze für Pflanzen je nach Landesrecht unklar",
+  "modell": "Rechner, Einmalkauf",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Nachbarrecht: Grenzabstände für Hecken und Bäume nach Landesnachbarrecht",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "gartenteilen-zwischen-nachbarn",
+  "name": "Gartenteilen zwischen Nachbarn",
+  "vorbild": [
+   "Landshare"
+  ],
+  "land": "UK",
+  "problem": "Ungenutzte Gartenflächen und Gärtner ohne Fläche zusammenbringen",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Projektseite einer Produktionsfirma, Werbeaussage, keine Zahlen",
+  "de_anker": "Kleingarten-Wartezeiten bewegen Menschen zu Zwischenlösungen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "mond-aussaatkalender",
+  "name": "Mond-Aussaatkalender",
+  "vorbild": [
+   "Mond & Garten"
+  ],
+  "land": "Österreich/DE-Store",
+  "problem": "Aussaat und Ernte nach Mondphasen planen",
+  "modell": "App mit Abo (Store-Angabe)",
+  "beleg": "(schwach) App-Store-Listing, keine Downloadzahlen",
+  "de_anker": "Mondkalender-Aussaat ist im Kleingarten verbreitet",
+  "de_hinweis": "Gardenate (AT) und Gardify (DE) vorhanden"
+ },
+ {
+  "id": "pflanzenschutz-sachkunde-checkliste",
+  "name": "Pflanzenschutz-Sachkunde-Checkliste",
+  "vorbild": [
+   "Plant Identifier (TrustMRR)"
+  ],
+  "land": "unbekannt",
+  "problem": "Welche Mittel, Wartezeiten und Abstände gelten im Kleingarten",
+  "modell": "Einmalkauf oder Abo (unbekannt)",
+  "beleg": "(schwach) 45 $ MRR, 4 aktive Abos (TrustMRR, Nov 2026)",
+  "de_anker": "Pflanzenschutzmittel-Regeln und Anwendungsverbote in Kleingärten",
+  "de_hinweis": "unbekannt, keine Rechtsberatung"
+ },
+ {
+  "id": "kassenbon-scanner-mit-punkte-cashback",
+  "name": "Kassenbon-Scanner mit Punkte-Cashback",
+  "vorbild": [
+   "Fetch Rewards"
+  ],
+  "land": "USA",
+  "problem": "Kassenbons manuell erfassen, Bonuspunkte gehen verloren",
+  "modell": "Werbefinanziert (Marken zahlen pro Scan/Aktion)",
+  "beleg": "500 Mio $ Run-Rate, 12,5 Mio MAU (Firmenangabe), später 700 Mio $ genannt",
+  "de_anker": "Payback-/DeutschlandCard-Punkte, Bons je Markt getrennt",
+  "de_hinweis": "Payback-App deckt Punkte ab, reine Bon-Scanner unbekannt"
+ },
+ {
+  "id": "produkt-cashback-per-kassenbon-foto",
+  "name": "Produkt-Cashback per Kassenbon-Foto",
+  "vorbild": [
+   "Shopmium"
+  ],
+  "land": "Frankreich",
+  "problem": "Herstellerrabatte per Papierkupon und Bon-Nachweis umständlich",
+  "modell": "Cashback-Provision je Aktion, werbefinanziert",
+  "beleg": "in FR- und UK-Vergleichslisten geführt (schwach, Affiliate-Reviews)",
+  "de_anker": "Herstellerrabatte in Filialen, Abschnitt im Kassenbon nötig",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "einkaufs-cashback-fur-rewe-edeka",
+  "name": "Einkaufs-Cashback für Rewe, Edeka, dm",
+  "vorbild": [
+   "Ibotta"
+  ],
+  "land": "USA",
+  "problem": "Bonushefte und Coupons je Händler getrennt pflegen",
+  "modell": "Provision je Einlösung, Abo optional",
+  "beleg": "23,6 Mio Einlöser, 116,4 Mio Einlösungen Q3 2026 (Firmen-IR; eigene App schrumpft)",
+  "de_anker": "Bonusheft- und Prospekt-Coupons mit Aktionsbedingungen je Markt",
+  "de_hinweis": "Payback und Marktguru teils ähnlich"
+ },
+ {
+  "id": "mieterhohungs-rechner-nach-558-bgb",
+  "name": "Mieterhöhungs-Rechner nach § 558 BGB",
+  "vorbild": [
+   "Augusta",
+   "Latch",
+   "Rentdocs"
+  ],
+  "land": "UK",
+  "problem": "Zulässigkeit einer Mieterhöhung und Fristen unklar",
+  "modell": "Gratis-Rechner, Abo für Schreiben-Vorlagen",
+  "beleg": "mehrere Anbieter mit Rechnern, keine Nutzerzahlen gefunden (schwach)",
+  "de_anker": "Mieterhöhung nach § 558 BGB, Kappungsgrenze, Mietspiegel-Frist",
+  "de_hinweis": "unbekannt; Mietvereins-Portale mit Rechnern"
+ },
+ {
+  "id": "wohngeld-anspruchsrechner-kompakt",
+  "name": "Wohngeld-Anspruchsrechner Kompakt",
+  "vorbild": [
+   "UK Benefits Calculator"
+  ],
+  "land": "UK",
+  "problem": "Wohngeld-Anspruch vorab schwer abschätzbar",
+  "modell": "Kostenlos, Werbung",
+  "beleg": "Rechner-Sites zu Miete und Sozialleistungen (schwach, keine Zahlen)",
+  "de_anker": "Wohngeld-Antrag, Mietstufe, Einkommensgrenzen",
+  "de_hinweis": "offizielle Rechner existieren; App-Konkurrenz unbekannt"
+ },
+ {
+  "id": "webshop-gutschein-und-kassenbon-sparen",
+  "name": "Webshop-Gutschein und Kassenbon-Sparen",
+  "vorbild": [
+   "Scoupy"
+  ],
+  "land": "Niederlande",
+  "problem": "Gutscheincodes für Onlineshops finden, Rabatte verpassen",
+  "modell": "Provision je Kauf, kostenlos",
+  "beleg": "als Top-Empfehlung in NL-Ratgeberliste (schwach)",
+  "de_anker": "Online-Gutscheine und Versandkosten-Schwellen in DE-Shops",
+  "de_hinweis": "Honey-artige Gutschein-Plugins; DE-App unbekannt"
+ },
+ {
+  "id": "cashback-tracker-fur-bonuspunkte-und",
+  "name": "Cashback-Tracker für Bonuspunkte und Gutscheine",
+  "vorbild": [
+   "iGraal"
+  ],
+  "land": "Frankreich",
+  "problem": "Cashback-Quoten und Bonuspunkte je Shop unübersichtlich",
+  "modell": "Provision, kostenlos",
+  "beleg": "Hauptplattform in FR, Quoten 3–15 % (Vergleichsseite, schwach)",
+  "de_anker": "Payback-, DeutschlandCard- und Bonusprogramme mit Ablauffristen",
+  "de_hinweis": "Payback-App selbst; DE-Cashback-Portale bekannt (z. B. Qipu)"
+ },
+ {
+  "id": "mhd-abschrift-alarm-fur-filialen",
+  "name": "MHD-Abschrift-Alarm für Filialen",
+  "land": "offen",
+  "problem": "Reduzierte Lebensmittel am MHD-Tag in Filialen verpassen",
+  "modell": "Abo 2–3 €/Monat oder Provision",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Mindesthaltbarkeitsdatum vs. Verbrauchsdatum, Abschriften am Abend",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "lieferdienst-gebuhren-vergleich",
+  "name": "Lieferdienst-Gebühren-Vergleich",
+  "land": "offen",
+  "problem": "Liefergebühren, Mindestbestellwert und Aufschläge schwer vergleichbar",
+  "modell": "Kostenlos, Werbung",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Lieferando, Wolt, Flink mit Liefergebühren und Mindestbestellwert",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kassenbon-archiv-fur-garantie-und",
+  "name": "Kassenbon-Archiv für Garantie und Rückgabe",
+  "land": "offen",
+  "problem": "Thermopapier-Bons verblassen, Garantiebelege fehlen",
+  "modell": "Kostenlos oder Abo 2 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Kassenbon-Pflicht für Rückgaben, Thermopapier verblasst",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "steuerbeleg-scanner-fur-freelancer",
+  "name": "Steuerbeleg-Scanner für Freelancer",
+  "vorbild": [
+   "UK-Receipt-Apps (Scrimpr-Liste)"
+  ],
+  "land": "UK",
+  "problem": "Belege für Steuer sammeln, Aufbewahrung 10 Jahre",
+  "modell": "Abo 5 €/Monat",
+  "beleg": "mehrere UK-Receipt-Apps gelistet, aber nicht als Steuer-Tool (schwach, Übertrag)",
+  "de_anker": "GoBD-Aufbewahrung 10 Jahre, Vorsteuer-Belege, Kassenbon-Pflicht",
+  "de_hinweis": "Belegscan-Funktionen in Buchhaltungs-Apps bekannt"
+ },
+ {
+  "id": "baumarkt-angebotsalarm-mit-herstellerrabatt",
+  "name": "Baumarkt-Angebotsalarm mit Herstellerrabatt",
+  "land": "offen",
+  "problem": "Baumarkt-Aktionen und Herstellerrabatte schwer zu verfolgen",
+  "modell": "Kostenlos, Werbung",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "OBI, Hornbach, Bauhaus mit wöchentlichen Prospekten und Aktionen",
+  "de_hinweis": "Marktguru deckt Prospekte ab"
+ },
+ {
+  "id": "db-entschadigungs-assistent",
+  "name": "DB-Entschädigungs-Assistent",
+  "vorbild": [
+   "Railiable",
+   "Delay Repay (UK)"
+  ],
+  "land": "UK",
+  "problem": "Verspätungsentschädigung erkennen und Antrag vorausfüllen",
+  "modell": "Abo 3 €/Monat oder Erfolgsprovision",
+  "beleg": "Trainline-Umfrage: 29% fordern Entschädigung nicht ein, >80 Mio £/Jahr (2026); Railiable ohne Bewertungen (schwach)",
+  "de_anker": "DB-Entschädigung ab 60 Min., nur auf Antrag, unter 4 € keine Auszahlung",
+  "de_hinweis": "DB Navigator 'Entschädigung beantragen' (kostenlos)"
+ },
+ {
+  "id": "mobilitatsgarantie-antrag-regionalverkehr",
+  "name": "Mobilitätsgarantie-Antrag Regionalverkehr",
+  "vorbild": [
+   "Northern Smartcard-Automatik"
+  ],
+  "land": "UK",
+  "problem": "Regionale Verspätungsansprüche nach Verbund-Regeln automatisch prüfen",
+  "modell": "Abo 2 €/Monat",
+  "beleg": "Northern plant automatische Auszahlung für Smartcard-Nutzer (Betreiber-Ankündigung, schwach)",
+  "de_anker": "Mobilitätsgarantie der Verbünde: je Verbund andere Regeln, Antrag nötig",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "sparpreis-split-finder-de",
+  "name": "Sparpreis-Split-Finder DE",
+  "vorbild": [
+   "TrainSplit"
+  ],
+  "land": "UK",
+  "problem": "Günstigere Teilstrecken-Tickets finden, wo der Tarif es erlaubt",
+  "modell": "Provision pro Buchung oder Abo",
+  "beleg": "TrainSplit-Eigenangabe: 'tausende Nutzer', bis 40% günstiger (schwach)",
+  "de_anker": "Sparpreise nur mit Zugbindung, Split-Optionen unklar",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "jobticket-vs-deutschlandticket-rechner",
+  "name": "Jobticket-vs-Deutschlandticket-Rechner",
+  "land": "DE",
+  "problem": "Jobticket, Deutschlandticket und Pendlerpauschale je Monat vergleichen",
+  "modell": "Gratis-Rechner, Lead-Monetarisierung",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Deutschlandticket 58 €, Jobticket-Zuschuss, Pendlerpauschale: drei Töpfe",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "jobticket-zuschuss-abrechnung",
+  "name": "Jobticket-Zuschuss-Abrechnung",
+  "land": "DE",
+  "problem": "Arbeitgeber-Zuschuss zum Deutschlandticket monatlich berechnen und belegen",
+  "modell": "SaaS für KMU, 15 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Arbeitgeberzuschuss zum Jobticket mit steuerlicher Sonderregel",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "erstattungs-tracker-zugausfall",
+  "name": "Erstattungs-Tracker Zugausfall",
+  "vorbild": [
+   "Connexxion Erstattungsservice (NL)"
+  ],
+  "land": "NL",
+  "problem": "Erstattungsanträge für Zugausfälle und Fahrtabbruch verfolgen",
+  "modell": "Gratis, Premium-Erinnerung 3 €",
+  "beleg": "Connexxion-Erstattungsseite, kein Traktionsnachweis (schwach)",
+  "de_anker": "Fahrgastrechte-Antrag mit Frist, Online-Konto oder Papierformular",
+  "de_hinweis": "DB-Kundenkonto-Antrag (eigener Weg)"
+ },
+ {
+  "id": "pendlerpauschale-rechner-mit-tageskilometern",
+  "name": "Pendlerpauschale-Rechner mit Tageskilometern",
+  "land": "DE",
+  "problem": "Entfernungspauschale aus Wohnort-Arbeitsort-Strecke und Arbeitstagen berechnen",
+  "modell": "Gratis-Rechner, Affiliate",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Entfernungspauschale mit höherem Satz ab km 21",
+  "de_hinweis": "unbekannt, Steuer-Apps existieren"
+ },
+ {
+  "id": "verbund-pendelplaner-mit-tarifgrenzen",
+  "name": "Verbund-Pendelplaner mit Tarifgrenzen",
+  "vorbild": [
+   "MTA TrainTime"
+  ],
+  "land": "USA",
+  "problem": "Pendelwege über Verbundgrenzen mit Tarifvergleich planen",
+  "modell": "Freemium 2 €/Monat",
+  "beleg": "MTA TrainTime im App Store, Ranking nicht geprüft (schwach)",
+  "de_anker": "Verbund-Tarifgrenzen: Ticket je Verbund, Umstieg teuer",
+  "de_hinweis": "DB Navigator und Verbund-Apps, Abdeckung unbekannt"
+ },
+ {
+  "id": "sitzplatz-auslastungsanzeige-regionalzug",
+  "name": "Sitzplatz-Auslastungsanzeige Regionalzug",
+  "vorbild": [
+   "Caltrain Commuter"
+  ],
+  "land": "USA",
+  "problem": "Auslastung und Wagenreihung für Pendelzüge live anzeigen",
+  "modell": "Abo 2 €/Monat",
+  "beleg": "Caltrain Commuter zeigt Verspätungstrends, keine Auslastung (schwach)",
+  "de_anker": "Überfüllte Regionalzüge ohne verlässlichen Sitzplatz-Hinweis",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "fahrradmitnahme-checker",
+  "name": "Fahrradmitnahme-Checker",
+  "land": "DE",
+  "problem": "Fahrradmitnahme-Regeln und Zeitfenster je Zug prüfen",
+  "modell": "Gratis, Werbung",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Fahrradmitnahme mit Zeitfenstern, Reservierung und Sperrzeiten",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "deutschlandticket-abo-ubersicht",
+  "name": "Deutschlandticket-Abo-Übersicht",
+  "vorbild": [
+   "NS Travel Planner"
+  ],
+  "land": "NL",
+  "problem": "Deutschlandticket-Abo, Abbuchungen und Fahrten an einem Ort",
+  "modell": "Gratis, Premium 2 €/Monat",
+  "beleg": "NS Travel Planner laut App Store über 2 Mio. Nutzer (Eigenangabe, schwach)",
+  "de_anker": "Deutschlandticket-Abo, Kündigung und Abbuchung verstreut",
+  "de_hinweis": "DB Navigator zeigt Abo (Konkurrenz)"
+ },
+ {
+  "id": "bahncard-kosten-rechner",
+  "name": "Bahncard-Kosten-Rechner",
+  "vorbild": [
+   "Trainline SplitSave"
+  ],
+  "land": "UK",
+  "problem": "Bahncard 25/50/100 gegen Einzeltickets im Jahresvergleich rechnen",
+  "modell": "Gratis-Rechner, Affiliate",
+  "beleg": "Trainline SplitSave als Preisvergleichs-Feature, TechRadar (schwach)",
+  "de_anker": "Bahncard 25/50/100 Preisstaffel, Sparpreise mit Zugbindung",
+  "de_hinweis": "bahn.de hat eigene Rechner"
+ }
+]

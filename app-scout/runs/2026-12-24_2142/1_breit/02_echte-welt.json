@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Stadt-Versteckspiel Kiez",
+    "vorbild": ["Jet Lag: The Game", "Gottcha"],
+    "land": "UK",
+    "problem": "Gruppe sucht einen Versteckten per GPS durch die Stadt; Fragen auf der Karte, Hider senden Fotos.",
+    "modell": "Einmalkauf 4,99 € oder Abo 3 €/Monat für Pakete",
+    "beleg": "(schwach) keine Download-Zahlen gefunden; Jet Lag ist ein Brettspiel mit Kultstatus, Gottcha im App Store",
+    "url": "https://en.wikipedia.org/wiki/Jet_Lag:_The_Game",
+    "de_anker": "Verstecken im Berliner Kiez, Späti-Runde, S-Bahn-Linie als Spielfeldgrenze",
+    "de_hinweis": "unbekannt"
+  },
+  {
+    "name": "Revier-Laufen Gebiete",
+    "vorbild": ["Zombies, Run!", "Strava"],
+    "land": "USA",
+    "problem": "Läufe erobern Straßenzüge für die eigene Gruppe; Freunde sehen die Karte live und verteidigen Gebiete.",
+    "modell": "Abo 4 €/Monat",
+    "beleg": "Strava laut AppMagic über 51 Mio. Installs und 171 Mio. $ Umsatz 2026 (unverifiziert); Zombies, Run! laut Listing über 10 Mio. Läufer (schwach)",
+    "url": "https://appmagic.rocks/blog/strava-growth-story/?hl=en",
+    "de_anker": "Stadtpark-Runde, Vereinsläufer, Bahnhofsviertel",
+    "de_hinweis": "Strava ist in DE groß; Gebietsspiel-Lauf-App in DE nicht geprüft"
+  },
+  {
+    "name": "Zugruf-Sammelkarten",
+    "vorbild": ["Merlin Bird ID", "Lifer"],
+    "land": "USA",
+    "problem": "Handy hört Bahnansagen, Hupen, Motoren und sammelt sie als Karten mit Seltenheit.",
+    "modell": "Einmalkauf 2,99 € oder Abo 3 €/Monat",
+    "beleg": "Merlin laut Presse 12 Mio. Downloads 2026, 42 Mio. gesamt (Cornell/BBC, über Suche); Lifer sammelt Vogelkarten (UK)",
+    "url": "https://www.fastcompany.com/91319765/birdcall-identification-app-merlin",
+    "de_anker": "S-Bahn-Ansage, ICE-Verspätung, Trabi-Motor, Fernbus-Hupe",
+    "de_hinweis": "unbekannt"
+  },
+  {
+    "name": "Wort-Kniffel Tagesrätsel",
+    "vorbild": ["Parseword", "Ribbit"],
+    "land": "USA",
+    "problem": "Tägliches Worträtsel mit Freundesvergleich; Lösung erscheint nach einem Wisch als Spoiler-Video.",
+    "modell": "Abo 3 €/Monat",
+    "beleg": "(schwach) keine Zahlen gefunden; Parseword von Josh Wardle seit März 2026, Engadget und PC Gamer berichten",
+    "url": "https://dataconomy.com/2026/03/11/parseword-the-new-wordplay-challenge-from-the-mind-behind-wordle/",
+    "de_anker": "Kreuzworträtsel in der Tageszeitung, Rechtschreibung, Dativ-Fehler",
+    "de_hinweis": "Kreuzworträtsel-Apps in DE etabliert; Wordle-Klon in DE nicht geprüft"
+  },
+  {
+    "name": "Ein-Handy-Party Runde",
+    "vorbild": ["Pass the Phone", "Alias Words"],
+    "land": "USA",
+    "problem": "Ein Handy wandert durch die Runde; jeder bekommt eine Frage, am Ende ein Gruppen-Recap.",
+    "modell": "Einmalkauf 3,99 € oder Pakete 1,99 € je Fragenpaket",
+    "beleg": "(schwach) Play-Store-Listing mit 600 Prompts; TikTok-Trend 'Passing the Phone' 2026 laut Blog; Alias Words 60.000 Wörter",
+    "url": "https://play.google.com/store/apps/details?id=com.codixus.passthephone&hl=en_US",
+    "de_anker": "Kneipenabend, Geburtstag, Bierdeckel-Runde, Dorffest",
+    "de_hinweis": "unbekannt; Alias-artige Spiele in DE nicht geprüft"
+  },
+  {
+    "name": "Stadt-Fang-Quest Pokémon-Art",
+    "vorbild": ["Pokémon GO", "Questo"],
+    "land": "Japan",
+    "problem": "Ortsbasierte Sammelquests; Freunde treffen sich an Plätzen und lösen gemeinsame Aufgaben.",
+    "modell": "Freemium mit Items, Abo 4 €/Monat",
+    "beleg": "Pokémon GO über 9 Mrd. $ Umsatz in 10 Jahren (PocketGamer.biz); Juli 2026 laut AppMagic 141,5 Mio. $ (Schätzung)",
+    "url": "https://www.pocketgamer.biz/pokemon-go-celebrates-10th-anniversary-with-over-9bn-in-revenue/",
+    "de_anker": "Späti-Tour, Bahnhofsplatz, Kirchturm im Dorf, Kiez-Graffiti",
+    "de_hinweis": "Pokémon GO ist auch in DE groß; DE-Stadtquest-Apps nicht geprüft"
+  },
+  {
+    "name": "Stadtquest Kumpel-Tour",
+    "vorbild": ["Questo", "Operation City Quest"],
+    "land": "unbekannt",
+    "problem": "Freunde folgen Aufgaben-Karten durch die eigene Stadt; Antworten per Foto, Auswertung im Gruppenchat.",
+    "modell": "Pakete 2,99 € je Stadt",
+    "beleg": "(schwach) Questo laut Play-Store in 1.000+ Städten; keine Download-Zahlen gefunden",
+    "url": "https://play.google.com/store/apps/details?id=com.questo.questoapp&hl=en_US",
+    "de_anker": "Städtetrip Hamburg, Döner-Test-Tour, Stadtfest",
+    "de_hinweis": "unbekannt"
+  },
+  {
+    "name": "Schritt-Kiez Eroberung",
+    "vorbild": ["Pikmin Bloom", "CashWalk"],
+    "land": "Korea",
+    "problem": "Schritte färben Straßen der eigenen Gegend; Freunde sehen wer den Block gewinnt, ohne Geldprämie.",
+    "modell": "Einmalkauf 1,99 € oder Abo 3 €/Monat",
+    "beleg": "(schwach) Pikmin Bloom laut Presse über 1,4 Mio. Koreaner; chinesisches Gehspiel laut 36Kr rund 5 Mio. $/Monat (unverifiziert)",
+    "url": "https://www.36kr.com/p/3845141929200136",
+    "de_anker": "Brötchen holen, Ruhrpott-Halde, Schrebergarten-Runde",
+    "de_hinweis": "unbekannt; Pikmin Bloom in DE verbreitet"
+  },
+  {
+    "name": "Minigolf-Tagesrätsel",
+    "vorbild": ["Putt.day"],
+    "land": "USA",
+    "problem": "Jeden Tag ein neuer Minigolf-Platz mit Rätsel; Freunde vergleichen Schläge per Wisch-Ergebnis.",
+    "modell": "Abo 3 €/Monat oder Einmalkauf 2,99 €",
+    "beleg": "(schwach) PC Gamer nennt es im Juli 2026 als Lieblingsspiel der Redaktion; keine Zahlen gefunden",
+    "url": "https://www.pcgamer.com/games/puzzle/i-found-the-dark-souls-of-wordle-likes-and-its-my-new-daily-puzzle-fixation/",
+    "de_anker": "Minigolf-Anlage am See, Ferienpark, Kleinstadt-Platzwart",
+    "de_hinweis": "unbekannt"
+  }
+]

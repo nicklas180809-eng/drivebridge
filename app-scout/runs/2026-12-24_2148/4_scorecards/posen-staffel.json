@@ -1,0 +1,27 @@
+{
+  "name": "Posen-Staffel",
+  "one_liner": "Schick deinen Freunden einen Link: Jeder führt die Pose des Vorgängers einen Schritt weiter, und am Ende entsteht euer gemeinsames Daumenkino-Video.",
+  "scores": {
+    "problem_severity": {"score": 3, "reasoning": "Als Spaßwunsch gelegentlich und anlassgebunden (Gruppe, Party, Challenge). Kettenmechanik auf TikTok ist belegt, der Wunsch nach gemeinsamem Stop-Motion per Link nicht."},
+    "demand_de": {"score": 3, "reasoning": "#transitionchallenge ca. 210,7 Tsd. Posts und CapCut-Vorlagen mit sechsstelligen Zahlen zeigen Interesse an verwandten Formaten, nicht deutschlandspezifisch und nicht für diese Mechanik. Views für Pose-Ketten fehlen."},
+    "competition_gap": {"score": 7, "reasoning": "Keine Gruppen-Staffel mit Geisterbild gefunden (8 Suchen). CapCut- und Pippit-Vorlagen sind starke Substitute, Spin Motion (experimentell) und Einzelnutzer-Stop-Motion-Apps liegen nah, ein Nachbau wäre leicht."},
+    "monetization": {"score": 2, "reasoning": "Kein Umsatzbeleg für Pose-Apps. Life Lapse zeigt nur In-App-Preise in der Einzelnutzer-Kategorie. Teilnehmer per Link zahlen kaum, die Nutzung ist sporadisch."},
+    "vibe_codability": {"score": 7, "reasoning": "Web-Kamera mit halbtransparentem Overlay, Bildspeicher und ffmpeg sind gut baubar. Ungetestet sind Safari-Verhalten und die Ausrichtung über verschiedene Orte und Kameras; dazu Gruppenzustand und Moderation."},
+    "organic_growth": {"score": 6, "reasoning": "Einladung ist Teil der Mechanik und das Video ist teilbar. Kettenabbruch bremst die Verbreitung stark, eine gemessene Viralität gibt es nicht."},
+    "regulatory_ease": {"score": 5, "reasoning": "Körperfotos mehrerer Personen, möglicherweise Minderjähriger, auf dem Server: Einwilligung, Löschung, Meldefunktion und Moderation nötig (Silhouette-Challenge-Missbrauch belegt). Keine Lizenz."},
+    "timing": {"score": 4, "reasoning": "Pose-Vorlagen sind aktuell verbreitet, ein besonderer Grund für jetzt oder ein neuer technischer Auslöser ist nicht belegt."}
+  },
+  "german_competitors": [
+    "Keine deutsche Gruppen-Staffel gefunden",
+    "CapCut / Pippit Pose-Vorlagen – Substitut ohne Gruppenmechanik",
+    "Stop Motion Studio, Life Lapse – Einzelnutzer-Apps mit Geisterbild"
+  ],
+  "pricing_hypothesis": "Gratis mit Wasserzeichen; einmalig 2,99 € für lange Ketten und Vorlagen (kein Abo).",
+  "revenue_potential": "Reine Annahmerechnung ohne Belege: 3.000 gestartete Ketten im Jahr x 3 % Käufer x 2,99 € = ca. 270 € Umsatz; selbst bei zehnfacher Nutzung unter 3.000 €.",
+  "mvp_scope": ["Kette anlegen und Link teilen", "Browser-Kamera mit Geisterbild", "Reihenfolge und Erinnerung an den Nächsten", "Daumenkino-Export mit Wasserzeichen", "Löschen und Melden, private Ketten als Standard"],
+  "tech_stack": "PWA (getUserMedia, Canvas), Supabase o. ä. für Ketten und Bilder, ffmpeg serverseitig, automatische Löschfristen",
+  "growth_channels": ["Einladungslink in WhatsApp-Gruppen", "Eigene TikTok/Reels-Beispielketten und Creator-Challenges", "Anlass-Vorlagen: Geburtstag, Abschied, JGA, Klassen- und Vereinsgruppen"],
+  "kill_risks": ["Ketten brechen ab, bevor ein Video entsteht", "Ergebnis wirkt durch wechselnde Orte und Perspektiven wirr", "CapCut-Vorlagen reichen den Nutzern", "Missbrauch mit Körperbildern", "Praktisch kein Umsatz"],
+  "open_questions": ["Wie viele Eingeladene machen wirklich mit?", "Sieht ein Video aus 5 bis 12 Fotos verschiedener Personen gut aus?", "Funktioniert das Overlay zuverlässig in iOS Safari und In-App-Browsern?"],
+  "confidence": "niedrig"
+}

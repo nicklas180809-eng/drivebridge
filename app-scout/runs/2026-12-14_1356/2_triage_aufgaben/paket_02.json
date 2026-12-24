@@ -1,0 +1,474 @@
+[
+ {
+  "id": "mietminderungs-rechner",
+  "name": "Mietminderungs-Rechner",
+  "vorbild": [
+   "Get Renters Rights"
+  ],
+  "land": "UK",
+  "problem": "Berechnet angemessene Mietminderung nach Mangelart und Dauer",
+  "modell": "Kostenlos, Web-Tool (Annahme)",
+  "beleg": "(schwach) Product-Hunt-Listing, keine Zahlen",
+  "de_anker": "Mietminderung §536 BGB nach Dauer und Schwere des Mangels",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "ubertritt-fristen-checkliste-gymnasium",
+  "name": "Übertritt-Fristen-Checkliste Gymnasium",
+  "vorbild": [
+   "RevisePal"
+  ],
+  "land": "UK",
+  "problem": "Eltern kennen Übertrittsregeln, Empfehlungen und Anmeldefristen je Bundesland nicht",
+  "modell": "Freemium, ca. 4 €/Monat",
+  "beleg": "(schwach) Eigenangabe 'UK's most popular GCSE App', App-Store-Listing",
+  "de_anker": "Grundschulempfehlung plus Anmeldefristen, je Bundesland verschieden (4. oder 6. Klasse)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "zentralabi-fachplaner-oberstufe",
+  "name": "Zentralabi-Fachplaner Oberstufe",
+  "vorbild": [
+   "Study Shorts GCSE & A-LEVEL"
+  ],
+  "land": "UK",
+  "problem": "Oberstufler verlieren den Überblick über Abi-Fächer, Prüfungstermine und Lernpläne",
+  "modell": "Abo, ca. 5 €/Monat",
+  "beleg": "(schwach) App-Store-Listing, keine Nutzerzahl",
+  "de_anker": "Zentralabitur mit Landesvorgaben, unterschiedliche Fächer und Termine je Land",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "vera-vorbereitung-3-und-8",
+  "name": "VERA-Vorbereitung 3. und 8. Klasse",
+  "vorbild": [
+   "Adapt - Revision & Assessment"
+  ],
+  "land": "UK",
+  "problem": "Eltern wissen nicht, was Lernstandserhebungen verlangen und wie der Ergebnisbrief zu lesen ist",
+  "modell": "Abo oder Einmalkauf",
+  "beleg": "(schwach) App-Store-Listing, Revision-und-Assessment-Kategorie",
+  "de_anker": "VERA-3 und VERA-8 mit Ergebnisbrief und Förderempfehlung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "multi-schul-eltern-dashboard",
+  "name": "Multi-Schul-Eltern-Dashboard",
+  "vorbild": [
+   "Sentral for Parents"
+  ],
+  "land": "Australien",
+  "problem": "Eltern mit mehreren Kindern an verschiedenen Schulen loggen sich in viele Portale ein",
+  "modell": "Kostenlos für Eltern, Schulen zahlen",
+  "beleg": "(schwach) ACT: 24.405 registrierte Eltern im Parent Portal (Regierungsmitteilung Dez 2024)",
+  "de_anker": "Mehrere Kinder an verschiedenen Schulen, je eigenes Schulportal und Login",
+  "de_hinweis": "Schulmanager Online deckt Teile ab (Wissen, nicht geprüft)"
+ },
+ {
+  "id": "materialliste-und-schulbedarf-checker",
+  "name": "Materialliste und Schulbedarf-Checker",
+  "vorbild": [
+   "ClassDojo"
+  ],
+  "land": "USA",
+  "problem": "Eltern suchen Materiallisten pro Klasse und vergessen Pflichtbedarf",
+  "modell": "Freemium, Schulen-Lizenz",
+  "beleg": "(schwach) ClassDojo Umsatz ca. 7,8 Mio $ 2023, Appfigures-Schätzung",
+  "de_anker": "Materialliste zum Schulranzen, Schulbedarf je Klassenstufe und Schulart",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "elternbrief-erinnerer-mit-rucklauf",
+  "name": "Elternbrief-Erinnerer mit Rücklauf",
+  "vorbild": [
+   "Remind: School Communication"
+  ],
+  "land": "USA",
+  "problem": "Papier-Elternbriefe und Rücklaufzettel gehen verloren, Fristen werden verpasst",
+  "modell": "Kostenlos für Eltern, Schul-Abo",
+  "beleg": "(schwach) Platzierung in Appfigures-Top-Liste Education USA, ohne Umsatzzahl",
+  "de_anker": "Elternbriefe auf Papier mit Rücklaufzettel und Zahlungsfrist",
+  "de_hinweis": "Schulmanager (Wissen, nicht geprüft)"
+ },
+ {
+  "id": "ganztag-und-ferienbetreuung-buchen",
+  "name": "Ganztag und Ferienbetreuung buchen",
+  "vorbild": [
+   "brightwheel: Childcare App"
+  ],
+  "land": "USA",
+  "problem": "Ganztags- und Ferienbetreuungs-Anmeldung läuft über Formulare, Fristen und Wartelisten",
+  "modell": "Kita- und Schul-Lizenz, Eltern kostenlos",
+  "beleg": "(schwach) Platzierung in Appfigures-Top-Liste Education USA, ohne Umsatzzahl",
+  "de_anker": "Ganztag und Ferienbetreuung mit Anmeldefristen und Kommunen-Antrag",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "hausaufgaben-ubersicht-fur-eltern",
+  "name": "Hausaufgaben-Übersicht für Eltern",
+  "vorbild": [
+   "Seesaw"
+  ],
+  "land": "Australien",
+  "problem": "Eltern erfahren Hausaufgaben nur zufällig vom Kind oder aus Nachrichten",
+  "modell": "Schul-Lizenz, Familien-Abo",
+  "beleg": "(schwach) Platzierung in Appfigures-Charts Education Australien, ohne Umsatzzahl",
+  "de_anker": "Hausaufgaben im Schulplaner, Fächerwechsel mit Stundenplan",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "noten-erklarer-fur-eltern",
+  "name": "Noten-Erklärer für Eltern",
+  "vorbild": [
+   "Magister Ouder"
+  ],
+  "land": "Niederlande",
+  "problem": "Eltern verstehen Noten, Gewichtung und Zeugnisregeln nicht und sehen Noten zu spät",
+  "modell": "Abo für Eltern, Schul-Lizenz",
+  "beleg": "(schwach) Zeist-Experiment: Schule pausiert Notenzugang für Eltern (undatierter Bericht, NOS)",
+  "de_anker": "Notensystem 1 bis 6, Zeugnisregeln und Versetzungsgefährdung je Land",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schulabsenz-entschuldigung-digital",
+  "name": "Schulabsenz-Entschuldigung digital",
+  "vorbild": [
+   "Sentral / Compass Absences"
+  ],
+  "land": "Australien",
+  "problem": "Eltern entschuldigen Fehlzeiten per Telefon oder Zettel, Fristen sind unklar",
+  "modell": "Schul-Lizenz, Eltern kostenlos",
+  "beleg": "(schwach) Compass Eigenangabe 'Australia's most used', Nutzerzahlen widersprüchlich",
+  "de_anker": "Schulpflicht: Entschuldigung innerhalb von 1 bis 3 Tagen, je Schule anders",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schulbrief-ubersetzer-fur-eltern",
+  "name": "Schulbrief-Übersetzer für Eltern",
+  "vorbild": [
+   "Flyt Foresatt"
+  ],
+  "land": "Norwegen",
+  "problem": "Elternbriefe und Pflichtinfos sind für Eltern mit Sprachbarriere schwer verständlich",
+  "modell": "Kommunen-Lizenz, Eltern kostenlos",
+  "beleg": "(schwach) Visma-Flyt-App vereint Schule, SFO und Barnehage, keine Nutzerzahl",
+  "de_anker": "Elternbriefe auf Deutsch, Pflichtinfos zu Anmeldung und Schulwechsel",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "oberstufen-kurswahl-planer",
+  "name": "Oberstufen-Kurswahl-Planer",
+  "vorbild": [
+   "SimpleStudy"
+  ],
+  "land": "UK",
+  "problem": "Schüler und Eltern planen Kurswahl und Belegverpflichtungen ohne Übersicht",
+  "modell": "Freemium, Abo",
+  "beleg": "(schwach) App-Store-Listing, Zielmarkt UK/Irland/Südafrika, keine Nutzerzahl",
+  "de_anker": "Kurswahl und Fächerkombinationen in der gymnasialen Oberstufe",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "but-schulbedarf-antrag-helfer",
+  "name": "BuT-Schulbedarf-Antrag Helfer",
+  "land": "UK",
+  "problem": "Eltern wissen nicht, welche Nachweise und Fristen der Schulbedarfs-Zuschuss verlangt",
+  "modell": "Kostenlos, Kommunen-Partner",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Bildungs- und Teilhabe-Antrag Schulbedarf mit Nachweisen und Fristen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "staplerschein-prufungstrainer",
+  "name": "Staplerschein-Prüfungstrainer",
+  "land": "USA",
+  "problem": "Fahrer lernen Prüfungsfragen und Sicherheitsregeln für den Gabelstaplerschein",
+  "modell": "Einmalkauf oder Abo",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Staplerschein nach DGUV-Grundsatz 308-001, Anbieter-Prüfung je Betrieb",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "jagerprufungs-trainer-je-bundesland",
+  "name": "Jägerprüfungs-Trainer je Bundesland",
+  "land": "USA",
+  "problem": "Jagdschein-Prüfungsfragen nach Bundesland, mit Übungsmodus",
+  "modell": "Abo 3 €/Monat",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "Jägerprüfung mit Länder-Unterschieden, 16 Bundesländer mit eigenen Fragenkatalogen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "elektroniker-gesellenprufung-teil-1-trainer",
+  "name": "Elektroniker-Gesellenprüfung Teil 1 Trainer",
+  "vorbild": [
+   "NEC Journeyman Electrician"
+  ],
+  "land": "USA",
+  "problem": "Gesellen lernen Fachtheorie-Fragen mit Lösungsweg für die Abschlussprüfung",
+  "modell": "Abo 9,99 $/Monat (Listing)",
+  "beleg": "(schwach) App-Store-Listing mit Bewertungen, Ranking unbekannt, https://apps.apple.com/app/id6503954644",
+  "de_anker": "Gesellenprüfung Elektroniker Teil 1 Fachtheorie, Kammer-Prüfung vor dem Prüfungsausschuss",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "zwischenprufung-elektro-ubungsapp",
+  "name": "Zwischenprüfung Elektro Übungsapp",
+  "vorbild": [
+   "Electrician Practice Test 2026"
+  ],
+  "land": "USA",
+  "problem": "Auszubildende üben Zwischenprüfungs-Fragen und Tests am Handy",
+  "modell": "Freemium, In-App-Käufe",
+  "beleg": "(schwach) App-Store-Listing, Download-Zahl unbekannt, https://apps.apple.com/us/app/electrician-practice-test-2026/id6479842245",
+  "de_anker": "Zwischenprüfung nach dem 1. Ausbildungsjahr, IHK-Terminplan und Prüfungsanforderungen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "elektro-gesellenprufung-teil-2-arbeitsauftrag",
+  "name": "Elektro Gesellenprüfung Teil 2 Arbeitsauftrag",
+  "vorbild": [
+   "Canadian Electrical Exam Prep"
+  ],
+  "land": "Kanada",
+  "problem": "Prüflinge trainieren Praxisaufgaben und Schaltpläne für den praktischen Prüfungsteil",
+  "modell": "In-App-Käufe, Abo",
+  "beleg": "(schwach) App-Store-Listing (CA) mit 2.500 Fragen, Kanada-Store, https://apps.apple.com/ca/app/id1527031584",
+  "de_anker": "Gesellenprüfung Teil 2 mit betrieblichem Arbeitsauftrag und Fachgespräch, 2 Std. Praxis",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "industriemechaniker-gesellenprufung-trainer",
+  "name": "Industriemechaniker-Gesellenprüfung Trainer",
+  "vorbild": [
+   "Red Seal Millwright Exam Prep"
+  ],
+  "land": "Kanada",
+  "problem": "Gesellen üben Prüfungsfragen zu Mechanik und Werkzeug für die Abschlussprüfung",
+  "modell": "Einmalkauf",
+  "beleg": "(schwach) App-Store-Listing, Publisher ohne Bestätigung, https://apps.apple.com/us/app/id6761266732",
+  "de_anker": "Gesellenprüfung Industriemechaniker, Prüfungsfragen zu Teilen 1 und 2 nach Ausbildungsordnung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "meisterprufung-bau-handlungsfelder-trainer",
+  "name": "Meisterprüfung Bau Handlungsfelder-Trainer",
+  "vorbild": [
+   "General Contractor Exam 2026"
+  ],
+  "land": "USA",
+  "problem": "Meisterschüler üben Fragen zu Kalkulation, Recht und Bauleitung",
+  "modell": "Abo 15 €/Monat",
+  "beleg": "(schwach) App-Store-Listing mit Bewertungen, keine Umsatzzahl, https://apps.apple.com/app/id6547831931",
+  "de_anker": "Meisterprüfung Bau mit 4 Teilen (Recht, Betriebswirtschaft, Technik, Berufsausbildung)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "baustellen-sicherheitsunterweisung-nachweis",
+  "name": "Baustellen-Sicherheitsunterweisung Nachweis",
+  "vorbild": [
+   "CSCS Card Test Prep UK 2026"
+  ],
+  "land": "UK",
+  "problem": "Bauarbeiter lernen Sicherheitsfragen und erhalten einen Nachweis fürs Handy",
+  "modell": "wöchentl./monatl. Abo",
+  "beleg": "(schwach) mehrere UK-Listings, keine Zahlen, https://apps.apple.com/app/id6776231631",
+  "de_anker": "Jährliche Sicherheitsunterweisung Baustelle mit Unterschrift, BG-Bau-Vorgaben",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "ihk-fachwirt-prufungstrainer",
+  "name": "IHK-Fachwirt Prüfungstrainer",
+  "vorbild": [
+   "Oncourse AI"
+  ],
+  "land": "USA",
+  "problem": "Fachwirt-Teilnehmer üben schriftliche Fallaufgaben mit KI-Feedback",
+  "modell": "Abo, Preis unbekannt",
+  "beleg": "3.592 $ MRR, 409 Abos (TrustMRR, Scraping, 2026, Bereich Medizin-Prüfungen)",
+  "de_anker": "IHK-Fachwirt-Prüfung mit schriftlichem Teil, Fallaufgaben und mündlicher Prüfung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "berufsschul-klausurtrainer-lernfelder",
+  "name": "Berufsschul-Klausurtrainer Lernfelder",
+  "vorbild": [
+   "Study Guide Maker"
+  ],
+  "land": "USA",
+  "problem": "Schüler erzeugen Übungsklausuren aus Lehrplan-PDFs und Vorlesungsfolien",
+  "modell": "Abo, Preis unbekannt",
+  "beleg": "98 $ MRR, 14 Abos (TrustMRR, schwach, Scraping)",
+  "de_anker": "Berufsschule mit Lernfeld-Lehrplan je Bundesland, Klausuren in jedem Halbjahr",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "pflegegrad-antrag-begleiter",
+  "name": "Pflegegrad-Antrag-Begleiter",
+  "vorbild": [
+   "one care portal"
+  ],
+  "land": "USA",
+  "problem": "Pflegeantrag, Unterlagen und Fristen für Begutachtung strukturiert durchführen",
+  "modell": "unbekannt, vermutlich Abo",
+  "beleg": "TrustMRR-Profil, 1,3–1,8 k $/Monat 2026 (schwach, Daten widersprüchlich)",
+  "de_anker": "Pflegegrad-Antrag, mehrseitige Formulare, MD-Begutachtung-Termin",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "entlastungsbetrag-tracker",
+  "name": "Entlastungsbetrag-Tracker",
+  "vorbild": [
+   "CareVault"
+  ],
+  "land": "Australien",
+  "problem": "Monatliche Entlastungsbeträge und Leistungsbudgets im Blick behalten",
+  "modell": "unbekannt",
+  "beleg": "App-Store-Listing, kein Rang belegt (schwach)",
+  "de_anker": "Entlastungsbetrag 131 €/Monat, Verfall am Jahresende, Erstattungsantrag",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "pflegehilfsmittel-budget-tracker",
+  "name": "Pflegehilfsmittel-Budget-Tracker",
+  "vorbild": [
+   "Plan Tracker Portal"
+  ],
+  "land": "Australien",
+  "problem": "Budget für Pflegehilfsmittel und Eigenanteile je Kalendermonat nachhalten",
+  "modell": "unbekannt",
+  "beleg": "App-Store-Listing, kein Rang belegt (schwach)",
+  "de_anker": "Pflegehilfsmittel-Pauschale 42 €/Monat, Zuzahlung 10 % je Produkt",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kassen-widerspruch-generator",
+  "name": "Kassen-Widerspruch-Generator",
+  "vorbild": [
+   "Claimable"
+  ],
+  "land": "USA",
+  "problem": "Widerspruch gegen abgelehnte Leistung automatisch formulieren und versenden",
+  "modell": "Pauschale 39,95 $ pro Widerspruch",
+  "beleg": "Anbieter-Angabe 39,95 $/Widerspruch, Umsatz unbekannt (schwach)",
+  "de_anker": "Widerspruchsfrist 1 Monat nach Krankenkassen-Bescheid, Begründungspflicht",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "md-gutachten-widerspruch-assistent",
+  "name": "MD-Gutachten-Widerspruch-Assistent",
+  "vorbild": [
+   "Dearbh"
+  ],
+  "land": "USA",
+  "problem": "Widerspruch gegen Gutachten-Ablehnung mit Belegen vorbereiten",
+  "modell": "unbekannt, Wartelisten-Modell",
+  "beleg": "Warteliste 50 Anmeldungen, Vorumsatz (schwach)",
+  "de_anker": "MD-Gutachten nach Kassenablehnung, Einwand mit Befundunterlagen",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "genehmigungsvorbehalt-antrag-assistent",
+  "name": "Genehmigungsvorbehalt-Antrag-Assistent",
+  "vorbild": [
+   "Amperos Health"
+  ],
+  "land": "USA",
+  "problem": "Antrag mit Genehmigungsvorbehalt und Ablehnungsgründe strukturiert einreichen",
+  "modell": "B2B, unbekannt",
+  "beleg": "16 Mio $ Finanzierung, HIT Consultant 04/2026 (schwach, B2B)",
+  "de_anker": "Genehmigungsvorbehalt bei Hilfsmitteln und Reha, Kassen-Ablehnungsschreiben",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kassenwechsel-rechner-mit-sonderkundigung",
+  "name": "Kassenwechsel-Rechner mit Sonderkündigung",
+  "vorbild": [
+   "Zorgwijzer"
+  ],
+  "land": "Niederlande",
+  "problem": "Krankenkassen-Zusatzbeiträge vergleichen und Wechselfristen prüfen",
+  "modell": "unbekannt, Vergleichsportal",
+  "beleg": "Vergleichsportal, Nutzerzahlen unbekannt (schwach)",
+  "de_anker": "Zusatzbeitrag-Erhöhung mit Sonderkündigungsrecht, Kündigungsfrist 2 Monate",
+  "de_hinweis": "Check24, Verivox (Krankenkassen-Vergleich)"
+ },
+ {
+  "id": "zuzahlungs-belastungsgrenze-tracker",
+  "name": "Zuzahlungs-Belastungsgrenze-Tracker",
+  "vorbild": [
+   "Consumentenbond Zorgkostenvergelijker"
+  ],
+  "land": "Niederlande",
+  "problem": "Eigenanteile sammeln und Erreichen der Belastungsgrenze melden",
+  "modell": "kostenlos, Verbraucherschutz",
+  "beleg": "Kostenloses Tool, Nutzerzahlen unbekannt (schwach)",
+  "de_anker": "Zuzahlung 10 %, Belastungsgrenze 2 % bzw. 1 % für chronisch Kranke",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kassen-bonus-vergleich",
+  "name": "Kassen-Bonus-Vergleich",
+  "vorbild": [
+   "Vitality"
+  ],
+  "land": "UK",
+  "problem": "Bonusprogramme der Krankenkassen vergleichen und Nachweise sammeln",
+  "modell": "unbekannt",
+  "beleg": "Eigenwissen, keine Suchquelle (schwach)",
+  "de_anker": "Kassen-Bonusprogramme mit Nachweispflicht (Vorsorge, Kurse)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "pflegegrad-begutachtungs-vorbereiter",
+  "name": "Pflegegrad-Begutachtungs-Vorbereiter",
+  "vorbild": [
+   "Better Off Calculator (Policy in Practice)"
+  ],
+  "land": "UK",
+  "problem": "Leistungsansprüche vor Begutachtung durchrechnen und Unterlagen sammeln",
+  "modell": "B2B für Wohnungsgesellschaften",
+  "beleg": "5.400 Fälle bei einem Housing-Provider, 3,5 Mio £ Ansprüche (Fallstudie)",
+  "de_anker": "Pflegegrad-Begutachtung mit Fragenkatalog, Pflegegeld-Anspruch",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "pflegedienst-dokumentation-und-abrechnung",
+  "name": "Pflegedienst-Dokumentation und Abrechnung",
+  "vorbild": [
+   "Mycarehub"
+  ],
+  "land": "Australien",
+  "problem": "Einsätze, Dokumente und Leistungsnachweise für Pflegekräfte erfassen",
+  "modell": "unbekannt",
+  "beleg": "Store-Rang #2,1 Mio gesamt, chrome-stats 07/2026 (schwach)",
+  "de_anker": "Leistungsnachweise nach SGB XI, Abrechnung mit Pflegekasse",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "pflegehilfsmittel-bestell-assistent",
+  "name": "Pflegehilfsmittel-Bestell-Assistent",
+  "vorbild": [
+   "Intelligen Carer App"
+  ],
+  "land": "Australien",
+  "problem": "Hilfsmittel-Bestellung und Kassenfreigabe in einem Schritt auslösen",
+  "modell": "unbekannt",
+  "beleg": "Kein Rang gefunden (schwach)",
+  "de_anker": "Pflegehilfsmittel nur über Vertragspartner, Kassen-Genehmigung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "familien-pflege-koordination",
+  "name": "Familien-Pflege-Koordination",
+  "vorbild": [
+   "My Day My Way"
+  ],
+  "land": "Australien",
+  "problem": "Pflegeaufgaben in der Familie und mit Diensten abstimmen",
+  "modell": "unbekannt",
+  "beleg": "Gesamtrang #1,46 Mio, chrome-stats 08/2026 (schwach)",
+  "de_anker": "Pflegeteilung zwischen Angehörigen, Verhinderungspflege-Vertretung",
+  "de_hinweis": "unbekannt"
+ }
+]

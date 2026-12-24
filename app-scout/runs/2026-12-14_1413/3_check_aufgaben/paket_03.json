@@ -1,0 +1,42 @@
+[
+ {
+  "id": "ummeldungs-checkliste-fur-alle-stellen",
+  "name": "Ummeldungs-Checkliste für alle Stellen",
+  "vorbild": [
+   "Updater",
+   "MyMove"
+  ],
+  "land": "USA",
+  "problem": "Adressänderung bei Bank, Versicherung, Rentenversicherung und Finanzamt einzeln nachholen",
+  "modell": "Updater gratis mit Werbung; Dienst-Abo offen",
+  "beleg": "MyMove: 24 Mio. USPS-Adressänderungen pro Jahr (USPS-Angabe, Suchergebnis 2026); Updater 8 Mio. $ Finanzierung (TechCrunch, 2014)",
+  "de_anker": "Ummeldung binnen 2 Wochen, danach Adressänderung bei 15+ Stellen einzeln",
+  "de_hinweis": "Kostenlos: Online-Ummeldung der Kommune, Verbraucherzentrale-Checklisten. Kostenpflichtig: Post-Nachsendeauftrag",
+  "triage_grund": "Ummeldungskette DE-spezifisch; Kommunen und Verbraucherzentrale kostenlos"
+ },
+ {
+  "id": "hauskauf-kfw-antrag-vor-vertrag",
+  "name": "Hauskauf: KfW-Antrag vor Vertrag prüfen",
+  "land": "DE",
+  "problem": "KfW-Förderantrag muss vor dem Kaufvertrag liegen; Grunderwerbsteuer je Bundesland",
+  "modell": "Rechner-Abo oder Checkliste-Kauf",
+  "beleg": "kein Vorbild gefunden",
+  "de_anker": "KfW-Förderung grundsätzlich nur mit Antrag vor Vertragsabschluss; Grunderwerbsteuer 3,5 bis 6,5 % je Land",
+  "de_hinweis": "Kostenlos: Verbraucherzentrale-Energieberatung (teils kostenlos), KfW-Infoseiten. Kostenpflichtig: Finanzierungsberater, Notar",
+  "triage_grund": "KfW-Regel vor Vertrag DE-spezifisch und hochpreisig; kein Vorbild belegt"
+ },
+ {
+  "id": "auslandstier-import-checkliste",
+  "name": "Auslandstier-Import-Checkliste",
+  "vorbild": [
+   "BringFido"
+  ],
+  "land": "USA",
+  "problem": "Halter von Auslandshunden kennen Einreisepapiere, Tollwut-Titer und Wartezeiten nicht",
+  "modell": "Einmalkauf 14,99 € je Import",
+  "beleg": "BringFido mit Reise-Fokus, keine Nutzerzahl (schwach)",
+  "de_anker": "Auslandstierschutz-Import: Tollwut-Titer-Test mit 3-Monats-Wartezeit, Heimtierausweis, Zoll-Abfertigung",
+  "de_hinweis": "Veterinärämter und Tierschutzorganisationen beraten kostenlos; Import-Checklisten der Verbände.",
+  "triage_grund": "Hohe DE-Spezifik (Titer, Wartezeit); Veterinärämter beraten kostenlos"
+ }
+]

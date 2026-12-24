@@ -1,0 +1,79 @@
+{
+  "name": "Schnipp (Arbeitstitel) – Rentenband als Kollegengeschenk",
+  "verdict": "pivot",
+  "strongest_counterargument": "Der belegte Brauch ist körperlich und meist selbst inszeniert: Ein echtes Band hängt sichtbar im Dienstzimmer, die Schnipsel kleben am Ende an der Sektflasche. Ein Browser-Link nimmt genau das weg, und das digitale Befüllen per Link gibt es bei deutschen Adventskalender-Diensten teils gratis. Dazu passt der Zeitpunkt schlecht: Kollegen sammeln vermutlich erst zum Abschiedstag (Annahme), das Band muss aber 30 bis 100 Tage vorher fertig sein.",
+  "verified_claims": [
+    "Kein deutscher Dienst gefunden, der ein von Kollegen befülltes Rentenband (digital oder gedruckt) mit täglichem Schnitt anbietet. 9 thematische Suchen über beide Red-Team-Schwerpunkte, davon mehrere zu genau dieser Lücke; das ist kein Beweis, Etsy und Amazon waren nicht direkt prüfbar.",
+    "Der Brauch lebt auch bei der Rente: Avendi berichtete 2018 über eine Pflegekraft, die das Band im Dienstzimmer aufhängte, täglich 1 cm abschnitt und die Stücke an eine Sektflasche klebte; ähnliche Frage auf gutefrage. Das sind Einzelfälle, keine Marktgröße.",
+    "Für physische Rentenartikel gibt es Preisangebote: personalisiertes Rollmaßband 9,99 € (Geschenke-online) bis 24,95 € (Love & Faith), 100-Tage-Abreißkalender ca. 13,98 € (Amazon-Auszug), Wi-La-No-Download 7,50 €. Verkaufszahlen sind nicht belegt.",
+    "Digitale Ruhestands-Gruppenkarten, die das Team per Link unterschreibt, gibt es auf Deutsch mit vielen Motiven (Ocardoo)."
+  ],
+  "refuted_claims": [
+    "Abgeschwächt: 'Befüllen per Link gibt es vor allem international'. Türchen (tuerchen24.de), AdventCal, Freundesadvent und AdventMyFriend bieten gemeinsames Befüllen auf Deutsch, teils ausdrücklich für Kollegen. Eine Renten-Vorlage oder ein freies Startdatum wurde bei ihnen nicht gefunden und nicht ausgeschlossen.",
+    "Nicht belegt: dass Kollegen das Maßband schenken. Im einzigen ausführlichen Fall (Avendi) hat die künftige Rentnerin es laut Auszug selbst aufgehängt. Shops bewerben es zwar als Kollegengeschenk, das ist aber Anbietertext.",
+    "Technischer Haken des Hybrids: 'auf jedem Zentimeter Spruch plus QR' passt kaum. Ein übliches Papierband ist ca. 2,45 cm breit (Gergel), ein Feld also nur 1 x 2,45 cm. Realistisch sind 2 cm pro Tag oder nur 30 bis 50 Tage; QR nur an großen Marken."
+  ],
+  "overlooked_competitors": [
+    "Türchen (tuerchen24.de) – gemeinsames Befüllen per Link, ohne App und Anmeldung, nennt Kollegen als Zielgruppe; Rentenmodus ungeprüft",
+    "AdventCal – Einladungslink, freies Türchen wählen, Nachricht bis 240 Zeichen; nur Advent belegt",
+    "Freundesadvent – Kollegen und Freunde befüllen per Link; nur Advent belegt",
+    "ORWO Countdown-Kalender – gedruckt mit eigenen Fotos und Texten, allgemeiner Anlass; nächster Nachbar des Hybrids, könnte eine Renten-Vorlage leicht ergänzen",
+    "Geschenke-online.de Countdown-Kalender zum Ruhestand – 30 Türchen, Namensaufdruck, von Hand befüllt",
+    "Love & Faith personalisiertes Rentenmaßband – 24,95 €, Name, Foto, Wunschtext, aber kein Countdown",
+    "365-Tage-Klebeband zum Abschneiden (über Pinterest gefunden) und '100 Tage bis zur Rente'-Bücher auf Amazon",
+    "Renten-Countdown (App Store, id1217657327) – weiterer reiner Zähler"
+  ],
+  "score_adjustments": [
+    "demand_de: 4 -> 3, weil der Brauch zwar belegt ist, aber physisch und eher selbst inszeniert; für das digitale Kollegengeschenk gibt es weiterhin keinen Beleg, und der frühe Schenkzeitpunkt verkleinert den Kreis.",
+    "competition_gap: 4 -> 4, weil mehrere deutsche Befüll-Dienste dazukommen, das Rentenband mit Kollegeninhalten aber nicht gefunden wurde. Für den gedruckten Hybrid eher 5, da auch dort kein Anbieter gefunden wurde.",
+    "monetization: 3 -> 3, weil 12,99 € digital unbelegt bleiben; physische Personalisierung wird für 10 bis 25 € angeboten, bringt aber Druck- und Versandkosten.",
+    "timing: 4 -> 3, weil Kaufmoment (vermutlich Abschiedstag) und Nutzungsbeginn (30 bis 100 Tage vorher) auseinanderfallen.",
+    "vibe_codability: 7 -> 7, weil der Pivot ohne Schnitt-Animation, Erinnerungen und Diashow auskommt; dafür kommt eine druckfertige PDF-Ausgabe und Handversand dazu.",
+    "organic_growth: 4 -> 3, weil Käufer nur einmal kaufen, Verabschiedungen selten sind und in der Prüfung kein Kanal belegt wurde; dafür bliebe ein sichtbar aufgehängtes Band am Arbeitsplatz ein kleiner Werbeträger.",
+    "problem_severity: 3 -> 3, weil nichts gefunden wurde, was die Einordnung als nettes, seltenes Geschenk ändert.",
+    "regulatory_ease: 6 -> 6, weil keine neue Hürde gefunden wurde; individuell gefertigte Ware ist beim Widerruf eher einfacher als digitale Inhalte (Allgemeinwissen, § 312g BGB, nicht recherchiert)."
+  ],
+  "revenue_year_1": {
+    "range_gross_eur": "ca. 300 bis 10.000 €, mittlerer Fall ca. 2.000 €",
+    "calculation": "Verkäufe x 24,90 € brutto: niedrig 12 (299 €), mittel 80 (1.992 €), hoch 400 (9.960 €).",
+    "margin_note": "Hybrid: 24,90 € brutto = 20,92 € netto (19 % USt), minus Druck und Verpackung 3 bis 5 € [Annahme], Großbrief 2,35 € ab 2027 [laut Auszug noch unter Genehmigungsvorbehalt], Zahlgebühr ca. 0,70 € [Annahme] = ca. 13 bis 15 € je Stück vor Werbung und Arbeitszeit. Mittlerer Fall also ca. 1.000 bis 1.200 €.",
+    "open_assumptions": [
+      "Alle Verkaufszahlen sind Setzungen, kein Datenpunkt trägt sie.",
+      "Plausibilitätscheck: 926.000 Altersrentenzugänge x 50 % mit Arbeitsabschied [Annahme] x 5 % mit Countdown-Brauch [Annahme] = ca. 23.000 Anlässe pro Jahr; 80 Verkäufe wären ca. 0,35 % davon, 400 ca. 1,7 %.",
+      "Bezahlte Werbung darf höchstens ca. 13 € je Verkauf kosten, sonst bleibt nichts übrig; Klickpreise und Suchvolumen wurden nicht ermittelt.",
+      "Als rein digitales Produkt zu 12,99 € wären dieselben Mengen nur ca. 160, 1.000 und 5.200 € brutto."
+    ]
+  },
+  "answers": {
+    "1_digital_schon_da": "Das genaue Produkt wurde nicht gefunden. Der Mechanismus (Team befüllt per Link, ein Inhalt pro Tag) existiert auf Deutsch, belegt nur für Advent. Türchen.com hat laut heise einen Countdown-Modus. Die Anbieterseiten waren in dieser Sitzung nicht abrufbar.",
+    "2_digital_oder_physisch": "Indizien sprechen für physisch: Der Brauch lebt vom sichtbaren Band und den aufbewahrten Schnipseln, und Renten-Artikel mit Preis sind überwiegend physisch. Eine direkte Umfrage oder Verkaufszahlen gibt es nicht. Der Hybrid ist die stärkere Form und wurde nicht als fertiges Angebot gefunden. Einzelstücke gibt es kaum als Standard-Druckprodukt (gefunden: Muster ab 1, sonst ab 15 Stück oder 250 Blöcken), daher anfangs selbst drucken: grob 3 bis 5 € Material und Verpackung [Annahme] plus Großbrief 2,35 €.",
+    "3_zeitpunkt": "Kein Beleg, wann Kollegen schenken. Logisch muss das Band vor dem Countdown da sein, die übliche Sammlung läuft aber eher zum Abschied [Annahme]. 100 Tage ist für viele Teams zu früh; 30 bis 50 Tage passen besser. Für Spätentschlossene hilft ein Band für 'die ersten 50 Tage Freiheit', das am Abschiedstag überreicht wird.",
+    "4_umsatz": "Siehe revenue_year_1.",
+    "5_pivot_test": "Siehe pivot_suggestion und first_validation_step."
+  },
+  "pivot_suggestion": "Gedrucktes Kollegenband: Das Team trägt per Link kurze Sprüche ein, der Organisator bekommt ein echtes Papierband mit 50 Tagen (2 cm pro Tag, 1 m lang) per Post, ca. 24,90 €, dazu ein PDF zum Selbstdrucken für ca. 9,90 €. Zwei Varianten: 'Die letzten 50 Tage' zum Schenken vorher und 'Die ersten 50 Tage Freiheit' zum Überreichen am Abschiedstag, was das Zeitproblem löst. Kein täglicher Link nötig; QR nur an großen Marken (50, 25, 10, letzter Schnitt) für Foto oder Sprachnachricht. Ehrlich eingeordnet: ein kleines Geschenkprodukt, keine App mit laufendem Umsatz.",
+  "first_validation_step": "7-Tage-Test ab ca. 4. Januar 2027 (nach den Feiertagen), ohne App. Tag 1: ein Musterband selbst drucken, fotografieren, 20-Sekunden-Video vom Schnitt; einfache Seite mit beiden Varianten, Preis 24,90 € (Druck) und 9,90 € (PDF), echter Zahlungslink, Sprüche danach per Online-Formular. Lieferzeit ehrlich nennen, jede Bestellung von Hand wirklich ausliefern oder voll erstatten. Tag 2 bis 7: Suchanzeigen auf 'Maßband Rente', 'Geschenk Rente Kollege' mit höchstens 150 €, dazu eine Kleinanzeigen- oder Etsy-Anzeige. Nur zahlende Fremde zählen, keine Freunde. Schwellen bei mindestens 200 Besuchern: ab 4 bezahlten Bestellungen (2 %) weiterbauen; 2 bis 3 einmal Preis oder Variante ändern und wiederholen; 0 bis 1 beenden. Unter 200 Besuchern gilt der Test als nicht aussagekräftig, dann ist aber schon die Reichweite das Problem. Zusätzlich festhalten: Kosten je Bestellung (über 13 € trägt sich Werbung nicht), Druck oder PDF, vorher oder am Abschiedstag. Bei so kleinen Zahlen ist das ein Signal, kein Beweis.",
+  "method_note": "10 Websuchen (9 extended, 1 standard). Direkte Seitenabrufe scheiterten (tuerchen24.de, tuerchen.com, avendi.de, gutefrage.net im Netzwerk gesperrt); alle Angaben stammen daher aus Suchauszügen. Zahlen zu Rentenzugängen aus markt.md übernommen, nicht neu geprüft.",
+  "sources": [
+    "https://tuerchen24.de/",
+    "https://www.schooltools.at/2026/12/05/adventcal/",
+    "https://meine-erste-homepage.com/freundesadvent-kostenloser-online-adventskalender-mit-persoenlichen-ueberraschungen",
+    "https://adventmyfriend.com/ideas/adventskalender-fuer-kollegen-und-mitarbeiter-digital/",
+    "https://www.orwo.de/detail/countdown-kalender",
+    "https://www.geschenke-online.de/products/countdown-kalender-zum-ruhestand-mit-30-tuerchen-zum-selbst-befuellen",
+    "https://www.geschenke-online.de/massband-mit-wunschname-bedruckt",
+    "https://www.love-faith.de/products/legende-im-ruhestand-personalisiertes-massband-zur-rente",
+    "https://www.wi-la-no.com/produkt/noch-100-tage-countdown-fuer-ungeduldige-download/",
+    "https://www.amazon.de/100-Tage-bis-zur-Rente/dp/B0DZGYDSV3",
+    "https://de.pinterest.com/pin/97953360629584903/",
+    "https://apps.apple.com/de/app/renten-countdown/id1217657327",
+    "https://ocardoo.com/produkt/31268/",
+    "https://www.avendi.de/news/aktuelles/schnipp-schnapp-dem-ruhestand-entgegen/",
+    "https://www.gutefrage.net/frage/massbandsektflasche-rente-kollegin",
+    "https://www.gergel.de/de/papiermassbander/massbander-individuell-4-0-farbg-bedruckt/",
+    "https://www.ihr-werbedruck.de/massband",
+    "https://www.werbeartikel-mit-bedruckung.de/papiermassband-papiermassbaender-als-werbeartikel-6594.html",
+    "https://www.deutschepost.de/de/d/dp-ihs/2027.html",
+    "https://www.stuttgarter-zeitung.de/panorama/post-erhoeht-preise-um-bis-72-so-teuer-werden-briefe-und-co-79686537.html"
+  ]
+}

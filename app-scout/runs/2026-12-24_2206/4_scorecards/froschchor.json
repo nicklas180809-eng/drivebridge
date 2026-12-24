@@ -1,0 +1,56 @@
+{
+  "name": "Froschchor (Arbeitstitel)",
+  "one_liner": "Schick einen Link in die WhatsApp-Gruppe, jeder singt oder quakt ein paar Sekunden ins Handy, und das Geburtstagskind bekommt einen Teich voller Frösche mit den echten Stimmen seiner Freunde als Ständchen.",
+  "scores": {
+    "problem_severity": {"score": 4, "reasoning": "Der Wunsch ist belegt, aber schwach bis mittel. Gratulieren ist Alltag (Bitkom 2025: 75 % per Messenger, 16-29 Jahre 88 %; 86 % Anruf). Mindestens acht Gruppenkarten-Dienste, JibJab (ca. 1,4 Mio. zahlende Abonnenten, Schätzung) und mehrere Gruppen-Ständchen-Angebote zeigen, dass Menschen gemeinsam oder lustig gratulieren wollen. Diese Zahlen belegen aber nicht den Wunsch nach einem originellen Gruppengruß in DE. Der Anlass ist pro Gruppe gelegentlich, ein Messenger-Gruß ist gratis und genügt meist. Es ist ein Nice-to-have ohne Leidensdruck."},
+    "demand_de": {"score": 3, "reasoning": "Kein Suchvolumen erhoben, kein DE-Wert für digitale Gruppenkarten. Indizien: Ouvella (14,99 €) und Ocardoo (8,90-12,90 €) bieten in deutscher Sprache bezahlte Karten an, ihre Größe ist unbekannt. Geburtstagsvideo24 führt eine Seite zum Gruppen-Ständchen. Die YouGov-Zahl zu lustigen Grüßen ist nur aus zweiter Hand. Nachfrage nach einem gesungenen Chor mit Figuren ist nicht belegt."},
+    "competition_gap": {"score": 4, "reasoning": "Die Kernmechanik (Link teilen, jeder singt ins Handy, gemeinsames Ständchen) existiert mehrfach: The Cake Song, ChorusCard, Choir Cards, HipHip, dazu Sprachsammlungen und virtuelle Chöre. Die Form mit gezeichneten Figuren, automatischer Tonhöhe und antippbarem Teich wurde nicht gefunden. Das ist nur durch Suchtreffer belegt, nichts wurde ausprobiert, kein DE-Store-Check. Der Unterschied ist leicht nachbaubar. In DE besetzen Ouvella und Ocardoo die angrenzende Gruppenkarte, ein DE-Anbieter mit Figurenchor wurde nicht gesehen."},
+    "monetization": {"score": 3, "reasoning": "Zahlungsbereitschaft für digitale Gruppengrüße ist durch Preise belegt (Ouvella, Ocardoo, Kudoboard, VidDay), für dieses Format nicht. Der Kauf ist einmalig und anlassbezogen, Wiederkauf schwach, mehrere Alternativen sind gratis. Keine Quoten gratis zu bezahlt und kein Beleg, dass Kleinstteams damit heute nennenswert verdienen. 1.000 €/Monat brauchen ca. 105-125 verkaufte Teiche, bei angenommenen 2-5 % Kaufquote ca. 2.500-6.000 begonnene Teiche monatlich."},
+    "vibe_codability": {"score": 5, "reasoning": "Reine Web-App ohne Hardware, laufende Kosten sehr gering. Geschätzt 4-6 Wochen MVP, also deutlich mehr als 2. Zwei ungeklärte technische Risiken: Mikrofon in In-App-Browsern (zu WhatsApp nichts Belastbares) und ob hochgezogene Handyaufnahmen lustig statt matschig klingen. Videoexport in WhatsApp-tauglichem MP4 ist browserabhängig."},
+    "organic_growth": {"score": 5, "reasoning": "Jeder Mitsänger sieht das Produkt, und quakende Frösche sind gut zeigbar. Laut Kudoboard-Gründer legen Beitragende selbst Boards an. Ein K-Faktor ist nirgends belegt und vermutlich weit unter 1, weil der nächste Anlass Wochen entfernt ist. SEO zur Abschiedskarte ist besetzt. Viralbeispiele wie Blob Opera (Google) sind nicht übertragbar, Spielzeug-Traffic fällt typischerweise rasch ab."},
+    "regulatory_ease": {"score": 6, "reasoning": "Keine Lizenz oder Zulassung. Stimmen sind personenbezogen: Einwilligung, Löschfrist, private Links und Löschknopf nötig. Der öffentliche Welt-Teich braucht Moderation, Minderjährige unter 16 nur über Eltern. Happy Birthday ist in der EU gemeinfrei, 'Viel Glück und viel Segen' ist bis Ende 2050 geschützt. Eine KI-Kennzeichnung ist nach Einschätzung nicht nötig."},
+    "timing": {"score": 4, "reasoning": "Messenger-Gratulation ist verbreitet, Browser-Audio ermöglicht den Verzicht auf eine App. Ein konkreter neuer Auslöser ist nicht belegt. Gruppenkarten und Gruppen-Ständchen gibt es seit Jahren, KI-Liedgeneratoren kommen als Ersatz hinzu."}
+  },
+  "german_competitors": [
+    "Ouvella (deutschsprachig) – 14,99 € Gruppenkarte mit Sprachnachricht bis 1 Min. je Person, kein Chor, direkter Preisvergleich",
+    "Ocardoo (deutschsprachig) – Gruppenkarte 8,90-12,90 €, keine Sprachfunktion gesehen",
+    "Geburtstagsvideo24 (DE) – Anleitung zum selbst geschnittenen Gruppen-Ständchen, Ersatzlösung mit Sichtbarkeit im Suchumfeld",
+    "Digisound24 (DE) – singendes Tier mit Namen, ohne Freundesstimmen, ca. 10-20 €",
+    "Musikdesign (AT) – handgemachte Chorvideos aus Selfie-Gesang, bis 50 Personen, Preis individuell",
+    "International, auch aus DE nutzbar: The Cake Song, ChorusCard, Choir Cards, HipHip – dieselbe Kernmechanik ohne gezeichnete Figuren; nicht ausprobiert"
+  ],
+  "pricing_hypothesis": "Einmalig 9,99 € je privatem Teich (kein Abo); gratis bis 3 Personen. Firmenpaket als spätere, unbelegte Option.",
+  "revenue_potential": "Nach 12 Monaten realistisch ca. 0-500 €/Monat im Schnitt. Herleitung: bei 9,99 € ca. 8,00 € netto (mit USt) bzw. 9,60 € (Kleinunternehmer); 500 €/Monat entsprechen ca. 52-63 Verkäufen oder ca. 1.000-3.000 begonnenen Teichen bei unbelegten 2-5 % Kaufquote, ohne Werbebudget schwer zu erreichen. 1.000 €/Monat möglich, aber ungewiss; 5.000 € ohne Firmenkunden unwahrscheinlich.",
+  "mvp_scope": [
+    "Teich anlegen und per Link teilen, Aufnahme von 2-5 s im Browser ohne Konto",
+    "In-App-Browser erkennen und 'In Safari/Chrome öffnen' anzeigen, Datei-Upload als Fallback",
+    "Tonhöhenkorrektur mit fester Silbe oder Liedzeile, Instrumentalspur, Rhythmusraster, höchstens 4-6 Stimmen gleichzeitig (nur gemeinfreie Melodie)",
+    "Teich mit gezeichneten Fröschen: antippen für Einzelgruß, Chor abspielen",
+    "Bezahlschranke ab der 4. Person",
+    "Einwilligung vor Aufnahme, Löschfrist und Löschknopf"
+  ],
+  "tech_stack": "Web-App (TypeScript, Canvas/SVG), getUserMedia und WebAudio, Signalsmith Stretch (MIT) oder SoundTouchJS mit Lizenzprüfung, pitchy, Objektspeicher mit Löschfrist, Zahlungsanbieter wie Stripe; MediaRecorder-Clipexport erst nach dem MVP.",
+  "growth_channels": [
+    "Einladungslink in der WhatsApp-Gruppe: jeder Mitsänger sieht das Produkt und kann selbst einen Teich anlegen",
+    "Teilbare Clips quakender Frösche auf TikTok und Instagram (Reichweite unplanbar)",
+    "SEO-Seiten rund um 'Gruppen-Ständchen' und 'Geburtstagsständchen online' (Suchvolumen ungemessen)",
+    "Gratis-Welt-Teich als Spielzeug zum Weiterzeigen (braucht Moderation, Umsatz daraus nicht zu erwarten)"
+  ],
+  "kill_risks": [
+    "Zufällige Handyaufnahmen klingen nach Tonhöhenkorrektur matschig statt lustig",
+    "Mikrofon funktioniert im WhatsApp-In-App-Browser nicht zuverlässig, Mitsänger springen ab",
+    "Scheu vorm Singen: zu wenige in der Gruppe machen mit",
+    "Seltene Anlässe und Einmalkauf, zu wenig Zahler ohne Werbebudget",
+    "Vorhandene Gruppen-Ständchen- oder Gruppenkarten-Anbieter bauen die Figuren nach oder decken den Bedarf schon",
+    "Öffentlicher Welt-Teich erzeugt Moderations- und Datenschutzaufwand"
+  ],
+  "open_questions": [
+    "Finden Testhörer 10 echte, offline verarbeitete Aufnahmen lustig genug, um dafür zu zahlen?",
+    "Klappt die Aufnahme aus dem WhatsApp-Link auf iOS und Android?",
+    "Wie viele Eingeladene nehmen tatsächlich eine Stimme auf?",
+    "Was können The Cake Song und ChorusCard wirklich, und gibt es im DE-App-/Play-Store einen ähnlichen Anbieter?",
+    "Wie hoch ist das deutsche Suchvolumen zu Gruppen-Ständchen und Gruppengrüßen?",
+    "Zahlen Firmen für Abschied, Rente oder Jubiläum?"
+  ],
+  "confidence": "niedrig"
+}

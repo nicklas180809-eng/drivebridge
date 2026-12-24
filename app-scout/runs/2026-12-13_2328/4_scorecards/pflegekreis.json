@@ -1,0 +1,85 @@
+{
+  "name": "pflegekreis",
+  "one_liner": "Der gemeinsame Pflegekreis für Geschwister und Angehörige: Aufgaben, Arzttermine und Pflegetagebuch an einem Ort statt in der WhatsApp-Gruppe, mit Checklisten zu Pflegegrad, Entlastungsbetrag und Verhinderungspflege.",
+  "scores": {
+    "problem_severity": {
+      "score": 7,
+      "reasoning": "Destatis: 5,7 Mio. Pflegebedürftige, 86 % zu Hause, 3,1 Mio. nur mit Pflegegeld, also überwiegend durch Angehörige. 10 % der Erwerbstätigen (25–64) pflegen. Belastung gut belegt (VdK: ca. jeder Dritte überfordert; Diakonie: 3 von 4 emotional belastet), Geschwisterkonflikte und untergehende Infos in WhatsApp in Ratgebern/Medien. Aber: Belege sind Ratgeber und Umfragen, keine Nutzerdaten. Das konkrete Koordinationsproblem ist weniger belegt als die allgemeine Pflegebelastung, daher keine 8+."
+    },
+    "demand_de": {
+      "score": 5,
+      "reasoning": "Zielgruppe groß, aber aktive Nachfrage nach einer Koordinations-App nicht belegt: keine Suchvolumina, keine Forenbeiträge (Reddit/Foren nicht gefunden), keine Download- oder Bewertungszahlen deutscher Apps. Indizien: Nui Care wird von drei Kassen angeboten (AOK Bayern, DAK, ADAC), fabel hat 1,3 Mio. EUR Pre-Seed, in.kontakt existiert. Das zeigt Marktinteresse von Anbietern, nicht von Nutzern. Ein Teil der Familien regelt Pflege über Pflegedienste (ohne Zahl)."
+    },
+    "competition_gap": {
+      "score": 3,
+      "reasoning": "Die Shortlist-Annahme 'deutsche Apps ohne Familienkoordination' ist widerlegt: Nui Care (Einladung von Angehörigen, Pflegeplan mit Aufgaben/Terminen, Checklisten, Musteranträge, Chat) ist über AOK Bayern, DAK und ADAC kostenlos verfügbar, finanziert mit VC und siebenstelligem ADAC-Betrag. Dazu fabel (Familienaufgaben, iOS), in.kontakt (Verein, Chat), einfach pflegen, FamilyWall, clearTime. Verbleibende Lücke (Einschätzung, nicht belegt): freie, kassenunabhängige App mit tieferen Pflegegrad-/Entlastungsbetrag-Abläufen."
+    },
+    "monetization": {
+      "score": 3,
+      "reasoning": "Konkurrenz ist für Nutzer gratis (Kassen-Apps), das drückt die Zahlungsbereitschaft. Weill Cornell: ca. 20 % zahlen nichts, Mehrheit sieht Kassen/Staat in der Pflicht (USA, 2015, Geräte). US-Vorbilder verlangen 15–25 USD, aber Preise widersprüchlich und Nutzerzahlen unbekannt. Keine DE-Zahlungsbereitschaft belegt. DiPA: Verzeichnis laut Quellen praktisch leer, Zulassung braucht Studien, kein kurzfristiger Erlös. Entlastungsbetrag (131 EUR) nur für anerkannte Angebote, nicht für uns. B2B ohne Preisbelege. Wiederkehrender Charakter plausibel, Zahlungsbereitschaft nicht."
+    },
+    "vibe_codability": {
+      "score": 7,
+      "reasoning": "Standardfunktionen (Einladungslink, Rollen, Aufgaben/Termine, Tagebuch, Checkliste, Push, Stripe) mit Expo + Supabase gut mit KI-Coding machbar. Recherche schätzt 2–6 Wochen, nicht sicher 2. Zusatzaufwand durch Art.-9-Einwilligungsflow, EU-Hosting/AV-Vertrag, Rollen- und Sichtbarkeitslogik sowie pflegebedürftige Person als Datensubjekt. Inhalte (Leistungsbeträge) müssen aktuell gehalten werden, Pflegereform läuft."
+    },
+    "organic_growth": {
+      "score": 5,
+      "reasoning": "Einladungsmechanik in der Familie ist ein echter, aber nur eingeschätzter Netzwerkeffekt (Geschwister, Partner); Einladungen setzen Einwilligung voraus. Aber: Pflegegrad-SEO ist von Apotheken Umschau, AOK, Verbraucherportalen stark besetzt, Suchvolumen nicht ermittelt; Facebook-Gruppen moderieren Werbung weg; Pflegestützpunkte als Empfehlungskanal nur Einschätzung; Kassen vertreiben Nui Care mit großer Reichweite. Netzwerk begrenzt, da Kreise klein sind (2–5 Personen) und Nutzung pro Familie episodisch."
+    },
+    "regulatory_ease": {
+      "score": 4,
+      "reasoning": "Gesundheitsdaten sind Art.-9-DSGVO-Daten (ausdrückliche Einwilligung, wahrscheinlich DSFA nach Art. 35, Gesundheits-Cloud-Beschluss der DSK nicht geprüft). Daten Dritter (pflegebedürftige Person) werden geteilt, Einwilligungsproblem. MDR-Abgrenzung wahrscheinlich unkritisch, solange keine Medikamenten- oder Pflegegrad-Empfehlungen, aber juristische Prüfung nötig. DiPA nicht kurzfristig. Leistungsinhalte sind rechtlich volatil (Pflegereform)."
+    },
+    "timing": {
+      "score": 6,
+      "reasoning": "Demografischer Trend belegt (Bertelsmann: informell Pflegende bis 2045 auf ca. 6,4 Mio.; 2/3 der Pflegenden unter 65 berufstätig), Vereinbarkeit politisch präsent, DiPA-Rahmen existiert. Gegenwind: Kassen und ADAC haben bereits kostenlose Lösungen im Markt, Pflegereform ungeklärt, DiPA-Verzeichnis leer. Weder klarer Auslöser noch akutes Fenster belegt."
+    }
+  },
+  "german_competitors": [
+    "Nui Care (Nui Care GmbH) – direkteste Konkurrenz: Angehörigen-Einladung, Pflegeplan, Checklisten, Musteranträge, Chat; kostenlos über AOK Bayern, DAK, ADAC; VC-finanziert",
+    "DAK-Pflege-App / AOK-Pflege-App – Kassen-Apps, gratis, an Versicherung gebunden; AOK-/Nui-Variante mit Familienfunktionen",
+    "TK-PflegeKompakt – Kassen-App, Familienfunktionen nicht bestätigt",
+    "fabel (Hamburg) – Familienaufgaben für Pflege zuhause, nur iOS, 1,3 Mio. EUR Pre-Seed, Funktionsumfang nicht verifiziert",
+    "in.kontakt (wir pflegen e.V.) – Vereins-App mit Chat-Kanälen, gemeinnützig, gratis",
+    "einfach pflegen (Campixx) – Familien-Dashboard, kaum Belege zur Verbreitung",
+    "Careship / Pflegix – Vermittlungs-Marktplätze, eher Pflegedienst-Suche als Angehörigen-Koordination",
+    "FamilyWall, clearTime – generische Familienplaner, teils für Pflege genutzt"
+  ],
+  "pricing_hypothesis": "Freemium: Basis kostenlos (Kreis, Aufgaben, Termine). Plus 4,99–6,99 €/Monat bzw. 49–59 €/Jahr pro Kreis (nicht pro Person) für Vorlagen, Export, Dokumentenablage, erweiterte Rollen. Preis ist Schätzung aus US-Preisen minus Abschlag, keine DE-Zahlungsbereitschaft belegt. B2B (Arbeitgeber, grob 1–3 €/Mitarbeiter/Monat) erst nach Pilot.",
+  "revenue_potential": "Hypothetisch, ohne Belege für Conversion: 2.000 aktive Kreise nach 12 Monaten ohne Werbebudget (organisch/Pflegestützpunkte/Gruppen, optimistisch), 3–5 % zahlend = 60–100 zahlende Kreise x ca. 55 €/Jahr = ca. 3.300–5.500 € ARR, also unter 500 €/Monat. Bei starker Kassen-Gratis-Konkurrenz eher am unteren Ende. Größerer Hebel nur über B2B/Kooperation, aktuell unbelegt.",
+  "mvp_scope": [
+    "Pflegekreis mit Einladungslink, Rollen (Hauptpflegeperson, Geschwister, Lesezugriff) und Einwilligungsflow",
+    "Gemeinsame Aufgaben und Termine (Arztbesuche, Medikamente) mit Push-Erinnerungen",
+    "Pflegetagebuch",
+    "Checklisten Pflegegrad, Entlastungsbetrag, Verhinderungspflege mit Stand-Datum",
+    "Dokumentenablage für Bescheide",
+    "Stripe-Abo für Plus"
+  ],
+  "tech_stack": "Expo (React Native) für iOS/Android, Supabase (EU-Region, Row Level Security, AV-Vertrag) für Auth/DB/Storage, Stripe (nur Abrechnung), Push über Expo Notifications; Inhalte der Checklisten als versionierte Daten/CMS, Landingpage mit Checklisten-Tools für SEO.",
+  "growth_channels": [
+    "Einladungsmechanik innerhalb der Familie (Geschwister, Partner)",
+    "Empfehlung durch Pflegestützpunkte und Pflegeberater (Einschätzung, ungetestet)",
+    "Facebook-Gruppen für pflegende Angehörige über Moderatoren-Kooperation, nicht über Werbung",
+    "SEO mit Werkzeug-Seiten (Pflegegrad-Checkliste, Verhinderungspflege-Rechner) statt Ratgebertexten",
+    "Selbsthilfe- und Vereinskooperationen (z. B. wir pflegen e.V., Sozialverbände)",
+    "Pflege-Creator auf YouTube/TikTok (Reichweite unbelegt)"
+  ],
+  "kill_risks": [
+    "Nui Care ist über AOK, DAK und ADAC kostenlos mit Angehörigen-Einladung und Pflegeplan verfügbar; Nutzer zahlen für Gleiches kaum",
+    "Zahlungsbereitschaft in DE nicht belegt; Kassen und Staat gelten als zuständig",
+    "Art.-9-DSGVO-Anforderungen (Einwilligung der pflegebedürftigen Person, DSFA) können Einladungsflow und Launch verzögern",
+    "Pflegereform ändert Leistungsbeträge, Checklisteninhalte veralten und müssen gepflegt werden",
+    "Organisches Wachstum ohne Netzwerkeffekt über Familien hinaus; SEO-Felder von Kassen und Portalen besetzt",
+    "Kritischer Moment: App wird nur akut genutzt (bei Pflegefall), Retention und Abo-Dauer unklar"
+  ],
+  "open_questions": [
+    "Wie gut sind Nui Care, fabel und in.kontakt tatsächlich (App-Store-Bewertungen, Downloads, Preise, Funktionen)?",
+    "Suchen Angehörige aktiv nach Koordinations-Tools (Suchvolumen 'Pflege Geschwister Organisation', Foren, r/Pflege)?",
+    "Zahlen DE-Angehörige für eine App, und wie viel? Kurzumfrage nötig",
+    "Wie viele Familien nutzen Pflegedienste statt Eigenkoordination?",
+    "Ist eine DSFA nötig, und wie lässt sich die Einwilligung der pflegebedürftigen Person praktikabel lösen?",
+    "Aktueller Stand DiPA-Verzeichnis und Pflegereform 2026/27",
+    "Wären Arbeitgeber oder Pflegestützpunkte zahlende oder vermittelnde Partner?"
+  ],
+  "confidence": "niedrig"
+}

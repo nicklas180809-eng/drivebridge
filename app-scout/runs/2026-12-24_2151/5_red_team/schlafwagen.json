@@ -1,0 +1,71 @@
+{
+  "name": "Schlafwagen (Arbeitstitel)",
+  "verdict": "pivot",
+  "strongest_counterargument": "Der Reiz ist schnell kopierbar und braucht Reichweite: Focus Friend und FocusFlight haben Nutzer, Technik und Clip-Maschine schon. Ein Nachtmodus wäre für sie eine Erweiterung (Focus-Friend-Nutzer wünschen ihn sich bereits), während Schlaf-Spiele ohne Lizenz oder Promi oft winzig bleiben.",
+  "verified_claims": [
+    "Nachtzug + Schlaf + tägliche Postkarte: auch in 4 weiteren Suchen (Englisch, Japanisch, Koreanisch/Chinesisch gemischt) nicht gefunden. Schwache Entwarnung: Die asiatischen Treffer waren thematisch daneben, das Chinesische wurde praktisch nicht abgedeckt, App-Store-Seiten waren nicht abrufbar.",
+    "Handy-weg-Spiele können Geld verdienen: FocusFlight laut Fremdschätzungen über 200.000 Downloads und ca. 60.000 $ pro Monat nach einer TikTok-Kampagne (Herbst 2025, keine Entwicklerangabe, Schätzungen bis 200.000 $).",
+    "Weder Focus Friend noch FocusFlight hat laut Suche einen Nacht- oder Schlafmodus. Focus Friend: 15 bis 120 Minuten plus Hochzählen; der neue Night Mode scheint nur optisch zu sein.",
+    "Indirektes Nachfragesignal: Ein Focus-Friend-Nutzer stellt abends 120 Minuten ein, um vom Handy wegzubleiben; eine Rezension nennt den Wunsch, dass die Bohne über Nacht strickt (Einzelstimmen)."
+  ],
+  "refuted_claims": [
+    "Zuverlässige Ruhe-Erkennung ist für das MVP nötig: nein. SleepTown lässt Zubettgehen und Aufstehen laut Entwicklerantwort manuell bestätigen. Die Browser-Version unter dem Namen FocusFlight (offenbar ein anderes Produkt) bittet nur um Flugmodus. Die Sperre in der iOS-App FocusFlight und Focus Friends Deep Focus sind Blocker-Funktionen; FocusFlight nutzt dafür Apples Screen Time.",
+    "4 bis 8 Wochen Bauzeit wegen Family Controls: gilt nur mit Sperre. Ohne sie sind ca. 2 Wochen realistisch (Einschätzung, nicht gebaut).",
+    "4 €/Monat liegt klar über Focus Friend: überholt. Eine Rezension (25.10.2026) nennt 3,99 $/Monat, 19,99 $/Jahr, 39,99 $ lebenslang; FocusFlight 3,99 $/Monat oder 18,99 $/Jahr."
+  ],
+  "detection_check": {
+    "conclusion": "Harte Ruhe-Erkennung weglassen. Sie schafft sogar das Hauptärgernis: SleepTown-Rezensionen klagen über grundlos zerstörte Gebäude und verlorene Fortschritte.",
+    "options": [
+      "Empfohlen: Vertrauensprinzip. Abends 'Abfahrt' tippen, Handy weglegen, morgens 'Ankunft' tippen. Fortschritt wird aus der Uhrzeit berechnet, kein Hintergrundprozess, kein Screen-Time-Antrag.",
+      "Weiche Prüfung: Wird die App nachts geöffnet, notiert sie einen 'außerplanmäßigen Halt'. Nutzung anderer Apps bleibt unbemerkt; das ist akzeptabel, weil niemand gegen andere antritt. Nie Fortschritt löschen.",
+      "Optional: Fensterblick auf dem Ladegerät im Vordergrund. Schön für Clips, aber als Pflicht ungeeignet (Display die ganze Nacht an, Akku, Helligkeit, versehentliches Verlassen).",
+      "Optional später: morgens Bewegungsdaten rückwirkend lesen, um grob zu erkennen, ob das Handy bewegt wurde. Braucht Erlaubnis und Gerätetest (hier nicht geprüft).",
+      "Erst nach belegter Nachfrage: echte App-Sperre über Screen Time als Plus-Funktion."
+    ],
+    "tradeoff": "Ohne Prüfung sinkt der Druck, das Handy wegzulegen. Das Produkt ist dann ein Reise-Ritual mit Sammelalbum, kein Anti-Handy-Werkzeug, und sollte auch so beworben werden."
+  },
+  "copy_risk": "Hoch bei Erfolg, gering vorher. Technisch wäre ein Nachtmodus mit Zug für beide wohl in Wochen machbar (Einschätzung); FocusFlight plant laut Store-Notizen eine Standby-Ansicht. Schwerer kopierbar sind nur Handarbeit und Marke: echte Strecken, Bahnhöfe, wiederkehrende Mitreisende, fortlaufende Geschichte, gedrucktes Album.",
+  "overlooked_competitors": [
+    "Sleep Map (iOS, laut Suchauszug erst ca. 20 Tage gelistet): gute Nächte erobern Gebiete rund um die Heimatstadt, mit Freunden. Nächster neuer Nachbar für 'Schlaf bringt dich auf der Karte voran'.",
+    "SleepTown (Macher von Forest): schon in der Recherche, aber als Vorläufer der Mechanik unterschätzt; pro guter Nacht ein Gebäude, Handynutzung zerstört es.",
+    "Mehrere FocusFlight-Namensvettern (Google Play, focusflight.net, focusflight.io): zeigt, wie schnell das Reise-Motiv geklont wird."
+  ],
+  "score_adjustments": [
+    "vibe_codability: 5 -> 8, weil die Ruhe-Erkennung für das MVP entfällt",
+    "competition_gap: 6 -> 5, weil Sleep Map neu dazukommt und ein Nachtmodus für die Großen naheliegt",
+    "monetization: 4 -> 5, weil Focus Friend und FocusFlight inzwischen ca. 4 $/Monat und 19 bis 20 $/Jahr nehmen",
+    "organic_growth: 4 -> 5, weil FocusFlight das Clip-Muster vormacht; dahinter standen aber Hunderte Clips und Creator-Konten",
+    "demand_de: 4 -> 4, weiterhin kein direkter Beleg; Englisch und weltweit starten"
+  ],
+  "revenue_year1": {
+    "note": "Eigene Annahmen, keine Belege. Umsatz netto nach Store-Gebühr und Steuern, ca. 13 bis 15 € je Zahler im ersten Jahr, ohne Werbe- und Creator-Kosten.",
+    "de_only": {
+      "low": "3.000 Downloads x 1,5 % x 13 € = ca. 600 €",
+      "base": "8.000 Downloads x 2,5 % x 14 € = ca. 2.800 €",
+      "high": "25.000 Downloads x 4 % x 15 € = ca. 15.000 €"
+    },
+    "worldwide_english": {
+      "low": "10.000 Downloads x 1,5 % x 13 € = ca. 2.000 €",
+      "base": "40.000 Downloads x 2,5 % x 14 € = ca. 14.000 €",
+      "high": "250.000 Downloads x 3 % x 15 € = ca. 112.000 €, nur mit viralem Clip-Durchbruch"
+    }
+  },
+  "pivot_suggestion": "Englisch und weltweit starten, nicht als Schlaf-Tracker oder Handy-Sperre, sondern als gemütliche Nachtzug-Reise in Fortsetzungen: abends einsteigen, morgens Postkarte plus kurzer Text eines Mitreisenden, der am nächsten Abend weitergeht. Vertrauensprinzip statt Erkennung. Erste Strecke mit 14 Nächten gratis, weitere Strecken als Paket, gedrucktes Album erst später. Deutsch als zweite Sprache und Presse-Haken.",
+  "first_validation_step": "7 Tage ohne App. Tag 1: 3 Postkarten-Animationen und eine englische Warteliste-Seite mit Streckenwahl. Tag 2 bis 7: täglich 2 Clips auf TikTok, Reels und Shorts (12 Clips, 3 Motive: Blick aus dem Abteilfenster, Postkarte am Morgen, Mitreisende), dazu 30 Testleute, die 5 Nächte lang morgens eine Postkarte per Nachricht bekommen, sobald sie abends 'eingestiegen' schreiben. GO: mindestens 1 Clip über 50.000 Aufrufe oder 100.000 zusammen, UND mindestens 300 Wartelisten-Einträge bei mindestens 15 % der Seitenbesucher, UND mindestens 15 von 30 steigen in der 5. Nacht noch ein. ÜBERARBEITEN: 100 bis 299 Einträge oder 9 bis 14 von 30; einmal neues Motiv, weitere 7 Tage. KILL: unter 20.000 Aufrufe zusammen und unter 100 Einträge, oder höchstens 8 von 30. Schwellen sind gesetzte Entscheidungsregeln, keine Branchenwerte.",
+  "limits": "12 Websuchen für beide Ideen zusammen, davon 11 extended. App-Store- und Artikelseiten waren per WebFetch gesperrt, daher beruhen neue Befunde auf Suchauszügen. Name nicht markenrechtlich geprüft.",
+  "sources": [
+    "https://apps.apple.com/us/app/focusflight-deepfocus-timer/id6648771147",
+    "https://lifestack.ai/blog/focus-flight-app",
+    "https://focusflight.net/",
+    "https://focusflight.io/",
+    "https://x.com/madhuraaa_/status/1978886832780968222",
+    "https://www.socialgrowthengineers.com/inside-focusflights-60k-back-to-school-push",
+    "https://trendapps.dev/app/ios/6648771147/",
+    "https://www.tryfoco.com/focus-friend-app-review/",
+    "https://apps.apple.com/us/app/focus-friend-by-hank-green/id6742278016",
+    "https://play.google.com/store/apps/details?id=com.underthing.focus.friend&hl=en_US",
+    "https://www.mischievousmonsters.com/focus-friend/",
+    "https://apps.apple.com/nl/app/sleep-map/id6788094013?l=en-GB",
+    "https://apps.apple.com/us/app/sleeptown/id1210251567"
+  ]
+}

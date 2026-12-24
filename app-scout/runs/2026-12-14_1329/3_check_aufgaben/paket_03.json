@@ -1,0 +1,41 @@
+[
+ {
+  "id": "dumbphone-modus-app",
+  "name": "Dumbphone-Modus-App",
+  "vorbild": [
+   "Dumbphone (Michael Tigas)"
+  ],
+  "land": "unbekannt",
+  "problem": "Handynutzung reduzieren durch minimalistischen Telefonmodus",
+  "modell": "unbekannt",
+  "beleg": "20k Downloads, 9k $ MRR in 78 Tagen, TikTok-Videos 2,4 Mio. Views (Shortimize-Blog, Datum unklar)",
+  "de_hinweis": "unbekannt (thematisch nah an Focus-Friend, vor Prüfung abgrenzen)",
+  "triage_grund": "TikTok-Reichweite belegt; Digital-Detox-Konkurrenz bereits vorhanden."
+ },
+ {
+  "id": "innenraum-ki-fur-wohnungsplanung",
+  "name": "Innenraum-KI für Wohnungsplanung",
+  "vorbild": [
+   "Interiores AI"
+  ],
+  "land": "USA",
+  "problem": "Zimmer mit KI neu einrichten oder umgestalten",
+  "modell": "Abo oder Kredite",
+  "beleg": "TrustMRR-Ranking #2774 (schwach, kein Umsatz angegeben)",
+  "de_hinweis": "unbekannt",
+  "triage_grund": "Visuelles Thema gut für Social; Zahlungsbereitschaft in DE eher gering."
+ },
+ {
+  "id": "atemubungs-app",
+  "name": "Atemübungs-App (Breathwork)",
+  "vorbild": [
+   "Breathwork-App (Starter Story, Nov. 2025)"
+  ],
+  "land": "USA",
+  "problem": "Geführte Atemübungen per App",
+  "modell": "Abo mit RevenueCat",
+  "beleg": "85k $ MRR-Fall, solo-Build (Starter Story, 2025)",
+  "de_hinweis": "Atem-Apps (z. B. Breathwrk) bekannt",
+  "triage_grund": "Vorbild belegt; Krankenkassen-Gratisangebote erzeugen Preisdruck."
+ }
+]

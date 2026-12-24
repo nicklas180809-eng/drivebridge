@@ -1,0 +1,63 @@
+{
+  "name": "entwicklungsbegleiter",
+  "one_liner": "Die deutsche Eltern-App mit täglichen 5-Minuten-Spielideen für Baby und Kleinkind, abgestimmt auf die U-Untersuchungen, mit transparentem und fair kündbarem Abo.",
+  "scores": {
+    "problem_severity": {"score": 4, "reasoning": "Zielgruppe groß (ca. 654.000 Geburten 2025, U1-U6 Teilnahme über 99 %), aber die Verunsicherung der Eltern ist laut Recherche nicht belegt (keine repräsentative Umfrage). Das Problem ist eher ein 'nice to have' an Information und Ideen als ein akuter Schmerz; kostenlose Ratgeber (familie.de, kita.de, dm) decken Spielideen ab. Gegenläufig: Zielgruppe schrumpft."},
+    "demand_de": {"score": 4, "reasoning": "Indirekte Belege: Wonder Weeks DE ca. 37.900 Bewertungen, Baby+ ca. 8.600, Babelli über 300.000 Nutzer (Herstellerangabe). Aber das sind Tracker/Info-Apps, nicht Förderaktivitäten. Kein Suchvolumen, keine Forenanalyse, kein Verbrauchertest zu Kinedu auf Deutsch. Gesamturteil der Recherche: Nachfrage plausibel, nicht belegt."},
+    "competition_gap": {"score": 4, "reasoning": "Keine direkte deutsche Kopie von Kinedu gefunden (nur 'nicht gefunden', 8 Suchen), Kinedu und Lovevery nicht auf Deutsch verfügbar. Aber Meilensteine sind durch Wonder Weeks und Baby+ besetzt, U-Termine durch Kassen- und Praxis-Apps (APPzumARZT, TK-BabyZeit, Babygesundheit Checklisten), Spielideen kostenlos durch Ratgeber. Mögliche Lücke ist nur die Kombination; Kinedu könnte jederzeit lokalisieren."},
+    "monetization": {"score": 4, "reasoning": "Abo-Modell bei Eltern etabliert (Wonder Weeks 4,99 €/Monat, Happy Baby 14,99 €/Monat, Kinedu ca. 27,99 €/Jahr, Lovevery 12 $/Monat), wiederkehrend und eher kurzlebig (0-3 Jahre). Aber keine DE-Zahlungsbereitschaftsstudie; Freemium-Konversion ca. 2-3 %; Wonder Weeks drückt den Preis; Kinedu-Paywall wird kritisiert. Recherche selbst: eher Nebeneinkommen. Zusatzerlöse (Affiliate, B2B, Geschenk-Abo) unbelegt."},
+    "vibe_codability": {"score": 6, "reasoning": "Technik (Expo, Supabase, RevenueCat, Aktivitätskatalog, Push) in 2-3 Wochen machbar. Engpass sind Inhalte: 150-200 fachlich geprüfte Aktivitäten mit Quellen, was Wochen und eine Fachkraft braucht, nicht nur KI-Prompts. Daher kein reiner 2-Wochen-MVP, Scope-Start 0-6 Monate nötig."},
+    "organic_growth": {"score": 5, "reasoning": "Teilbare Meilenstein-Karten und SEO-Seiten 'Baby X Monate' plausibel, Hebammen und Kurse als Empfehlungskanal denkbar, Eltern nutzen Social Media/Influencer für Spielideen. Aber: SEO-Nachfrage nicht gemessen, SEO-Feld von etablierten Ratgebern dominiert, App-Store-Discovery schwer, Kooperationen mit Creatorn wegen Werbekennzeichnung und Kinderfotos heikel, Zielgruppe wechselt nach 1-3 Jahren (kein Langzeit-Flywheel)."},
+    "regulatory_ease": {"score": 4, "reasoning": "Entwicklungsdaten von Kindern sind Gesundheitsdaten (DSGVO Art. 9, ausdrückliche Einwilligung, Verarbeitungsverzeichnis). Formulierungen wie 'Auffälligkeiten erkennen' riskieren Medizinprodukt-Einstufung; nur mit reiner Information/Dokumentation ohne Bewertung vermeidbar. Haftungsrisiko bei Fehlinformation, Werberegeln. Beherrschbar bei Datensparsamkeit, aber spürbarer Aufwand für Solo-Gründer."},
+    "timing": {"score": 4, "reasoning": "Gegen: Geburten auf Nachkriegstief (654.300 in 2025, Trend fallend), Debatte um Bildschirmzeit bei 0-3-Jährigen ('Bildschirmfrei bis 3', 2026) kann Skepsis gegen eine App für diese Gruppe erzeugen. Für: Nutzer akzeptieren KI-Inhalte zunehmend, Kinedu hat Traktion und noch keine deutsche Version. Kein belegter akuter Zeitvorteil."}
+  },
+  "german_competitors": [
+    "Oje, ich wachse! (The Wonder Weeks) – starker Platzhirsch bei Entwicklungsphasen, ca. 38.000 DE-Bewertungen, 4,99 €/Monat; kein tägliches Förderprogramm",
+    "Baby+ (Philips) – Tracker mit Meilensteinen, kostenlos, ca. 8.600 DE-Bewertungen; keine Förderinhalte, Datenweitergabe an Philips",
+    "Babelli / Schwangerschaft+ – etablierte Eltern-Apps mit großer Nutzerbasis, Fokus Schwangerschaft/Baby allgemein",
+    "TK-BabyZeit – kostenlos, nur TK-Versicherte, wöchentliche Infos bis 1. Geburtstag",
+    "APPzumARZT / Meine pädiatrische Praxis (BVKJ) / Babygesundheit Checklisten – U-Termine und Checklisten, sehr gut bewertet",
+    "Kostenlose Ratgeber (familie.de, kita.de, dm, Rossmann, Apotheken Umschau) – decken Spielideen gratis ab",
+    "Happy Baby (Schlaf und Sprünge) – 14,99 €/Monat, Preisanker, anderer Fokus",
+    "Kinedu / Lovevery / BabySparks – internationale Vorbilder, in DE nicht lokalisiert bzw. nicht verfügbar; Lokalisierungsrisiko"
+  ],
+  "pricing_hypothesis": "Freemium: kostenlos Meilenstein-Übersicht und U-Termine; Abo ca. 3,99 €/Monat bzw. 29,99 €/Jahr für tägliche Aktivitäten und KI-Spielideen, mit klarer, einfach kündbarer Abrechnung als Differenzierung (eigene Schätzung, nicht belegt).",
+  "revenue_potential": "Nach 12 Monaten realistisch 100-500 € MRR. Herleitung (Annahmen, nicht belegt): ohne Werbebudget organisch ca. 3.000-10.000 Installs/Jahr, Freemium-Konversion ca. 2-3 % ergibt 60-300 zahlende Abonnenten x 29,99 €/Jahr = ca. 1.800-9.000 € ARR. Recherche-Rechenbeispiel (10.000 aktive Nutzer, 3 %) ergibt ebenfalls nur ca. 9.000 € ARR, also Nebeneinkommen, kein Vollzeit-Einkommen.",
+  "mvp_scope": [
+    "Altersprofil des Kindes (Monat), Startumfang 0-6 Monate",
+    "Tägliche 5-Minuten-Aktivität nach Alter aus fachlich geprüftem Pool von 150-200 Einträgen mit Quellenangabe",
+    "Meilenstein-Übersicht als reine Information und Dokumentation (keine Bewertung/Ampel) mit Verweis auf U-Untersuchung und Kinderarzt",
+    "U-Untersuchungs-Zeitleiste mit Erinnerung (Push)",
+    "KI-Spielideen aus Material im Haushalt (nur als vorgeprüfte Vorschläge, Disclaimer)",
+    "Freemium-Paywall mit Jahresabo (RevenueCat) und einfacher Kündigung",
+    "Teilbare Meilenstein-Karte (Wachstumsmechanik)"
+  ],
+  "tech_stack": "Expo/React Native, Supabase (EU-Region) für Auth und Daten, RevenueCat für Abos, Push-Benachrichtigungen, LLM-API nur für Ideengenerierung mit redaktionell geprüftem Katalog, Next.js oder statische Seiten für SEO 'Baby X Monate'.",
+  "growth_channels": [
+    "SEO-Landingpages 'Baby X Monate: Spielideen und Meilensteine' mit App-Download",
+    "Teilbare Meilenstein-Karten (Instagram Stories, WhatsApp-Gruppen von Eltern)",
+    "Kooperation mit einer Hebamme als Fachpartnerin und Empfehlungskanal (Geburtsvorbereitungskurse, Rückbildungskurse)",
+    "Organische Beiträge in Eltern-Communities (urbia, Facebook-Gruppen, Reddit r/Eltern) ohne Spam",
+    "Kurzvideos mit Spielideen (TikTok/Reels/YouTube Shorts) als wiederholbares Format",
+    "Geschenk-Abo-Empfehlung für Großeltern (unbelegt, testen)"
+  ],
+  "kill_risks": [
+    "Medizinprodukt-Einstufung bei Formulierungen zu Entwicklungsauffälligkeiten; DSGVO Art. 9 für Kinder-Entwicklungsdaten",
+    "Fachliche Inhaltsqualität: ohne Hebamme/Kinderärztin/Erzieherin als Partnerin ist Fehlinformations- und Haftungsrisiko zu hoch; Inhalts-QS ist Zeit- und Kostenfaktor",
+    "Zahlungsbereitschaft unbelegt, Freemium-Konversion nur 2-3 %; Wonder Weeks hat den DE-Preisanker ca. 5 €/Monat gesetzt, kostenlose Ratgeber substituieren Spielideen",
+    "Schrumpfender Markt (Geburten auf Nachkriegstief) und kurze Nutzungsdauer pro Kind",
+    "Kinedu oder Lovevery könnten Deutsch nachliefern; Kinedu hat Funding und Marke",
+    "Ohne Werbebudget schwacher App-Store-Auffindbarkeit gegenüber etablierten Apps; SEO-Feld von Ratgeberportalen dominiert",
+    "Bildschirmzeit-Debatte für 0-3-Jährige und Zielgruppen-Skepsis gegenüber Apps (App richtet sich an Eltern, nicht an das Kind, muss aber klar kommuniziert werden)"
+  ],
+  "open_questions": [
+    "Suchvolumen (Sistrix/Keyword Planner) für 'Baby X Monate Spielideen' und 'Meilensteine Baby'",
+    "Zahlen sich deutsche Eltern für ein Förder-Abo trotz Gratis-Ratgebern? (Umfrage oder Fake-Door-Test)",
+    "Wird Kinedu bzw. eine Lokalisierung bereits in DE gespielt (Store-Ranking, Downloads, Sensor Tower)?",
+    "Ist eine Hebamme/Kinderärztin/Erzieherin als Fachpartnerin gewinnbar und zu welchen Kosten?",
+    "BfArM-Voranfrage: Fällt eine Meilenstein-Dokumentation ohne Bewertung sicher nicht unter Medizinprodukt?",
+    "Gibt es konkrete Verunsicherungs-Signale in Foren (urbia, Mamiweb, r/Eltern) als Beleg für Problemdruck?",
+    "Sind Affiliate- oder B2B-Erlöse (Hebammen, Kassen) realistisch?"
+  ],
+  "confidence": "niedrig"
+}

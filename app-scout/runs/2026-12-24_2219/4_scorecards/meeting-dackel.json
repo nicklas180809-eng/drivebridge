@@ -1,0 +1,54 @@
+{
+  "name": "Meeting-Dackel (Arbeitstitel)",
+  "one_liner": "Ein digitaler Dackel am Bildschirmrand nickt bei Wortbeiträgen mit, schläft beim Monolog schnarchend ein und zeigt dir (und deinem Feed), wie zäh das Meeting wirklich war.",
+  "scores": {
+    "problem_severity": {"score": 3, "reasoning": "Spaß-App, bewertet als Stärke und Häufigkeit des Wunsches. Meetings im Homeoffice sind häufig (25 % der Erwerbstätigen arbeiten zumindest gelegentlich zu Hause), aber ein Wunsch nach genau diesem Begleiter ist nicht belegt. Desktop-Haustiere allgemein werden stark angenommen (Bongo Cat), das belegt das Muster, nicht diese Idee. Der Witz dürfte nach wenigen Meetings erzählt sein (Einschätzung) und ein zappelndes Tier kann stören."},
+    "demand_de": {"score": 2, "reasoning": "Keine direkte deutsche Nachfrage belegt: keine Suchanfragen, keine Warteliste, keine belastbare Reichweite für Büro-Memes (ein Clip mit 9.635 Likes). Die rund 10 Mio. Homeoffice-Nutzer sind eine eigene, unbelegte Überschlagsrechnung und keine Nachfrage; ein unbekannter Teil kann nichts installieren. Der Wackeldackel-Kult ist belegt (1999 hohe Verkäufe, Zahlen widersprüchlich), betrifft aber eher Ältere."},
+    "competition_gap": {"score": 6, "reasoning": "Kein nickender Meeting-Hund und kein digitaler Wackeldackel gefunden (kein Beweis; App-Stores, Teams-/Zoom-Marktplatz, Snap und DPMA nicht direkt abgefragt). Frei ist nur die Meeting-Dramaturgie plus Figur. Die Technik ist besetzt: Moeko-chan reagiert auf Mikrofon oder Systemton und schläft bei Stille, MeltyCat nickt zu Musik (Open Source), Pip nickt mit dem Nutzer. Desktop-Haustiere gibt es sehr viele, oft gratis. In Tagen kopierbar."},
+    "monetization": {"score": 2, "reasoning": "Nur Einmalkauf, kein wiederkehrender Umsatz. Bei 4,99 € bleiben ca. 3,55 € je Kauf (Gebühr unbelegt); 1.000 €/Monat brauchen 282 Käufe und bei 1 % Kaufquote 28.200 neue Besucher jeden Monat. Nächster Vergleich Mac Pet: 97 $ in 30 Tagen, 1.020 $ gesamt. Bongo Cat nur 2.000–4.050 $ netto trotz Riesenpublikum. SlapMac zeigt, dass ein Gag kurz zahlen kann, fiel laut einzelnem Post aber auf ca. 1.100 $/30 Tage. Team-Paket und Figurenpakete ohne Preisbeleg."},
+    "vibe_codability": {"score": 7, "reasoning": "Schätzung aus der Recherche: Browser-Test 1–3 Tage, Mac allein 1–2 Wochen, Mac und Windows mit Lizenz, Installer und Clip-Export 4–6 Wochen. Pegel- und Dauerlogik ist einfach. Abzüge: Systemton-Abgriff je System nativ, Core Audio Taps mit Freigabedialog, Windows-Loopback nur aus Vorwissen, Signatur und SmartScreen, Browser-Variante mit Mini-Fenster ungetestet."},
+    "organic_growth": {"score": 5, "reasoning": "Das Verhalten ist sichtbar und in Sekunden verständlich (Clip vom schnarchenden Dackel, Tagesbild), dazu möglicher Presseaufhänger. Alles davon ist Einschätzung: Es gibt keinen Test und keine Reichweitenzahl. Den Dackel sieht sonst nur der Nutzer, Clips dürfen keinen echten Meeting-Ton enthalten, Launch-Plattformen sind überfüllt, nach dem Hype ist wenig zu erwarten."},
+    "regulatory_ease": {"score": 7, "reasoning": "Keine Lizenz oder Zulassung für die Software. Reine lokale Pegelmessung ohne Speicherung wird als geringes Risiko nach § 201 StGB eingeschätzt (nicht belegt, anwaltlich prüfen). Offen: Marken- und Designschutz für 'Wackeldackel' (Händler nennt es eingetragene Marke, Register ungeprüft), Arbeitgeberverbote für Fremdsoftware, Mitbestimmung beim Team-Paket. Ein USB-Produkt brächte ElektroG, CE und Verpackungsregister."},
+    "timing": {"score": 5, "reasoning": "Desktop-Haustiere haben gerade Aufmerksamkeit (Bongo Cat rund 222.000 gleichzeitige Spieler im Dezember 2026) und Core Audio Taps ab macOS 14.2 erleichtern den Systemton-Zugriff. Dagegen: Das Feld ist voll, der Hype überträgt sich nicht automatisch (Aleef: zuletzt 86 Spieler Tagespeak), und ein spezifischer Anlass für diese Idee ist nicht belegt."}
+  },
+  "german_competitors": [
+    "Kein direkter deutscher Software-Wettbewerber gefunden (App Store DE und Google Play DE nicht direkt abgefragt)",
+    "Rakso Wackeldackel – physisches Original, reagiert nicht auf Ton; relevant vor allem wegen Marke und Form",
+    "Moeko-chan (Herkunft unbekannt) – technisch am nächsten, Hackathon-Projekt",
+    "MeltyCat, Pip/tidepal, DeskyPaw, Desktop Cat (Herkunft unbekannt) – nahe Desktop-Haustiere, teils gratis"
+  ],
+  "pricing_hypothesis": "Kein Abo: 4,99 € Einmalkauf direkt über die eigene Seite, Zusatzfiguren 2 €; Firmenpaket mit Logo testweise 49–199 € (unbelegt)",
+  "revenue_potential": "Grobe Annahmen, nicht belegt, bei ca. 3,55 € je Kauf nach USt und Gebühren, vor Einkommensteuer. Ohne viralen Treffer: 10.000 Besucher im Jahr x 0,5–1 % = 50–100 Käufe = ca. 180–355 €. Mit einem gut laufenden Clip: 100.000 Besucher x 1 % = 1.000 Käufe = ca. 3.550 €, überwiegend als kurze Spitze. Davon abzuziehen: Apple 99 $/Jahr und ggf. Windows-Zertifikat ca. 129–510 $. 1.000 €/Monat dauerhaft ist unwahrscheinlich.",
+  "mvp_scope": [
+    "Vorab: 5–10 gestellte, als Montage gekennzeichnete Clips mit Warteliste; Bau nur bei Erreichen der Schwelle (Vorschlag 300 Eintragungen in zwei Wochen)",
+    "Eigene Dackelfigur als Overlay am Bildschirmrand (zuerst nur Mac)",
+    "Lokale Pegel- und Dauerlogik für Systemton und Mikrofon: nicken, ermüden, schnarchen, fragend schauen, wackeln",
+    "Ausblend-Taste für die Bildschirmfreigabe und Empfindlichkeitsregler",
+    "Clip-Export (8 Sekunden, ohne Meeting-Ton)",
+    "Tagesbild 'Dackel ist heute 3-mal eingeschlafen', nur lokal"
+  ],
+  "tech_stack": "Test: Web (Web Audio, Document Picture-in-Picture in Chrome/Edge/Firefox, nicht Safari; ungetestet). App: Swift mit Core Audio Taps für Mac; später Tauri mit nativem WASAPI-Loopback für Windows; Verkauf über einen Merchant of Record",
+  "growth_channels": [
+    "TikTok/Reels: gestellte Clips 'Dackel schnarcht beim Quartalsbericht'",
+    "LinkedIn für Büro-Publikum und mögliche Firmenkäufer",
+    "Reddit, Product Hunt, Hacker News (englisch als 'Nodding Dog for Meetings', Begriff kann auch Ja-Sager bedeuten)",
+    "Deutsche Presse/bunte Meldungen: Wackeldackel im Homeoffice (Einschätzung)"
+  ],
+  "kill_risks": [
+    "Eintagsfliege ohne Sammel- oder Fortschrittsschleife, kein wiederkehrender Umsatz",
+    "Keine Zahlungsbereitschaft, weil Vergleichsprodukte gratis sind",
+    "Installationsverbot auf Firmenrechnern und Freigabedialog 'Systemaudio aufnehmen' treffen genau die Zielgruppe",
+    "Leicht kopierbar; Open-Source-Haustiere könnten die Meeting-Logik ergänzen",
+    "Marken- oder Designkonflikt rund um 'Wackeldackel'",
+    "Clips erzeugen keine Reichweite"
+  ],
+  "open_questions": [
+    "Bringen die gestellten Clips Eintragungen und Kaufabsicht?",
+    "Ist 'Wackeldackel' oder die Figurenform bei DPMA/EUIPO geschützt?",
+    "Stört oder ermüdet der Dackel nach einer Woche echter Meetings?",
+    "Wie viele in der Zielgruppe dürfen installieren und geben den Systemton frei?",
+    "Funktioniert die Browser-Variante (Mikrofon im Tab, Mini-Fenster, Kopfhörer)?",
+    "Gibt es ähnliche Angebote in App-Stores, Teams-/Zoom-Marktplatz oder als Snap-Linse?"
+  ],
+  "confidence": "niedrig"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Bewegungs-Prämien-App (Walk-to-earn, Arbeitstitel)",
+    "original_apps": ["Macadam"],
+    "origin_markets": ["Spanien"],
+    "problem": "Nutzer werden für tägliche Schritte mit Coins belohnt, die sich gegen Partner-Prämien oder Bankauszahlung einlösen lassen.",
+    "target_group": "Alltagsnutzer, die über Bewegungsmotivation und kleine Prämien zum Gehen angeregt werden möchten",
+    "business_model": "Werbe- und Partnerfinanzierung: Markenpartner zahlen für Prämien. Achtung: Ohne Partnernetz keine Auszahlungen, d. h. ein Marktplatz-Henne-Ei-Problem, das der Auftrag ausschließt.",
+    "traction_evidence": "Laut Unternehmensangaben (nicht unabhängig geprüft): 15 Mio. Nutzer in 51 Ländern in vier Jahren; mehr als 5 Mio. EUR Umsatz im letzten Geschäftsjahr (verdoppelt gegenüber dem Vorjahr); Start mit rund 200.000 EUR Eigenmitteln. Datum der Angaben im Artikel nicht erkennbar (Abruf eines Suchausschnitts, Artikel nicht vollständig gelesen).",
+    "why_not_in_de": "Macadam ist im deutschen App Store bereits verfügbar. Sweatcoin (UK) ist seit kurzer Zeit in Deutschland; Tests bewerten es als Motivations-App, nicht als Einkommensquelle. Keine starke deutsche Lösung gefunden. Der Markt ist also nicht leer, aber das Geschäftsmodell passt nicht zum Solo-Gründer-Kriterium.",
+    "sources": [
+      "https://ecosistemastartup.com/macadam-la-app-que-paga-por-caminar-y-ya-tiene-15m-usuarios/",
+      "https://itigic.com/de/macadam-app-schritte-coins-auszahlung/",
+      "https://t3n.de/news/aktuell-beliebter-als-whatsapp-sweatcoin-bezahlt-euch-fuer-sport-1106346/",
+      "https://www.giga.de/extra/apps/specials/sweatcoin-im-praxischeck-das-taugt-die-neue-fitness-app/"
+    ]
+  }
+]

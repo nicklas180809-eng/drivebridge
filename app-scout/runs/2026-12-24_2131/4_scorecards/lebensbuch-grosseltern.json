@@ -1,0 +1,90 @@
+{
+  "name": "Lebensbuch aus Sprachnachrichten der Großeltern",
+  "one_liner": "Enkel verschenken ein Jahr voller Fragen, Oma und Opa antworten ohne App per Anruf oder WhatsApp-Sprachnachricht, und daraus entsteht ein gedrucktes Buch mit Fotos und QR-Codes zur Originalstimme.",
+  "scores": {
+    "problem_severity": {
+      "score": 5,
+      "reasoning": "Verlorene Lebensgeschichten sind emotional relevant, aber kein akutes oder häufig wiederkehrendes Problem, sondern ein Geschenkanlass. Die Berichte belegen keine Befragung oder Dringlichkeit. Alternativen reichen vom Ausfüllbuch (ca. 12 €) bis zum menschlichen Biografen (7.000–10.000 €)."
+    },
+    "demand_de": {
+      "score": 4,
+      "reasoning": "Indirekt belegt: 19,3 Mio. Menschen ab 65 (Destatis 2025), mehrere Auflagen von 'Oma, erzähl mal!' und mehrere deutsche Anbieter, die auf Nachfrage setzen. Nicht belegt sind Zahl der Großeltern, Verkaufszahlen, Suchvolumen, Social-Signale, Kundenzahlen deutscher Anbieter und Kaufbereitschaft in DE. Altersdaten allein sind kein Nachfragebeleg."
+    },
+    "competition_gap": {
+      "score": 3,
+      "reasoning": "Laut Nachtrag ist die vermutete Lücke besetzt: Biografee (Anruf, Buch, keine App), Nachklang (WhatsApp-Sprachnachricht, Fotos, QR-Codes zur Originalstimme) und Memy (WhatsApp, Buch). Dazu LebenswerkAI, zapptales, FamilyStories, Famories, Meminto, MyHeritage und in AT Lebensbuch. Nicht ganz auf 1–2, weil kein dominanter Anbieter erkennbar ist und Preise, Alter und Kundenzahlen der direkten Konkurrenten ungeprüft sind. Dialekt und deutsche Zeitgeschichte sind als Unterscheidung leicht kopierbar und nicht als Kaufgrund belegt."
+    },
+    "monetization": {
+      "score": 5,
+      "reasoning": "Das US-Preisband von ca. 90–115 $ inkl. Buch ist etabliert (Remento, StoryWorth, MyHeritage, Kindred Tales). Geschätzt bleiben bei 99 € grob 60–80 € vor Versand, Zahlungsgebühren, Support und Marketing, wobei Druck- und KI-Kosten unbelegt sind. Dagegen: Einmalkauf ohne wiederkehrenden Umsatz, Zusatzexemplare als einziger Zusatzerlös, kein belegter DE-Preis. Die Umsätze der Vorbilder sind untestiert und widersprüchlich."
+    },
+    "vibe_codability": {
+      "score": 6,
+      "reasoning": "WhatsApp- oder Telefonie-API, Transkription, Textaufbereitung, Buch-PDF, Bezahlung und Print-API sind Standardbausteine. Ein MVP nur mit WhatsApp und halbmanuellem Buchsatz ist schnell baubar (Einschätzung, in den Berichten nicht belegt). Aufwendiger sind druckfertiger Satz mit Fotos, Dialekt-Transkription (Qualität und Kosten nicht recherchiert), ein natürlich geführter KI-Anruf und die Meta-Vorlagenfreigabe."
+    },
+    "organic_growth": {
+      "score": 4,
+      "reasoning": "Das fertige Buch wird in der Familie gezeigt und kann Folgekäufe auslösen, das ist aber nicht belegt. Geschenkanlässe bündeln die Nachfrage saisonal. Kein viraler Erfolg der Vorbilder belegt, deutsche Kanäle nicht recherchiert, SEO-Feld durch mehrere Anbieter bereits belegt."
+    },
+    "regulatory_ease": {
+      "score": 5,
+      "reasoning": "Keine Lizenz nötig. Aber DSGVO mit möglichen Art.-9-Daten und Angaben über Dritte, Einwilligung der Großeltern (der Käufer ist nicht der Erzähler), WhatsApp-Opt-in und Vorlagenfreigabe, KI-Kennzeichnung bei Sprachdialogen (AI Act Art. 50, Anwendung auf Telefonie ist Schlussfolgerung) und ungeklärtes Widerrufsrecht bei individuellen Büchern."
+    },
+    "timing": {
+      "score": 4,
+      "reasoning": "KI macht Transkription und Aufbereitung günstig, und bei Remento stieg laut Fortune der Anteil des KI-Tarifs von gut der Hälfte auf 80 %. Genau deshalb sind in DE schon mehrere Anbieter da, ein Frühstartvorteil ist nicht erkennbar. Das Weihnachtsgeschäft 2026 ist am Recherchedatum vorbei, die nächste große Gelegenheit ist Muttertag 2027."
+    }
+  },
+  "german_competitors": [
+    "Biografee (biografee.de) – direktester Treffer: KI-Biograf ruft Senioren an, gedrucktes oder digitales Buch, keine App; Preis und Traktion ungeprüft",
+    "Nachklang (deinnachklang.de) – nahezu identisch mit der Idee: 50 Fragen, WhatsApp-Sprachnachrichten, Fotos, QR-Codes zur Originalstimme; ungeprüft",
+    "Memy (mein-memy.com) – WhatsApp-Sprachnachrichten zum Buch; ungeprüft",
+    "LebenswerkAI – App, laut Nachtrag Handelsblatt-Bericht; Sichtbarkeit in der Presse",
+    "zapptales – etablierter Anbieter für Chat-Bücher, angrenzend",
+    "FamilyStories (Essen) – App mit geführten Fragen, Sprache oder Text, Buch auf Wunsch; kein Preis gefunden",
+    "Famories (Aachen) – App mit Audioaufnahme, 5,99 €/Monat oder 59,99 €/Jahr, Buch nicht bestätigt",
+    "Meminto – Buchdienst, laut Quelle ca. 99–149 $ plus Versand, Trustpilot überwiegend positiv; die Berichte widersprechen sich zur Herkunft (US oder DE)",
+    "MyHeritage MyStories – 99 $ inkl. Hardcover, große Marke",
+    "Lebensbuch (AT) – Biografien durch Texter, deutschsprachiger Raum",
+    "Ausfüllbücher wie 'Oma, erzähl mal!' – ca. 12 €, billiger Ersatz"
+  ],
+  "pricing_hypothesis": "Kein Abo (0 €/Monat): einmaliges Geschenkpaket ca. 99 € inkl. 1 Hardcover, weitere Exemplare ca. 39–59 €. Nicht gegen die Preise von Biografee, Nachklang und Memy geprüft.",
+  "revenue_potential": "Spekulativ, ohne belegte Konversions- oder Suchdaten: 50–300 Pakete in 12 Monaten ohne Werbebudget bei 99 € brutto ergeben ca. 5.000–30.000 € Umsatz. Nach Druck, Gesprächs- und Vorlagenkosten blieben grob 3.000–24.000 € (60–80 € je Paket), davon gehen noch Versand, Zahlungsgebühren, Support und ggf. Umsatzsteuer ab, deren Behandlung in der Rechnung nicht ausgewiesen ist. Absatz stark auf Muttertag und Weihnachten konzentriert.",
+  "mvp_scope": [
+    "Geschenkkauf durch Enkel mit Bezahlung und Einladung",
+    "Einwilligung der Großeltern inkl. KI-Hinweis",
+    "Wöchentliche Frage per WhatsApp mit Sprachnachricht und Foto als Antwort",
+    "Transkription und behutsame Glättung, Dialekt-Ton erhalten",
+    "Prüf- und Korrekturansicht für die Familie",
+    "Buch-PDF mit Fotos und QR-Codes zur Originalstimme, Druck über Print-on-Demand",
+    "Anruf-Variante erst nach Validierung der WhatsApp-Variante"
+  ],
+  "tech_stack": "Next.js, Postgres und Objektspeicher in der EU (z. B. Supabase), WhatsApp Business Cloud API, später Twilio Voice, Speech-to-Text (Dialektqualität vorab testen), LLM-API, HTML-zu-PDF-Satz, Print-on-Demand-API mit Druck in DE oder EU, Stripe",
+  "growth_channels": [
+    "Fertige Bücher in der Familie: Gutscheinhinweis für die andere Großelternseite (Annahme, ungetestet)",
+    "SEO-Seiten zu Fragen an die Großeltern und deutscher Zeitgeschichte (Nachkriegszeit, DDR, Gastarbeiter)",
+    "Geschenkratgeber-Inhalte zu Muttertag, Weihnachten, runden Geburtstagen",
+    "Lokalpresse mit echten Familiengeschichten (nicht recherchiert)",
+    "Kooperationen mit Seniorenheimen oder Heimatvereinen (nicht recherchiert)",
+    "Kurze Videos mit Originalstimme, nur mit Einwilligung (Wirkung unbelegt)"
+  ],
+  "kill_risks": [
+    "Nahezu identische deutsche Angebote existieren bereits (Biografee, Nachklang, Memy), ohne belegtes Unterscheidungsmerkmal",
+    "Ohne Werbebudget keine Sichtbarkeit in einem besetzten, saisonalen Geschenkmarkt",
+    "Einmalkauf ohne wiederkehrenden Umsatz, jeder Verkauf muss neu gewonnen werden",
+    "Großeltern brechen ab oder antworten nicht, Buch bleibt dünn, Erstattungen",
+    "Schlechte Dialekt-Transkription erzeugt hohen manuellen Korrekturaufwand",
+    "WhatsApp-Regeln, Vorlagenkategorie und KI-Kennzeichnung behindern den Ablauf",
+    "Datenschutzvorfall mit sehr persönlichen Lebensgeschichten"
+  ],
+  "open_questions": [
+    "Preise, Alter, Kundenzahl und Bewertungen von Biografee, Nachklang, Memy und LebenswerkAI",
+    "Suchvolumen und Saisonverlauf in DE",
+    "Zahlen Enkel bzw. Kinder 99 € (Vorverkaufstest)",
+    "Wie viele Großeltern halten die wöchentlichen Fragen durch",
+    "Echte Druck-, Versand-, Transkriptions- und KI-Kosten",
+    "Gibt es eine unbesetzte Nische (z. B. Gastarbeiterfamilien mit mehrsprachigem Buch); Konkurrenz dort nicht geprüft",
+    "Rechtslage zu Widerruf, Art.-9-Daten, Drittpersonen und KI-Anrufen"
+  ],
+  "confidence": "mittel"
+}

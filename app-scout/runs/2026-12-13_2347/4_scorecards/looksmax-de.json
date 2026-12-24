@@ -1,0 +1,57 @@
+{"name": "looksmax-de",
+ "one_liner": "Deutschsprachige KI-Gesichtsanalyse mit 30-Tage-Glow-up-Plan (Haut, Haare, Stil) und transparentem Preis statt Paywall-Falle, ab 18.",
+ "scores": {
+  "problem_severity": {"score": 4, "reasoning": "Aussehensunsicherheit ist häufig (Saferinternet.at AT: 51 % der 12–17-Jährigen wollen etwas ändern), aber eher ein Wunsch als ein dringendes Problem; Fachquellen (Child Mind, UMich) sehen darin teils Körperbild-Störungen, die eine App nicht löst. Eine deutsche Prävalenzzahl fehlt."},
+  "demand_de": {"score": 4, "reasoning": "Medienpräsenz im DACH-Raum belegt (ZDF, AOK, Barmer, Joyn, Bramal als Creator), aber überwiegend warnend. Keine Google-Trends-, TikTok-Hashtag-, Ranking- oder Download-Daten für DE. Zielgruppe groß (grob 6 Mio. Männer 16–30), Nachfragegröße aber unbelegt. Umax-Zahlen sind US/global."},
+  "competition_gap": {"score": 3, "reasoning": "Deutsche Store-Seiten und Sprache existieren bereits: AuraFace, LookSlab (DE/EN, 7,99 €/Woche), Umax und LooksMaxxing-Face-Rate mit DE-Lokalisierung, Glam Up. Sprache ist kein belastbarer Burggraben; ob KI-Ausgaben kulturell gut deutsch sind, wurde nicht geprüft. Einzige plausible Lücke: Vertrauen/faire Paywall und Routinenfokus statt Note."},
+  "monetization": {"score": 6, "reasoning": "Kategorie belegt zahlend: Wochenabo ca. 3,99 € in EU-Stores, Hard-Paywall-Median 10,7 % Conversion (RevenueCat), Scan-Kosten unter 0,01 $. Aber Tracker-Zahlen streuen 2–4x, verifiziert sind nur FaceKit mit ca. 14–18k $/Monat und kleine Apps (Face Harmony 2,5k $ gesamt). DE-Zahlungsbereitschaft nicht belegt; ohne Hard Paywall (Differenzierungsansatz) sinkt Conversion deutlich (Freemium 2,1 %)."},
+  "vibe_codability": {"score": 8, "reasoning": "Foto-Upload, Vision-Modell-Analyse, Plan-Generierung, Paywall via Expo/Supabase/RevenueCat; Einschätzung 3–5 Wochen, Kern in ca. 2–3 Wochen machbar. Aufwand für Moderation, Löschlogik und Altersgate kommt hinzu; keine Hardware."},
+  "organic_growth": {"score": 6, "reasoning": "Format 'KI bewertet mein Gesicht' und Before/After ist TikTok-nativ; Umax soll über Nutzer-Videos stark gewachsen sein, FaceKit laut StarterStory ohne bezahlte Werbung. Aber Quellen widersprüchlich (Influencer-Accounts vs. organisch), Umax-Umsatz fiel nach Peak um 52 %, und TikTok-/Store-Moderation bei Looksmaxxing-Inhalten ist unklar. Für DE keine Daten."},
+  "regulatory_ease": {"score": 3, "reasoning": "Keine Lizenz nötig, aber erhebliche Risiken: Gesichtsfotos sind biometrische Daten (Art. 9 DSGVO wahrscheinlich nicht einschlägig ohne Identifizierung, aber ungeklärt, juristische Prüfung nötig); Minderjährige/JMStV und Jugendschutz, Konkurrenz-Altersfreigaben teils 12+/13+; Fortune und Fachquellen kritisieren Gesichtsbewertung von Teenagern; Körperbild-/Dysmorphie-Risiko und Reputationsrisiko in DE-Medien; Store-Ablehnungsrisiko laut Recherche 'hoch'; Auto-Renewal- und Kündigungs-Kritik (Abo-Recht). AI Act wahrscheinlich nicht berührt. Mit 18+, Löschung der Bilder und ohne Attraktivitätsnote beherrschbar, aber nicht leicht."},
+  "timing": {"score": 5, "reasoning": "Looksmaxxing-Debatte in DE-Medien 2026 auf dem Höhepunkt (ZDF, Falter April 2026), Creator-Szene wächst. Gleichzeitig ist die Kategorie schon besetzt, Umax-Umsatz nach Peak rückläufig, und die kritische Berichterstattung erhöht Gegenwind. Kein klarer Auslöser, der gerade jetzt eine DE-Lücke öffnet."}
+ },
+ "german_competitors": [
+  "AuraFace (mwm.ai) – deutsche Store-Seite, Symmetrie/Haut/Kiefer/Pflegeroutinen; direkter Konkurrent, Qualität ungeprüft",
+  "LookSlab – DE/EN, iOS 17+, 7,99 €/Woche, ab 13+; direkter Konkurrent mit deutscher Oberfläche",
+  "Umax / LooksMaxxing: Umax Face Rate – DE-Store-Eintrag, Text überwiegend englisch bzw. DE als gelistete Sprache; Marktführer mit starker Marke",
+  "LooksMax AI – Website auf Deutsch, App englisch; schwächer in DE",
+  "Glam Up – Gesichts-/Farbanalyse, Glow-up-Vorschau; Drittanbieter-Beleg",
+  "YouCam Makeup / Persona – Beauty-Editoren auf Deutsch, nur Randkonkurrenz",
+  "Deutsche Coaches wie Bramal – Einzelcoachings/Programme ab ca. 100 €/Monat, indirekte Konkurrenz um dieselbe Zielgruppe"
+ ],
+ "pricing_hypothesis": "Wochenabo 3,99 €, Monat 9,99–12,99 €, Jahr 39–59 €; Differenzierung: kostenlose Teilanalyse oder Einmal-Credits statt Pflicht-Abo vor dem Ergebnis, klare Kündigung.",
+ "revenue_potential": "Vorsichtig ca. 1–4k €/Monat nach 12 Monaten. Herleitung: verifizierte Vergleichswerte liegen bei ca. 14–18k $/Monat für FaceKit (global, Peak 54k $) und 2,5k $ gesamt bei Face Harmony; ein DE-only-Solo-Start ohne Budget erreicht realistisch einen kleinen Bruchteil. Beispiel: 15.000 Downloads in DE x 3–5 % zahlend x ca. 8 € Netto/Monat ergibt ca. 1,2–6k €; ohne DE-Daten stark unsicher. Umax-Zahlen (200–500k $/Monat) sind nicht übertragbar.",
+ "mvp_scope": [
+  "Altersgate 18+ und Einwilligung, Hinweise zu Körperbild und Hilfeangeboten",
+  "Selfie-Upload mit KI-Vision-Analyse (Haut, Haare, Gesichtsform, Pflege) auf Deutsch, ohne reine Attraktivitätsnote",
+  "30-Tage-Glow-up-Plan mit täglichen Routinen (Skincare, Frisur, Stil, Haltung)",
+  "Fortschritts-Timeline mit Vorher/Nachher und teilbarer Karte für TikTok",
+  "Paywall via RevenueCat mit transparentem Preis und Kündigungshinweis",
+  "Sofortige Löschung der Fotos nach Analyse, Datenschutz-/Löschfunktion"
+ ],
+ "tech_stack": "Expo/React Native, Supabase (Auth, Storage mit Auto-Löschung), Vision-LLM-API (EU-Region/AVV prüfen), RevenueCat, Moderations-/Altersprüfung",
+ "growth_channels": [
+  "TikTok-Eigenkanal: 'KI bewertet mein Gesicht'-Reaktionsvideos und 30-Tage-Glow-up-Serien (Before/After)",
+  "Kleine deutsche Looksmaxxing-/Skincare-Creator mit Affiliate- oder Gratis-Zugang statt Geld",
+  "Teilbare Ergebnis-Karte im Instagram-Reels/TikTok-Format",
+  "ASO für deutsche Begriffe (Glow-up, Hautpflege-Routine, Gesichtsanalyse)",
+  "Reddit/Discord-DACH-Skincare- und Männer-Pflege-Communities"
+ ],
+ "kill_risks": [
+  "Jugendschutz und Reputation: Gesichtsbewertung/Körperbild-Kritik (ZDF, AOK, Fortune) kann zu Store-Ablehnung, Presse-Gegenwind und TikTok-Einschränkungen führen",
+  "Sprach-Lücke ist bereits teilweise geschlossen (AuraFace, LookSlab, Umax mit DE); kein klarer Burggraben",
+  "Kategorie-Image: Paywall-/Abo-Scam-Vorwürfe und Nutzermisstrauen; transparente Preise senken evtl. Conversion",
+  "DSGVO/Biometrie: unklare Einstufung, Aufwand für Löschung, AVV, Drittlandtransfer",
+  "Nachfrage in DE unbelegt; Umax-Umsatz bereits nach Peak -52 %, Trend könnte abflachen",
+  "Hohe Kosten bei Gratis-Scans ohne Conversion und bei paid UGC (50–100 € pro Video) ohne Budget"
+ ],
+ "open_questions": [
+  "Wie hoch ist das DE-Suchinteresse (Google Trends geo=DE) und wie groß sind DE-Hashtags auf TikTok?",
+  "Wie ranken AuraFace, LookSlab und Umax im DE-App-Store, und was sagen deutsche Rezensionen?",
+  "Wie gut sind deren KI-Ausgaben tatsächlich auf Deutsch?",
+  "Akzeptiert Apple/Google eine Gesichtsbewertungs-App in dieser Form und mit welcher Altersfreigabe?",
+  "Rechtsprüfung: DSGVO Art. 9, JMStV und Abo-Recht für Gesichtsfotos",
+  "Zahlt die DE-Zielgruppe wöchentlich 3,99 € bzw. wie konvertiert ein weicheres Modell?",
+  "Aktuelle Vision-API-Preise und Verfügbarkeit mit EU-Datenhaltung"
+ ],
+ "confidence": "niedrig"}

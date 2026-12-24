@@ -1,0 +1,99 @@
+[
+  {
+    "name": "Gesichtsbewertung KI (FaceKit-Typ)",
+    "original_apps": ["FaceKit"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Nutzer wollen per Selfie eine KI-Gesichtsbewertung (Symmetrie, Kinnlinie, Haut) und konkrete Verbesserungstipps.",
+    "target_group": "Männer und Frauen 16-30, Looksmaxxing-Community auf TikTok und Instagram",
+    "business_model": "Kostenloser Download, Abo/In-App-Kauf FaceKit Pro (laut App Store 9,99 bis 89,99 USD)",
+    "traction_evidence": "StarterStory: aktueller Run-Rate 26.000 USD/Monat (Stand 17.11.2026), Peak 54.000 USD/Monat kurz nach Launch (Substack, zitiert von StarterStory); TrustMRR: Gesamtumsatz 259.830 USD, MRR 26.462 USD bei 5.977 aktiven Abos (Stand 10.11.2026); Acquire/Flippa-Listing: TTM-Bruttoumsatz 158.000 USD (Verkäuferangabe, nicht verifiziert). Quellen teils widersprüchlich, Peak und Run-Rate nicht vergleichbar.",
+    "why_not_in_de": "Keine deutsche Lokalisierung oder deutsche Alternative in der Suche gefunden; Store-Sprachen nicht geprüft. Die Kategorie ist nicht frei: Umax (LooksMaxxing: Umax Face Rate) hat eine deutsche App-Store-Seite (apps.apple.com/de) und deutsche Anbieter-Texte. Lücke also nur bedingt: englische Originale dominieren, aber es gibt schon Konkurrenz mit DE-Store-Listing. Deutsche TikTok-Creator zum Thema: nicht geprüft. Gesamturteil: Kandidat mit Vorbehalt, DE-Check nur oberflächlich.",
+    "tiktok_angle": "Vorher-Nachher-Format mit Face-Rating-Screenshot; Gegenüberstellung 'Rating vor 30 Tagen vs. heute' nach Tipps-Umsetzung. StarterStory nennt KI-Influencer-Accounts (ca. 40) mit viralen Vorher-Nachher-Videos als Haupt-Wachstumskanal.",
+    "sources": [
+      "https://www.starterstory.com/businesses/facekit/revenue",
+      "https://www.starterstory.com/businesses/facekit/monetization",
+      "https://trustmrr.com/startup/facekit?metric=mrr",
+      "https://apps.apple.com/de/app/looksmaxxing-umax-face-rate/id6502707049?l=en-GB",
+      "https://app.acquire.com/public/ggpj837h4i-3d-face-analysis-app-for-consumers-to-measure-facial-symmetry-and-proportions"
+    ]
+  },
+  {
+    "name": "Looksmax-Plan mit KI-Coach",
+    "original_apps": ["Face Harmony: AI Face Rating & Looksmax Plan (Facemax)"],
+    "origin_markets": ["USA"],
+    "problem": "Selfie-Analyse plus personalisierter 90-Tage-Plan (Symmetrie, Kiefer, Haut, Gesichtsform) mit KI-Coach.",
+    "target_group": "Männer 18-30, die einen strukturierten Glow-up-Plan statt nur einer Bewertung wollen",
+    "business_model": "Abo mit 90-Tage-Plan und KI-Coach, Retention-Angebote und Deeplink-Paywall laut Listing",
+    "traction_evidence": "Widersprüchlich: TrustMRR-Listing Face Harmony (aktualisiert 18.11.2026): MRR 82 USD, 12 aktive Abos, Gesamtumsatz 2.475 USD. Zweites TrustMRR-Listing mit ähnlicher Beschreibung (aktualisiert 06.06.2026): Umsatz 30 Tage 98.000 USD, MRR 128.000 USD, laut Angabe per RevenueCat verifiziert. Die Lücke ist zu groß, um nur Zeitverzug zu sein. Vor einer Entscheidung auf den TrustMRR-Seiten direkt prüfen.",
+    "why_not_in_de": "Englische Store-Beschreibung, keine deutsche Lokalisierung gefunden. Keine deutschsprachige Alternative in der Suche gefunden. Deutsche TikTok-Creator zum Thema: nicht geprüft.",
+    "tiktok_angle": "'Ich habe 90 Tage meinem Looksmax-Plan gefolgt' als Serienformat mit wöchentlichem Score-Update; Hook mit Vorher-Selfie und Score.",
+    "sources": [
+      "https://trustmrr.com/startup/facemax-ai-face-rating-plam",
+      "https://trustmrr.com/startup/facemax-ai-face-rating-plam?metric=mrr"
+    ]
+  },
+  {
+    "name": "KI-Hautscanner mit Routine",
+    "original_apps": ["Trueskin: Skin Care Scanner", "beeuty", "SkinPal AI: Skin Care Scanner"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Selfie-Scan zur Hautanalyse, danach Produktempfehlung und Pflegeroutine.",
+    "target_group": "Frauen und Männer 18-35, Skincare-Einsteiger, TikTok-Skincare-Community",
+    "business_model": "Freemium mit Wochen-/Monatsabo; einzelne Apps mit wenigen Abos",
+    "traction_evidence": "TrustMRR Trueskin: MRR 46 USD, 17 aktive Abos (Snapshot, Datum nicht eindeutig). TrustMRR beeuty: zwei Snapshots widersprechen sich (MRR 71 USD mit 13 Abos bzw. 18,79 USD mit 5 Abos), gegründet April 2026. Die Zahlen sind klein. Die Kategorie ist mit 15+ App-Store-Listings voll, aber ohne belastbare Umsätze.",
+    "why_not_in_de": "Lokalisierung nicht geprüft; keine deutschsprachige Skin-Scanner-Alternative in der Suche gefunden. Der Kategorie-Check auf deutsche Creator wurde nicht gezielt gemacht. Schwacher Kandidat, da die Traction gering ist.",
+    "tiktok_angle": "'Mein KI-Hautscore nach 4 Wochen Routine' mit Vorher-Nachher-Scan und Produkt-Reveal.",
+    "sources": [
+      "https://trustmrr.com/startup/trueskin?metric=mrr",
+      "https://trustmrr.com/startup/beeuty.md",
+      "https://apps.apple.com/app/id6749782285"
+    ]
+  },
+  {
+    "name": "KI-Frisuren-Try-On mit Share-Funktion",
+    "original_apps": ["Hair Glow Up", "HairWow: AI Makeover & Analysis"],
+    "origin_markets": ["USA"],
+    "problem": "Selfie hochladen, Haarschnitt und Farbe virtuell testen und das Ergebnis direkt teilen.",
+    "target_group": "Männer und Frauen 16-30, Friseur- und Style-Interessierte",
+    "business_model": "Wochen-/Monatsabo oder Credit-Pakete; Beispiel-Preise laut App Store: Woche 9,99, Monat 19,99, Jahr 39,99 USD",
+    "traction_evidence": "Indie Hackers (Gründer-Post, Hair Glow Up): organischer Download über App-Store-Suche und Nutzer-Transformationen auf TikTok, keine Umsatzzahlen. Keine TrustMRR- oder Sensor-Tower-Daten gefunden. HairWow bewirbt Share-Funktion für TikTok, Instagram und Snapchat. Traction ist nur qualitativ belegt.",
+    "why_not_in_de": "Über 15 Hairstyle-Try-On-Apps im App Store, überwiegend englisch. Deutsche Lokalisierung und deutsche Alternativen nicht geprüft. Hoher Wettbewerb, daher schwierig, als Lücke zu gelten.",
+    "tiktok_angle": "'Friseur sagt Nein, App sagt ja' mit Try-On-Reveal; Vorher-Nachher-Schnitt mit Trend-Sound.",
+    "sources": [
+      "https://www.indiehackers.com/product/hair-glow-up",
+      "https://apps.apple.com/app/id6748377431",
+      "https://apps.apple.com/us/app/hairwow-%EB%AA%A8%EB%B0%9C-%EB%91%90%ED%94%BC-%EC%A7%84%EB%8B%A8-%EC%8A%A4%ED%83%80%EC%9D%BC-%EC%B6%94%EC%B2%9C-%EC%95%B1/id6752471667"
+    ]
+  },
+  {
+    "name": "Jawline- und Mewing-Coach",
+    "original_apps": ["JawMaxxing - Jawline Exercises", "MewingCoach", "Looks Max AI: Mewing Exercises"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Tägliche Übungen für Kiefer, Zunge und Haltung mit Fortschrittstracking.",
+    "target_group": "Männer 16-28, Looksmaxxing-Community",
+    "business_model": "Kostenlos mit In-App-Kauf/Abo; laut Suche meist Freemium",
+    "traction_evidence": "Keine Umsatz-, Download- oder Store-Ranking-Daten gefunden. Nur App-Store-Listings belegt (z. B. MewingCoach App-Store-ID 1637379862, JawMaxxing ID 6754834583). Traction nicht belegt.",
+    "why_not_in_de": "Keine deutschsprachige Mewing-App in der Suche gefunden, aber nur eine Suche gemacht (englisch). Mehrere Apps sind englisch, Lokalisierung nicht geprüft. Kandidat mit fehlender Traction-Basis.",
+    "tiktok_angle": "'30 Tage Mewing, hier das Ergebnis' mit Tages-Check-in; Kiefer-Vorher-Nachher mit Kamera-Winkel.",
+    "sources": [
+      "https://apps.apple.com/us/app/mewingcoach/id1637379862",
+      "https://apps.apple.com/app/id6754834583",
+      "https://apps.apple.com/app/id6478911815"
+    ]
+  },
+  {
+    "name": "Glow-Up-Score mit Ziel-Look (Glam-Up-Typ)",
+    "original_apps": ["Glam Up AI", "Glow Up & Attractiveness Test", "Glow Up App - AI Face Rating"],
+    "origin_markets": ["USA", "UK"],
+    "problem": "Gesichtsanalyse mit Scores (Symmetrie, Haut, Haare, Stil), Promi-Lookalike und Styling-Empfehlungen.",
+    "target_group": "Frauen und Männer 18-30, Beauty- und Style-Interessierte",
+    "business_model": "Abo, Preis laut App-Store-Beschreibung nicht in der Suche verifiziert; Glow Up & Attractiveness Test erfordert ein Abo",
+    "traction_evidence": "Keine Umsatz- oder Download-Daten gefunden. Nur Anbieter- und App-Store-Beschreibungen belegt. Glam Up AI hat Seiten auf moge.ai/de und aipure.ai/de (deutsche Präsenz, Stand Suche 2026-12-13). Traction nicht belegt.",
+    "why_not_in_de": "Glam Up AI hat deutschsprachige Anbieter-Seiten (moge.ai/de, aipure.ai/de) und ist damit teilweise lokalisiert. Die App-Store-Listings der anderen Apps sind englisch. Eine starke deutsche App mit Face-Rating wurde nicht gefunden, der Umax-Klon ist aber im DE-Store. Lückenstatus unklar, daher schwacher Kandidat.",
+    "tiktok_angle": "'Ich habe mein Gesicht von einer KI bewerten lassen' mit Score-Reveal und Stil-Umbau in drei Schnitten.",
+    "sources": [
+      "https://moge.ai/de/product/glam-up-ai",
+      "https://apps.apple.com/us/app/-/id6504453196",
+      "https://apps.apple.com/app/id6760428987"
+    ]
+  }
+]

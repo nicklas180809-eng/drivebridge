@@ -1,0 +1,400 @@
+[
+ {
+  "id": "steuer-helfer-fur-privatpersonen-uk",
+  "name": "Steuer-Helfer für Privatpersonen UK",
+  "vorbild": [
+   "UK Tax Tool"
+  ],
+  "land": "UK",
+  "problem": "Steuerfragen und Berechnungen ohne Steuerberater klären",
+  "modell": "Abo oder Einmalkauf, nicht belegt",
+  "beleg": "Steigend in Similarweb-Finanzcharts UK (schwach, Jan 2026)",
+  "de_hinweis": "Taxfix deckt Angestellte ab, Rest unbekannt"
+ },
+ {
+  "id": "steuer-app-fur-selbststandige-und",
+  "name": "Steuer-App für Selbstständige und Vermieter",
+  "vorbild": [
+   "TapTax"
+  ],
+  "land": "UK",
+  "problem": "Selbstständige und Vermieter rechnen Steuern mobil ab",
+  "modell": "Abo in GBP, Preis nicht belegt",
+  "beleg": "Listing auf TrustMRR mit GBP-Preisen, keine MRR-Zahl sichtbar (schwach)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "haushalts-ki-fur-familienverwaltung",
+  "name": "Haushalts-KI für Familienverwaltung",
+  "vorbild": [
+   "Nous (London)"
+  ],
+  "land": "UK",
+  "problem": "Familie erledigt Rechnungen, Abos und Behördenpost per KI",
+  "modell": "Abo, Preis unbekannt",
+  "beleg": "Finanzierung 17 Mio $ laut Startup-Verzeichnis (schwach, keine Umsatzangabe)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "familien-organizer-mit-kalender-und",
+  "name": "Familien-Organizer mit Kalender und Einkaufsliste",
+  "vorbild": [
+   "Cozi"
+  ],
+  "land": "USA",
+  "problem": "Familientermine, Einkauf und Essensplan an einem Ort",
+  "modell": "Gratis plus Gold-Abo ca. 30 $/Jahr",
+  "beleg": "Ratgeber-Nennung, Gold-Preis 29,99 $ (schwach, keine Nutzerzahl)",
+  "de_hinweis": "Google Kalender und Familien-Apps als Basis, Rest unbekannt"
+ },
+ {
+  "id": "co-parenting-organizer-fur-getrennte",
+  "name": "Co-Parenting-Organizer für getrennte Eltern",
+  "vorbild": [
+   "ParenThing"
+  ],
+  "land": "UK",
+  "problem": "Getrennte Eltern koordinieren Termine, Kosten und Kommunikation",
+  "modell": "Abo, nicht belegt",
+  "beleg": "Verzeichnis nennt UK und Irland als Kernmärkte (schwach, keine Zahl)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "taschengeld-app-fur-kinder",
+  "name": "Taschengeld-App für Kinder",
+  "vorbild": [
+   "Greenlight"
+  ],
+  "land": "USA",
+  "problem": "Kinder lernen mit Taschengeld-Karte und Sparzielen umgehen",
+  "modell": "Familien-Abo, Preis nicht belegt",
+  "beleg": "In Eltern-Ratgeber März 2026 gelistet (schwach, US-fokussiert)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "vorbereitung-auf-den-einburgerungstest-uk",
+  "name": "Vorbereitung auf den Einbürgerungstest UK",
+  "vorbild": [
+   "Britpass: Life in the UK Test"
+  ],
+  "land": "UK",
+  "problem": "Migranten lernen für den Einbürgerungstest",
+  "modell": "Abo, Preis nicht belegt",
+  "beleg": "6 aktive Abos, seit Dez 2025 getrackt (schwach, TrustMRR)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "ki-innenarchitektur-fur-wohnungen",
+  "name": "KI-Innenarchitektur für Wohnungen",
+  "vorbild": [
+   "Interiores AI"
+  ],
+  "land": "unbekannt",
+  "problem": "Raumgestaltung per Foto und KI-Entwurf",
+  "modell": "Abo, Preis nicht belegt",
+  "beleg": "TrustMRR-Rang 2774 (schwach, keine Zahl im Snippet)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "immobiliensuche-mit-alarm-fur-irland",
+  "name": "Immobiliensuche mit Alarm für Irland",
+  "vorbild": [
+   "Daft.ie"
+  ],
+  "land": "Irland",
+  "problem": "Mietwohnungen in Irland schnell finden und benachrichtigt werden",
+  "modell": "Werbung und Premium-Listings, nicht belegt",
+  "beleg": "In Apple-Irland-Charts im Home-Umfeld sichtbar (schwach, nur Chart-Platzierung)",
+  "de_hinweis": "unbekannt, Irland-spezifisch"
+ },
+ {
+  "id": "zyklus-und-fruchtbarkeitskalender",
+  "name": "Zyklus- und Fruchtbarkeitskalender",
+  "vorbild": [
+   "Ovulation Calendar & Fertility"
+  ],
+  "land": "UK/Irland",
+  "problem": "Zyklus verfolgen und fruchtbare Tage im Blick behalten",
+  "modell": "Abo, nicht belegt",
+  "beleg": "Steigend in Similarweb-Parenting-Charts Irland, Android (schwach, Feb 2026)",
+  "de_hinweis": "Clue, Flo, Zyklus-Apps vorhanden"
+ },
+ {
+  "id": "paket-sammelpunkt-und-versand-tracking",
+  "name": "Paket-Sammelpunkt und Versand-Tracking",
+  "vorbild": [
+   "InPost UK"
+  ],
+  "land": "UK",
+  "problem": "Pakete finden, abholen und Versand verfolgen",
+  "modell": "Gratis, Einnahmen über Dienst",
+  "beleg": "Platz 13 im UK-Top-Free-Chart Okt 2026 (schwach, Lifestyle-Kategorie)",
+  "de_hinweis": "DHL, DPD-Apps decken Teile ab"
+ },
+ {
+  "id": "geschenke-wunschliste-teilen",
+  "name": "Geschenke-Wunschliste teilen",
+  "vorbild": [
+   "GoWish"
+  ],
+  "land": "UK",
+  "problem": "Wunschlisten für Geburtstage und Feiertage teilen",
+  "modell": "Gratis mit Werbung oder Affiliate, nicht belegt",
+  "beleg": "Platz 15 im UK-Top-Free-Chart Okt 2026, Kategorie Lifestyle (schwach)",
+  "de_hinweis": "Amazon-Wunschliste, Wunschliste-Apps vorhanden"
+ },
+ {
+  "id": "kindersicherung-und-bildschirmzeit",
+  "name": "Kindersicherung und Bildschirmzeit",
+  "vorbild": [
+   "Kids360"
+  ],
+  "land": "UK/Irland",
+  "problem": "Eltern begrenzen Bildschirmzeit und Inhalte auf Geräten der Kinder",
+  "modell": "Abo, nicht belegt",
+  "beleg": "Im Irland-Parenting-Chart rückläufig, Capterra-Listing (schwach)",
+  "de_hinweis": "Google Family Link, Apple Bildschirmzeit"
+ },
+ {
+  "id": "digitaler-behordenzugang-per-ausweis-app",
+  "name": "Digitaler Behördenzugang per Ausweis-App",
+  "vorbild": [
+   "CieID"
+  ],
+  "land": "Italien",
+  "problem": "Zugang zu Behördendiensten per Ausweis-Chip am Smartphone",
+  "modell": "kostenlos, staatlich (kein Abo-Beleg)",
+  "beleg": ">5 Mio. Downloads Google Play (42matters, undatiert); Platz 2 Gratis-Charts iPhone IT 2026 (Smartworld)",
+  "de_hinweis": "AusweisApp2 (offiziell, nicht kommerziell) deckt Teile ab"
+ },
+ {
+  "id": "login-hub-fur-behordendienste",
+  "name": "Login-Hub für Behördendienste",
+  "vorbild": [
+   "Cl@ve"
+  ],
+  "land": "Spanien",
+  "problem": "Ein Login für alle staatlichen Online-Dienste per App",
+  "modell": "kostenlos, staatlich (kein Abo-Beleg)",
+  "beleg": "Platz 4 Top-Gratis-Charts iPhone ES 2026 (Applesfera)",
+  "de_hinweis": "AusweisApp2 / BundID-Login, staatlich"
+ },
+ {
+  "id": "meditations-app-mit-tagesroutinen",
+  "name": "Meditations-App mit Tagesroutinen",
+  "vorbild": [
+   "Petit BamBou"
+  ],
+  "land": "Frankreich",
+  "problem": "Kurze geführte Meditationen für Alltag und Schlaf",
+  "modell": "Freemium-Abo (Preis nicht geprüft)",
+  "beleg": "12 Mio. Nutzer in 191 Ländern, Mehrheit in FR (lessentieldeleco, 2025)",
+  "de_hinweis": "Headspace, Calm, Medito sind bekannt; DE-Pendant unbekannt"
+ },
+ {
+  "id": "dokumenten-scanner-mit-cloud-ablage",
+  "name": "Dokumenten-Scanner mit Cloud-Ablage",
+  "vorbild": [
+   "Genius Scan"
+  ],
+  "land": "Frankreich",
+  "problem": "Papier am Handy scannen, als PDF ablegen und teilen",
+  "modell": "Freemium-Abo (Preis nicht geprüft)",
+  "beleg": "1 Mrd. Scans 2026, +24 % MAU im Jahresvergleich (lebigdata, 2026)",
+  "de_hinweis": "Adobe Scan, Microsoft Lens, CamScanner bekannt"
+ },
+ {
+  "id": "haushalts-app-gegen-mental-load",
+  "name": "Haushalts-App gegen Mental Load",
+  "vorbild": [
+   "MéliMélo"
+  ],
+  "land": "Frankreich",
+  "problem": "Aufgaben, Einkauf und Termine im Haushalt gemeinsam organisieren",
+  "modell": "unbekannt",
+  "beleg": "25.000 Nutzer seit Lancierung Ende 2025 (Lyon Capitale); Hinweis: 2 Gründer",
+  "de_hinweis": "FamilyWall, Cozi ähnlich; DE-Pendant unbekannt"
+ },
+ {
+  "id": "malbuch-app-fur-erwachsene",
+  "name": "Malbuch-App für Erwachsene",
+  "vorbild": [
+   "Happy Color"
+  ],
+  "land": "Frankreich",
+  "problem": "Ausmalbilder nach Zahlen zur Entspannung am Abend",
+  "modell": "unbekannt (Kauf/Abo nicht geprüft)",
+  "beleg": "Platz 1 Apple App Store FR, Juli 2025 (Pixalate)",
+  "de_hinweis": "Malbuch-Apps allgemein bekannt; konkretes DE-Pendant unbekannt"
+ },
+ {
+  "id": "mediathek-app-fur-lokalnachrichten",
+  "name": "Mediathek-App für Lokalnachrichten",
+  "vorbild": [
+   "RaiPlay"
+  ],
+  "land": "Italien",
+  "problem": "Gebündelte Live- und On-Demand-Inhalte eines Senders",
+  "modell": "kostenlos, Werbung/Rundfunkbeitrag (öffentlich-rechtlich)",
+  "beleg": ">10 Mio. Downloads Google Play (42matters, undatiert)",
+  "de_hinweis": "ARD/ZDF-Mediathek ähnlich; öffentlich-rechtlich, geringe Übertragbarkeit"
+ },
+ {
+  "id": "familien-haushaltsorganisation-mit-abo",
+  "name": "Familien-Haushaltsorganisation mit Abo",
+  "vorbild": [
+   "Homzie"
+  ],
+  "land": "unbekannt",
+  "problem": "Familienkalender, Aufgaben, Einkaufsliste und Essensplanung an einem Ort",
+  "modell": "Abo (Preis nicht geprüft)",
+  "beleg": "924 $ MRR, 271 aktive Abos (TrustMRR, Stand Nov 2026) (schwach, Standort unklar)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "gemeinsame-haushaltsverwaltung-fur-paare",
+  "name": "Gemeinsame Haushaltsverwaltung für Paare",
+  "vorbild": [
+   "OneHaus",
+   "Haus"
+  ],
+  "land": "unbekannt",
+  "problem": "Kalender, Aufgaben, Einkauf und Haushaltsorga für Paare in einer App",
+  "modell": "Abo",
+  "beleg": "TrustMRR-Listings, Umsatzwerte nicht eindeutig zuordenbar (schwach)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kinder-routinen-mit-punkten-und",
+  "name": "Kinder-Routinen mit Punkten und Belohnung",
+  "vorbild": [
+   "Our Family Habits"
+  ],
+  "land": "UK",
+  "problem": "Kinder motivieren, Alltagsroutinen spielerisch erledigen",
+  "modell": "Einmalkauf oder Abo (nicht geprüft)",
+  "beleg": "51 $ Gesamtumsatz, keine aktiven Abos (TrustMRR) (schwach)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "gemeinsame-haushaltskasse-fur-paare",
+  "name": "Gemeinsame Haushaltskasse für Paare",
+  "vorbild": [
+   "BudgetHub"
+  ],
+  "land": "Schweiz",
+  "problem": "Gemeinsame Ausgaben und Budget von Paaren und Familien teilen",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "Launch Feb 2026 auf Product Hunt, keine Zahlen (schwach)",
+  "de_hinweis": "Finanzguru/Outbank decken Budget ab (Wissen)"
+ },
+ {
+  "id": "abo-tracker-mit-familienprofilen",
+  "name": "Abo-Tracker mit Familienprofilen",
+  "vorbild": [
+   "SubsTracker"
+  ],
+  "land": "Dänemark",
+  "problem": "Alle Abos der Familie sehen und Kosten kündigen",
+  "modell": "Abo oder Einmalkauf (nicht geprüft)",
+  "beleg": "App-Store-Listing, keine Nutzerzahlen (schwach)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "haushaltsbudget-planer-fur-schweden",
+  "name": "Haushaltsbudget-Planer für Schweden",
+  "vorbild": [
+   "Buddy: Budget Planner"
+  ],
+  "land": "Schweden",
+  "problem": "Monatsbudget und Ausgaben im Alltag planen",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "355 aktive Nutzer Q4 2025, Umsatzspitze 378 $ Dez. (Sensor Tower) (schwach)",
+  "de_hinweis": "Finanzguru/Outbank decken Budget ab (Wissen)"
+ },
+ {
+  "id": "wochen-budget-app-mit-nutzerfokus",
+  "name": "Wochen-Budget-App mit Nutzerfokus Schweden",
+  "vorbild": [
+   "Fleur"
+  ],
+  "land": "Schweden",
+  "problem": "Ausgaben im Alltag erfassen und überblicken",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "ca. 3K WAU Ende Dez 2025 (Sensor Tower) (schwach)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "budget-app-schweden-mit-kategorien",
+  "name": "Budget-App Schweden mit Kategorien",
+  "vorbild": [
+   "Spendee",
+   "Fast Budget"
+  ],
+  "land": "Schweden",
+  "problem": "Ausgaben kategorisieren und Budgets setzen",
+  "modell": "Abo oder Einmalkauf (nicht geprüft)",
+  "beleg": "in Schweden Top-5-Budget-Charts Q2 2025 (Sensor Tower) (schwach)",
+  "de_hinweis": "Finanzguru/Outbank decken Budget ab (Wissen)"
+ },
+ {
+  "id": "schwedische-banking-nahe-finanz-app",
+  "name": "Schwedische Banking-nahe Finanz-App (Swedbank-Beteiligung)",
+  "vorbild": [
+   "unbekannt (Swedbank-Beteiligung)"
+  ],
+  "land": "Schweden",
+  "problem": "Alltagsfinanzen für Privatkunden, Name im Artikel nicht genannt",
+  "modell": "unbekannt",
+  "beleg": "50.000 Nutzer, Swedbank investiert 15 Mio. SEK (Realtid, Juli 2026); App nicht identifiziert",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "mehrsprachige-haushaltsbudget-app",
+  "name": "Mehrsprachige Haushaltsbudget-App",
+  "vorbild": [
+   "EasyBudget"
+  ],
+  "land": "unbekannt (Swedisch unterstützt)",
+  "problem": "Einfaches Haushaltsbudget in mehreren Sprachen",
+  "modell": "Abo oder Einmalkauf (nicht geprüft)",
+  "beleg": "App-Store-Listing, keine Zahlen (schwach)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "gemeinsame-wunschliste-fur-paare",
+  "name": "Gemeinsame Wunschliste für Paare",
+  "vorbild": [
+   "Twodo Couples Bucket List"
+  ],
+  "land": "unbekannt",
+  "problem": "Paare teilen gemeinsame Ziele und Erlebnisse",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "TrustMRR-Listing, Umsatzwerte nicht eindeutig (schwach)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "schnellwachsende-nl-konsumenten-app",
+  "name": "Schnellwachsende NL-Konsumenten-App (zu prüfen)",
+  "vorbild": [
+   "unbekannt aus Sifted-Liste"
+  ],
+  "land": "Niederlande",
+  "problem": "unbekannt, Liste der 20 schnellstwachsenden NL/BE-Startups prüfen",
+  "modell": "unbekannt",
+  "beleg": "Sifted-Ranking Juni 2026, Namen im Snippet nicht sichtbar (schwach)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "familien-essensplanung-mit-einkaufsliste",
+  "name": "Familien-Essensplanung mit Einkaufsliste",
+  "vorbild": [
+   "Homzie (Teilfunktion)"
+  ],
+  "land": "unbekannt",
+  "problem": "Wochenmenü planen und direkt in Einkaufsliste übernehmen",
+  "modell": "Abo (nicht geprüft)",
+  "beleg": "Teilfunktion im Homzie-Listing, keine eigenen Zahlen (schwach)",
+  "de_hinweis": "unbekannt"
+ }
+]

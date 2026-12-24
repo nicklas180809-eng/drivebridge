@@ -1,0 +1,64 @@
+{
+  "name": "prospekt-mealplan",
+  "one_liner": "Jede Woche ein Essensplan mit Rezepten und Einkaufsliste aus den aktuellen Angeboten von Lidl, Aldi, Rewe, Edeka, Netto und Kaufland in deiner Nähe: Familie satt für 60 €.",
+  "scores": {
+    "problem_severity": {"score": 7, "reasoning": "Preissorge stark belegt: 58 % sorgen sich um Lebenshaltungskosten, 45 % sparen beim Einkauf (70 % bei Haushalten unter 2.000 € netto), Lebensmittelpreise seit 2020 um über 35 % gestiegen (vzbv/Forsa). Die Inflationsrate sinkt, das Niveau bleibt hoch. Belegt ist das Preisproblem, nicht dass gerade Wochenplanung aus Prospekten der Schmerzpunkt ist."},
+    "demand_de": {"score": 5, "reasoning": "65 % der Haushalte nutzen Händler-Apps (NIQ), kaufDA nennt 10 Mio.+ Downloads (Eigenangabe). Das betrifft aber Prospekte allgemein, nicht Wochenplanung. Keine Suchvolumina, keine belegte Reichweite des TikTok-Formats, Shortlist-Zahlen (marktguru 750k) nicht bestätigt. Der Bericht selbst urteilt: mittlere Stärke, Zahlungsbereitschaft für diese Kombination nicht belegt."},
+    "competition_gap": {"score": 3, "reasoning": "Kern-Feature bereits mehrfach besetzt: Flyva (Prospekt zu Wochenplan, Android), MealDeal (Android), Sparkules (iOS), Kochmamsell (iOS), Lidl-Wochenplan via kaufDA, Choosy (Budget-Wochenplan), REWE-Wochenpläne. Bring! hat Prospekte und Rezepte, ein Wochenplan wäre der nächste Schritt, mit großer Reichweite (2,3 Mio. Nutzer, Eigenangabe). Keiner klar dominant und schwache Belege zur Nutzung der Kleinen, aber keine echte Lücke."},
+    "monetization": {"score": 4, "reasoning": "Vergleichs-Abos (Mealime, Plan to Eat, Samsung Food) liegen bei ca. 30 bis 60 $/Jahr, in DE nicht recherchiert. Die Zielgruppe sind Sparer, ein Pflicht-Abo ist riskant, Wettbewerber wie Lidl, Bring! und REWE sind kostenlos. Händlererlöse (CPC/Cashback wie marktguru) sind übertragbar, aber kein Beleg für bezahlte Rezeptplatzierung, Prospektdatenrechte ungeklärt. Preisannahme 2,99 bis 3,99 €/Monat ist reine Schätzung."},
+    "vibe_codability": {"score": 7, "reasoning": "Über den Foto-Upload-Weg (LLM extrahiert Angebote, erzeugt Rezepte und Liste) ist ein MVP in etwa 2 bis 6 Wochen plausibel (Annahme, nicht belegt). Backend nötig, damit der LLM-Schlüssel nicht in der App liegt. KI-Kosten pro Anfrage nicht belegt. Mit Scraping oder Datenpartnerschaft deutlich aufwendiger bzw. rechtlich riskant. Daher nicht höher."},
+    "organic_growth": {"score": 4, "reasoning": "Wöchentlicher Anlass durch wechselnde Prospekte ist plausibel und TikTok-Sparformate passen thematisch (Creator wie Jennifer mit 40-€-Wocheneinkäufen genannt, Reichweite nicht belegt). Das Format 'Wocheneinkauf 50 €' als etabliert wurde in zwei Berichten nicht bestätigt. SEO wird von Händlern, kaufDA-Magazin und REWE dominiert. Ohne Werbebudget ohne belegten Hebel."},
+    "regulatory_ease": {"score": 4, "reasoning": "Keine Lizenzpflicht, aber die Datenquelle ist das Kernproblem: keine offizielle API von Bonial/kaufDA, Offerista oder marktguru, Scraping vertraglich/rechtlich (§ 87b UrhG, AGB) ungeprüft, neuere Rechtsprechung nicht gefunden. Der Foto-Upload-Weg entschärft nur teilweise, Prüfung durch Anwalt empfohlen. Dazu DSGVO bei Standort und Konto."},
+    "timing": {"score": 6, "reasoning": "Lebensmittelpreise liegen auf hohem Niveau, Sparbewusstsein hoch (Forsa, Nov. 2025), Händler-App-Nutzung wächst (NIQ), LLMs machen Extraktion und Rezepterzeugung günstig. Gleichzeitig rücken Bring!, Lidl und REWE mit Prospekt- und Rezeptfeatures nach, das Zeitfenster ist also nicht exklusiv. Die Inflationsrate ist auf 0,8 % gesunken, was den Druck mindert."}
+  },
+  "german_competitors": [
+    "Flyva – direktester Wettbewerber: Wochenplan und Einkaufsliste aus Prospekten von Aldi, Lidl, Rewe, Edeka, Kaufland, Netto; nur Android, keine Zahlen",
+    "MealDeal – Günstig Kochen – 200+ Rezepte mit Preis pro Portion, Budget-Wochenplaner, Angebote von Rewe, Lidl, Aldi, Penny; Android, keine Zahlen",
+    "Sparkules – wöchentliche Rezepte aus aktuellen Angeboten, teilbare Einkaufsliste; iOS",
+    "Kochmamsell – Angebote aus elf Märkten, drei Kochvorschläge pro Markt; iOS, Datum der Quelle unklar",
+    "kaufDA (Bonial) – Rezeptseite mit Angebotsrezepten, kostenloser Lidl-Wochenplan; sehr große Reichweite, kein eigener Wochenplaner belegt",
+    "Bring! – integriert Prospekte (Kaufland, Penny, Netto) und Partnerrezepte; größtes Risiko, falls Wochenplan folgt",
+    "Choosy – Budget-Wochenplan mit automatischer Einkaufsliste; Prospekt-Einbindung ungeklärt",
+    "REWE (App/Web) – kostenlose Wochenpläne, 7.000+ Rezepte, Angebote übertragbar; Händlerbindung",
+    "marktguru – Prospekte und Cashback, keine Rezeptfunktion gefunden; Händlerlücken laut älteren Quellen",
+    "Chefkoch – 360.000 Rezepte, Wochenplaner in Plus; Angebotsintegration nur über Bring!-Kooperation",
+    "HelloFresh, KptnCook – genannt, nicht recherchiert"
+  ],
+  "pricing_hypothesis": "Wochenplan kostenlos; Plus ca. 2,99 bis 3,99 €/Monat oder 24,99 bis 29,99 €/Jahr für Einkaufslisten-Export, Familienprofile, Vorratsverwaltung. Ergänzend Affiliate (Lieferdienste, Zutaten-Shops). Reine Schätzung, Euro-Preise nicht recherchiert.",
+  "revenue_potential": "Vorsichtige Schätzung, nicht belegt: 20.000 aktive Nutzer nach 12 Monaten (organisch, ohne Budget, bei starker Konkurrenz), 2 bis 3 % Conversion = 400 bis 600 Zahler x ca. 25 €/Jahr = ca. 10.000 bis 15.000 € Jahresumsatz, plus wenige Tausend € Affiliate. Realistische Spanne: 0 bis 20.000 € ARR. Nutzer- und Conversionzahlen sind Annahmen ohne Beleg.",
+  "mvp_scope": [
+    "Prospekt-Foto/PDF hochladen, LLM extrahiert Angebote (Produkt, Preis, Händler)",
+    "Wochenplan-Generator mit Budgetziel (z. B. 60 € für Familie) und Personenzahl",
+    "Rezepte mit deutschen Gerichten und Preis pro Portion",
+    "Automatische Einkaufsliste nach Händler gruppiert, teilbar",
+    "Wöchentliche Push-Erinnerung zum Prospektwechsel (Mo/Do)",
+    "Teilbare Plan-Karte als Bild für TikTok/Social"
+  ],
+  "tech_stack": "Expo/React Native oder PWA; kleines Backend (Supabase oder Cloud Functions) als Proxy für LLM-Aufrufe mit Token-Obergrenze; Vision-fähiges LLM für Prospekt-Extraktion; Postgres für Pläne und Angebote.",
+  "growth_channels": [
+    "TikTok/Reels: 'Wocheneinkauf unter 50 €' und 'Lidl-Angebote zu 5 Gerichten' als eigene Kurzvideos (Format nicht als etabliert belegt, selbst testen)",
+    "Teilbare Plan-Karten und Einkaufslisten aus der App als Social-Content",
+    "SEO-Longtail: 'Wochenplan günstig Familie', regionale Wochen-Seiten (stark umkämpft)",
+    "Sparfuchs-Communities: Reddit r/Frugal_de, Facebook-Gruppen, mydealz",
+    "Kooperationen mit Sparkonto-Creatorn (Broke-Rezepte-Szene)"
+  ],
+  "kill_risks": [
+    "Datenquelle: keine offizielle API, Scraping rechtlich und vertraglich riskant (§ 87b UrhG, AGB), Foto-Upload bremst Nutzerkomfort",
+    "Bring!, Lidl, REWE oder kaufDA bauen den Wochenplan als kostenloses Feature ein",
+    "Flyva, MealDeal, Sparkules und Choosy besetzen die Nische bereits, geringe Differenzierung",
+    "Zahlungsbereitschaft der preissensiblen Zielgruppe gering, Wettbewerber kostenlos",
+    "Aktualität: Angebote und Regionen müssen wöchentlich zuverlässig stimmen, sonst Vertrauensverlust",
+    "TikTok-Format und Reichweite nicht belegt, ohne Werbebudget ist Wachstum ungewiss",
+    "LLM-Kosten pro Plan unbelegt, bei Gratis-Nutzung Marge unklar"
+  ],
+  "open_questions": [
+    "Binden Choosy, Flyva oder Sparkules Prospektangebote tatsächlich aktuell ein, und wie viele Nutzer haben sie?",
+    "Plant Bring! einen Wochenplan?",
+    "Ist die Nutzung von Prospektinhalten (Foto-Upload, Scraping) rechtlich zulässig, und gibt es eine Partnerschaft mit Bonial oder Offerista?",
+    "Gibt es das TikTok-Format 'Wocheneinkauf unter 50 €' mit messbarer Reichweite?",
+    "Suchvolumen in Google Trends DE für 'Wochenplan Essen' und 'günstige Rezepte'?",
+    "Zahlen deutsche Sparer für Zusatzfunktionen, und wie hoch ist die tatsächliche Zahlungsbereitschaft in Euro?",
+    "Was kostet ein LLM-Plan pro Nutzer und Woche?"
+  ],
+  "confidence": "niedrig"
+}
