@@ -25,3 +25,8 @@ Blickwinkel-Leitfragen:
 
 Schreibe deinen Bericht (max. ~500 Wörter, mit Quellen-URLs am Ende) als Markdown in die Datei
 aus dem Auftrag. Antworte danach nur mit 2–3 Sätzen Fazit.
+
+## Pflicht bei konkurrenz_de
+Schreibe nie „keine Konkurrenz gefunden“, ohne mindestens zwei Suchen mit `mode: "extended"` in
+Alltagssprache aus Kundensicht gemacht zu haben. In früheren Läufen war diese Aussage mehrfach falsch
+(TestHelden, Gutachtix, Biografee, Nachklang).

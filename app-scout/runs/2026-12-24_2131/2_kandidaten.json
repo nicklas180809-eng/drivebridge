@@ -1,0 +1,237 @@
+[
+ {
+  "name": "Sütterlin-/Kurrent-Handschrift lesen und transkribieren",
+  "vorbild": [
+   "Transkribus"
+  ],
+  "land": "Österreich",
+  "problem": "Alte Briefe, Tagebücher und Familiendokumente in Sütterlin/Kurrent lesbar machen",
+  "modell": "Pro Seite oder Pauschale; KI-Anbieter ab 7,90 € für 25 Seiten (altschrift.de)",
+  "beleg": "Mensch: 7–12 €/Seite (schriftgeschichte.de, historische-dienstleistungen.de, 2026); Traktion: Transkribus 500.000+ Nutzer (Anbieter-Angabe, transkribus.org)",
+  "url": "https://schriftgeschichte.de/Preise/",
+  "de_anker": "Sütterlin (bis 1941 Schulschrift) und Kurrent in Familienarchiven, Standesamtsurkunden, Feldpost",
+  "de_hinweis": "altschrift.de, scriptling.de (ab 0,18 €/Seite), omastagebuch.de (8,99 €/Seite): 3+ KI-Anbieter auf Deutsch vorhanden, daher keine weitere Suche",
+  "quelle": "01_privat",
+  "id": "sutterlin-kurrent-handschrift-lesen-und"
+ },
+ {
+  "name": "Lebensbuch der Großeltern aus Sprachaufnahmen",
+  "vorbild": [
+   "StoryWorth"
+  ],
+  "land": "USA",
+  "problem": "Erzählte Erinnerungen als Fotobuch mit Text ordnen und drucken",
+  "modell": "Pauschale je Buch (Preis offen, Vorbild-Abo 59–199 $/Jahr laut Aggregator)",
+  "beleg": "Mensch: Biograf 2.000–8.000 € (storiedlife.ai, Elsy); Fragebuch 99–397 € (Meminto); Traktion StoryWorth: über 1 Mio gedruckte Bücher laut Aggregator (schwach)",
+  "url": "https://storiedlife.ai/de/post/biografie-schreiben-lassen-kosten/",
+  "de_anker": "Familienchronik / Lebensbuch als Geschenk; Ausfüllbuch 'Oma, erzähl mal!' (18 €)",
+  "de_hinweis": "unbekannt (nicht gesucht, Beleg schwach)",
+  "quelle": "01_privat",
+  "id": "lebensbuch-der-grosseltern-aus-sprachaufnahmen"
+ },
+ {
+  "name": "Personalisiertes Kinderbuch mit dem eigenen Kind",
+  "vorbild": [
+   "Wonderbly"
+  ],
+  "land": "UK",
+  "problem": "Kinderbuch mit Namen, Foto und Geschichte des Kindes erstellen und drucken",
+  "modell": "Buch pro Stück (Vorbild-Preisspanne 2,50–50 $ laut Vergleichsseite)",
+  "beleg": "Mensch: Preis für individuell illustrierte Kinderbücher nicht gefunden (schwach); Traktion Wonderbly: 11 Mio+ verkaufte Bücher, Übernahme durch Penguin Random House 06/2025 (Anbieter-/Presse-Angabe)",
+  "url": "https://www.sagapages.com/research/reports/childrens-book-market-statistics-2026",
+  "de_anker": "Vorlesegewohnheit, Kita-/Geburtstagsgeschenk; Print-Druck als Fotobuch",
+  "de_hinweis": "unbekannt (nicht gesucht, Beleg schwach)",
+  "quelle": "01_privat",
+  "id": "personalisiertes-kinderbuch-mit-dem-eigenen"
+ },
+ {
+  "name": "Alte Fotos und Dias restaurieren und kolorieren",
+  "vorbild": [
+   "Remini (Traktion nicht belegt)"
+  ],
+  "land": "unbekannt",
+  "problem": "Beschädigte Familienfotos reparieren, entfärbte Bilder kolorieren",
+  "modell": "Pro Bild, Staffel nach Schadensgrad oder Einzelkauf",
+  "beleg": "Mensch: 29,99 € ab pro Bild (Wolfsburger Anbieter), 10–50 € pro Foto (Ratgeber), 85–200 € bei starken Schäden; Traktion des Vorbilds nicht belegt (schwach)",
+  "url": "https://www.mediadig.de/fotos-restaurieren-lassen/",
+  "de_anker": "Fotodigitalisierung von Familienarchiven, Fotostudio-Gewohnheit",
+  "de_hinweis": "unbekannt (nicht gesucht, Beleg schwach)",
+  "quelle": "01_privat",
+  "id": "alte-fotos-und-dias-restaurieren"
+ },
+ {
+  "name": "Musiknoten aus Hörprobe transkribieren",
+  "vorbild": [
+   "Soundnotation (Traktion nicht belegt)"
+  ],
+  "land": "unbekannt",
+  "problem": "Aufnahme eines Liedes in Noten für Klavier oder Chor übertragen",
+  "modell": "Pro Lied oder pro Sekunde Spielzeit (Anbieter: 0,47 €/Sek., ab 67 €)",
+  "beleg": "Mensch: 20–90 € pro Lied, 40 €/Std. (Notensatz-Anbieter), ca. 30 €/Seite Notensatz; Traktion des Vorbilds nicht belegt (schwach)",
+  "url": "https://soundnotation.com/de/notenerstellung/",
+  "de_anker": "Notensatz für Chor-/Blasmusik-Vereine und Hobbymusiker",
+  "de_hinweis": "unbekannt (nicht gesucht, Beleg schwach)",
+  "quelle": "01_privat",
+  "id": "musiknoten-aus-horprobe-transkribieren"
+ },
+ {
+  "name": "Grundriss aus Fotos und Maßen für Exposé",
+  "vorbild": [
+   "magicplan"
+  ],
+  "land": "unbekannt",
+  "problem": "Wohnung mit Handy vermessen und als maßstäblichen Grundriss mit Flächen ausgeben",
+  "modell": "Abo, Einstieg ca. 9,99–12,99 €/Monat (App-Store-Preise)",
+  "beleg": "Mensch: Preis für Aufmaß/Grundriss nicht gefunden (schwach); Traktion magicplan nicht belegt in Suche (schwach)",
+  "url": "https://apps.apple.com/xk/app/magicplan-2d-3d-floor-plans/id427424432",
+  "de_anker": "Wohnflächenberechnung (WoFlV) für Exposé und Mietangaben",
+  "de_hinweis": "unbekannt (nicht gesucht, Beleg schwach)",
+  "quelle": "01_privat",
+  "id": "grundriss-aus-fotos-und-massen"
+ },
+ {
+  "name": "Familienstammbaum und Ahnenforschung",
+  "vorbild": [
+   "Ancestry (Nutzerzahlen nicht belegt)"
+  ],
+  "land": "USA",
+  "problem": "Stammbaum aus Kirchenbüchern, Standesamtsregistern und Dokumenten erstellen",
+  "modell": "Festpreis je Ahnenlinie oder Abo für Datenbanken (ab ca. 4 €/Monat laut Ratgeber)",
+  "beleg": "Mensch: Festpreis 199 € (AT, 8 Generationen), 449 € (DE, bis Urgroßeltern), 680 € (Paket); Traktion Ancestry: Stammbaum-Erstellung kostenlos, Nutzerzahlen nicht gefunden (schwach)",
+  "url": "https://www.ahnenforschunghoch3.de/preise",
+  "de_anker": "Standesamtsregister, Kirchenbücher, Archivbesuch; Sütterlin-/Kurrent-Dokumente",
+  "de_hinweis": "unbekannt (nicht gesucht, Beleg schwach)",
+  "quelle": "01_privat",
+  "id": "familienstammbaum-und-ahnenforschung"
+ },
+ {
+  "name": "BFSG-Barrierefreiheits-Vorprüfung Website und Shop",
+  "vorbild": [
+   "eRecht24 Barrierefreiheits-Check (kostenlos)",
+   "KI-Syndikat Barrierefreiheits-Audit"
+  ],
+  "land": "DE",
+  "problem": "Website oder Shop auf BFSG/WCAG prüfen und Mängelliste mit Behebungshinweisen erzeugen",
+  "modell": "Prüfbericht pro Website; Menschen-Audit laut Agenturangaben ab 600 € bis 8.000 € netto",
+  "beleg": "(schwach) Menschen-Preis nur aus Agenturangaben (600–8.000 € netto, nicht unabhängig); Software-Vorbild ohne Traktionszahl",
+  "url": "https://www.ki-syndikat.de/usecases/allgemein/56-barrierefreiheits-audit/",
+  "de_anker": "BFSG (seit Juni 2025 aktiv), WCAG-Kriterien, Marktüberwachung je Bundesland",
+  "de_hinweis": "eRecht24-Check ist kostenlos, erkennt laut Anbieter aber nur rund 30 % der Probleme; manuelle Prüfung nötig. Betroffenheit im Einzelfall: Rechtsanwalt, das Produkt gibt keine Rechtsberatung.",
+  "quelle": "02_betriebe",
+  "id": "bfsg-barrierefreiheits-vorprufung-website-und"
+ },
+ {
+  "name": "Protokoll aus Audio einer Eigentümer- oder Vereinsversammlung",
+  "vorbild": [
+   "Musely (Eigentümer-Protokoll)",
+   "Otter.ai"
+  ],
+  "land": "unbekannt",
+  "problem": "Audio der Versammlung in Niederschrift mit Beschlüssen und Abstimmungsergebnissen umwandeln",
+  "modell": "Pro Protokoll oder Abo; Otter.ai laut Anbieter 8,33–20 $/Monat",
+  "beleg": "(schwach) Menschen-Preis (Protokollant für Verein) nicht gefunden; Software-Vorbild ohne Traktionszahl",
+  "url": "https://musely.ai/de/tools/hoa-meeting-minutes",
+  "de_anker": "WEG §24 Abs. 6 (Niederschrift mit Pflichtinhalt), Aufnahme nur mit Zustimmung aller Anwesenden, Datenschutzinformation, Unterschrift des Vorsitzes",
+  "de_hinweis": "Musely bietet eine deutschsprachige Seite für WEG-Protokolle an. Die Einwilligung zur Aufnahme muss im Produkt abgefragt werden.",
+  "quelle": "02_betriebe",
+  "id": "protokoll-aus-audio-einer-eigentumer",
+  "auch_gefunden_von": [
+   "02_betriebe"
+  ]
+ },
+ {
+  "name": "Angebot aus Sprachmemo oder Leistungsverzeichnis",
+  "vorbild": [
+   "synatos",
+   "HERO Software"
+  ],
+  "land": "DE",
+  "problem": "Sprachmemo oder Leistungsverzeichnis in PDF-Angebot mit Positionen und Preisen umwandeln",
+  "modell": "Abo; Make ab 9 €/Monat plus API-Kosten (KI-Syndikat); synatos 14 Tage kostenlos testbar",
+  "beleg": "(schwach) Menschen-Preis (Angebotserstellung im Büro) nicht gefunden; synatos ohne Traktionszahl",
+  "url": "https://www.heise.de/solutions/synatos/angebote-in-deiner-handwerkersoftware-von-der-ki-erstellen-lassen/",
+  "de_anker": "Angebot nach VOB mit Leistungsverzeichnis (LV) und Positionen je Gewerk",
+  "de_hinweis": "HERO Software (PDF-Angebote mit LV), synatos (Handwerkersoftware mit KI, auch nach VOB). KI erfindet Positionen gelegentlich; jede Position prüfen.",
+  "quelle": "02_betriebe",
+  "id": "angebot-aus-sprachmemo-oder-leistungsverzeichnis"
+ },
+ {
+  "name": "Mengenliste (Aufmaß) aus PDF-Bauplan",
+  "vorbild": [
+   "Togal.AI",
+   "Beam AI",
+   "HasenbeinPlus"
+  ],
+  "land": "unbekannt",
+  "problem": "Wände, Flächen und Öffnungen aus Plan-PDF auslesen und als Mengenliste exportieren",
+  "modell": "Abo; HasenbeinPlus 49 €/Monat zzgl. MwSt (Anbieter); andere Tools auf Anfrage",
+  "beleg": "(schwach) Menschen-Preis für Aufmaß nicht belegt; Software-Vorbild ohne Traktionszahl",
+  "url": "https://www.ki-syndikat.de/usecases/handwerk/11-grundriss-aufmass-ki/",
+  "de_anker": "Aufmaß und Mengenermittlung für Angebot nach VOB aus Grundriss-PDF",
+  "de_hinweis": "HasenbeinPlus (Mengenermittlung Hochbau, 49 €/Monat zzgl. MwSt). Keine Bauvorlage, nur Mengen für Angebote.",
+  "quelle": "02_betriebe",
+  "id": "mengenliste-aus-pdf-bauplan"
+ },
+ {
+  "name": "Ausschreibungs-Scanner mit Eignungskriterien und Fristen",
+  "vorbild": [
+   "Tendigo",
+   "Lotmatiq",
+   "VergabePilot"
+  ],
+  "land": "DE/DACH",
+  "problem": "Passende Ausschreibungen finden und Eignungskriterien sowie Fristen extrahieren",
+  "modell": "Abo; Tendigo 39–230 €/Monat, VergabePilot 60 €/Monat, Lotmatiq 59–399 € netto (Anbieter- und Portalangaben)",
+  "beleg": "(schwach) Menschen-Preis nicht gefunden; Traktionszahl bei keinem Anbieter belegt",
+  "url": "https://www.ki-syndikat.de/ki-ausschreibung-vergleich/",
+  "de_anker": "Vergabeverfahren über Vergabeplattformen (z. B. DTAD), VOB-Eignungskriterien, Angebotsfristen",
+  "de_hinweis": "weggelassen (3+ KI-Anbieter auf Deutsch: Tendigo, VergabePilot, Bidfix, DTAD)",
+  "quelle": "02_betriebe",
+  "id": "ausschreibungs-scanner-mit-eignungskriterien-und"
+ },
+ {
+  "name": "Förderantrag-Entwurf für Verein oder Kommune",
+  "vorbild": [
+   "KI-Syndikat Förderantragssuche (Nonprofit)"
+  ],
+  "land": "DE",
+  "problem": "Projektsteckbrief und Antrag mit Kosten- und Zeitplan aus Stichpunkten und Unterlagen erstellen",
+  "modell": "Abo; Fördersuche laut Anbieterangabe 20–40 €/Monat",
+  "beleg": "(schwach) Menschen-Preis (Fördermittelberatung) nicht gefunden; Traktion nicht belegt",
+  "url": "https://www.verbandsbuero.de/foerdermittel-finden-antraege-schreiben-mit-ki-schneller-zur-passenden-foerderung/",
+  "de_anker": "Förderantrag mit Projektsteckbrief, nachvollziehbarer Kostenkalkulation und Zeitplan (Landes- oder Kommunalförderung)",
+  "de_hinweis": "DE-Anbieterliste nicht vollständig erhoben; Verbandsbüro-Artikel beschreibt KI-Fördersuche und Antragserstellung.",
+  "quelle": "02_betriebe",
+  "id": "forderantrag-entwurf-fur-verein-oder"
+ },
+ {
+  "name": "Shop-Katalog: Produktbilder und Beschreibungen",
+  "vorbild": [
+   "Photoroom",
+   "Claid",
+   "Xictron"
+  ],
+  "land": "unbekannt",
+  "problem": "Produktfotos freistellen, Hintergrund setzen und Beschreibungen sowie Attribute für Shop-Import erzeugen",
+  "modell": "Abo oder pro Bild; Rechenbeispiel 1.000 Artikel mit je 3 Bildern ca. 159 USD API-Kosten (Anbieter)",
+  "beleg": "(schwach) DE-Menschen-Preis nicht belegt; US-Angabe Fotograf 85–250 USD pro Artikel (Anbieter); Software-Vorbild ohne Traktionszahl",
+  "url": "https://www.drweb.de/produktfotografie-vergleich/",
+  "de_anker": "Amazon-Hauptbild: echtes Produktfoto auf reinweißem Hintergrund, keine KI-Grafik; EU-Leitlinien zu KI-Bildern",
+  "de_hinweis": "drweb.de-Vergleich listet mehrere DE-Anbieter für Produktfotografie; nicht im Detail ausgewertet.",
+  "quelle": "02_betriebe",
+  "id": "shop-katalog-produktbilder-und-beschreibungen"
+ },
+ {
+  "name": "Leichte-Sprache-Fassung mit Prüfhinweis",
+  "vorbild": [],
+  "land": "DE",
+  "problem": "Texte in Leichte Sprache umformen und Feedback der Prüfgruppe vorbereiten",
+  "modell": "Pro Textseite; Menschen-Richtwert 150–300 € pro Normseite (DE-Fachartikel, Anbieterangabe)",
+  "beleg": "(schwach) Menschen-Preis nur aus Anbieter- und CH-Angaben (CH: 150–300 Franken pro Normseite); kein Software-Vorbild mit Traktion gefunden. Quelle: https://www.ebgb.admin.ch/dam/de/sd-web/ZHKNDzIYahOc/Leitfaden%20Leichte%20Sprache.pdf",
+  "url": "https://www.ebgb.admin.ch/dam/de/sd-web/ZHKNDzIYahOc/Leitfaden%20Leichte%20Sprache.pdf",
+  "de_anker": "Leichte Sprache nach Regelwerk, Prüfung durch Zielgruppe bzw. Prüfgruppe (Menschen mit Behinderung)",
+  "de_hinweis": "Büro für Leichte Sprache, Netzwerk Leichte Sprache, Lebenshilfe-Dienste (Prüfgruppe, kostenpflichtig). Die Prüfgruppe kann das Produkt nicht ersetzen.",
+  "quelle": "02_betriebe",
+  "id": "leichte-sprache-fassung-mit-prufhinweis"
+ }
+]

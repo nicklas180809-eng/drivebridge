@@ -11,6 +11,8 @@ Auftrag. Pro Idee **höchstens 3 Websuchen**, kein WebFetch:
 1. **Deutsche Konkurrenz, 2 verschiedene Suchen auf Deutsch**: einmal "<Problem> App", einmal
    "<Problem> Software / Online-Dienst / Portal <Zielgruppe>". Web-Dienste und B2B-Anbieter zählen
    voll als Konkurrenz, nicht nur Apps (Columba und Volders wurden so übersehen).
+   Nutze für eine der beiden Suchen `mode: "extended"` und beschreibe das Angebot in
+   Alltagssprache aus Kundensicht. Nur so tauchen junge kleine Anbieter auf (Biografee, Nachklang).
    Gibt es eine deutsche App, ein Gratis-Angebot (Krankenkasse, Bank, Behörde, Händler) oder ist
    das Vorbild selbst auf Deutsch gut bewertet im Store?
 2. **Beleg oder Nachfrage**: Bestätige den Traktionsbeleg des Vorbilds oder finde ein deutsches
