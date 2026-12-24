@@ -1,0 +1,57 @@
+{
+  "name": "JVEG-Abrechnung für Gutachter und Gerichtsdolmetscher",
+  "one_liner": "Zeiten, Fahrten und Auslagen erfassen und daraus eine korrekte JVEG-Rechnung ans Gericht erstellen, mit Warnung vor Ablauf der 3-Monats-Frist.",
+  "scores": {
+    "problem_severity": {"score": 6, "reasoning": "Belegt ist, dass der Anspruch nach § 2 JVEG erlischt, wenn er nicht binnen drei Monaten geltend gemacht wird, und dass über Kürzungen vor Oberlandesgerichten gestritten wird. Das Geld ist also direkt betroffen. Nicht belegt ist, wie oft Fristen versäumt oder Rechnungen gekürzt werden. Das Gericht muss zudem über die Frist belehren. Verbandsforen wurden nicht durchsucht."},
+    "demand_de": {"score": 4, "reasoning": "Auf SoftGuide gibt es Ausschreibungen, in denen Sachverständige Software mit JVEG-Abrechnung suchen. Anzahl und Datum sind nicht genannt, und sie fragen meist auch Gutachtenerstellung nach. Die Zielgruppe ist klein: BVS rund 2.750 bis 3.000 Mitglieder, 8.000 bis 9.000 öffentlich bestellte Sachverständige laut uneinheitlichen IHK-Angaben, die nicht alle für Gerichte arbeiten. Bei Dolmetschern und Übersetzern gibt es nur eine uneindeutige Trefferzahl mit Mehrfachzählungen. Belege für Foren, Suchvolumen oder Aussagen Betroffener fehlen."},
+    "competition_gap": {"score": 6, "reasoning": "In 10 Suchen wurde keine reine JVEG-Software gefunden. Das beweist nicht, dass es keine gibt: WebFetch wurde nicht genutzt, und ob Gutachtix, BAUEXPERT, WinValue oder Dolmetscher-Auftragssoftware JVEG-Funktionen haben, ist nicht geprüft. Diese Anbieter könnten ein Modul nachrüsten, und allgemeine Rechnungssoftware oder Excel-Vorlagen reichen vielleicht vielen."},
+    "monetization": {"score": 4, "reasoning": "Es gibt keinen Preis für JVEG-spezifische Software und keinen Beleg für Zahlungsbereitschaft. 15 bis 30 €/Monat sind reine Hypothese. Der Vergleich mit autoiXpert (ab 99 €/Monat, Kfz) betrifft ein viel breiteres Werkzeug. Die Nutzer rechnen mit Geld gegenüber dem Gericht ab, aber wer nur wenige Aufträge im Jahr hat, wird kaum ein Abo abschließen."},
+    "vibe_codability": {"score": 8, "reasoning": "Erfassung, Satztabellen, Rechnungs-PDF und Fristenrechner sind eine überschaubare Web-App ohne Hardware und ohne nötige Schnittstellen. Die IHK-Checkliste nennt klare Pflichtangaben. Der Aufwand liegt in der fachlich richtigen Regelabbildung (Übergangsrecht nach Auftragseingang, Sonderfälle), die gegen den Gesetzestext und echte Festsetzungen getestet werden muss. Deshalb nicht höher."},
+    "organic_growth": {"score": 4, "reasoning": "BVS und BDÜ sind klar adressierbare Verbände, ob sie ein Produkt weiterempfehlen, ist offen. SEO zu JVEG-Sätzen wurde nicht geprüft. Ein viraler Effekt ist kaum zu erwarten, weil das Gericht als Empfänger der Rechnung nicht Kunde wird."},
+    "regulatory_ease": {"score": 8, "reasoning": "Für eine Abrechnungssoftware ist in der Recherche keine Zulassung oder Lizenz erkennbar. Zu beachten sind Datenschutz (Verfahrensdaten, bei medizinischen Gutachten Gesundheitsdaten), Haftung bei falsch berechneter Frist oder falschem Satz und die Abgrenzung zur Rechtsdienstleistung. Diese drei Punkte wurden nicht recherchiert."},
+    "timing": {"score": 4, "reasoning": "Laut Shortlist gelten seit 1.6.2025 neue Sätze; das hat die Recherche nicht geprüft und liegt Ende 2026 schon rund 18 Monate zurück. § 11 wurde am 8.12.2025 geändert, § 14 ist in Diskussion. Das schafft eher Wartungsaufwand als einen klaren Anlass zum Wechsel. Ein starker Grund für gerade jetzt ist nicht belegt."}
+  },
+  "german_competitors": [
+    "Gutachtix – Gutachtersoftware mit Testphase, Preis nicht öffentlich, JVEG-Funktion nicht belegt",
+    "WinValue UltraExpert – Kfz-Gutachten mit Abrechnung, JVEG-Funktion nicht belegt",
+    "BAUEXPERT – Software für Bausachverständige, JVEG-Funktion nicht belegt",
+    "autoiXpert – Kfz-Gutachtersoftware ab 99 €/Monat (Drittquelle), andere Kernzielgruppe",
+    "Allgemeine Rechnungssoftware (sevDesk, Accountable laut Shortlist) und Excel/Word – naheliegender Ersatz, ohne belegte JVEG-Logik"
+  ],
+  "pricing_hypothesis": "15 €/Monat (rund 150 €/Jahr) oder ca. 5 € pro Rechnung für Gelegenheitsnutzer; unbelegt, vor dem Bau mit 10 bis 15 Sachverständigen und Dolmetschern testen",
+  "revenue_potential": "Grobe Annahme ohne Beleg: 50 bis 150 zahlende Nutzer nach 12 Monaten ohne Werbebudget zu durchschnittlich 15 €/Monat ergeben 750 bis 2.250 € monatlich wiederkehrend, also rund 9.000 bis 27.000 € Jahreslaufrate. Der Umsatz im ersten Jahr läge deutlich darunter. Das untere Ende ist wahrscheinlicher.",
+  "mvp_scope": [
+    "Auftrag anlegen mit Gericht, Aktenzeichen und Datum des Auftragseingangs (bestimmt den anzuwendenden Rechtsstand)",
+    "Zeiterfassung mit Honorargruppe bzw. Satz für Sachverständige und Dolmetscher, Zeilenhonorar für Übersetzer",
+    "Fahrtkosten, Schreibgebühren, Kopien, Fotos und sonstige Auslagen",
+    "JVEG-konforme Rechnung als PDF mit Angaben zum Vorschuss (§ 3)",
+    "Fristenübersicht mit Erinnerung an die 3-Monats-Frist nach § 2",
+    "Status je Rechnung inklusive Kürzungen und Vorlage für eine Stellungnahme oder den Antrag auf gerichtliche Festsetzung"
+  ],
+  "tech_stack": "Next.js, Supabase oder Postgres mit EU-Hosting, serverseitige PDF-Erzeugung, versionierte Satztabellen als Konfiguration, automatisierte Tests für Berechnungen, Zahlungsabwicklung über Stripe",
+  "growth_channels": [
+    "Vorträge, Fachbeiträge und Mitgliederrabatt über BVS und BDÜ",
+    "Kostenloser JVEG-Rechner und Fristenrechner als SEO-Einstieg (Suchvolumen noch prüfen)",
+    "Gezielte Antworten auf SoftGuide-Ausschreibungen und Eintrag im SoftGuide-Verzeichnis",
+    "IHK-Sachverständigenseminare und Beiträge in Verbandsmagazinen",
+    "Direktansprache aus öffentlichen Sachverständigen- und Dolmetscherverzeichnissen nur nach rechtlicher Prüfung (UWG, DSGVO)"
+  ],
+  "kill_risks": [
+    "Zielgruppe zu klein oder zu wenige Gerichtsaufträge pro Person für ein Abo",
+    "Excel-Vorlage oder vorhandene Gutachten- bzw. Rechnungssoftware genügt",
+    "Bestehende Anbieter haben oder bauen ein JVEG-Modul",
+    "Sachverständige wollen Gutachtenerstellung und Abrechnung in einem Werkzeug statt einer Insellösung",
+    "Fehler bei Satz, Übergangsrecht oder Frist führen zu Honorarverlust und Vertrauensschaden",
+    "Laufender Pflegeaufwand durch Gesetzesänderungen und Rechtsprechung"
+  ],
+  "open_questions": [
+    "Wie viele Gerichtsaufträge pro Jahr rechnen typische Nutzer ab, und wie viel Zeit kostet das?",
+    "Wie oft wird gekürzt oder eine Frist versäumt?",
+    "Womit wird heute abgerechnet, und haben diese Werkzeuge JVEG-Funktionen (auch Dolmetscher-Auftragssoftware)?",
+    "Wie alt und wie zahlreich sind die SoftGuide-Ausschreibungen?",
+    "Welche Sätze gelten aktuell und ab welchem Stichtag?",
+    "Welche Vorgaben gelten für die elektronische Einreichung bei Gericht?",
+    "Würden BVS oder BDÜ ein solches Werkzeug empfehlen oder bieten sie selbst Vorlagen an?"
+  ],
+  "confidence": "niedrig"
+}

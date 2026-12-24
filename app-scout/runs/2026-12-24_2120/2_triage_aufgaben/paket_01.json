@@ -1,0 +1,382 @@
+[
+ {
+  "id": "integrationskurs-abrechnung-und-kursmeldung-fur",
+  "name": "Integrationskurs-Abrechnung und Kursmeldung für Kleinträger",
+  "land": "DE",
+  "problem": "Kursdaten, Teilnehmende, Stunden und Reisekosten für BAMF-Abrechnung zusammenstellen und Kursstarts melden",
+  "modell": "unbekannt (kein Preis gefunden)",
+  "beleg": "Nachfragesignal schwach: KuferSQL und Sprachschul-Admin werben mit BAMF-Abrechnung und Excel-Import (Herstellerangaben, KuferSQL-Flyer 2017, schwach); BAMF-Zahlungsziel 30 Tage laut Trägerrundschreiben (schwach)",
+  "de_anker": "BAMF-Richtlinie zur Abrechnung von Integrationskursen, §2 Abs. 5 (Zahlungsziel 30 Tage nach vollständigen Unterlagen)",
+  "de_hinweis": "KuferSQL, Sprachschul-Admin (2 genannt, Anbieterangaben)"
+ },
+ {
+  "id": "avgs-coach-anwesenheits-und-fortschrittsnachweis",
+  "name": "AVGS-Coach Anwesenheits- und Fortschrittsnachweis je Einheit",
+  "land": "DE",
+  "problem": "Anwesenheit und Fortschritt je Coaching-Einheit dokumentieren und Berichte an Agentur für Arbeit erstellen",
+  "modell": "unbekannt (kein Preis gefunden)",
+  "beleg": "Ratgeber für AVGS-Coaches: Dokumentation ab Beginn des Coachings je Einheit, Berichte direkt an Kostenträger (schwach, Ratgeber-Text)",
+  "de_anker": "AVGS-Gutschein, Nachweis- und Berichtspflichten an die Agentur für Arbeit (SGB III, Bildungsgutschein)",
+  "de_hinweis": "AZAV-Doku, trägis (2 genannt). Nur Dokumentation, keine eM@w-Meldung (Zertifizierung nötig)"
+ },
+ {
+  "id": "lerntherapie-antragsmappe-fur-jugendamt",
+  "name": "Lerntherapie-Antragsmappe für Jugendamt (§35a)",
+  "land": "DE",
+  "problem": "Gutachten, Schulbericht, Förderplan und Testwerte für Bewilligungsantrag sammeln und prüfen",
+  "modell": "unbekannt (kein Preis gefunden)",
+  "beleg": "Kein Nachfragesignal gefunden; Wegweiser Mannheim listet Unterlagen für Eltern (schwach)",
+  "de_anker": "§35a SGB VIII: sechs Monate Schulförderung als Voraussetzung, fachärztliches Gutachten mit Testdetails (T-Werte, Prozentränge)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "spfh-fallpauschale-mit-tageweiser-abrechnung",
+  "name": "SPFH-Fallpauschale mit tageweiser Abrechnung",
+  "land": "DE",
+  "problem": "Beginn und Ende einer Familienhilfe tageweise berechnen und Einsatzpläne der Abrechnung beilegen",
+  "modell": "unbekannt (kein Preis gefunden)",
+  "beleg": "Bremer Leistungsvereinbarungen SPFH §31 SGB VIII mit Berechnungsbogen und Einsatzplan-Anlage (schwach, Vertragstexte)",
+  "de_anker": "§31 SGB VIII SPFH, tageweise Fallpauschale nach Bewilligungshalbjahr, Einsatzplan als Abrechnungsanlage",
+  "de_hinweis": "unbekannt (keine Branchensoftware gefunden)"
+ },
+ {
+  "id": "schulwegkosten-erstattung-fur-eltern",
+  "name": "Schulwegkosten-Erstattung für Eltern",
+  "land": "DE",
+  "problem": "Eltern beantragen Erstattung von Schulwegkosten mit Fahrtnachweisen beim Schulträger",
+  "modell": "unbekannt (kein Preis gefunden)",
+  "beleg": "Schulwegkostenträger-Portale in Software-Angeboten genannt, keine Nachfrage gemessen (schwach)",
+  "de_anker": "Schülerbeförderung: Antrag und Erstattung nach kommunaler Satzung, Nachweis der Fahrtkosten",
+  "de_hinweis": "AMCON.ABO (Schulwegkostenträger-Portal, Herstellerangabe)"
+ },
+ {
+  "id": "schulerbeforderung-nachunternehmer-nachweise",
+  "name": "Schülerbeförderung Nachunternehmer-Nachweise",
+  "land": "DE",
+  "problem": "Fahrten, Fahrzeuge und Datenschutzerklärungen von Subunternehmen für Schulträger sammeln",
+  "modell": "unbekannt (kein Preis gefunden)",
+  "beleg": "Ausschreibungen verlangen Nachunternehmer-Erklärungen und Datenschutzbindung (schwach, Vergabeunterlagen Karlsruhe)",
+  "de_anker": "Vergabe Schülerbeförderung: Nachunternehmer-Erklärung, Datenschutz für Schülerdaten",
+  "de_hinweis": "AMCON.ABO (Herstellerangabe), Stadt.Land.Netz (2017, veraltet)"
+ },
+ {
+  "id": "verwendungsnachweis-belegliste-fur-kleine-vereine",
+  "name": "Verwendungsnachweis-Belegliste für kleine Vereine",
+  "land": "DE",
+  "problem": "Belege, Ausgaben und Sachbericht für kommunalen Zuschuss sammeln und in Liste ordnen",
+  "modell": "unbekannt (kein Preis gefunden)",
+  "beleg": "Verbandsbüro-Checkliste zum Verwendungsnachweis (schwach, keine Marktzahl)",
+  "de_anker": "Zuwendungsbescheid und kommunale Förderrichtlinie, Belegliste als Anlage zum Verwendungsnachweis",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "verwendungsnachweis-fur-migrantenvereine",
+  "name": "Verwendungsnachweis für Migrantenvereine",
+  "land": "DE",
+  "problem": "Mitgliederzahl, Ausgaben und Verwendungszweck für Integrationsförderung melden",
+  "modell": "unbekannt (kein Preis gefunden)",
+  "beleg": "Kein Nachfragesignal gefunden; NRW-FAQ zum Verwendungsnachweis für Organisationen mit Einwanderungsgeschichte (schwach)",
+  "de_anker": "Zuwendungsbescheid Integrationsförderung, Verwendungsnachweis mit Ausgabenliste und Excel-Anlage",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "gesamtverwendungsnachweis-formular-mit-excel-anlage",
+  "name": "Gesamtverwendungsnachweis-Formular mit Excel-Anlage",
+  "land": "DE",
+  "problem": "Ausgabenliste und Sachbericht aus Excel in das Amtsformular übertragen",
+  "modell": "unbekannt (kein Preis gefunden)",
+  "beleg": "Karlsruhe-Formular erlaubt Excel-Tabelle als Anlage zur Ausgabenliste (schwach, Formular-PDF)",
+  "de_anker": "Kommunale Sportförderung: Verwendungsnachweis mit Ausgabenliste, Excel-Anlage zulässig",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "digitaler-ausbildungsnachweis",
+  "name": "Digitaler Ausbildungsnachweis (bearbeitbar)",
+  "land": "DE",
+  "problem": "Kammer-Nachweis wöchentlich ausfüllen, bearbeitbare Vorlage fehlt",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Gesuch nach bearbeitbarer Version, nur PDF vorhanden. Quelle: gutefrage.net, Thread 'Ein Formular in Excel oder Word erstellen (Ausbildungsnachweis)', Datum nicht sichtbar, Thread mehrere Jahre alt",
+  "de_anker": "Ausbildungsnachweis/Berichtsheft der zuständigen Kammer (IHK/HWK), Nachweispflicht gegenüber Kammer",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "frachtabrechnung-fur-kleinspeditionen",
+  "name": "Frachtabrechnung für Kleinspeditionen",
+  "land": "DE",
+  "problem": "Transporte abrechnen, passendes Programm wird gesucht",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Gesuch 'Welches Programm zur Abrechnung von LKW-Transporten?'. Quelle: gutefrage.net, Datum nicht sichtbar. Ein Forenbeitrag nennt Excel als ungeeignet für betriebliche Buchhaltung (Einzelmeinung, nicht belegt)",
+  "de_anker": "Nachweis/Abrechnungsregeln für Transportaufträge, genaue Regel nicht geprüft",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "abrechnung-bestattung-grab-getrennt-von",
+  "name": "Abrechnung Bestattung: Grab getrennt von Dienstleistung",
+  "land": "DE",
+  "problem": "Beisetzungsrechnung mit getrennten Positionen erstellen",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Einzelfrage zur Abrechnungslogik, kein Software-Gesuch gefunden. Quelle: gutefrage.net, 'Rechnung für Beisetzung?', Datum nicht sichtbar",
+  "de_anker": "Getrennte Abrechnung Grabstelle und Bestattungsdienstleistung (Forenangabe, Rechtsgrundlage nicht geprüft)",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "alltagsbegleiter-leistungsnachweis-digital-mit-unterschrift",
+  "name": "Alltagsbegleiter-Leistungsnachweis digital mit Unterschrift",
+  "vorbild": [
+   "Alltagy"
+  ],
+  "land": "unbekannt",
+  "problem": "Monatlicher Leistungsnachweis für §45b-Alltagsbegleiter oft noch auf Papier, Unterschrift der Pflegeperson",
+  "modell": "Abo ab ca. 26 €/Monat (Herstellerangabe bei Alltagy)",
+  "beleg": "Alltagy-Angebot: Leistungsnachweise per App mit Unterschrift, ab 25,99 €/Monat (schwach); Leistungsnachweis am Monatsende zur Unterschrift (DAK-Angaben)",
+  "de_anker": "§45b SGB XI: Leistungsnachweis je Abrechnungszeitraum, Unterschrift der pflegebedürftigen Person, 10 Jahre Aufbewahrung",
+  "de_hinweis": "Alltagy (ab 25,99 €/Monat) deckt Leistungsnachweis und Abrechnung teilweise ab"
+ },
+ {
+  "id": "abtretungs-verwaltung-45b-fur-einzelhelfer",
+  "name": "Abtretungs-Verwaltung §45b für Einzelhelfer",
+  "vorbild": [
+   "Alltagy"
+  ],
+  "land": "unbekannt",
+  "problem": "Abtretung der Entlastungsleistung gilt je Abrechnungszeitraum; Einzelhelfer muss separat unterschreiben",
+  "modell": "Abo je Helfer oder Pauschale je Anbieter",
+  "beleg": "Abtretung gilt laut Quelle nur für den konkreten Abrechnungszeitraum; Vordrucke Niedersachsen und Mannheim mit Helfer-Unterschrift (schwach)",
+  "de_anker": "§45b SGB XI: Abtretung des Anspruchs an den Anbieter, Vordruck je Land",
+  "de_hinweis": "Alltagy teilweise; sonst unbekannt"
+ },
+ {
+  "id": "praventionskurs-teilnahmebescheinigung-mit-80-prufung",
+  "name": "Präventionskurs-Teilnahmebescheinigung mit 80-%-Prüfung",
+  "land": "DE",
+  "problem": "Kursleiter füllt für jede Krankenkasse eine andere Teilnahmebescheinigung aus; 80 % Teilnahme muss vorab geprüft werden",
+  "modell": "Abo je Kursleiter oder Gebühr je Kurs",
+  "beleg": "Kassen-Formulare weichen je Kasse ab (AOK, KKH, TK, mobil-krankenkasse); 80 %-Teilnahmequote und ZPP-Kurs-ID auf den Formularen (Kassen-Broschüren)",
+  "de_anker": "§20 SGB V: ZPP-zertifizierter Kurs, Teilnahmebescheinigung des Anbieters, Antrag durch Versicherte",
+  "de_hinweis": "unbekannt (Kassen-Formulare variieren)"
+ },
+ {
+  "id": "rehasport-abrechnung-fur-kleine-vereine",
+  "name": "Rehasport-Abrechnung für kleine Vereine (DTA)",
+  "vorbild": [
+   "DMRZ.de (Cloud-DTA)"
+  ],
+  "land": "DE",
+  "problem": "Vereine brauchen IK, Verordnung, Bewilligung und Teilnahmebestätigung je Kasse einzeln für die Abrechnung",
+  "modell": "Abo oder Prozent der Abrechnungssumme",
+  "beleg": "Zwei Anbieter genannt: Reha-Fit (1 % plus 0,8–1,6 % Dienstleister, NTB) und DMRZ Cloud-DTA (schwach)",
+  "de_anker": "Rehasport-Rahmenvereinbarung: IK je Verein, Muster 56 bei der TK, Bewilligungsschreiben je Kasse",
+  "de_hinweis": "Reha-Fit (NTB), DMRZ.de (Cloud-DTA)"
+ },
+ {
+  "id": "betreuungsgruppe-demenz-nachweis-mappe-fur",
+  "name": "Betreuungsgruppe Demenz: Nachweis-Mappe für Anerkennung",
+  "land": "DE",
+  "problem": "Fachkraft-Nachweis, Helfer-Schulungen, Betreuungsschlüssel und Haftpflicht je Landesantrag einzeln zusammenstellen",
+  "modell": "Pauschale je Betreuungsgruppe",
+  "beleg": "Fachkraft mit 2 Jahren gerontopsychiatrischer Erfahrung und Schulungsnachweise aller Helfer laut Landesunterlagen (schwach, keine Software genannt)",
+  "de_anker": "Betreuungsgruppe nach §45a/§45c SGB XI (Paragraf je Land unterschiedlich), kommunales Antragsformular",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "kostenerstattungs-belege-fur-versicherte-im",
+  "name": "Kostenerstattungs-Belege für Versicherte im Alltag",
+  "vorbild": [
+   "Alltagy"
+  ],
+  "land": "unbekannt",
+  "problem": "Versicherte verauslagen Kosten und brauchen Belege mit Leistung und Betrag für den nachträglichen Erstattungsantrag",
+  "modell": "Abo für Pflegedienste oder Gebühr je Antrag",
+  "beleg": "Schleswig-Holstein: Belege müssen Leistungen und Kosten zeigen; Erstattungsantrag nachträglich möglich (schwach)",
+  "de_anker": "§45b SGB XI: nachträgliche Kostenerstattung, Entlastungsbetrag bis 131 € monatlich",
+  "de_hinweis": "Alltagy teilweise; sonst unbekannt"
+ },
+ {
+  "id": "krankenfahrt-abrechnung-fur-taxibetriebe",
+  "name": "Krankenfahrt-Abrechnung für Taxibetriebe",
+  "vorbild": [
+   "opta data (AT)"
+  ],
+  "land": "AT",
+  "problem": "Taxi-Abrechnung mit Kassen über Positionsnummern und Datenträgeraustausch, dazu Genehmigung planbarer Fahrten",
+  "modell": "Abo je Fahrzeug",
+  "beleg": "TK-Pilot Hamburg: digitale Buchung bis zur Abrechnung; Positionsnummern aus dem Verzeichnis (schwach)",
+  "de_anker": "Krankentransport-Richtlinie G-BA: Formular 4 vor der Fahrt, Genehmigungspflicht bei planbaren Fahrten",
+  "de_hinweis": "unbekannt in DE (opta data nur für AT genannt)"
+ },
+ {
+  "id": "fahrt-genehmigungs-tracker-fur-krankenfahrten",
+  "name": "Fahrt-Genehmigungs-Tracker für Krankenfahrten",
+  "vorbild": [
+   "Alltagy"
+  ],
+  "land": "unbekannt",
+  "problem": "Planbare Krankenfahrten brauchen vorab die Genehmigung der Kasse; Formular 4 muss vor der Fahrt ausgestellt sein",
+  "modell": "Abo je Praxis oder Verein (Preis offen)",
+  "beleg": "KBV-Praxisinfo: Verordnung auf Formular 4 vor der Fahrt; Genehmigung bei planbaren Fahrten (schwach)",
+  "de_anker": "Krankentransport-Richtlinie G-BA, Formular 4, §60 SGB V",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "24h-betreuung-vertrags-und-dokumenten",
+  "name": "24h-Betreuung: Vertrags- und Dokumenten-Hub für Vermittler",
+  "vorbild": [
+   "CAIR (App)"
+  ],
+  "land": "unbekannt",
+  "problem": "Vermittler verwalten Verträge, Profile und Dokumente vieler Betreuungskräfte getrennt",
+  "modell": "Abo je Vermittler",
+  "beleg": "Test.de-Vergleich nennt verschlüsselten Dokumentenaustausch als Kriterium, Details hinter Paywall (schwach)",
+  "de_anker": "Vertragsprüfung Kündigungsfristen und Kosten; DIN SPEC 33454 als Qualitätssignal",
+  "de_hinweis": "CAIR (Familien-App) und Agenturen; keine Abrechnungs-Software gefunden"
+ },
+ {
+  "id": "rehasport-ubungsleiter-lizenz-tracker",
+  "name": "Rehasport-Übungsleiter-Lizenz-Tracker",
+  "land": "DE",
+  "problem": "Nur Übungsleiter mit gültiger Lizenz dürfen Gruppen abrechnen; Ablauf der Lizenz wird im Verein oft nicht überwacht",
+  "modell": "Abo je Verein",
+  "beleg": "vibss-Info 2023: nur Übungsleiter mit gültiger Lizenz dürfen Rehasport-Gruppen abrechnen (schwach)",
+  "de_anker": "Rehasport-Vereinbarung: gültige Übungsleiter-Lizenz als Abrechnungsvoraussetzung",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "anerkennungsantrag-assistent-alltagsangebote",
+  "name": "Anerkennungsantrag-Assistent Alltagsangebote",
+  "land": "DE",
+  "problem": "Anerkennungsantrag je Land verlangt Qualitätskonzept, Führungszeugnis und jährlichen Tätigkeitsbericht",
+  "modell": "Pauschale je Antrag",
+  "beleg": "NRW-Antrag verlangt behördliches Führungszeugnis (Belegart O/P); Bayern: Qualitätskonzept und jährlicher Tätigkeitsbericht (schwach)",
+  "de_anker": "§45a SGB XI: Anerkennung ist Landessache, Landesamt für Pflege (Bayern)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "jveg-abrechnung-gerichtsdolmetscher",
+  "name": "JVEG-Abrechnung Gerichtsdolmetscher",
+  "land": "DE",
+  "problem": "Honorarabrechnung nach JVEG mit Fristen und Belegen",
+  "modell": "offen (Abo oder Einmalkauf)",
+  "beleg": "(schwach) Keine Software in der Suche gefunden; Vergütungsanspruch erlischt nach 3 Monaten (service.berlin.de, Dienstleistung 329132)",
+  "de_anker": "JVEG: Vergütungsanspruch erlischt nach 3 Monaten; Tätigkeit wird im Termin vom Richter bescheinigt",
+  "de_hinweis": "Accountable (allgemeine Buchhaltung für Selbstständige, nicht JVEG-spezifisch)"
+ },
+ {
+  "id": "jveg-abrechnung-sachverstandige",
+  "name": "JVEG-Abrechnung Sachverständige",
+  "land": "DE",
+  "problem": "Gutachterhonorar nach JVEG-Sätzen inklusive Übergangsregel bei Satzänderung",
+  "modell": "offen",
+  "beleg": "(schwach) Keine Fachsoftware gefunden; laut IHK-Zusammenfassung Sätze seit 1.6.2025 um 9 % erhöht, Übergang nach Auftragseingang (IFS-Papier)",
+  "de_anker": "JVEG Anlage 1 zu § 9; Übergangsrecht nach Auftragseingang (KostBRÄG 2025)",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "vermogensnachweis-fur-berufsbetreuer",
+  "name": "Vermögensnachweis für Berufsbetreuer",
+  "land": "DE",
+  "problem": "Vermögensverzeichnis und jährliche Rechnungslegung aus Kontoauszügen fürs Amtsgericht",
+  "modell": "offen (Cloud-Abo)",
+  "beleg": "Ausschreibung für Software der Vermögensnachweise (Bank-CSV zu Rechnungslegung, Amtsgericht), Projekt 24/3264, inzwischen beendet (softguide.de)",
+  "de_anker": "BGB § 1863: Jahresbericht; Vermögensverzeichnis mit Einnahmen/Ausgaben, Vollständigkeit versichert; jährliche Rechnungslegung laut Amtsgerichts-Merkblatt",
+  "de_hinweis": "Karedo (Cloud-Betreuungssoftware mit KI-Dokumentation, laut omr.com)"
+ },
+ {
+  "id": "fristen-und-berichte-fur-betreuer",
+  "name": "Fristen und Berichte für Betreuer",
+  "land": "DE",
+  "problem": "Fristenkalender und Berichtsgerüst für Anfangs- und Jahresbericht ans Betreuungsgericht",
+  "modell": "offen",
+  "beleg": "(schwach) Keine App gefunden; Berichtspflicht je Amtsgericht mit eigenen Vordrucken (justiz.bayern.de, Amtsgericht Lindau)",
+  "de_anker": "BGB § 1863 Abs. 3: Anfangsbericht innerhalb von 3 Monaten nach Bestellung, danach mindestens jährlicher Bericht",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "vg-wort-meldung-fur-autoren",
+  "name": "VG-Wort-Meldung für Autoren",
+  "vorbild": [
+   "Worthy (WordPress-Plugin)"
+  ],
+  "land": "DE",
+  "problem": "Zählmarken bestellen und Meldung an VG Wort ohne Doppelarbeit",
+  "modell": "Plugin-Premium (Preis nicht geprüft)",
+  "beleg": "(schwach) Worthy-Premium bietet Zählmarken-Bestellung und automatische Meldungen (wordpress.org); Nachfrage außerhalb von WordPress nicht belegt",
+  "de_anker": "VG Wort METIS: Urheber- und Verlagsmeldung über das T.O.M.-Portal, Zählmarken pro Text",
+  "de_hinweis": "Worthy (WordPress); T.O.M.-Portal der VG Wort (offizielle Meldung)"
+ },
+ {
+  "id": "rechnungslegung-fur-nachlasspfleger",
+  "name": "Rechnungslegung für Nachlasspfleger",
+  "land": "DE",
+  "problem": "Nachlasspflegschaft: Bestandsverzeichnis und Abrechnung gegenüber dem Nachlassgericht",
+  "modell": "offen",
+  "beleg": "(schwach) Nur Titel gesichtet (haufe.de, Fachbeitrag zur Nachlasspflegschaft); kein Software-Treffer, Nachfrage nicht belegt",
+  "de_anker": "BGB §§ 1960, 1961: Nachlasspfleger wird vom Nachlassgericht bestellt",
+  "de_hinweis": "unbekannt"
+ },
+ {
+  "id": "legionellen-nachweis-fur-ferienvermieter",
+  "name": "Legionellen-Nachweis für Ferienvermieter",
+  "land": "DE",
+  "problem": "Probenahme-, Frist- und Aufbewahrungsnachweis für Trinkwasseranlagen in Ferienwohnungen",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Kein Vorbild und kein belastbares Software-Gesuch gefunden. Viele Ratgeber von Dienstleistern zeigen Informationsbedarf; Ferienwohnungen sind laut Quelle unklar geregelt. https://www.bayern-im-web.de/legionellen-in-ferienwohnungen-wasserhygiene-nach-leerstand-in-bayern-metatitle/",
+  "de_anker": "TrinkwV: Pflichtprobe alle 3 Jahre bei zentralem Warmwasserspeicher/Durchlauferhitzer über 400 l; Aufbewahrung der Berichte 10 Jahre (§ 51 TrinkwV). Quellen: https://www.immobilienscout24.de/wissen/vermieten/legionellen.html und https://www.likka-immobilien.de/magazin-legionellen-befund",
+  "de_hinweis": "AssetApp (Werbeaussage 'revisionssicher', Mieter-Zugang). Weitere Anbieter nicht geprüft, daher unbekannt, ob 3 oder mehr etablierte Anbieter bestehen."
+ },
+ {
+  "id": "ki-kompetenz-nachweis-fur-kleinbetriebe",
+  "name": "KI-Kompetenz-Nachweis für Kleinbetriebe",
+  "land": "DE",
+  "problem": "Werkzeugliste und Schulungsprotokoll für die im Betrieb genutzte KI, als Nachweis nach Art. 4",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Kein Vorbild gefunden. Viele kostenlose Vorlagen und Schulungsanbieter, aber keine etablierte Software gefunden. Quelle: https://www.e-commerce-owl.de/ratgeber/ki-verordnung-kleine-firmen/",
+  "de_anker": "KI-VO Art. 4 (Pflicht seit 2. Feb. 2025): Maßnahmen zur KI-Kompetenz, Umfang angemessen, Nachweisform nicht vorgeschrieben. Quelle: https://www.kikosys.de/ki-kompetenz-artikel-4",
+  "de_hinweis": "Vorlagen von Schulungsanbietern (diel-ki.de, sectorlens.de, produktiver-mit-ki.de), die teils selbst Schulungen verkaufen. Keine Software gefunden."
+ },
+ {
+  "id": "referendariat-unterrichtsentwurf-mit-verlaufsplan",
+  "name": "Referendariat-Unterrichtsentwurf mit Verlaufsplan",
+  "vorbild": [
+   "MagicSchool (Lesson-Plan-Generator)"
+  ],
+  "land": "USA",
+  "problem": "Unterrichtsentwurf und Verlaufsplan für die Lehrprobe schreiben, Vorgaben des Studienseminars einhalten",
+  "modell": "Einzel-Abo, Preis unbekannt; Preisanker Friedrich+ Ref-Abo ab 3,99 €/Monat (Material)",
+  "beleg": "(schwach) MagicSchool: 4 bis 5 Mio Lehrkräfte-Sign-ups laut Drittquellen, nicht verifiziert (educatorstechnology.com Review, 2026); Friedrich+ Ref-Abo ab 3,99 €/Monat als Zahlungsbereitschaft im Referendariat (friedrich-verlag.de, Verlagsangabe)",
+  "de_anker": "Schriftlicher Unterrichtsentwurf vor der Lehrprobe, Aufbau und Vorgaben je Studienseminar bzw. Bundesland (Laxis-/Betzold-Ratgeber)",
+  "de_hinweis": "Friedrich+ (Ref-Abo mit Unterrichtsmaterial), fobizz (KI-Plattform für Lehrkräfte, laut Review kostenfrei für Lehramtsstudierende); speziellen Lehrproben-Assistenten nicht gefunden"
+ },
+ {
+  "id": "forderplan-entwurf-mit-zielen-und",
+  "name": "Förderplan-Entwurf mit Zielen und Maßnahmen",
+  "vorbild": [
+   "MagicSchool"
+  ],
+  "land": "USA",
+  "problem": "Förderpläne mit Zielen, Maßnahmen und Überprüfung je Schüler schreiben",
+  "modell": "unbekannt (kein Preis gefunden)",
+  "beleg": "(schwach) MagicSchool als Textgenerator für Lehrkräfte im Review 2026 (educatorstechnology.com); Förder-Spezifik und Nutzung nicht belegt",
+  "de_anker": "Förderplan bei sonderpädagogischem Förderbedarf nach Landes-Förderverordnung, Elterninformation als Pflicht (Wissen, nicht geprüft)",
+  "de_hinweis": "unbekannt, Schul-Lösungen nicht geprüft"
+ },
+ {
+  "id": "beobachtungs-und-beurteilungsbogen-praxisanleitung",
+  "name": "Beobachtungs- und Beurteilungsbogen Praxisanleitung",
+  "land": "DE",
+  "problem": "Praxisanleitungsgespräche und Beurteilungen in der Erzieher-Ausbildung dokumentieren",
+  "modell": "unbekannt",
+  "beleg": "(schwach) kein Vorbild und kein Nachfragesignal in der Suche gefunden; Dokumentationspflicht nur aus Seminarcurricula (sts-gym-badvilbel.bildung.hessen.de, Referendariat, nicht gelesen)",
+  "de_anker": "Praxisanleitung und Beurteilung nach Ausbildungsordnung des jeweiligen Landes (Wissen, nicht geprüft)",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ },
+ {
+  "id": "hilfeplan-bericht-fur-freie-sozialpadagogen",
+  "name": "Hilfeplan-Bericht für freie Sozialpädagogen",
+  "land": "DE",
+  "problem": "Berichte zu Hilfeplan-Gesprächen mit Entwicklung und Zielen für das Jugendamt schreiben",
+  "modell": "unbekannt",
+  "beleg": "(schwach) kein Vorbild und kein Nachfragesignal in der Suche gefunden; Berichtspflicht nur aus dem Gesetzestext abgeleitet (gesetze-im-internet.de, nicht abgerufen)",
+  "de_anker": "§ 36 SGB VIII Hilfeplan, Berichtspflicht an den örtlichen Träger der Jugendhilfe",
+  "de_hinweis": "unbekannt (nicht recherchiert)"
+ }
+]
