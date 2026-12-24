@@ -1,0 +1,212 @@
+[
+ {
+  "name": "Verspätungsschal: Pendeln strickt sich selbst",
+  "vorbild": [
+   "Verspätungsschal (Claudia Weber, physisch)",
+   "Pokémon Sleep (Muster: Alltag wird Sammlung)"
+  ],
+  "land": "DE/Japan",
+  "problem": "Jede Pendelfahrt strickt eine Reihe, Farbe nach Verspätung. Widget zeigt den wachsenden Schal; Freunde vergleichen Strecken.",
+  "modell": "(b) Täglich: jede Fahrt neue Reihe, Schal wächst, Monatsmuster. (c) Garnfarben/Muster-Pakete, Jahresschal als Strickanleitung, Poster oder Strickdruck; Abo ca. 3 €/Monat.",
+  "beleg": "Echter Schal 2019 für 7.550 € auf eBay versteigert, Tweet mit 23.000 Likes (Irish Times/CNN)",
+  "url": "https://www.irishtimes.com/news/offbeat/rail-delay-scarf-commuter-project-fetches-7-550-on-ebay-1.3760577",
+  "de_anker": "Deutsche Bahn, Schienenersatzverkehr, S-Bahn-Frust, Pendler",
+  "de_hinweis": "Extended-Suche: keine App oder Widget gefunden, nur Presse zum Strick-Original. Offen: Verspätungsdaten-Zugang oder Ein-Tipp-Eingabe (schwach).",
+  "quelle": "01_allein",
+  "id": "verspatungsschal-pendeln-strickt-sich-selbst"
+ },
+ {
+  "name": "Digitale Kutte: Aufnäher je Konzert",
+  "vorbild": [
+   "Panini-/Sammelmuster",
+   "Pokémon Sleep (Sammlung)"
+  ],
+  "land": "DE",
+  "problem": "Jedes besuchte Konzert, Festival, Auswärtsspiel wird ein gestickter Aufnäher (eigenes Design, Ort, Datum) auf deiner digitalen Jeansweste im Widget.",
+  "modell": "(b) Nächster Termin wartet als grauer Aufnäher, wird vor Ort freigeschaltet; Freunde vergleichen Kutten. (c) Stoffe, Stickstile, Rückenaufnäher; echter gestickter Patch auf Bestellung.",
+  "beleg": "Kein App-Umsatzbeleg; Kutte als gelebte Sammelkultur (schwach)",
+  "url": "https://www.theblackthread.net/guides/patch-editor-review-battle-vest-builders",
+  "de_anker": "Wacken-Kutte, Fankurven-Kutte, Auswärtsfahrten, Dorffestivals",
+  "de_hinweis": "Extended-Suche (EN/DE): keine Kutten-/Konzert-Aufnäher-App gefunden, nur physische Patches und ein Patch-Planungseditor. Keine Bandlogos nachbilden.",
+  "quelle": "01_allein",
+  "id": "digitale-kutte-aufnaher-je-konzert"
+ },
+ {
+  "name": "Schlafwagen: Handy ruht, Nachtzug fährt",
+  "vorbild": [
+   "Pokémon Sleep",
+   "Focus Friend"
+  ],
+  "land": "Japan/USA",
+  "problem": "Liegt das Handy nachts still, fährt dein Nachtzug weiter. Morgens Postkarte vom Aufwachort; Abteil füllt sich mit Souvenirs und Mitreisenden.",
+  "modell": "(b) Täglich neue Postkarte, Route geht nur bei Ruhe weiter, Freunde steigen zu. (c) Waggons, Abteil-Deko, Routenpakete, Jahres-Reisealbum gedruckt; Abo 4 €/Monat.",
+  "beleg": "Pokémon Sleep ca. 150 Mio $ Lebenszeitumsatz (Feb 2025, Schätzung); Focus Friend ca. 800k $ netto, 1,9 Mio Geräte (Appfigures)",
+  "url": "https://appfigures.com/resources/this-week-in-apps/20251003",
+  "de_anker": "Nightjet/European Sleeper, Start am eigenen Hbf, 'Bitte Fahrkarten'",
+  "de_hinweis": "Extended-Suche: kein Nachtzug-Schlafspiel gefunden; Sleep Hero und Pokémon Sleep sind die Schlaf-Spiele. Muster Fokus/Schlaf ist umkämpft.",
+  "quelle": "01_allein",
+  "id": "schlafwagen-handy-ruht-nachtzug-fahrt"
+ },
+ {
+  "name": "Erstes Mal: Saison-Album zum Verpassen",
+  "vorbild": [
+   "Mini Seasons (72 Jahreszeiten, Widgets)",
+   "Madobe"
+  ],
+  "land": "USA/Japan",
+  "problem": "Erste Erdbeere vom Feld, erstes Freibad, erster Glühwein: fotografieren wird Sticker. Jeder Sticker hat ein Zeitfenster und verfällt bis nächstes Jahr.",
+  "modell": "(b) Widget zeigt, was gerade fällig ist und wie lange noch; Wochenrhythmus, Freunde sind schneller. (c) Illustrierte Alben/Regionalpakete, gedrucktes Jahresalbum; Einmalkauf 6 € plus Pakete.",
+  "beleg": "Kein Umsatzbeleg für die Vorbilder; mehrere 72-Jahreszeiten-Widget-Apps im Store (schwach)",
+  "url": "https://apps.apple.com/us/app/mini-seasons/id6759881633",
+  "de_anker": "Spargelzeit, Federweißer, erste Eisdiele offen, Anbaden im Baggersee, Weihnachtsmarkt",
+  "de_hinweis": "Extended-Suche: keine Sammel-App für 'erste Male' der Saison gefunden, auch nichts Deutsches; Mini Seasons hat Widgets ohne Sammelmechanik.",
+  "quelle": "01_allein",
+  "id": "erstes-mal-saison-album-zum"
+ },
+ {
+  "name": "Wetterglas: dein Jahr als Sandbild",
+  "vorbild": [
+   "Sorairo / JoyWeather (Wetter als Kunst)",
+   "Temperaturdecke (DIY-Muster)"
+  ],
+  "land": "Japan/USA",
+  "problem": "Jeden Tag rieselt eine Sandschicht ins Glas: Farbe aus echtem Wetter, Körnung aus deinen Schritten, dazu ein Fundstück mit einem Wort.",
+  "modell": "(b) Täglich eine Schicht (Handy kippen zum Rieseln), Glas voll nach Monat, Regal wächst. (c) Glasformen, Sandpaletten, Druck oder echtes Sandglas zum Jahresende.",
+  "beleg": "Kein Umsatzbeleg; Temperaturbild als Sandkunst nur als Bastelidee belegt (schwach)",
+  "url": "https://www.survivingateacherssalary.com/temperature-weather-graph-chart-printable-art-sand-activity/",
+  "de_anker": "Ostsee-/Nordsee-Sandfarben, Aprilwetter, Hitzerekord-Sommer, Novembergrau",
+  "de_hinweis": "Extended-Suche: keine App mit Wetter-Sandglas gefunden; Wetter-Kunst-Widgets (JoyWeather, Sorairo) und Sandsortier-Spiele existieren.",
+  "quelle": "01_allein",
+  "id": "wetterglas-dein-jahr-als-sandbild"
+ },
+ {
+  "name": "Vorfreude-Pflanze blüht am Konzerttag",
+  "vorbild": [
+   "Focus Friend",
+   "Flower-Countdown (GitHub-Projekt)"
+  ],
+  "land": "USA/Taiwan",
+  "problem": "Jedes Ticket oder jeder Urlaub ist ein Samen; Freunde, die mitkommen, gießen mit. Am Tag selbst blüht sie, danach gepresst ins Herbarium.",
+  "modell": "(b) Wächst täglich auf dem Sperrbildschirm, läuft auf ein Datum zu, Freunde sind dran. (c) Seltene Samen, Töpfe, Erinnerungsfoto ins Herbarium, gedrucktes Jahresblatt.",
+  "beleg": "Focus Friend (Pflege-Figur als Muster) ca. 800k $ netto (Appfigures); für Countdown-Pflanze selbst kein Beleg (schwach)",
+  "url": "https://appfigures.com/resources/this-week-in-apps/20251003",
+  "de_anker": "Festivalsommer, Klassenfahrt, Malle mit der Clique, Ferienbeginn je Bundesland",
+  "de_hinweis": "Extended-Suche: keine veröffentlichte App gefunden; nur ein SwiftUI-Codeprojekt ohne Freundesmodus. Countdown-Widgets ohne Pflanze gibt es viele.",
+  "quelle": "01_allein",
+  "id": "vorfreude-pflanze-bluht-am-konzerttag"
+ },
+ {
+  "name": "WG-Grundgesetz: der Wochenkönig regiert",
+  "vorbild": [
+   "Nomic (Spielprinzip)",
+   "Locket (Widget-Ritual)"
+  ],
+  "land": "USA",
+  "problem": "Wochensieger erlässt ein absurdes Gesetz; euer Gesetzbuch wächst, mit Siegel, Verstößen und Putsch.",
+  "modell": "(b) Jeden Montag neuer Herrscher, Gesetz läuft oder wird gekippt. (c) Gedrucktes Gesetzbuch in Leinen, Wachssiegel-Designs, Krone; Gruppenpass 4 €/Monat. Kosten: Cent.",
+  "beleg": "Locket (10M$+ Jahresrate laut Firma, profitabel seit 2024; Review Rounds) (schwach)",
+  "url": "https://review-rounds.com/locket-business-model-profitable-photo-widget-app/",
+  "de_anker": "Grundgesetz-Paragraphen, Amtsdeutsch, WG-Putzplan, Ruhezeit, Bußgeld in Döner",
+  "de_hinweis": "Suche: nur Nomic als Gesellschaftsspiel/Online-Variante, keine App mit Wochenkönig gefunden. Nachfrage unbelegt.",
+  "quelle": "02_gruppe",
+  "id": "wg-grundgesetz-der-wochenkonig-regiert"
+ },
+ {
+  "name": "Küchenliga: Saison mit Quatsch-Disziplinen",
+  "vorbild": [
+   "Topset",
+   "Team Fitness Challenge"
+  ],
+  "land": "USA",
+  "problem": "8-Wochen-Liga: Handy misst Toast-Fangen, Stillhalten, Socken-Weitwurf; Saisonfinale mit Siegerehrung.",
+  "modell": "(b) Jede Woche neue Disziplin, verfällt Sonntag, Tabelle und Freunde warten. (c) Echte gravierte Trophäe zum Bestellen (Gruppe legt zusammen), Saisonpass 5 €, Disziplin-Pakete.",
+  "beleg": "Muster: Fitness-Ligen mit Saison und Trophäen (Topset, Dez 2026, Entwicklungsstand) (schwach)",
+  "url": "https://github.com/Littletonconnor/topset/pull/442",
+  "de_anker": "Bundesjugendspiele, Ehrenurkunde, Kreisliga-Tabelle, Abstiegsplatz",
+  "de_hinweis": "Suche: keine Quatsch-Liga mit Bestelltrophäe gefunden; Fitness-Ligen existieren (Topset, Team Fitness Challenge).",
+  "quelle": "02_gruppe",
+  "id": "kuchenliga-saison-mit-quatsch-disziplinen"
+ },
+ {
+  "name": "Wanderpokal mit Narben für Fernfreunde",
+  "vorbild": [
+   "CyberTrophy",
+   "Trophar",
+   "Locket"
+  ],
+  "land": "USA",
+  "problem": "Ein 3D-Pokal lebt nur beim Halter; Herausforderung holt ihn; jede Übergabe hinterlässt Delle oder Gravur.",
+  "modell": "(b) Pokal verstaubt, wenn Halter nichts tut; Freunde dürfen ihn dann klauen. (c) Aufkleber, Sockel, 3D-Druck des vernarbten Unikats; Skins 1-3 €.",
+  "beleg": "Locket (10M$+ Jahresrate laut Firma, profitabel seit 2024; Review Rounds) (schwach)",
+  "url": "https://review-rounds.com/locket-business-model-profitable-photo-widget-app/",
+  "de_anker": "Vereins-Wanderpokal, Gravurplakette, Vitrine im Vereinsheim",
+  "de_hinweis": "Suche: Trophar (3D-Pokal per Link), VirtualTrophies; kein Pokal mit Klau-Duell und Widget gefunden.",
+  "quelle": "02_gruppe",
+  "id": "wanderpokal-mit-narben-fur-fernfreunde"
+ },
+ {
+  "name": "Maulwurfwoche: geheime Aufträge im Alltag",
+  "vorbild": [
+   "Gotcha: Secret Mission Game",
+   "Night Quests"
+  ],
+  "land": "USA",
+  "problem": "Jeder hat 7 Tage lang geheimen Auftrag; Sonntag wird geraten, wer was war.",
+  "modell": "(b) Montag neuer Auftrag, Sonntag Enthüllung, Verdachtspunkte über die Saison. (c) Themenpakete (WG, Mannschaft, Klassenfahrt), eigene Aufträge, Geheimakten-Buch; 3 €/Monat.",
+  "beleg": "Muster: mehrere Mission-Apps (Gotcha, Night Quests, Hidden Agenda); keine Umsatzzahl (schwach)",
+  "url": "https://apps.apple.com/ma/app/gotcha-secret-mission-game/id6757924991",
+  "de_anker": "Aktenordner-Humor, Klassenfahrt, Trainingslager, Stempel 'Streng geheim'",
+  "de_hinweis": "Suche: Gotcha, Night Quests, Hidden Agenda, Secret Missions sind meist Party-Abende. Wochenformat auf Deutsch nicht gefunden, aber geringer Abstand.",
+  "quelle": "02_gruppe",
+  "id": "maulwurfwoche-geheime-auftrage-im-alltag"
+ },
+ {
+  "name": "Freundes-Quartett mit Wochenwerten",
+  "vorbild": [
+   "Wildpack",
+   "Mikii",
+   "POPDECK"
+  ],
+  "land": "unklar",
+  "problem": "Jeder ist eine Karte; Wochenduelle ändern Werte wie Ausdauer beim Reden; Saisonende: echtes Kartenspiel.",
+  "modell": "(b) Werte, Rahmen und Seltenheit wechseln wöchentlich nach Duellen. (c) Gedrucktes Quartett pro Saison 15-20 €, Glitzerrahmen. Nur eingewilligte Mitglieder.",
+  "beleg": "Muster: Wildpack druckt Gruppen-Karten; keine Zahlen (schwach)",
+  "url": "https://play.google.com/store/apps/details?id=com.wildpackapp.wildpack",
+  "de_anker": "Auto-Quartett der Kindheit, 'Sticht!', Abizeitung, Mannschaftsabend",
+  "de_hinweis": "Suche: Wildpack (Gruppenkarten mit Voting und Druck) ist nah, außerdem Mikii, POPDECK, Klebealbum.de. Dreh nur Wochenduelle; Risiko hoch.",
+  "quelle": "02_gruppe",
+  "id": "freundes-quartett-mit-wochenwerten"
+ },
+ {
+  "name": "Sagenbuch der Clique",
+  "vorbild": [
+   "Locket (Muster Freundeskreis)",
+   "Freundebuch"
+  ],
+  "land": "DE/USA",
+  "problem": "Sonntags erzählt jemand per Sprachnachricht den Moment der Woche; daraus wächst eine Sage mit Wappen.",
+  "modell": "(b) Erzähler rotiert wöchentlich, Kapitel wird versiegelt, 'Heute vor einem Jahr'. (c) Jahresband als Hardcover 25-35 € je Person. Transkription Cent.",
+  "beleg": "Locket (10M$+ Jahresrate laut Firma, profitabel seit 2024; Review Rounds) (schwach)",
+  "url": "https://review-rounds.com/locket-business-model-profitable-photo-widget-app/",
+  "de_anker": "Gebrüder-Grimm-Ton, Dialekt, Dorfsagen, Vereinschronik",
+  "de_hinweis": "Suche: Freundebuch-App, Flashbooks, Sosache drucken Freundebücher einmalig; keine laufende Gruppen-Chronik gefunden.",
+  "quelle": "02_gruppe",
+  "id": "sagenbuch-der-clique"
+ },
+ {
+  "name": "Sonntagsgala: die Clique verleiht Preise",
+  "vorbild": [
+   "Squad Wrapped",
+   "Sticky Awards"
+  ],
+  "land": "unklar",
+  "problem": "Unter der Woche Momente nominieren; Sonntag läuft live eine Gala mit Trommelwirbel auf allen Handys.",
+  "modell": "(b) Wöchentlich neue Kategorien, Nominierungen verfallen Sonntag. (c) Gala-Bühnen, Jahresgala-Video, gravierte Mini-Preise; Gruppenpass 4 €/Monat.",
+  "beleg": "Muster: Superlative-Voting-Webtools; keine Zahlen (schwach)",
+  "url": "https://squadwrapped.com/friend-group-awards",
+  "de_anker": "Goldene Himbeere der WG, Abiball, Weihnachtsfeier im Verein",
+  "de_hinweis": "Suche: Squad Wrapped, Sticky Awards (Voting/Poster); keine wöchentliche Live-Zeremonie gefunden.",
+  "quelle": "02_gruppe",
+  "id": "sonntagsgala-die-clique-verleiht-preise"
+ }
+]

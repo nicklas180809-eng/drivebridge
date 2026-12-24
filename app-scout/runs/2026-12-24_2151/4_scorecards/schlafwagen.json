@@ -1,0 +1,54 @@
+{
+  "name": "Schlafwagen (Arbeitstitel)",
+  "one_liner": "Leg abends das Handy weg, dein Nachtzug fährt los, und morgens bekommst du eine Postkarte von dort, wo du aufgewacht bist.",
+  "scores": {
+    "problem_severity": {"score": 5, "reasoning": "Handy im Bett ist real und täglich: laut Barmer 2018 (ca. 4.000 Befragte) nutzt es etwa ein Drittel vor dem Einschlafen, 33 % mit Geräten im Schlafzimmer bleiben oft länger wach als geplant (ohne Geräte 15 %). KKH/forsa 2019 nennt nur jeden Achten mit langer Nutzung. Die DE-Daten sind alt. Dass Menschen dafür ein Spiel-Ritual wollen, ist nur indirekt belegt (Focus Friend)."},
+    "demand_de": {"score": 4, "reasoning": "Keine belegte Nachfrage nach einer solchen App in DE. Indirekte Signale: Handy-im-Bett-Daten und Nachtzug-Boom (Nightjet ca. 1,5 Mio. Fahrgäste 2024, Prognose 1,8 Mio. 2026, nicht nur DE). Die Nachtzug-Nutzer sind klein gegenüber den Smartphone-Nutzern, ein Bedrotting-Beleg liegt nur für die USA vor, DE-Zahlen zu Focus Friend oder Pokémon Sleep fehlen."},
+    "competition_gap": {"score": 6, "reasoning": "Die Kombination Nachtzug, Schlafmechanik und tägliche Postkarte wurde nicht gefunden. Aber Nachbarn sind nah: Focus Friend besetzt den Kern 'Handy weg, Figur wächst', Nightjar hat Nachtzug-Geräusche und Postkarten, Touch & Sleep eine Night-Train-Szene, Good Sleeperz eine reisende Figur mit Handy-Sperre. Der deutsche App Store wurde nicht gezielt durchsucht."},
+    "monetization": {"score": 4, "reasoning": "Abos tragen im Genre Umsatz (Focus Friend ca. 100.000 $/Monat geschätzt, Forest Plus, Finch), aber die Zahlen sind widersprüchliche Schätzungen und stark durch Promi oder Jahre Vorlauf geprägt. Focus Friend kostet laut einer Quelle 1,99 $/Monat oder 14,99 $/Jahr; die angesetzten 4 €/Monat liegen deutlich darüber. Zahlerquote und Zahlung für Deko oder Strecken sind unbelegt. Kleine Schlaf-Spiel-Apps erreichen wenig."},
+    "vibe_codability": {"score": 5, "reasoning": "Illustration, Strecken und Postkarten sind einfach. Die Kernmechanik ist riskant: kein API für den Sperrzustand, DeviceActivity-Extension in Swift, berichtete Fehlauslöser unter iOS 26, Family-Controls-Freigabe durch Apple nötig, Android ohne sauberes Signal. Geschätzt 4 bis 8 Wochen nur für iOS (Einschätzung, unbelegt), nicht 2 Wochen."},
+    "organic_growth": {"score": 4, "reasoning": "Die Morgen-Postkarte ist ein teilbarer Moment, Freunde können zusteigen, und FocusFlight zeigt, dass Reise-Fokus-Clips auf TikTok laufen können (Zahlen unverifiziert). Focus Friend wuchs vor allem durch Hank Green. Good Sleeperz (ca. 4.400 Installs) und Sleep Hero (ca. 500) zeigen, dass Schlaf-Spielmechanik ohne Zugpferd klein bleiben kann."},
+    "regulatory_ease": {"score": 6, "reasoning": "Ohne Heilversprechen (HWG/UWG) und mit rein lokaler Verarbeitung beherrschbar. Schlafzeiten können Gesundheitsdaten nach Art. 9 DSGVO sein (Einwilligung, ggf. Folgenabschätzung), besonders wenn Freundesfunktionen Daten übertragen. Dazu Apple-Freigabe, Play-Wake-Lock-Regeln, keine Bahnmarken; der Titel ist ungeprüft."},
+    "timing": {"score": 6, "reasoning": "Nachtzug-Comeback mit neuen Verbindungen 2026 gibt einen Presse-Haken, Focus Friend (Google Play App of the Year 2025) zeigt Offenheit für Handy-weg-Spiele. Dagegen: der Hype war im August 2025, Daten für 2026 fehlen, der Mechanismus ist besetzt und Rollmaterial begrenzt das Nachtzug-Angebot."}
+  },
+  "german_competitors": [
+    "Keine deutsche App mit dieser Kombination gefunden (App Store DE nicht gezielt durchsucht, daher keine Entwarnung)",
+    "Focus Friend (US, international) – stärkster Nachbar, gleicher Kernmechanismus",
+    "Good Sleeperz – Schaf reist nachts, Schlaf-Tracker, laut Schätzung sehr klein",
+    "Nightjar – Nachtzug-Geräusche und Postkarten, ohne Reisefortschritt",
+    "Forest – Handy-weg-Spiel mit großem Bestand, anderes Motiv",
+    "Pokémon Sleep – Schlafspiel mit Lizenz, sehr stark, anderes Motiv"
+  ],
+  "pricing_hypothesis": "Gratis mit Plus-Abo ca. 2,50 €/Monat oder 17 bis 20 €/Jahr plus Strecken-Pakete; 4 €/Monat vorher testen, da über Focus Friend",
+  "revenue_potential": "Grobe Annahme, nicht belegt: ohne Viral-Moment 5.000 bis 30.000 Downloads in 12 Monaten, davon 2 bis 4 % Zahler zu ca. 18 € netto pro Jahr, also rund 2.000 bis 20.000 € Jahresumsatz. Deutlich mehr nur bei einem Clip- oder Presse-Durchbruch.",
+  "mvp_scope": [
+    "Abends Zug starten, Ruhezeit erkennen (zuerst iOS), Unterbrechung hält den Zug an",
+    "Morgens Postkarte vom Aufwachort, als Bild oder kurzes Video teilbar",
+    "3 bis 5 echte Strecken als Illustrationen, Start am wählbaren Bahnhof",
+    "Abteil mit Souvenirs und wenigen wiederkehrenden Mitreisenden",
+    "Sammelalbum der Postkarten",
+    "Plus-Abo oder Strecken-Paket als Zahltest"
+  ],
+  "tech_stack": "Expo mit Development Build, Swift-Extensions für FamilyControls/DeviceActivity, lokale Speicherung, RevenueCat, kein Backend im MVP (Freunde später)",
+  "growth_channels": [
+    "Teilbare Morgen-Postkarte als Bild oder Video",
+    "Kurze Demo-Clips auf TikTok/Reels mit Challenge-Format",
+    "Presse zur Nachtzug-Renaissance",
+    "Eisenbahn- und Cozy-Game-Communities (nicht recherchiert)",
+    "Englische Version nach dem DE-Start"
+  ],
+  "kill_risks": [
+    "Ruhe-Erkennung unter iOS unzuverlässig oder Family-Controls-Freigabe abgelehnt",
+    "Nutzer sehen darin eine Kopie von Focus Friend und bleiben dort",
+    "Neuheit der Postkarte nutzt sich nach wenigen Nächten ab, Retention unbelegt",
+    "Ohne Promi oder Viral-Clip keine Reichweite"
+  ],
+  "open_questions": [
+    "Funktioniert die Nachterkennung auf echten Geräten über Wochen ohne Fehlauslöser?",
+    "Öffnen Testnutzer die Postkarte auch nach 14 Tagen noch und teilen sie sie?",
+    "Gibt es im deutschen App Store bereits eine ähnliche App?",
+    "Welcher Preis wird akzeptiert?",
+    "Ist der Name Schlafwagen frei (DPMA/EUIPO)?"
+  ],
+  "confidence": "niedrig"
+}

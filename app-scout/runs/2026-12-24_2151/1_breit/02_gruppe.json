@@ -1,0 +1,102 @@
+[
+ {
+  "name": "WG-Grundgesetz: der Wochenkönig regiert",
+  "vorbild": [
+   "Nomic (Spielprinzip)",
+   "Locket (Widget-Ritual)"
+  ],
+  "land": "USA",
+  "problem": "Wochensieger erlässt ein absurdes Gesetz; euer Gesetzbuch wächst, mit Siegel, Verstößen und Putsch.",
+  "modell": "(b) Jeden Montag neuer Herrscher, Gesetz läuft oder wird gekippt. (c) Gedrucktes Gesetzbuch in Leinen, Wachssiegel-Designs, Krone; Gruppenpass 4 €/Monat. Kosten: Cent.",
+  "beleg": "Locket (10M$+ Jahresrate laut Firma, profitabel seit 2024; Review Rounds) (schwach)",
+  "url": "https://review-rounds.com/locket-business-model-profitable-photo-widget-app/",
+  "de_anker": "Grundgesetz-Paragraphen, Amtsdeutsch, WG-Putzplan, Ruhezeit, Bußgeld in Döner",
+  "de_hinweis": "Suche: nur Nomic als Gesellschaftsspiel/Online-Variante, keine App mit Wochenkönig gefunden. Nachfrage unbelegt."
+ },
+ {
+  "name": "Küchenliga: Saison mit Quatsch-Disziplinen",
+  "vorbild": [
+   "Topset",
+   "Team Fitness Challenge"
+  ],
+  "land": "USA",
+  "problem": "8-Wochen-Liga: Handy misst Toast-Fangen, Stillhalten, Socken-Weitwurf; Saisonfinale mit Siegerehrung.",
+  "modell": "(b) Jede Woche neue Disziplin, verfällt Sonntag, Tabelle und Freunde warten. (c) Echte gravierte Trophäe zum Bestellen (Gruppe legt zusammen), Saisonpass 5 €, Disziplin-Pakete.",
+  "beleg": "Muster: Fitness-Ligen mit Saison und Trophäen (Topset, Dez 2026, Entwicklungsstand) (schwach)",
+  "url": "https://github.com/Littletonconnor/topset/pull/442",
+  "de_anker": "Bundesjugendspiele, Ehrenurkunde, Kreisliga-Tabelle, Abstiegsplatz",
+  "de_hinweis": "Suche: keine Quatsch-Liga mit Bestelltrophäe gefunden; Fitness-Ligen existieren (Topset, Team Fitness Challenge)."
+ },
+ {
+  "name": "Wanderpokal mit Narben für Fernfreunde",
+  "vorbild": [
+   "CyberTrophy",
+   "Trophar",
+   "Locket"
+  ],
+  "land": "USA",
+  "problem": "Ein 3D-Pokal lebt nur beim Halter; Herausforderung holt ihn; jede Übergabe hinterlässt Delle oder Gravur.",
+  "modell": "(b) Pokal verstaubt, wenn Halter nichts tut; Freunde dürfen ihn dann klauen. (c) Aufkleber, Sockel, 3D-Druck des vernarbten Unikats; Skins 1-3 €.",
+  "beleg": "Locket (10M$+ Jahresrate laut Firma, profitabel seit 2024; Review Rounds) (schwach)",
+  "url": "https://review-rounds.com/locket-business-model-profitable-photo-widget-app/",
+  "de_anker": "Vereins-Wanderpokal, Gravurplakette, Vitrine im Vereinsheim",
+  "de_hinweis": "Suche: Trophar (3D-Pokal per Link), VirtualTrophies; kein Pokal mit Klau-Duell und Widget gefunden."
+ },
+ {
+  "name": "Maulwurfwoche: geheime Aufträge im Alltag",
+  "vorbild": [
+   "Gotcha: Secret Mission Game",
+   "Night Quests"
+  ],
+  "land": "USA",
+  "problem": "Jeder hat 7 Tage lang geheimen Auftrag; Sonntag wird geraten, wer was war.",
+  "modell": "(b) Montag neuer Auftrag, Sonntag Enthüllung, Verdachtspunkte über die Saison. (c) Themenpakete (WG, Mannschaft, Klassenfahrt), eigene Aufträge, Geheimakten-Buch; 3 €/Monat.",
+  "beleg": "Muster: mehrere Mission-Apps (Gotcha, Night Quests, Hidden Agenda); keine Umsatzzahl (schwach)",
+  "url": "https://apps.apple.com/ma/app/gotcha-secret-mission-game/id6757924991",
+  "de_anker": "Aktenordner-Humor, Klassenfahrt, Trainingslager, Stempel 'Streng geheim'",
+  "de_hinweis": "Suche: Gotcha, Night Quests, Hidden Agenda, Secret Missions sind meist Party-Abende. Wochenformat auf Deutsch nicht gefunden, aber geringer Abstand."
+ },
+ {
+  "name": "Freundes-Quartett mit Wochenwerten",
+  "vorbild": [
+   "Wildpack",
+   "Mikii",
+   "POPDECK"
+  ],
+  "land": "unklar",
+  "problem": "Jeder ist eine Karte; Wochenduelle ändern Werte wie Ausdauer beim Reden; Saisonende: echtes Kartenspiel.",
+  "modell": "(b) Werte, Rahmen und Seltenheit wechseln wöchentlich nach Duellen. (c) Gedrucktes Quartett pro Saison 15-20 €, Glitzerrahmen. Nur eingewilligte Mitglieder.",
+  "beleg": "Muster: Wildpack druckt Gruppen-Karten; keine Zahlen (schwach)",
+  "url": "https://play.google.com/store/apps/details?id=com.wildpackapp.wildpack",
+  "de_anker": "Auto-Quartett der Kindheit, 'Sticht!', Abizeitung, Mannschaftsabend",
+  "de_hinweis": "Suche: Wildpack (Gruppenkarten mit Voting und Druck) ist nah, außerdem Mikii, POPDECK, Klebealbum.de. Dreh nur Wochenduelle; Risiko hoch."
+ },
+ {
+  "name": "Sagenbuch der Clique",
+  "vorbild": [
+   "Locket (Muster Freundeskreis)",
+   "Freundebuch"
+  ],
+  "land": "DE/USA",
+  "problem": "Sonntags erzählt jemand per Sprachnachricht den Moment der Woche; daraus wächst eine Sage mit Wappen.",
+  "modell": "(b) Erzähler rotiert wöchentlich, Kapitel wird versiegelt, 'Heute vor einem Jahr'. (c) Jahresband als Hardcover 25-35 € je Person. Transkription Cent.",
+  "beleg": "Locket (10M$+ Jahresrate laut Firma, profitabel seit 2024; Review Rounds) (schwach)",
+  "url": "https://review-rounds.com/locket-business-model-profitable-photo-widget-app/",
+  "de_anker": "Gebrüder-Grimm-Ton, Dialekt, Dorfsagen, Vereinschronik",
+  "de_hinweis": "Suche: Freundebuch-App, Flashbooks, Sosache drucken Freundebücher einmalig; keine laufende Gruppen-Chronik gefunden."
+ },
+ {
+  "name": "Sonntagsgala: die Clique verleiht Preise",
+  "vorbild": [
+   "Squad Wrapped",
+   "Sticky Awards"
+  ],
+  "land": "unklar",
+  "problem": "Unter der Woche Momente nominieren; Sonntag läuft live eine Gala mit Trommelwirbel auf allen Handys.",
+  "modell": "(b) Wöchentlich neue Kategorien, Nominierungen verfallen Sonntag. (c) Gala-Bühnen, Jahresgala-Video, gravierte Mini-Preise; Gruppenpass 4 €/Monat.",
+  "beleg": "Muster: Superlative-Voting-Webtools; keine Zahlen (schwach)",
+  "url": "https://squadwrapped.com/friend-group-awards",
+  "de_anker": "Goldene Himbeere der WG, Abiball, Weihnachtsfeier im Verein",
+  "de_hinweis": "Suche: Squad Wrapped, Sticky Awards (Voting/Poster); keine wöchentliche Live-Zeremonie gefunden."
+ }
+]
