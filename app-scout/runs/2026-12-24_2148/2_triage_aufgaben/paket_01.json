@@ -1,0 +1,265 @@
+[
+ {
+  "id": "topfschlagen-post",
+  "name": "Topfschlagen-Post",
+  "vorbild": [
+   "Warmer (Heiß-Kalt-Spiel)",
+   "Kinderspiel Topfschlagen"
+  ],
+  "land": "DE/USA",
+  "problem": "Versteckte Sprachnachricht per AR-Kompass im Zimmer suchen; Freunde rufen mit eigener Stimme 'wärmer, kälter'.",
+  "modell": "Gratis 1 Versteck; Party-Paket 2,99 € einmalig",
+  "beleg": "Warmer im App Store gelistet, Nutzerzahl unbekannt (schwach)",
+  "de_anker": "Topfschlagen, Geburtstag, WG, Ostern, 'Heiß, heißer, verbrannt!'",
+  "de_hinweis": "Genau so nicht gefunden (1 Suche). Warmer versteckt ein zweites Handy, ohne Stimmen. Technik-Risiko: Ortung im Raum ungenau, AR nötig (kaum per Link)."
+ },
+ {
+  "id": "regenpost",
+  "name": "Regenpost",
+  "vorbild": [
+   "Zeitkapsel-Apps (Capsule, TimeCapsules)"
+  ],
+  "land": "DE/USA",
+  "problem": "Sprachnachricht öffnet erst, wenn es beim Empfänger regnet, schneit oder 30 Grad hat.",
+  "modell": "3 Briefe gratis; Abo 3 €/Monat für weitere Wetter-Schlösser",
+  "beleg": "WhatsApp meldete 2022 rund 7 Mrd. Sprachnachrichten pro Tag (aus Wissen, nicht nachgeprüft)",
+  "de_anker": "Schietwetter, 'Für den nächsten Regentag', Hitzefrei, erster Schnee, Hamburg gegen Freiburg",
+  "de_hinweis": "Wettergesperrte Nachricht nicht gefunden (1 Suche); Capsule/TimeCapsules sperren nach Datum/Ort. Link möglich, Empfänger muss Standort erlauben."
+ },
+ {
+  "id": "eierlauf-nachricht",
+  "name": "Eierlauf-Nachricht",
+  "vorbild": [
+   "Egg and Spoon Race (Browser)",
+   "Kinderspiel Eierlauf"
+  ],
+  "land": "DE",
+  "problem": "Sprachnachricht läuft nur bei waagerecht gehaltenem Handy; wackelst du, verschüttet sie. Antwort fordert zurück.",
+  "modell": "Gratis; Skins/Schwierigkeiten im Paket 1,99 €",
+  "beleg": "Neigesensor-Eierlauf existiert als Browser- und Play-Spiel, ohne Nutzerzahlen (schwach)",
+  "de_anker": "Eierlauf vom Kindergeburtstag, 'Nicht verschütten!', Wiesn-Maßkrug-Tragen als Modus",
+  "de_hinweis": "Kombination mit Sprachnachricht nicht gefunden (1 Suche). Geht als Web-Link mit Bewegungssensor."
+ },
+ {
+  "id": "scherbenfoto",
+  "name": "Scherbenfoto",
+  "vorbild": [
+   "Duo Wallpapers"
+  ],
+  "land": "DE/USA",
+  "problem": "Ein Foto zerspringt auf 2–5 Handys; erst nebeneinander auf dem Tisch wird Bild samt Geheimnis sichtbar.",
+  "modell": "Gratis bis 3 Scherben; Paket 2,99 € für Video-Scherben",
+  "beleg": "Duo Wallpapers teilt Bilder über zwei Geräte, Downloadzahl nicht erhoben (schwach)",
+  "de_anker": "Klassenfahrt, WG-Küchentisch, Abi-Geheimnis, Wiedersehen am Bahnhof",
+  "de_hinweis": "Freundesgruppen-Puzzle nicht gefunden (1 Suche); Duo Wallpapers ist nur Hintergrundbild. Link-fähig, Kanten ausrichten ist die Hürde."
+ },
+ {
+  "id": "stimmen-memory",
+  "name": "Stimmen-Memory",
+  "vorbild": [
+   "MemeVoice / Mimic Party",
+   "Memory"
+  ],
+  "land": "DE/USA",
+  "problem": "Freunde machen Geräusche nach; daraus entsteht ein Hör-Memory: Original und Nachahmung paaren.",
+  "modell": "Gratis mit 6 Paaren; Geräusch-Pakete 1,99 €",
+  "beleg": "Nachahm-Partyspiele MemeVoice, Mimic Party, Voice Mimic mehrfach am Markt, ohne Zahlen (schwach)",
+  "de_anker": "Memory, 'Mach mal die Bahnansage nach', Kuh auf der Alm, Dialektwörter, Lehrer-Sprüche ohne Namen",
+  "de_hinweis": "Memory aus eigenen Freundes-Aufnahmen nicht gefunden (1 Suche). Nachahm-Spiele gibt es viele, Abgrenzung ist das Kartenpaar. Link-fähig."
+ },
+ {
+  "id": "wetter-duett",
+  "name": "Wetter-Duett",
+  "vorbild": [
+   "Until (zwei Städte, Live-Wetter)"
+  ],
+  "land": "USA",
+  "problem": "Wetter zweier Städte spielt je eine Stimme; zusammen entsteht täglich ein neuer Loop zum Teilen.",
+  "modell": "Abo 3 €/Monat (Instrumente, Archiv)",
+  "beleg": "Until zeigt Städte-Wetter für Fernpaare, Downloadzahl nicht erhoben (schwach)",
+  "de_anker": "Erasmus, Ausbildung in anderer Stadt, 'Und, wie ist das Wetter bei dir?'",
+  "de_hinweis": "Wetter-generiertes Duett nicht gefunden (1 Suche). Until hat Wetter ohne Musik. Wiederholbarkeit täglich, Aha-Moment im Video eher leise."
+ },
+ {
+  "id": "wo-bin-ich-ohr",
+  "name": "Wo-bin-ich-Ohr",
+  "vorbild": [
+   "SoundGuessr",
+   "Place the Sound"
+  ],
+  "land": "DE/USA",
+  "problem": "5 Sekunden Umgebungston schicken; Freunde raten den eigenen Ort: Döner, Freibad, Gleis 7, Vorlesung.",
+  "modell": "Gratis täglich 1; Abo 3 €/Monat für Gruppenarchiv",
+  "beleg": "SoundGuessr und Place the Sound mit Tages-/Live-Modus online, ohne Zahlen (schwach)",
+  "de_anker": "Späti-Klingel, Bahnansage, Kirchenglocken, Kreisliga-Platz",
+  "de_hinweis": "Eigene Freundes-Aufnahmen als Ratespiel nicht gefunden (1 Suche); SoundGuessr/Place the Sound nutzen weltweite Klänge. Einwilligung bei Gesprächen beachten."
+ },
+ {
+  "id": "posen-staffel",
+  "name": "Posen-Staffel",
+  "vorbild": [
+   "PoseGhost (Posen-Overlay)",
+   "Stop-Motion"
+  ],
+  "land": "DE/USA",
+  "problem": "Jeder setzt die Pose des Vorgängers mit Geisterbild fort; aus 5 Freunden wird ein Daumenkino.",
+  "modell": "Gratis mit Wasserzeichen; lange Ketten 2,99 € einmalig",
+  "beleg": "PoseGhost im Play Store, Update Okt. 2026, keine Downloadzahl (schwach)",
+  "de_anker": "Geburtstagsgruß quer durch Deutschland, Wandertag, Festival-Camp, Vereinsheim",
+  "de_hinweis": "Freundes-Staffel nicht gefunden (1 Suche, Ergebnisse dünn, daher unsicher); PoseGhost ist Einzelperson. Video teilbar, per Link baubar."
+ },
+ {
+  "id": "handy-stopptanz",
+  "name": "Handy-Stopptanz",
+  "vorbild": [
+   "Musical Chairs: Party Games",
+   "Stopptanz"
+  ],
+  "land": "DE/USA",
+  "problem": "Alle Handys liegen verteilt als Boxen; stoppt die Musik, gewinnt, wer zuerst das richtige Handy schnappt.",
+  "modell": "Gratis; Party-Modi 2,99 € einmalig",
+  "beleg": "Musical-Chairs-App im App Store gelistet, ohne Zahlen (schwach)",
+  "de_anker": "Stopptanz und Reise nach Jerusalem, WG-Party, Silvester, Schlager/Ballermann-Stil",
+  "de_hinweis": "Mehrhandy-Variante nicht gefunden (1 Suche); Apps mit einem Gerät als Spielleiter gibt es. Sturz-/Latenzrisiko."
+ },
+ {
+  "id": "mass-lauf-krug-heil-heimtragen",
+  "name": "Maß-Lauf: Krug heil heimtragen",
+  "vorbild": [
+   "Egg and Spoon Race (Web)",
+   "Alarmy"
+  ],
+  "land": "USA/International",
+  "problem": "Handy ist randvoller Krug; echten Weg gehen ohne Schwappen, Freund läuft per Link gegen deinen Geist.",
+  "modell": "Gratis per Link; Krüge und Strecken-Pakete 2,99 €",
+  "beleg": "Sensor-Mission als Muster: Alarmy >50 Mio. Downloads Google Play (Dexerto 09/2026, aus früherem Lauf); Eierlauf selbst ohne Zahl (schwach)",
+  "de_anker": "Wiesn-Maß, Glühwein vom Weihnachtsmarkt, Kirmes, Vereinsfest, 'Schankbetrug'",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Gefunden: Egg and Spoon Race (Web, Neigen, Score teilen; App-Store-Versionen). Keine Variante mit echtem Gehweg und Geist-Duell gefunden."
+ },
+ {
+  "id": "dinge-wg-sachen-streiten-im",
+  "name": "Dinge-WG: Sachen streiten im Dialekt",
+  "vorbild": [
+   "Pet Chat: Cat & Dog Translator",
+   "Pareidol"
+  ],
+  "land": "USA",
+  "problem": "Fotografiere zwei Dinge mit Gesicht; sie bekommen Stimmen und streiten über dich als Kurzclip.",
+  "modell": "Gratis 3 Clips/Tag; Stimmen-Pakete oder Abo 3,99 €/Monat",
+  "beleg": "Sprechende Motive: Pet Chat ca. 15k Installs und ca. 85k $/Monat (AppGoblin-Schätzung, früherer Lauf, schwach)",
+  "de_anker": "Mülltonne gegen Pfandflasche, Berliner Schnauze, sächsische Steckdose, Späti-Kühlschrank",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Pareidol (Google Play, Paket 'de.daiw') findet Gesichter in Dingen mit Augenbrauen und Sprechblasen, laut Listing ohne Ton/Video. Vor Bau Deutsch prüfen."
+ },
+ {
+  "id": "gerauschbrut-monster-aus-echten-klangen",
+  "name": "Geräuschbrut: Monster aus echten Klängen",
+  "vorbild": [
+   "Merlin Bird ID",
+   "Cassette Beasts"
+  ],
+  "land": "USA",
+  "problem": "Nimm ein echtes Geräusch auf; daraus schlüpft ein Wesen, das so klingt. Freunde raten die Quelle.",
+  "modell": "Gratis; Ei-Plätze und Sammelalbum als Einmalkauf 4,99 €",
+  "beleg": "Klänge sammeln: Merlin 12 Mio. Downloads 2026, 42 Mio. gesamt (Fast Company/Presse, früherer Lauf)",
+  "de_anker": "S-Bahn-Türpiepen, Pfandautomat, Kirchenglocken, Schulgong, Wertstoffhof",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Kein Ausschlüpfen aus Aufnahmen gefunden; nah: Sound Zoo (Tierrufe aufnehmen), Cassette Beasts (Spiel, kein echtes Mikrofon)."
+ },
+ {
+  "id": "wetterbrut-wesen-nur-bei-wetter",
+  "name": "Wetterbrut: Wesen nur bei Wetter",
+  "vorbild": [
+   "Pokémon GO",
+   "Travel Frog"
+  ],
+  "land": "Japan/USA",
+  "problem": "Wesen erscheinen nur bei echtem Nebel, Hagel, erstem Schnee am Ort; Freunde sehen deine Funde im Widget.",
+  "modell": "Gratis; Widget-Skins und Album-Plus 2,99 €/Monat",
+  "beleg": "Echte-Welt-Sammeln: Pokémon GO über 9 Mrd. $ Umsatz in 10 Jahren (PocketGamer.biz, früherer Lauf)",
+  "de_anker": "Nieselregen Hamburg, Föhn München, Bodenfrost, Hitzefrei, Aprilwetter",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Keine sammelbaren Wetterwesen gefunden; nur Wetter-Widgets mit Figuren (Clock Weather Widget Monsters, Minions Weather)."
+ },
+ {
+  "id": "schattenfang-dein-schatten-wird-viech",
+  "name": "Schattenfang: dein Schatten wird Viech",
+  "vorbild": [
+   "Snapplings",
+   "Pokémon GO"
+  ],
+  "land": "International",
+  "problem": "Schatten fotografieren; KI setzt Augen und Zähne hinein. Lange Abendschatten geben seltene Riesen.",
+  "modell": "Gratis; Stil-Pakete 1,99 €, Poster der Sammlung",
+  "beleg": "Foto-zu-Kreatur: Snapplings gratis im Netz, keine Zahlen (schwach)",
+  "de_anker": "Laternenumzug, Kirchturm-Schatten, Pausenhof, Winter mit tiefer Sonne",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Kein Schatten-Sammeln gefunden. Snapplings und PixelDex machen Kreaturen aus Gegenständen, Unterschied ist schmal."
+ },
+ {
+  "id": "fensterstadt-aus-euren-ausblicken",
+  "name": "Fensterstadt aus euren Ausblicken",
+  "vorbild": [
+   "Locket Widget",
+   "WindowSwap"
+  ],
+  "land": "USA",
+  "problem": "2-5 Freunde fotografieren ihr Fenster; Häuser wachsen zu einer Miniwelt mit echtem Licht und Wetter.",
+  "modell": "Gratis bis 5 Freunde; Plus 3,99 €/Monat (Jahresfilm, Widget-Stile)",
+  "beleg": "Freunde-Widget: Locket 80M+ Downloads (Teardown, Schätzung uneinheitlich, früherer Lauf)",
+  "de_anker": "Plattenbau, Fachwerk, Kirchturm, Windrad, Erstsemester in verschiedenen Städten",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Keine App gefunden, die Fensterfotos zu einer gemeinsamen Stadt fügt; WindowSwap zeigt nur fremde Ausblicke."
+ },
+ {
+  "id": "gassi-viech-weg-wird-kreatur",
+  "name": "Gassi-Viech: Weg wird Kreatur",
+  "vorbild": [
+   "Strava",
+   "Shape Walk"
+  ],
+  "land": "USA",
+  "problem": "Umriss deines echten Wegs wird zum Wesen mit Namen; Umwege verändern Körper, Freunde vergleichen.",
+  "modell": "Gratis; Plus 2,99 €/Monat für Zoo und Animationen",
+  "beleg": "Wege-Teilen: Strava über 51 Mio. Installs laut AppMagic 2026 (unverifiziert, früherer Lauf)",
+  "de_anker": "Schulweg, Weg zum Späti, Heimweg nach der Kirmes, Vatertagstour",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Shape Walk (vorgegebene Formen als Stempel), Steps & Beasts (Monster per Schritte); Route-zu-Wesen nicht gefunden."
+ },
+ {
+  "id": "windpost-papierflieger-mit-echtem-wind",
+  "name": "Windpost: Papierflieger mit echtem Wind",
+  "vorbild": [
+   "AirMail (GitHub)",
+   "HELLO Paper Plane"
+  ],
+  "land": "International",
+  "problem": "Foto falten, Richtung Freund werfen; echter Wind trägt ihn stundenlang, Freunde wetten auf Landeort.",
+  "modell": "Gratis per Link; Papier-Designs und Mehrfachwurf 1,99-3,99 €",
+  "beleg": "Keine Nutzerzahlen; nur App-Listings und GitHub-Projekt (schwach)",
+  "de_anker": "Zettel unter der Schulbank, Fernbeziehung Hamburg-München, Nordseewind",
+  "de_hinweis": "Vorsicht, Kern existiert: AirMail (Open-Source-Tagesspiel, Briefe mit echtem Wind), HELLO Paper Plane (Brieffreunde auf Karte). Nur Wett-/Foto-Dreh ist neu."
+ },
+ {
+  "id": "ohrenzeuge-wo-war-dieses-gerausch",
+  "name": "Ohrenzeuge: Wo war dieses Geräusch?",
+  "vorbild": [
+   "GeoGuessr",
+   "Where's That Sound?"
+  ],
+  "land": "International",
+  "problem": "10 Sekunden eigener Klang als Link; Freund setzt Pin, Auflösung zeigt Foto und Entfernung.",
+  "modell": "Gratis; Gruppenliga und Klangtagebuch 2,99 €/Monat",
+  "beleg": "Ortraten als Muster: GeoGuessr bekannt, hier keine Zahl geprüft (schwach)",
+  "de_anker": "Bahnhofsansagen, Kuhglocken, Stadionchor, Dialekt am Kiosk",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Where's That Sound? (fremde Aufnahmen, Party-Modus 2-8), Place the Sound; eigene Aufnahme an Freund per Link nicht gefunden."
+ },
+ {
+  "id": "eigene-sternbilder-uber-deiner-stadt",
+  "name": "Eigene Sternbilder über deiner Stadt",
+  "vorbild": [
+   "Asterist",
+   "Night Sky"
+  ],
+  "land": "International",
+  "problem": "Verbinde echte Sterne zu deinem Quatsch-Sternbild; Freunde finden es nachts am Himmel per Link.",
+  "modell": "Gratis; Sternkarten-Poster und Geschenk-Urkunde 4,99 € (kein Sternkauf)",
+  "beleg": "Keine Zahlen zum Muster geprüft (schwach)",
+  "de_anker": "Sternschnuppen-Nächte am Baggersee, Silvester, Abi-Jahrgangssternbild, Döner-Sternbild",
+  "de_hinweis": "Gibt es weitgehend: Asterist (iOS-AR, eigene Sternbilder teilen), Constellate (Web). Traktion unbekannt; Dreh nur Link und Humor."
+ }
+]

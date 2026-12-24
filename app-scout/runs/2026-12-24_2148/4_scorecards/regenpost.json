@@ -1,0 +1,27 @@
+{
+  "name": "Regenpost",
+  "one_liner": "Verschicke eine Sprachnachricht oder einen Brief, der sich erst öffnet, wenn es beim Empfänger regnet, schneit, gewittert oder 30 Grad hat.",
+  "scores": {
+    "problem_severity": {"score": 3, "reasoning": "Der Wunsch nach persönlichen 'Open When'-Briefen ist sichtbar, kommt aber anlassbezogen und selten. Für den Wetter-Schlüssel selbst gibt es keinen belegten Wunsch."},
+    "demand_de": {"score": 3, "reasoning": "#openwhenletters laut Suchzusammenfassung 30,6 Mio. Views (nicht geprüft, nicht DE) und Etsy-Preise belegen die Briefidee, nicht die Wetter-Variante und nicht den deutschen Markt."},
+    "competition_gap": {"score": 7, "reasoning": "Keine wettergesperrte Nachricht gefunden. Mehrere Open-When- und Zeitkapsel-Apps liegen aber sehr nah und könnten Wetter als Funktion ergänzen."},
+    "monetization": {"score": 3, "reasoning": "Etsy 17 bis 35 $ für personalisierte digitale Briefe ist ein Preisanker für ein Geschenkpaket. Umsätze von Open-When-Apps sind unbekannt, kostenlose Alternativen existieren, ein Abo passt schlecht zu seltener Nutzung."},
+    "vibe_codability": {"score": 9, "reasoning": "Upload, Link, Cron-Wetterabfrage und Benachrichtigung sind in 2 Wochen baubar. Wetter-API bis ca. 41 Empfänger bei stündlicher Prüfung gratis, je Stadt gebündelt günstiger. Offen: Zustellung der Benachrichtigung."},
+    "organic_growth": {"score": 4, "reasoning": "Jeder Brief erreicht einen Empfänger, doch die Öffnung kann Wochen oder Monate dauern und der Inhalt ist privat, also selten öffentlich geteilt. SEO-Potenzial über 'Open When'-Suchen ist nicht belegt."},
+    "regulatory_ease": {"score": 7, "reasoning": "Keine Lizenz. Private Sprachnachrichten, Kontaktdaten und Standort verlangen DSGVO-Sorgfalt; eine reine Stadteingabe verringert das Risiko."},
+    "timing": {"score": 4, "reasoning": "Der Briefe-Trend ist vorhanden, ein spezieller Grund für jetzt fehlt. Saisonale Anlässe (Winter, Schnee) helfen nur kurzfristig."}
+  },
+  "german_competitors": [
+    "Keine deutsche wettergesperrte Brief-App gefunden",
+    "Open When: Letters for Later, Letterbox, openwhenletters.app – Briefe ohne Wettertrigger",
+    "Capsoule und andere Zeitkapsel-Apps – Öffnung nach Datum oder Ort"
+  ],
+  "pricing_hypothesis": "3 Briefe gratis, dann Geschenkpaket einmalig ca. 6,99 €; kein Monatsabo.",
+  "revenue_potential": "Reine Annahmerechnung ohne Belege: 5.000 Absender im Jahr x 3 % Käufer x 6,99 € = ca. 1.000 € Umsatz.",
+  "mvp_scope": ["Brief oder Sprachnachricht aufnehmen", "Wetterbedingung wählen", "Link an Empfänger, Stadt eingeben", "Serverseitige Wetterprüfung und Benachrichtigung", "Fallback-Datum, falls das Wetter nie eintritt", "Löschfunktion"],
+  "tech_stack": "PWA, Supabase o. ä. mit Cron, Wetter-API (OpenWeatherMap), E-Mail und Web-Push",
+  "growth_channels": ["Empfänger-Link mit 'selbst einen verschicken'", "Kurzvideos zu Open-When-Anlässen (Fernbeziehung, Geburtstag)", "Deutsche SEO-Seiten zu 'Open When Briefe'", "Saisonale Aktionen beim ersten Schnee"],
+  "kill_risks": ["Wird als Funktion statt App wahrgenommen", "Seltene Nutzung, kaum Wiederkehr", "Empfänger gibt keine Stadt an oder die Benachrichtigung geht verloren", "Wetter tritt lange nicht ein", "Leicht kopierbar"],
+  "open_questions": ["Reizt der Wetter-Schlüssel Deutsche mehr als ein Datum?", "Geben Empfänger ihre Stadt an und kommen sie zurück?", "Würde jemand für ein Geschenkpaket zahlen?"],
+  "confidence": "niedrig"
+}

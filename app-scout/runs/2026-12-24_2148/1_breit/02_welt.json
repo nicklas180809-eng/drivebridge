@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Maß-Lauf: Krug heil heimtragen",
+  "vorbild": [
+   "Egg and Spoon Race (Web)",
+   "Alarmy"
+  ],
+  "land": "USA/International",
+  "problem": "Handy ist randvoller Krug; echten Weg gehen ohne Schwappen, Freund läuft per Link gegen deinen Geist.",
+  "modell": "Gratis per Link; Krüge und Strecken-Pakete 2,99 €",
+  "beleg": "Sensor-Mission als Muster: Alarmy >50 Mio. Downloads Google Play (Dexerto 09/2026, aus früherem Lauf); Eierlauf selbst ohne Zahl (schwach)",
+  "url": "https://eggandspoonrace.com/about",
+  "de_anker": "Wiesn-Maß, Glühwein vom Weihnachtsmarkt, Kirmes, Vereinsfest, 'Schankbetrug'",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Gefunden: Egg and Spoon Race (Web, Neigen, Score teilen; App-Store-Versionen). Keine Variante mit echtem Gehweg und Geist-Duell gefunden."
+ },
+ {
+  "name": "Dinge-WG: Sachen streiten im Dialekt",
+  "vorbild": [
+   "Pet Chat: Cat & Dog Translator",
+   "Pareidol"
+  ],
+  "land": "USA",
+  "problem": "Fotografiere zwei Dinge mit Gesicht; sie bekommen Stimmen und streiten über dich als Kurzclip.",
+  "modell": "Gratis 3 Clips/Tag; Stimmen-Pakete oder Abo 3,99 €/Monat",
+  "beleg": "Sprechende Motive: Pet Chat ca. 15k Installs und ca. 85k $/Monat (AppGoblin-Schätzung, früherer Lauf, schwach)",
+  "url": "https://play.google.com/store/apps/details?id=de.daiw.pareidol&hl=en",
+  "de_anker": "Mülltonne gegen Pfandflasche, Berliner Schnauze, sächsische Steckdose, Späti-Kühlschrank",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Pareidol (Google Play, Paket 'de.daiw') findet Gesichter in Dingen mit Augenbrauen und Sprechblasen, laut Listing ohne Ton/Video. Vor Bau Deutsch prüfen."
+ },
+ {
+  "name": "Geräuschbrut: Monster aus echten Klängen",
+  "vorbild": [
+   "Merlin Bird ID",
+   "Cassette Beasts"
+  ],
+  "land": "USA",
+  "problem": "Nimm ein echtes Geräusch auf; daraus schlüpft ein Wesen, das so klingt. Freunde raten die Quelle.",
+  "modell": "Gratis; Ei-Plätze und Sammelalbum als Einmalkauf 4,99 €",
+  "beleg": "Klänge sammeln: Merlin 12 Mio. Downloads 2026, 42 Mio. gesamt (Fast Company/Presse, früherer Lauf)",
+  "url": "https://www.fastcompany.com/91319765/birdcall-identification-app-merlin",
+  "de_anker": "S-Bahn-Türpiepen, Pfandautomat, Kirchenglocken, Schulgong, Wertstoffhof",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Kein Ausschlüpfen aus Aufnahmen gefunden; nah: Sound Zoo (Tierrufe aufnehmen), Cassette Beasts (Spiel, kein echtes Mikrofon)."
+ },
+ {
+  "name": "Wetterbrut: Wesen nur bei Wetter",
+  "vorbild": [
+   "Pokémon GO",
+   "Travel Frog"
+  ],
+  "land": "Japan/USA",
+  "problem": "Wesen erscheinen nur bei echtem Nebel, Hagel, erstem Schnee am Ort; Freunde sehen deine Funde im Widget.",
+  "modell": "Gratis; Widget-Skins und Album-Plus 2,99 €/Monat",
+  "beleg": "Echte-Welt-Sammeln: Pokémon GO über 9 Mrd. $ Umsatz in 10 Jahren (PocketGamer.biz, früherer Lauf)",
+  "url": "https://www.pocketgamer.biz/pokemon-go-celebrates-10th-anniversary-with-over-9bn-in-revenue/",
+  "de_anker": "Nieselregen Hamburg, Föhn München, Bodenfrost, Hitzefrei, Aprilwetter",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Keine sammelbaren Wetterwesen gefunden; nur Wetter-Widgets mit Figuren (Clock Weather Widget Monsters, Minions Weather)."
+ },
+ {
+  "name": "Schattenfang: dein Schatten wird Viech",
+  "vorbild": [
+   "Snapplings",
+   "Pokémon GO"
+  ],
+  "land": "International",
+  "problem": "Schatten fotografieren; KI setzt Augen und Zähne hinein. Lange Abendschatten geben seltene Riesen.",
+  "modell": "Gratis; Stil-Pakete 1,99 €, Poster der Sammlung",
+  "beleg": "Foto-zu-Kreatur: Snapplings gratis im Netz, keine Zahlen (schwach)",
+  "url": "https://snapplings.com/collection",
+  "de_anker": "Laternenumzug, Kirchturm-Schatten, Pausenhof, Winter mit tiefer Sonne",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Kein Schatten-Sammeln gefunden. Snapplings und PixelDex machen Kreaturen aus Gegenständen, Unterschied ist schmal."
+ },
+ {
+  "name": "Fensterstadt aus euren Ausblicken",
+  "vorbild": [
+   "Locket Widget",
+   "WindowSwap"
+  ],
+  "land": "USA",
+  "problem": "2-5 Freunde fotografieren ihr Fenster; Häuser wachsen zu einer Miniwelt mit echtem Licht und Wetter.",
+  "modell": "Gratis bis 5 Freunde; Plus 3,99 €/Monat (Jahresfilm, Widget-Stile)",
+  "beleg": "Freunde-Widget: Locket 80M+ Downloads (Teardown, Schätzung uneinheitlich, früherer Lauf)",
+  "url": "https://www.systemaic.com/teardowns/locket-widget",
+  "de_anker": "Plattenbau, Fachwerk, Kirchturm, Windrad, Erstsemester in verschiedenen Städten",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Keine App gefunden, die Fensterfotos zu einer gemeinsamen Stadt fügt; WindowSwap zeigt nur fremde Ausblicke."
+ },
+ {
+  "name": "Gassi-Viech: Weg wird Kreatur",
+  "vorbild": [
+   "Strava",
+   "Shape Walk"
+  ],
+  "land": "USA",
+  "problem": "Umriss deines echten Wegs wird zum Wesen mit Namen; Umwege verändern Körper, Freunde vergleichen.",
+  "modell": "Gratis; Plus 2,99 €/Monat für Zoo und Animationen",
+  "beleg": "Wege-Teilen: Strava über 51 Mio. Installs laut AppMagic 2026 (unverifiziert, früherer Lauf)",
+  "url": "https://dragosroua.com/shape-walk/",
+  "de_anker": "Schulweg, Weg zum Späti, Heimweg nach der Kirmes, Vatertagstour",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Shape Walk (vorgegebene Formen als Stempel), Steps & Beasts (Monster per Schritte); Route-zu-Wesen nicht gefunden."
+ },
+ {
+  "name": "Windpost: Papierflieger mit echtem Wind",
+  "vorbild": [
+   "AirMail (GitHub)",
+   "HELLO Paper Plane"
+  ],
+  "land": "International",
+  "problem": "Foto falten, Richtung Freund werfen; echter Wind trägt ihn stundenlang, Freunde wetten auf Landeort.",
+  "modell": "Gratis per Link; Papier-Designs und Mehrfachwurf 1,99-3,99 €",
+  "beleg": "Keine Nutzerzahlen; nur App-Listings und GitHub-Projekt (schwach)",
+  "url": "https://github.com/lukkrim/airmail",
+  "de_anker": "Zettel unter der Schulbank, Fernbeziehung Hamburg-München, Nordseewind",
+  "de_hinweis": "Vorsicht, Kern existiert: AirMail (Open-Source-Tagesspiel, Briefe mit echtem Wind), HELLO Paper Plane (Brieffreunde auf Karte). Nur Wett-/Foto-Dreh ist neu."
+ },
+ {
+  "name": "Ohrenzeuge: Wo war dieses Geräusch?",
+  "vorbild": [
+   "GeoGuessr",
+   "Where's That Sound?"
+  ],
+  "land": "International",
+  "problem": "10 Sekunden eigener Klang als Link; Freund setzt Pin, Auflösung zeigt Foto und Entfernung.",
+  "modell": "Gratis; Gruppenliga und Klangtagebuch 2,99 €/Monat",
+  "beleg": "Ortraten als Muster: GeoGuessr bekannt, hier keine Zahl geprüft (schwach)",
+  "url": "https://play.google.com/store/apps/details?id=com.snurristudios.wheresthatsound&hl=en_US",
+  "de_anker": "Bahnhofsansagen, Kuhglocken, Stadionchor, Dialekt am Kiosk",
+  "de_hinweis": "Keine separate deutsche Suche; US-Suche. Where's That Sound? (fremde Aufnahmen, Party-Modus 2-8), Place the Sound; eigene Aufnahme an Freund per Link nicht gefunden."
+ },
+ {
+  "name": "Eigene Sternbilder über deiner Stadt",
+  "vorbild": [
+   "Asterist",
+   "Night Sky"
+  ],
+  "land": "International",
+  "problem": "Verbinde echte Sterne zu deinem Quatsch-Sternbild; Freunde finden es nachts am Himmel per Link.",
+  "modell": "Gratis; Sternkarten-Poster und Geschenk-Urkunde 4,99 € (kein Sternkauf)",
+  "beleg": "Keine Zahlen zum Muster geprüft (schwach)",
+  "url": "https://www.martzi.com/home-1/new-page-2-htjl3",
+  "de_anker": "Sternschnuppen-Nächte am Baggersee, Silvester, Abi-Jahrgangssternbild, Döner-Sternbild",
+  "de_hinweis": "Gibt es weitgehend: Asterist (iOS-AR, eigene Sternbilder teilen), Constellate (Web). Traktion unbekannt; Dreh nur Link und Humor."
+ }
+]
