@@ -1,0 +1,10 @@
+# Zusatzregeln für Scouts (Liste M, coole Apps)
+- Lies zuerst /home/user/drivebridge/app-scout/.claude/agents/breit-scout.md (nur JSON-Schema). Höchstens 9 Websuchen, davon mindestens 3 mit mode "extended". 8–12 Kandidaten. Nur WebSearch, Read, Write benutzen.
+- Gesucht: Apps, die 16- bis 30-Jährige COOL finden und Freunden zeigen. Aha-Moment in 10 Sekunden, in einem kurzen Video ohne Erklärung verständlich. Kein Papierkram, keine Behörden, keine Ratgeber, keine Produktivität.
+- Vorbild aus 2025/2026 mit Belegen (App-Store-Charts, Downloads, TikTok-Views, Umsatz) aus USA, UK, Korea, Japan, Frankreich, Skandinavien, Brasilien. Bevorzugt Apps kleiner Teams.
+- Keine 1:1-Kopie vorschlagen: Beschreibe in `problem` den eigenen DREH für DE (anderes Konzept, eigener Name, eigene Mechanik) in max. 25 Wörtern. `de_anker` = deutscher Kontext (Orte, Sprüche, Schule, Vereine, Festivals, Fußball, Bahn, Dialekt, Späti, Döner usw.).
+- Muss mit wenigen Nutzern funktionieren (allein oder mit 2–5 Freunden), kein leeres soziales Netzwerk. Von einem Solo-Entwickler in 3–8 Wochen baubar.
+- `modell`: wie es Geld verdient (Abo 3–6 €/Woche oder Monat, Einmalkauf, Pakete) nach Vorbild.
+- `de_hinweis`: gibt es das schon auf Deutsch oder ist das Vorbild in DE schon groß? Ehrlich angeben.
+- Weglassen: Dating, Astrologie, Looksmaxxing, Gesichtsbewertung, Glücksspiel, Bloßstellen/Tracking anderer ohne Zustimmung, Habit-Tracker, Kalorien, KI-Freundin.
+- Nichts erfinden; unsicher = "(schwach)". Antworte nur mit "OK <n> Kandidaten".

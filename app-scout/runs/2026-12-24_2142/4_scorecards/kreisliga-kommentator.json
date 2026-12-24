@@ -1,0 +1,58 @@
+{
+  "name": "Kreisliga-Kommentator",
+  "one_liner": "Lade dein Handyvideo vom Sonntagsspiel hoch und bekomme in Sekunden einen übertriebenen deutschen Reporter-Kommentar mit Untertiteln für WhatsApp, TikTok und Instagram.",
+  "scores": {
+    "problem_severity": {"score": 4, "reasoning": "Spaß-App, bewertet wird Stärke und Häufigkeit des Wunsches. Kreisliga-Humor hat belegt ein Publikum (UWE! 110,8 K, Stippi 44,7 K, @kreisligafussball.de ca. 356-406 K auf Instagram). Das belegt aber Konsum von Humor, nicht den Wunsch, eigene Clips vertonen zu lassen; dazu gibt es keinen Beleg. Anlass höchstens wöchentlich (Spieltag, Nutzungsrhythmus selbst unbelegt), Neuheitseffekt wahrscheinlich."},
+    "demand_de": {"score": 4, "reasoning": "Große Grundgesamtheit (DFB rund 8 Mio. Mitglieder, ca. 23.700 Vereine) und reichweitenstarke Kreisliga-Accounts, teils mit alten oder undatierten Zahlen. Mitglieder sind keine Zielnutzer, Zahl der Mannschaften und aktiven Spieler fehlt. Keine direkte Nachfrage nach KI-Kommentar (Suchvolumen, Downloads, Kommentare) belegt."},
+    "competition_gap": {"score": 6, "reasoning": "Keine deutsche App für automatischen Spaß-Kommentar auf Handyclips gefunden (Suche nicht erschöpfend, keine Seiten vollständig gelesen). Aber Hooked und OpusClip geben Deutsch an, Narrify und StoryShort decken Teile ab (Qualität ungetestet), Commentator AI hat dasselbe Konzept auf Englisch. CapCut bietet Stimmen, aber keinen belegten Auto-Kommentar. Die Lücke ist nur Humorstil plus Fokus und leicht kopierbar."},
+    "monetization": {"score": 3, "reasoning": "Wochenabos ähnlicher KI-Video-Apps (5,99 €) und Commentator AI (4,99-9,99 $/Woche) sind nur Listenpreise, keine Umsätze. Zahlungsbereitschaft für dieses Format unbelegt, Gratis-Tools drücken sie, Abo-Frust in Rezensionen ähnlicher Apps. Wiederkehrender Umsatz unsicher (Dubsmash, Sora, Muse zeigen Abflachen). Kosten grob 3-10 Cent pro Clip (Videoanalyse-Preis unbelegt), bei Einmalpaket positive, nach Store-Gebühren begrenzte Marge. Vereinspaket ungeprüft."},
+    "vibe_codability": {"score": 7, "reasoning": "Standardbausteine (Upload, multimodale Videoanalyse, TTS, FFmpeg), MVP laut Recherche 3-4 Wochen. Abzug, weil die Trefferqualität bei wackligen Amateurclips unbelegt ist (Projektbeispiel: Tor bei 1 fps als Parade erkannt, ab 2 fps korrekt), Humorqualität und deutsche Dialektstimmen ungeklärt sind."},
+    "organic_growth": {"score": 6, "reasoning": "Das Ergebnis ist ein teilbarer Clip für Mannschaftschat und Vereins-Reels, möglicher Loop über Wasserzeichen; Vereine erreichen teils hohe Reel-Aufrufe (SV Hastenbeck bis 165.000, Einzelfall). Wirkung des Wasserzeichens und organisch gewachsene Vergleichs-Apps sind unbelegt, Partnerkanäle ohne bekannte Konditionen, Dubsmash verlor seine Verbreitung wieder."},
+    "regulatory_ease": {"score": 5, "reasoning": "Keine Lizenz nötig, aber mehrere Pflichten: Recht am eigenen Bild (KUG) für erkennbare Mitspieler und Zuschauer, besonders Kinder, DSGVO mit US-Anbietern (Drittlandtransfer ungeprüft), KI-Kennzeichnung nach AI Act Art. 50, keine Nachahmung realer Reporterstimmen (LG Berlin II 2 O 202/24), kein Übertragungsmaterial. Spott über benannte Personen braucht Moderation und Löschweg."},
+    "timing": {"score": 6, "reasoning": "Videoverständnis und TTS sind jetzt günstig verfügbar, KI-Kommentar-Shorts gelten als wachsend (nur Anbieterblogs). Dagegen: Plattformen oder CapCut können die Funktion einbauen, KI-Gag-Trends verpuffen oft schnell, erste Publikumsmüdigkeit wird berichtet. Start im Dezember fällt in die Winterpause (Annahme, nicht aus der Recherche), Rückrunde ab ca. Februar/März wäre das Fenster."}
+  },
+  "german_competitors": [
+    "Keine deutsche App mit automatischem Spaß-Kommentar gefunden (Suche nicht erschöpfend)",
+    "Hooked AI Sports Commentary - nennt Deutsch, ab 29 $/Monat, Qualität ungeprüft, eher Creator-Tool",
+    "OpusClip Sports Announcer - Deutsch laut Seite (widersprüchlich), ungeprüft",
+    "StoryShort AI Commentator - Web-Tool mit deutscher Seite, Qualität und Preis unbelegt",
+    "Narrify AI - sportbezogene Erzählungen aus Videos, Deutsch und Humor unbelegt",
+    "CapCut - KI-Stimmen mit selbst geschriebenem Text, kostenloser Ersatz und möglicher Nachbauer",
+    "Commentaro - Kommentar selbst einsprechen, keine KI",
+    "Staige, sporttotal.tv - Kamera/Streaming für Amateurvereine, andere Funktion"
+  ],
+  "pricing_hypothesis": "3 Clips gratis mit Wasserzeichen, 4,99 € für 10 Clips als Einmalpaket (bevorzugt gegenüber Wochenabo); Vereinspaket 9,99 €/Monat (Zahlungsbereitschaft ungetestet).",
+  "revenue_potential": "Reine Annahmenrechnung, keine Umsatzdaten: nach 12 Monaten z. B. 10.000 Gratisnutzer, 3 % Zahler mit je 2 Paketen à 4,99 € = ca. 3.000 € brutto, plus 30 Vereine à 9,99 € über 8 Monate = ca. 2.400 €. Zusammen grob 5.000 € brutto vor Store-Gebühren, Steuern und API-Kosten; Bandbreite etwa 500 bis 20.000 €, abhängig davon, ob ein Clip viral geht.",
+  "mvp_scope": [
+    "Clip-Upload (max. 30 s) mit Einwilligungsbestätigung",
+    "Videoanalyse mit 2-3 fps und Ereignis-Zwischenschritt",
+    "Kommentarskript mit Spieler- und Vereinsnamen in 2-3 fiktiven Stilen (Dialekte erst nach Test)",
+    "TTS plus Untertitel-Rendering mit Wasserzeichen und KI-Hinweis",
+    "Teilen zu WhatsApp, TikTok, Instagram",
+    "Skript korrigieren und neu generieren",
+    "Löschfristen und Meldefunktion"
+  ],
+  "tech_stack": "Web-App/PWA oder Expo (React Native), Supabase (EU-Region), Gemini-Videoanalyse, ElevenLabs oder alternative TTS, FFmpeg für Untertitel und Wasserzeichen, Stripe bzw. In-App-Käufe.",
+  "growth_channels": [
+    "Wasserzeichen-Clips in Mannschafts-WhatsApp-Gruppen, TikTok und Vereins-Reels",
+    "Eigener TikTok/Instagram-Account mit 'Schick uns dein Tor' (mit Einwilligung)",
+    "Kooperation mit Kreisliga-Accounts und -Creators (Konditionen unbelegt)",
+    "Direkte Ansprache lokaler Vereine für ein 'Tor des Spieltags'"
+  ],
+  "kill_risks": [
+    "Neuheitseffekt: nach wenigen Clips keine Wiedernutzung",
+    "KI erkennt das Geschehen auf wackligem Amateurmaterial falsch oder der Humor ist nicht lustig",
+    "CapCut, TikTok oder bestehende Tools liefern dasselbe kostenlos",
+    "Persönlichkeitsrechte, besonders Kinder, oder ein Mobbing-Vorfall",
+    "Zu geringe Zahlungsbereitschaft gegenüber API- und Store-Kosten"
+  ],
+  "open_questions": [
+    "Trefferquote und Lustigkeit bei 20-30 echten Kreisliga-Clips (manueller Prototyp)",
+    "Würde eine Mannschaft die Clips wiederholt nutzen und dafür zahlen?",
+    "Wie gut liefern Hooked, OpusClip, StoryShort und Narrify auf Deutsch?",
+    "Gibt es brauchbare TTS-Stimmen für Dialekte?",
+    "Aktueller Preis der Videoanalyse pro Clip",
+    "Umgang mit Jugendmannschaften und Zuschauern im Bild"
+  ],
+  "confidence": "niedrig"
+}
