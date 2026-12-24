@@ -1,0 +1,128 @@
+[
+ {
+  "id": "treibgut-dein-pegel-boot",
+  "name": "Treibgut: Dein Pegel-Boot",
+  "vorbild": [
+   "Virtual Regatta",
+   "Pikmin Bloom"
+  ],
+  "land": "Frankreich / Japan",
+  "problem": "Eigenes Boot treibt mit dem echten Pegel deines Flusses: Hochwasser spült weiter, Niedrigwasser legt trocken. Unterwegs sammelst du Strandgut und Häfen.",
+  "modell": "Abo 3,99 €/Monat oder 29 €/Jahr. Wiederkehr: Pegel ändert sich täglich, Boot erreicht neue Orte, Freunde auf anderen Flüssen. Bezahlgrund: Boote, zweiter Fluss, Logbuch, gemeinsame Flotte.",
+  "beleg": "Pikmin Bloom ca. 38,1 Mio. $ Umsatz 2025 (AppMagic-Schätzung laut Presse, 2026); Virtual Regatta Freemium mit Paket ca. 29,99 €, Umsatzschätzungen widersprüchlich. Nachfrage nach genau diesem Spiel unbelegt (schwach).",
+  "de_anker": "Rhein, Elbe, Mosel, Donau; Niedrigwasser und Hochwasser als Gesprächsthema; amtliche Pegel (PEGELONLINE, Schnittstelle nicht geprüft).",
+  "de_hinweis": "2 Suchen (DE+EN) fanden kein Pegel-Spiel, nur Pegel-Apps (Pegel.app, Meine Pegel, Tripanion, RiverApp, Pegelradar). Kein Beweis, dass es keins gibt."
+ },
+ {
+  "id": "himmelsfanger-wetter-sammelalbum",
+  "name": "Himmelsfänger: Wetter-Sammelalbum",
+  "vorbild": [
+   "CloudSpotter",
+   "Flyby",
+   "ApexSKY"
+  ],
+  "land": "UK",
+  "problem": "Regenbogen, Halo, Leuchtwolken, ISS: App meldet, wann sich Rausgucken lohnt; dein Foto wird zur seltenen Karte mit Ort, Datum, Wetter.",
+  "modell": "Abo 3,99 €/Monat oder 25 €/Jahr. Wiederkehr: Wetterlage und Jahreszeit bestimmen, was fangbar ist. Bezahlgrund: schöne Karten, Jahresbuch, gemeinsames Album mit Freunden, Frühwarnung.",
+  "beleg": "Cloud Appreciation Society über 62.000 Mitglieder in 120 Ländern (Eigenangabe laut Eventbrite-Eintrag; Stand unklar); CloudSpotter-Tageswolke nur für Mitglieder. Zahlende App-Nutzer unbekannt (schwach).",
+  "de_anker": "Balkon und Feierabendhimmel, Gewittersommer, Leuchtende Nachtwolken Juni/Juli, Nebensonnen im Winter; DWD-Wetterdaten.",
+  "de_hinweis": "Nah dran: CloudSpotter (Store meist englisch, deutsche Beschreibung auf Aptoide gefunden), Flyby mit ISS-Logbuch, Skylit und sternenhimmel-heute.de (Vorhersage ohne Sammlung). Deutsche Sammel-App in 2 DE/EN-Suchpaaren nicht gefunden."
+ },
+ {
+  "id": "pott-und-kahn-schiffe-sammeln",
+  "name": "Pott und Kahn: Schiffe sammeln",
+  "vorbild": [
+   "Skycards"
+  ],
+  "land": "Schweden",
+  "problem": "Vorbeifahrenden Frachter, Fähre oder Dampfer fotografieren: Rumpfname wird Sammelkarte mit Heimathafen-Flagge und Ladung-Tipp. Ohne AIS-Zugang.",
+  "modell": "Abo 3,99 €/Monat oder 29 €/Jahr. Wiederkehr: ständig andere Schiffe, Wochenauftrag je Flussabschnitt, Freunde-Tausch. Bezahlgrund: Sammlung, gestaltete Karten, Statistik, Jahreslogbuch.",
+  "beleg": "Skycards 424K+ Downloads (ein Store-Tracker, andere nennen 100K+); Sensor Tower US grob unter 5k $ in einem Monat, Datum unklar. Zahlungsbereitschaft für Schiffe unbelegt (schwach).",
+  "de_anker": "Rheinpromenade Köln/Düsseldorf, Hamburger Landungsbrücken, Nord-Ostsee-Kanal, Schleusengucken.",
+  "de_hinweis": "2 Suchen (DE+EN) fanden kein Schiffs-Sammelspiel, nur Tracker (Schiffsradar Rhein, MarineTraffic, VesselFinder). Risiko: Publikum eher älter und Nische, Texterkennung am Rumpf auf Distanz."
+ },
+ {
+  "id": "seepass-badeseen-stempeln",
+  "name": "Seepass: Badeseen stempeln",
+  "vorbild": [
+   "Wild Open Water"
+  ],
+  "land": "UK",
+  "problem": "Jeder Badesee gibt einen eigenen Stempel, dessen Farbe die Wassertemperatur zeigt; Jahrespass füllt sich von Anbaden bis Eisbaden.",
+  "modell": "Abo 3 €/Monat oder 25 €/Jahr. Wiederkehr: Temperatur und Saison wechseln, Freunde stempeln mit. Bezahlgrund: Stempeldesigns, Gruppenpass, gedrucktes Jahresheft.",
+  "beleg": "Wild Open Water: Wild Pro 3,99 £/Monat oder 29,99 £/Jahr, 30.000+ Spots, 40.000+ Schwimmer-Meldungen (keine Zahlerzahl; Herstellerseite laut Suche, 2026) (schwach).",
+  "de_anker": "Baggersee, Anbaden, Neujahrsschwimmen, Eisbaden-Trend, Wanderheft-Stempelkultur.",
+  "de_hinweis": "Wackelig: deutschsprachige Schwimm-Logbücher gibt es bereits mehrere (eisbaden.app, 'Wassertemperatur - Eisbaden', BrrChecker), dazu Synda mit 48.000 Spots gratis. Stempel-/Sammelmechanik in 2 Suchen nicht gefunden."
+ },
+ {
+  "id": "stammgaste-wer-kommt-ans-fenster",
+  "name": "Stammgäste: Wer kommt ans Fenster",
+  "vorbild": [
+   "Bird Buddy",
+   "Birda"
+  ],
+  "land": "Slowenien/USA, UK",
+  "problem": "Ohne Kamera-Futterhaus: Fensterfotos füllen ein Gästebuch mit Stammgästen; Vogelarten ziehen je Jahreszeit ein, fehlen oder kehren zurück.",
+  "modell": "Abo 3 €/Monat oder 25 €/Jahr. Wiederkehr: Jahreszeit und Zugvögel wechseln die Gäste, Winterfütterung täglich. Bezahlgrund: illustriertes Gästebuch, Jahresrückblick, Vergleich mit Freunden.",
+  "beleg": "Bird Buddy Premium 7,99 €/Monat oder 69,99 €/Jahr (appgefahren.de, Preis, keine Zahlerzahl); Birda ca. 20k $ iOS in 30 Tagen (TrendApps-Schätzung ohne Quelle/Datum) (schwach).",
+  "de_anker": "Winterfütterung, Meisenknödel am Balkon, NABU 'Stunde der Wintervögel' (aus Vorwissen).",
+  "de_hinweis": "Starke Gratis-Konkurrenz zu erwarten (Merlin, NABU-Angebote, aus Vorwissen); Kamera-Futterhäuser Bird Buddy, Birdfy, HappyBird. Ein kamerafreies Gästebuch in 2 Suchen nicht gefunden."
+ },
+ {
+  "id": "eine-minute-buhne",
+  "name": "Eine Minute Bühne",
+  "vorbild": [
+   "Vocal Image",
+   "Imprie",
+   "Unprompted"
+  ],
+  "land": "Estland/USA",
+  "problem": "Wöchentlich eine Sprechaufgabe mit deutschem Anlass (Bahn-Durchsage, Trauzeugenrede, Späti-Verhandlung); Freunde antworten per Link, alte Takes zeigen Fortschritt.",
+  "modell": "Abo 6 €/Monat oder 40 €/Jahr. Wiederkehr: neue Aufgaben aus Wochenlage und Saison, Freund ist dran. Bezahlgrund: Fortschrittsarchiv, Aufgabenpakete, Feedback zu Füllwörtern und Tempo.",
+  "beleg": "Vocal Image: 12 Mio. $ ARR, ca. 50.000 Zahlende (Firmenangabe/Sacra, Aug. 2025); AppGoblin schätzt den App Store weit niedriger (<10k $/Monat)",
+  "de_anker": "Trauzeugenrede, Referat, mündliches Abi, Bahn-Durchsage, Stammtisch, Dialekt-Runde",
+  "de_hinweis": "In 2 Suchen keine deutsche App mit Wochenaufgabe + Aufnahme + Freunden gefunden; nah: KonterBUNT (gratis, Parolen), app4speech (Wissen), ClashBack (Prototyp). Vocal Image selbst ist international, deutsche Fassung nicht geprüft. Kein Beweis, dass es nichts gibt."
+ },
+ {
+  "id": "skizze-was-gerade-bluht",
+  "name": "Skizze, was gerade blüht",
+  "vorbild": [
+   "Sketch a Day",
+   "Finch"
+  ],
+  "land": "USA",
+  "problem": "Zeichenmotiv der Woche aus DWD-Blühdaten deiner Region; Foto der Skizze füllt ein Jahresrad, Freunde zeichnen dasselbe Motiv.",
+  "modell": "Abo 4 €/Monat oder 30 €/Jahr. Wiederkehr: Natur gibt das Motiv vor, es läuft mit der Blüte ab; Winter braucht Ersatzmotive. Bezahlgrund: schönes Jahresbuch/Poster, Archiv, Mini-Lektionen.",
+  "beleg": "(schwach) Kein Umsatz für eine Zeichen-App dieses Musters gefunden; verwandtes Muster Finch ca. 1 Mio. $/Monat (Drittschätzung Adapty, ohne Jahresangabe)",
+  "de_anker": "DWD-Phänologie (offene Daten), Hasel, Forsythie, Holunder; Baumblütenfest Werder, Urban-Sketching-Treffen",
+  "de_hinweis": "In 3 Suchen (DE+EN) keine App mit ortsabhängigem Blüh-Motiv gefunden; es gibt Bücher, Druckvorlagen, BUND/NAJU-Naturtagebücher, Sketch a Day (ohne Ortsbezug). Kein Beweis, dass es nichts gibt. Zahlungsbereitschaft ungeprüft."
+ },
+ {
+  "id": "abschreibheft",
+  "name": "Abschreibheft (ein Satz, Handschrift)",
+  "vorbild": [
+   "Fillsa (필사)",
+   "Dalpil",
+   "Pilsa-Bücher Korea"
+  ],
+  "land": "Südkorea",
+  "problem": "Täglich ein Satz (Gedicht, Liedgut gemeinfrei, Mundart) von Hand abschreiben, fotografieren; wöchentliche Heftseite und Vorher-Nachher der eigenen Schrift.",
+  "modell": "Abo 3,50 €/Monat oder 25 €/Jahr. Wiederkehr: Textreihen folgen Jahreszeit und Gedenktagen, Freundin schreibt dieselbe Zeile. Bezahlgrund: Sammlungen, gedrucktes Jahresheft, Schriftvergleich.",
+  "beleg": "(schwach) Verkauf koreanischer Abschreib-Bücher +692,8 % in einem Jahr (Seoulz, zitiert Herald, um 2025); Apps nur 500+ bis 1.000+ Downloads, kein Abo-Umsatz belegt",
+  "de_anker": "Schreibschrift-Debatte, Poesiealbum, Gedicht auswendig, Mundart, Füller",
+  "de_hinweis": "In 2 Suchen kein deutsches Pilsa-Angebot als App gefunden; Handschrift-Übungs-Apps gibt es (Schöne Schrift Lernen & Üben, Writey). Kein Beweis, dass es nichts gibt."
+ },
+ {
+  "id": "kann-ich-noch",
+  "name": "Kann ich noch (Lieder-Tagebuch)",
+  "vorbild": [
+   "Modacity"
+  ],
+  "land": "USA",
+  "problem": "Jedes Lied, das du spielst oder singst, verwelkt ohne Wiederholung; monatliche Neuaufnahme macht Fortschritt hörbar, Lagerfeuer-Liste zeigt, was sitzt.",
+  "modell": "Abo 4 €/Monat oder 30 €/Jahr. Wiederkehr: Lieder laufen ab, Saisonanlässe (Grillen, Weihnachten, Vorspiel). Bezahlgrund: Klangarchiv über Jahre, teilbarer Damals-Heute-Clip.",
+  "beleg": "(schwach) Modacity 12,99 $/Monat; Umsatz widersprüchlich: LeadIQ 1–10 Mio. $/Jahr (2026), Sensor Tower <5k $/Monat (Juli 2024)",
+  "de_anker": "Lagerfeuer, Weihnachten bei Oma, Musikschul-Vorspiel, Musikverein, Kirmes",
+  "de_hinweis": "In 2 Suchen keine App mit Repertoire-Status + Aufnahmen auf Deutsch gefunden; nur Teillösungen (Simply Guitar, Hobbyprojekte, Sprachmemos). Modacity deckt Übeprotokoll international ab. Kein Beweis, dass es nichts gibt."
+ }
+]

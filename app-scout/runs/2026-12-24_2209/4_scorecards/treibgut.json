@@ -1,0 +1,82 @@
+{
+  "name": "Treibgut (Arbeitstitel)",
+  "one_liner": "Falte ein Papierboot, setz es auf die Elbe und verfolge, wie es mit den echten Wasserdaten Richtung Nordsee treibt.",
+  "scores": {
+    "problem_severity": {
+      "score": 3,
+      "reasoning": "Spaß-App, bewertet wird Stärke und Häufigkeit des Wunsches. Ruhiges Warten und reisende Figuren können viele anziehen (Travel Frog: über 10 Mio. iOS-Downloads 2018, 95 % China, kurzer Hype; Slowly: 5M+ bei Google Play), meist gratis. Für ein passiv treibendes Boot selbst gibt es keinen Beleg. Der Wunsch entsteht eher einmal pro Reise als täglich: Dresden–Hamburg rechnerisch 7–9 Tage, recht gleichmäßig (Niedrigwasser bremst nur um etwa 30 %), also wenig Grund zur Wiederkehr; die Tidestrecke dahinter dauert länger, bringt aber vor allem Pendeln."
+    },
+    "demand_de": {
+      "score": 2,
+      "reasoning": "Keine Spielnachfrage in Deutschland belegt. PEGELONLINE (2,7 Mrd. Seitenaufrufe 2025, viele vermutlich automatisiert) und Pegel-Apps mit je 100K+ Downloads zeigen Nutzinteresse (Hochwasser, Schifffahrt), nicht Spielinteresse. Entenrennen (Esslingen ca. 9.000 Enten) zeigen Freude an Dingen im Fluss, sind aber ein physisches Stundenereignis und kein Nachweis für eine App."
+    },
+    "competition_gap": {
+      "score": 6,
+      "reasoning": "In Deutschland, auf Deutsch und als native App mit Widget nichts Gleiches gefunden (App- und Play-Store DE aber nicht direkt geprüft). Die Kernidee ist dennoch besetzt: 'Au fil de l'eau' (FR, Web, Merge 23.12.2026) lässt ein Papierboot mit echten Abflüssen zum Meer treiben; Live-Seite nicht geprüft, keine Nutzerzahlen, kein Preis. Es ist laut Repo mit Claude gebaut, also schnell kopierbar. Nahe Angebote: River Runner, virtuelle Flaschenposten, Travel Frog."
+    },
+    "monetization": {
+      "score": 2,
+      "reasoning": "Kein Zahlungsbeleg für ein passives Boot; 3,99 €/Monat ist durch nichts gestützt, ein Abo für eine Reise von gut einer Woche schwer begründbar. Zahlende Vergleichsprodukte liefern tägliche Aktivität (Finch), soziale Widgets (Widgetable) oder Medaille und eigene Leistung (Conqueror). Median Download zu zahlend ca. 2 % (RevenueCat 2026). Geschenk- oder Gedenkboot als Einmalkauf ist am plausibelsten, aber ungetestet und saisonal."
+    },
+    "vibe_codability": {
+      "score": 8,
+      "reasoning": "PEGELONLINE: REST-API ohne Anmeldung, DL-DE Zero 2.0, kommerziell nutzbar. Web-MVP nur Elbe in 1–2 Wochen (Schätzung), und das französische Projekt zeigt die Machbarkeit mit KI-Coding. Abzüge: mehrere Flüsse, Verzweigungen, Stauhaltungen und native App mit Widget brauchen 4–6 Wochen (unbelegt); Abflussdaten je Pegel nicht geprüft; 'nächster Fluss am Ort' erfordert Länderdaten mit eigenen Lizenzen."
+    },
+    "organic_growth": {
+      "score": 4,
+      "reasoning": "Plausible Hebel: Teilen-Link aufs Boot, 'deine Freundin wohnt stromabwärts' (ungetestet, nur im selben Flusssystem), Lokalpresse mit 'Wie lange braucht ein Boot von Dresden nach Hamburg?'. River Runner wurde breit aufgegriffen, lieferte aber den Aha-Moment in Sekunden; Treibgut braucht Tage. Das Falten ist filmbar, das Warten nicht (TikTok mäßig). Keine Belege für Wiederkehr oder Viralität."
+    },
+    "regulatory_ease": {
+      "score": 7,
+      "reasoning": "Keine Zulassung nötig, Daten frei nutzbar. Ohne Freitext zwischen Fremden bleibt wenig Aufwand. Mit Nachrichten: DSA Art. 16 (Melden/Abhilfe) gilt auch für Kleinstunternehmen, dazu Jugendschutz und Store-Regeln für Nutzerinhalte. Startort kann den Wohnort verraten; Schulklassen bringen Minderjährigen-Datenschutz; Länderpegel-Rechte vor kommerzieller Nutzung prüfen. Bei echter Flut muss der Spielton zurückgenommen werden."
+    },
+    "timing": {
+      "score": 4,
+      "reasoning": "Offene Pegeldaten (PEGELONLINE unter DL-DE Zero seit 2024) und KI-Coding machen den Bau jetzt billig. Das gilt aber für alle: dieselbe Idee erschien am 23.12.2026 in Frankreich. Kein belegter Nachfragetrend. Ein Presseaufhänger im Frühjahr ist möglich, mehr spricht nicht gerade für jetzt."
+    }
+  },
+  "german_competitors": [
+    "Kein direkter deutscher Wettbewerber gefunden (Stores DE nicht direkt geprüft)",
+    "Au fil de l'eau (Frankreich) – gleiche Kernidee im Web, neu, Reichweite unbekannt; nicht deutsch, aber leicht übertragbar",
+    "Bottlemail – virtuelle Flaschenpost ohne Fluss, Größe unbekannt; nur entfernt nah",
+    "Flaschenpost aus Dresden (elbdrifter.de) – echte GPS-Bojen auf der Elbe, Einzelprojekt mit Film, kein App-Produkt",
+    "Entenrennen – physisches Ereignis, kein digitaler Wettbewerb",
+    "Meine Pegel / Pegel-Online – Nutz-Apps mit je 100K+ Downloads, kein Spiel"
+  ],
+  "pricing_hypothesis": "Kein Abo. Erstes Boot gratis, Geschenk- oder Gedenkboot als Einmalkauf für ca. 4,99 € (gedrucktes Logbuch bzw. Karte separat); Zahlungsbereitschaft vollständig ungetestet.",
+  "revenue_potential": "Nach 12 Monaten grob 0–1.500 € Gesamtumsatz netto. Herleitung: angenommen (unbelegt) 2.000–20.000 Starter ohne Werbung, 0–2,1 % Kaufquote (2,1 % ist der Freemium-Median für Abos laut RevenueCat, hier nur als Obergrenze), ca. 3,56 € netto je 4,99 €-Kauf. Zum Vergleich: 1.000 €/Monat bräuchten ca. 280 Käufe und 13.000 neue Downloads jeden Monat. Druckprodukte nicht eingerechnet.",
+  "mvp_scope": [
+    "Web-App nur Elbe: Boot falten, benennen, grob gewählter Startort (öffentlich verborgen)",
+    "Position aus PEGELONLINE-Daten mit einfacher Näherung für die Fließgeschwindigkeit (Jobson oder Tabelle Niedrig/Mittel/Hoch)",
+    "Karte und Logbuch mit passierten Orten und Brücken",
+    "Teilen-Link, über den jemand stromabwärts das Boot herausfischen kann; kein Freitext",
+    "E-Mail-Hinweis bei Ankunft an Etappen und am Zieltag",
+    "Hochwassermodus: Boot ankert, Spielton aus, Verweis auf amtliche Warnungen",
+    "Messung von Teilquote und Rückkehr nach 7 Tagen, Testknopf für Geschenkboot"
+  ],
+  "tech_stack": "Web-App (z. B. TypeScript mit Next.js oder SvelteKit), MapLibre mit OpenStreetMap-Daten, PEGELONLINE REST-API, zeitgesteuerter Job für Positionen, Postgres (z. B. Supabase), Transaktionsmail; native App mit Widget erst bei belegter Wiederkehr.",
+  "growth_channels": [
+    "Teilen-Link an Menschen, die stromabwärts wohnen",
+    "Lokalpresse entlang der Elbe im Frühjahr ('Dresden–Hamburg mit dem Papierboot')",
+    "Show HN, Reddit (Städte-Subreddits an der Elbe), Daten-/Karten-Blogs",
+    "Kurzvideos: Boot falten und Zieltag zeigen (Eignung mäßig)",
+    "Geschenk- und Gedenkboot als Weiterempfehlungsanlass"
+  ],
+  "kill_risks": [
+    "Nach einer Reise auserzählt; die Daten liefern wenig Drama",
+    "Keine Zahlungsbereitschaft für ein passives Boot",
+    "Kein Burggraben: gleiche Idee existiert bereits in Frankreich und ist schnell nachbaubar",
+    "Zu wenig Teilen, da der Reiz erst nach Tagen entsteht",
+    "Spielerischer Ton bei echter Flut schadet dem Ruf",
+    "Moderationsaufwand, falls Nachrichten zwischen Fremden kommen"
+  ],
+  "open_questions": [
+    "Teilen Starter den Link und kommen sie am Zieltag zurück?",
+    "Kauft jemand ein Geschenk- oder Gedenkboot?",
+    "Ist 'Au fil de l'eau' live und wird es genutzt?",
+    "Gibt es in App Store oder Play Store DE ähnliche Apps?",
+    "Wie viele Pegel an Elbe und Rhein liefern Abflusswerte?",
+    "Machen Begegnungen und Flotten die Reise wiederholenswert?"
+  ],
+  "confidence": "mittel"
+}
