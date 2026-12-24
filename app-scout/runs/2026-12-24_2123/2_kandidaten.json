@@ -1,0 +1,561 @@
+[
+ {
+  "name": "Schwangerschafts-Community mit Q&A und Tracking",
+  "vorbild": [
+   "ママリ (Mamari, Connehito)"
+  ],
+  "land": "Japan",
+  "problem": "Schwangere und junge Eltern suchen Antworten, Erfahrungen und Tracking-Hilfe an einem Ort",
+  "modell": "unbekannt (Freemium vermutet)",
+  "beleg": "Platz 2 Medical Top-Grossing JP (AppBrain, Stand 10.01.2026)",
+  "url": "https://www.appbrain.com/stats/appstore-rankings/top_grossing/medical/jp",
+  "de_anker": "Mutterpass, Hebammensuche, Elternforen sind in DE verstreut; Hebammenmangel",
+  "de_hinweis": "Gratis-Hilfe ja (Schwangerschaftsberatung, Hebammen-Hotlines); ChatGPT beantwortet Einzelfragen, aber keine Community",
+  "quelle": "01_ostasien",
+  "id": "schwangerschafts-community-mit-q-a"
+ },
+ {
+  "name": "Digitales Mutter-Kind-Heft mit Impf- und Vorsorge-Erinnerung",
+  "vorbild": [
+   "母子健康手帳デジタル版",
+   "mila-e Oyako Techo",
+   "Boshimo"
+  ],
+  "land": "Japan",
+  "problem": "Mutterpass, Vorsorge- und Impftermine digital führen und erinnern lassen",
+  "modell": "unbekannt; Kommunen bieten Apps teils kostenlos an",
+  "beleg": "309K+ Nutzer laut Store-Eintrag (undatiert); mehrere Kommunen-Rollouts 2026 (Presse)",
+  "url": "https://mwm.ai/apps/mu-zi-jian-kang-shou-zhang-dezitaruban/1152803933",
+  "de_anker": "Mutterpass und U-Untersuchungen sind papierbasiert, Impfpass getrennt, Termine über Kinderarzt-Praxen",
+  "de_hinweis": "unbekannt; Mutterpass rein papierbasiert, keine bekannte DE-App mit Vollumfang",
+  "quelle": "01_ostasien",
+  "id": "digitales-mutter-kind-heft-mit"
+ },
+ {
+  "name": "Schnarch-Aufnahme und Schlaf-Auswertung",
+  "vorbild": [
+   "Schnarch-Recorder-App (Name nicht ermittelt)"
+  ],
+  "land": "Japan",
+  "problem": "Nachts Schnarchen aufnehmen und auswerten, um Schlafprobleme einzuordnen",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Platz 1 Medical Top-Grossing JP (AppBrain, 10.01.2026); Name nicht bestätigt",
+  "url": "https://www.appbrain.com/stats/appstore-rankings/top_grossing/medical/jp",
+  "de_anker": "keiner (Schlafmedizin-Wartezeiten in DE nicht geprüft)",
+  "de_hinweis": "unbekannt; Schnarch-Apps existieren vereinzelt",
+  "quelle": "01_ostasien",
+  "id": "schnarch-aufnahme-und-schlaf-auswertung"
+ },
+ {
+  "name": "Punkte für Alltagswege und Kassenbon-Scan",
+  "vorbild": [
+   "クラシルリワード (Kurashiru Rewards)"
+  ],
+  "land": "Japan",
+  "problem": "Punkte sammeln für Wege, Prospekte und Kassenbons im Alltag",
+  "modell": "kostenlos, Einnahmen über Werbepartner (vermutet)",
+  "beleg": "(schwach) Platz 1 Lifestyle JP laut 42matters (undatiert)",
+  "url": "https://www.42matters.com/most-popular-lifestyle-apps-japan",
+  "de_anker": "Kassenbon-Kultur, Supermarkt-Prospekte und Wochenangebote",
+  "de_hinweis": "PAYBACK und DeutschlandCard decken Punkte und Kassenbons gratis ab",
+  "quelle": "01_ostasien",
+  "id": "punkte-fur-alltagswege-und-kassenbon"
+ },
+ {
+  "name": "Mehrladen-Stempelkarte in einer App",
+  "vorbild": [
+   "聯合集點 (Happy Go Card)"
+  ],
+  "land": "Taiwan",
+  "problem": "Stempel aus vielen Läden in einer Karte sammeln statt je Laden eine Papierkarte",
+  "modell": "Händler zahlen Kooperations-Gebühr (vermutet)",
+  "beleg": "(schwach) Taiwan Loyalty-Markt NT$55,3 Mrd. 2024 (91APP IR); keine App-Nutzerzahl belegt",
+  "url": "https://ir.91app.com/en/news_detail.php?id=151",
+  "de_anker": "Stempelkarten je Bäckerei oder Café, meist Papier; Bezahl-Apps mit Stempel-Funktion nicht etabliert (nicht geprüft)",
+  "de_hinweis": "Keine übergreifende DE-Stempelkarten-App bekannt (ohne Suche)",
+  "quelle": "01_ostasien",
+  "id": "mehrladen-stempelkarte-in-einer-app"
+ },
+ {
+  "name": "Study-with-me-Lernbegleitung mit Timer und Gemeinschaft",
+  "vorbild": [],
+  "land": "Korea",
+  "problem": "Gemeinsam lernen mit Timer und Anwesenheit anderer, gegen Prokrastination",
+  "modell": "Abo oder Freemium (vermutet)",
+  "beleg": "kein Vorbild gefunden; (schwach) Kontext: Korea App-Store-Umsatz 2025 rund 26,8 Mrd. $, Bildungs-Apps stark gewachsen (Korea Times)",
+  "url": "https://www.koreatimes.co.kr/business/companies/20260806/korean-app-store-spending-topped-268-bil-in-2025-apple",
+  "de_anker": "Lernen für Abitur und Studium, Prüfungsangst; Lerngruppen in DE meist vor Ort",
+  "de_hinweis": "YouTube-Study-with-me-Streams gratis; ChatGPT ersetzt Anwesenheit nicht, unklar",
+  "quelle": "01_ostasien",
+  "id": "study-with-me-lernbegleitung-mit"
+ },
+ {
+  "name": "Pflege-Antrag-Assistent für Angehörige",
+  "vorbild": [],
+  "land": "Japan",
+  "problem": "Angehörige führen Pflege-Anträge, Fristen und Gespräche mit Ämtern durch",
+  "modell": "Abo für Familien (vermutet)",
+  "beleg": "kein Vorbild gefunden; (schwach) Markt Pflege-Management-Software 952 Mio. $ 2026 (MarketsandMarkets)",
+  "url": "https://www.marketsandmarkets.com/Market-Reports/geography/care-management-solutions-market/Japan",
+  "de_anker": "Pflegegrad-Antrag, Pflegeunterstützungsgeld, Pflegetagebuch über Wochen, Fristen bei Krankenkasse",
+  "de_hinweis": "Pflegeberatung und Pflegestützpunkte gratis; ChatGPT erklärt Anträge, aber keine Fristen-Führung",
+  "quelle": "01_ostasien",
+  "id": "pflege-antrag-assistent-fur-angehorige"
+ },
+ {
+  "name": "Mülltrenn-Kalender mit Abfuhr-Erinnerung",
+  "vorbild": [],
+  "land": "Japan",
+  "problem": "Müllabholtermine und Trennregeln je Wohnort zuverlässig erinnern",
+  "modell": "kostenlos mit Werbung (vermutet)",
+  "beleg": "kein Vorbild gefunden; (schwach) Japan-Alltagsbedarf, keine Zahlen geprüft",
+  "url": "kein Beleg-URL",
+  "de_anker": "Abfuhrkalender je Kommune und Mülltrennung mit lokalen Regeln",
+  "de_hinweis": "Kommunale Abfall-Apps gratis vorhanden; Zahlungsbereitschaft gering",
+  "quelle": "01_ostasien",
+  "id": "mulltrenn-kalender-mit-abfuhr-erinnerung"
+ },
+ {
+  "name": "Täglicher Lebenszeichen-Check für Alleinlebende",
+  "vorbild": [],
+  "land": "Japan",
+  "problem": "Alleinlebende Ältere oder Berufstätige melden täglich, dass es ihnen gut geht; Angehörige werden bei Ausbleiben alarmiert",
+  "modell": "Abo für Angehörige (vermutet)",
+  "beleg": "kein Vorbild gefunden; keine Traktion belegt",
+  "url": "kein Beleg-URL",
+  "de_anker": "Alleinleben im Alter, Hausnotruf-Verträge, Kontakt zu Nachbarn",
+  "de_hinweis": "Hausnotruf-Dienste vorhanden; Check-in-App unbekannt",
+  "quelle": "01_ostasien",
+  "id": "taglicher-lebenszeichen-check-fur-alleinlebende"
+ },
+ {
+  "name": "Kassenbuch per WhatsApp für Kleinhändler",
+  "vorbild": [
+   "Khatabook"
+  ],
+  "land": "Indien",
+  "problem": "Kleinhändler führen Umsätze, Schulden und Kunden-Kredite ohne Buchhaltung, oft auf Papier",
+  "modell": "Gratis-Basis, Zahlung für Zusatzfunktionen (Modell nicht verifiziert)",
+  "beleg": "FY24 Umsatz Rs 102,7 Cr laut IndianStartupTimes; älterer Bericht: über 3 Mio. aktive Händler (schwach)",
+  "url": "https://www.indianstartuptimes.com/?p=24718",
+  "de_anker": "GoBD-konforme Kassenführung und Kassenbuchpflicht bei Bargeschäften, Belegpflicht, Aufbewahrungsfristen",
+  "de_hinweis": "Lexware und sevDesk haben Kassenbuch-Funktionen, aber kein WhatsApp-Prinzip für Kleinhändler (aus Wissen)",
+  "quelle": "02_schwellenlaender",
+  "id": "kassenbuch-per-whatsapp-fur-kleinhandler"
+ },
+ {
+  "name": "Prüfungsvorbereitung für Staatsprüfungen (Auswahlprüfungen)",
+  "vorbild": [
+   "Pakodemy"
+  ],
+  "land": "Türkei",
+  "problem": "Lernen für zentrale Auswahlprüfungen (KPSS, YKS, LGS) mit festem Stoffplan",
+  "modell": "In-App-Abo, Premium 19,99 $ laut App-Store-Listing",
+  "beleg": "Premium-Kauf 19,99 $ im App-Store-Eintrag; keine Nutzerzahl belegt (schwach)",
+  "url": "https://apps.apple.com/us/app/id1481710296",
+  "de_anker": "Einstellungstests öffentlicher Dienst und Lehrer-Auswahlverfahren, Stoffpläne je Bundesland",
+  "de_hinweis": "Kostenlose Hilfe über Agentur für Arbeit, VHS und Bildungsträger; Anbieter kostenloser Einstellungstests existieren (aus Wissen)",
+  "quelle": "02_schwellenlaender",
+  "id": "prufungsvorbereitung-fur-staatsprufungen"
+ },
+ {
+  "name": "Prüfungsvorbereitung für Schulabschlüsse Indonesien",
+  "vorbild": [],
+  "land": "Indonesien",
+  "problem": "Lernen für landesweite Abschlussprüfungen mit Bezahlzugang",
+  "modell": "Abo (Modell unbekannt)",
+  "beleg": "kein Vorbild gefunden; Marktbericht schätzt 8,5 bis 14,9 Mio. zahlende Lerner 2025 (Marktschätzung, schwach)",
+  "url": "https://www.kenresearch.com/industry-reports/indonesia-e-learning-and-test-preparation-market",
+  "de_anker": "Lehrplangebundene Abschlussprüfungen je Bundesland (Abitur, Staatsexamen)",
+  "de_hinweis": "Lernplattformen und Nachhilfe-Apps in DE vorhanden, Abitur-Vorbereitung weitgehend abgedeckt (aus Wissen)",
+  "quelle": "02_schwellenlaender",
+  "id": "prufungsvorbereitung-fur-schulabschlusse-indonesien"
+ },
+ {
+  "name": "Hausverwaltung per Chat mit Schadensmeldungen",
+  "vorbild": [
+   "HausBuddy"
+  ],
+  "land": "Unbekannt (Entwickler in Singapur registriert)",
+  "problem": "Mieter melden Schäden per Foto und Chat direkt an die Hausverwaltung",
+  "modell": "Kostenlos für Mieter, Modell für Verwalter unbekannt",
+  "beleg": "keine Nutzer- oder Umsatzzahl gefunden (schwach)",
+  "url": "https://apps.apple.com/de/app/hausbuddy/id6444334330",
+  "de_anker": "Mängelanzeige-Fristen im Mietrecht, Hausverwaltung-Vertragspflichten, Dokumentpflicht",
+  "de_hinweis": "Traymo (kostenlos für Mieter), Portal24 und hausify existieren in DE (Suchergebnis)",
+  "quelle": "02_schwellenlaender",
+  "id": "hausverwaltung-per-chat-mit-schadensmeldungen"
+ },
+ {
+  "name": "Onlineshop per WhatsApp für Kleinhändler",
+  "vorbild": [
+   "Dukaan"
+  ],
+  "land": "Indien",
+  "problem": "Kleinhändler bauen einen Shop und nehmen Bestellungen über WhatsApp an",
+  "modell": "Abo für Shop-Software (Modell aus Wissen)",
+  "beleg": "(schwach) Zahlen nicht per Suche belegt, Dienst aus Wissen bekannt",
+  "url": "unbelegt",
+  "de_anker": "Kleinunternehmerregelung nach §19 UStG, Gewerbeanmeldung, Rechnungspflichten",
+  "de_hinweis": "Shopify, Etsy und Kleinanzeigen-Shops vorhanden, WhatsApp-Shop-Prinzip nicht verbreitet (aus Wissen)",
+  "quelle": "02_schwellenlaender",
+  "id": "onlineshop-per-whatsapp-fur-kleinhandler"
+ },
+ {
+  "name": "Gemeinde-Verwaltung per WhatsApp",
+  "vorbild": [],
+  "land": "Brasilien",
+  "problem": "Gemeinden organisieren Spenden, Termine und Mitglieder über Gruppen-Chats",
+  "modell": "Kleinspende oder Gemeindebeitrag, unbekannt",
+  "beleg": "kein Vorbild gefunden (schwach)",
+  "url": "unbelegt",
+  "de_anker": "Spendenbescheinigung, Gemeinnützigkeit (§52 AO), Datenschutz bei Mitgliederlisten",
+  "de_hinweis": "Vereinsverwaltungs-Software in DE vorhanden (aus Wissen)",
+  "quelle": "02_schwellenlaender",
+  "id": "gemeinde-verwaltung-per-whatsapp"
+ },
+ {
+  "name": "Kassen- und Beitragsverwaltung für Nachbarschaftsgruppen",
+  "vorbild": [],
+  "land": "Indonesien",
+  "problem": "RT/RW-Nachbarschaftskassen und Arisan-Gruppen erfassen Beiträge und Zahlungen",
+  "modell": "Kostenlos oder Abo für Gruppen, unbekannt",
+  "beleg": "kein Vorbild gefunden (schwach)",
+  "url": "unbelegt",
+  "de_anker": "Vereinsrecht, Beitragsrechnung, Kassenprüfung in Eigentümer- und Vereinsversammlungen",
+  "de_hinweis": "Vereinsverwaltungs-Apps in DE vorhanden (aus Wissen)",
+  "quelle": "02_schwellenlaender",
+  "id": "kassen-und-beitragsverwaltung-fur-nachbarschaftsgruppen"
+ },
+ {
+  "name": "Hausgeld- und Verwaltungschat für Wohnanlagen",
+  "vorbild": [],
+  "land": "Türkei",
+  "problem": "Site-Verwalter erfassen Aidat (Hausgeld), Zahlungen und Beschwerden per Chat",
+  "modell": "Abo pro Wohnanlage, unbekannt",
+  "beleg": "kein Vorbild gefunden (schwach)",
+  "url": "unbelegt",
+  "de_anker": "WEG-Hausgeld, Eigentümerversammlung, Jahresabrechnung nach WEG-Recht",
+  "de_hinweis": "WEG-Verwaltungs-Software in DE vorhanden, Chat-Prinzip nicht verbreitet (aus Wissen)",
+  "quelle": "02_schwellenlaender",
+  "id": "hausgeld-und-verwaltungschat-fur-wohnanlagen"
+ },
+ {
+  "name": "Eltern-Schul-Kommunikation per WhatsApp",
+  "vorbild": [],
+  "land": "Brasilien",
+  "problem": "Eltern erhalten Hausaufgaben, Noten und Termine über einen Schul-Chat-Dienst",
+  "modell": "Abo pro Schule oder Familie, unbekannt",
+  "beleg": "kein Vorbild gefunden (schwach)",
+  "url": "unbelegt",
+  "de_anker": "Schulportal-Pflichten nach Landesrecht, Elternbriefe, Datenschutz bei Schülerdaten",
+  "de_hinweis": "Schulportale wie IServ und Elternapps in DE vorhanden (aus Wissen)",
+  "quelle": "02_schwellenlaender",
+  "id": "eltern-schul-kommunikation-per-whatsapp"
+ },
+ {
+  "name": "CFDI-Rechnungsstellung für Solo-Selbstständige",
+  "vorbild": [
+   "Facturama (aus Wissen)"
+  ],
+  "land": "Mexiko",
+  "problem": "Selbstständige müssen elektronische Rechnungen nach SAT-Vorgaben ausstellen",
+  "modell": "Abo pro Rechnungsanzahl (aus Wissen)",
+  "beleg": "(schwach) keine Zahl per Suche belegt",
+  "url": "unbelegt",
+  "de_anker": "Rechnungspflichten nach UStG und E-Rechnungspflicht ab 2025 bis 2027 (Stufenplan)",
+  "de_hinweis": "Lexoffice und sevDesk erledigen Rechnungen, ChatGPT kann keine rechtssichere Rechnung ausstellen (aus Wissen)",
+  "quelle": "02_schwellenlaender",
+  "id": "cfdi-rechnungsstellung-fur-solo-selbststandige"
+ },
+ {
+  "name": "Vorauszahlungs-Rechner für Freelancer",
+  "vorbild": [
+   "1099 Tax Planning Tool (Indie Hackers)"
+  ],
+  "land": "USA",
+  "problem": "Freelancer schätzen Quartals-Steuervorauszahlungen und vergessen Fristen",
+  "modell": "19 $ Einmal-Worksheet (Eigenangabe)",
+  "beleg": "(schwach) 50 MRR und 19 Signups nach 8 Wochen (Indie Hackers, Eigenangabe, 2026)",
+  "url": "https://indiehackers.com/post/show-ih-50-mrr-19-signups-8-weeks-in-i-built-a-tax-planning-tool-4-freelancers-after-years-in-bookkeeping-finally-had-ai-tools-for-it-0961615bb9",
+  "de_anker": "Einkommensteuer-Vorauszahlungen für Selbstständige, Termine 10.3./10.6./10.9./10.12.",
+  "de_hinweis": "unklar: ELSTER erlaubt Vorauszahlungen selbst, Steuerberater teuer; ChatGPT rechnet grob, aber ohne Erinnerung",
+  "quelle": "03_junge-gewinner",
+  "id": "vorauszahlungs-rechner-fur-freelancer"
+ },
+ {
+  "name": "Ausgaben-Tracker mit Profit-Ansicht für Solo-Gründer",
+  "vorbild": [
+   "SoloPro"
+  ],
+  "land": "unbekannt",
+  "problem": "Solo-Selbstständige sehen nicht, was nach Ausgaben tatsächlich übrig bleibt",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Launch Sept 2026, keine Umsatz- oder Nutzerzahl gefunden",
+  "url": "https://www.indiehackers.com/product/solopro",
+  "de_anker": "EÜR-Regeln, Belegpflicht, Kleinunternehmergrenze, Betriebsausgaben-Abgrenzung",
+  "de_hinweis": "unklar: Excel-Vorlagen und Buchhaltungs-Einstiegstarife vorhanden; ChatGPT erklärt EÜR, führt sie aber nicht",
+  "quelle": "03_junge-gewinner",
+  "id": "ausgaben-tracker-mit-profit-ansicht"
+ },
+ {
+  "name": "Automatisches Neueinstellen von Second-Hand-Inseraten",
+  "vorbild": [
+   "Closet Tools (Poshmark-Automation)"
+  ],
+  "land": "USA",
+  "problem": "Second-Hand-Verkäufer stellen Inserate manuell neu ein, Pflege kostet viele Stunden",
+  "modell": "Abo (vermutet)",
+  "beleg": "(schwach) angeblich 38k $ MRR mit einem Gründer (Sekundärquelle, Suchsnippet, nicht verifiziert)",
+  "url": "kein Beleg-URL",
+  "de_anker": "Vinted, Kleinanzeigen und eBay-Kleinanzeigen; Pflege-Rhythmus und Verkaufsmenge",
+  "de_hinweis": "unbekannt; Plattform-Regeln zu Automatisierung nicht geprüft",
+  "quelle": "03_junge-gewinner",
+  "id": "automatisches-neueinstellen-von-second-hand"
+ },
+ {
+  "name": "Kundenkartei mit Reparatur- und Lieferterminen für Fachhändler",
+  "vorbild": [
+   "Kitchen-Appliance-Store-CRM (Reddit-Eigenbau)"
+  ],
+  "land": "USA",
+  "problem": "Kleine Fachhändler verwalten Kunden, Lieferungen und Garantiefälle in Tabellen",
+  "modell": "75 $ pro Monat je Kunde (Reddit)",
+  "beleg": "(schwach) 6.700 $ MRR, 89 Kunden (Reddit, Q4 2025, Eigenangabe)",
+  "url": "kein Beleg-URL",
+  "de_anker": "Fachhändler mit Garantie- und Reparaturfristen, Kassen- und DATEV-Anbindung",
+  "de_hinweis": "unbekannt",
+  "quelle": "03_junge-gewinner",
+  "id": "kundenkartei-mit-reparatur-und-lieferterminen"
+ },
+ {
+  "name": "Gesundheitstagebuch für konkrete Beschwerden",
+  "vorbild": [
+   "Symptom-Logger (Kategorie, keine App genannt)"
+  ],
+  "land": "unbekannt",
+  "problem": "Symptome über Wochen dokumentieren, um Arzttermine besser zu nutzen",
+  "modell": "unbekannt",
+  "beleg": "(schwach) Blogartikel nennt Symptom-Logger als Kategorie mit etabliertem Bedarf, ohne Zahlen",
+  "url": "https://zhowcdn01-endpoint01-domain01.localdev.cdn.azure.cn/blog/health-app-ideas",
+  "de_anker": "Wartezeiten auf Facharzttermine, Befunde und Medikation verstreut, Migräne- oder Reizdarm-Verläufe",
+  "de_hinweis": "unklar: DiGA-Verzeichnis und Kassen-Apps teils kostenlos",
+  "quelle": "03_junge-gewinner",
+  "id": "gesundheitstagebuch-fur-konkrete-beschwerden"
+ },
+ {
+  "name": "Kfz-Fristen-Assistent für HU und Wartung",
+  "vorbild": [],
+  "land": "keins",
+  "problem": "HU, Inspektion und Reifenwechsel an einem Ort mit Erinnerung verwalten",
+  "modell": "Abo 2–3 €/Monat (Vorschlag)",
+  "beleg": "kein Vorbild in den Suchen gefunden (nicht gezielt gesucht)",
+  "url": "kein Beleg-URL",
+  "de_anker": "HU alle 2 Jahre (Neuwagen 3 Jahre), Inspektionsfristen laut Serviceheft, Reifenwechsel-Fristen",
+  "de_hinweis": "unbekannt; Werkstätten erinnern teils gratis",
+  "quelle": "03_junge-gewinner",
+  "id": "kfz-fristen-assistent-fur-hu"
+ },
+ {
+  "name": "Fahrtenbuch für Selbstständige und Firmenwagen",
+  "vorbild": [],
+  "land": "keins",
+  "problem": "Fahrtenbuch lückenlos führen, finanzamttauglich, ohne Papier",
+  "modell": "Abo 3 €/Monat (Vorschlag)",
+  "beleg": "kein Vorbild gefunden (nicht gezielt gesucht)",
+  "url": "kein Beleg-URL",
+  "de_anker": "Fahrtenbuchpflicht bei privater Dienstwagennutzung, Ein-Prozent-Regel, Finanzamt prüft Lücken",
+  "de_hinweis": "unklar: Fahrtenbuch-Vorlagen gratis; Führung per App nicht gratis",
+  "quelle": "03_junge-gewinner",
+  "id": "fahrtenbuch-fur-selbststandige-und-firmenwagen"
+ },
+ {
+  "name": "Symptom-Muster-Tagebuch mit Trigger-Korrelation",
+  "vorbild": [
+   "Bearable"
+  ],
+  "land": "international (Store-Daten)",
+  "problem": "Symptome, Essen, Schlaf, Stress über Wochen erfassen und Zusammenhänge sichtbar machen",
+  "modell": "Freemium, Premium-Abo",
+  "beleg": "500K+ Downloads Google Play, ca. 10,6K Bewertungen; iOS 4,77 Sterne bei ca. 5,5K Bewertungen (AppBrain, 2026)",
+  "url": "https://play.google.com/store/apps/details?id=com.bearable",
+  "de_anker": "Arztbericht im deutschen Format, Symptomkatalog für Reizdarm/Migräne/Neurodermitis auf Deutsch",
+  "de_hinweis": "Gratis-Hilfe: Krankenkassen-Gesundheitskurse teils, Kopfschmerz-DiGA M-sense Migräne (Kenntnis, nicht geprüft). ChatGPT: teilweise (Tagebuch ja, Auswertung über Monate ohne Datenbasis unzuverlässig)",
+  "quelle": "04_beschwerden",
+  "id": "symptom-muster-tagebuch-mit-trigger"
+ },
+ {
+  "name": "Histamin-Lebensmittel-Scanner",
+  "vorbild": [
+   "Fig"
+  ],
+  "land": "USA",
+  "problem": "Im Supermarkt schnell prüfen, ob Produkt histaminarm oder histaminfrei ist",
+  "modell": "Gratis mit In-App-Käufen",
+  "beleg": "Schätzung ca. 80-100K $/Monat, ca. 65K MAU (AppGoblin/ScreensDesign, Drittanbieter, schwach)",
+  "url": "https://apps.apple.com/app/id1564434726",
+  "de_anker": "Deutsche Zutatenlisten und Kennzeichnungspflicht, Produktdaten aus DE-Supermärkten, histaminreiche Zutaten nach deutschen Listen",
+  "de_hinweis": "Histamin-Apps bereits vorhanden (z. B. Histamin-Tracker, Low Histamine Diet +). Gratis-Hilfe: Ernährungsberatung der Krankenkasse teils. ChatGPT: teilweise (Zutatenprüfung ja, verlässliche Histamin-Einstufung nein)",
+  "quelle": "04_beschwerden",
+  "id": "histamin-lebensmittel-scanner"
+ },
+ {
+  "name": "Histamin-Symptom-Tagebuch mit Ernährungsplan",
+  "vorbild": [
+   "Low Histamine Diet +"
+  ],
+  "land": "USA",
+  "problem": "Essen und Beschwerden protokollieren, um histaminauslösende Lebensmittel einzugrenzen",
+  "modell": "Freemium, Abo (Preis unbekannt)",
+  "beleg": "Nur App-Store-Listing ohne Zahlen (schwach)",
+  "url": "https://apps.apple.com/us/app/id6670218261",
+  "de_anker": "Deutsche Ernährungsgewohnheiten, Rezepte mit deutschen Lebensmitteln, Arztbesuch-Export",
+  "de_hinweis": "Gratis-Hilfe: Ernährungsberatung teils über Krankenkasse. ChatGPT: ja für Ernährungsplan, nein für Symptomauswertung. Beides nicht klar, daher nicht weggelassen",
+  "quelle": "04_beschwerden",
+  "id": "histamin-symptom-tagebuch-mit-ernahrungsplan"
+ },
+ {
+  "name": "FODMAP-Stufenplan-Begleiter",
+  "vorbild": [
+   "Monash FODMAP Diet"
+  ],
+  "land": "Australien",
+  "problem": "Die dreistufige FODMAP-Eliminations- und Testphase strukturiert durchlaufen und Auslöser finden",
+  "modell": "Einmalkauf (AUD 12,99)",
+  "beleg": "1,75 Mio. Downloads weltweit (Monash-Eigenangabe, 2025); Umsatz nicht öffentlich",
+  "url": "https://apps.apple.com/au/app/id586149216",
+  "de_anker": "Deutsche FODMAP-Lebensmittelliste und Produktdaten fehlen in der Monash-App, deutsche Produktnamen und Zutatenlisten anpassen",
+  "de_hinweis": "Gratis-Hilfe: Ernährungsberatung teils über Krankenkasse; Reizdarm-DiGA Nerva (Kenntnis, nicht geprüft). ChatGPT: teilweise (Liste erklären ja, Stufenplan-Begleitung ohne Tagebuch unzuverlässig)",
+  "quelle": "04_beschwerden",
+  "id": "fodmap-stufenplan-begleiter"
+ },
+ {
+  "name": "ADHS-Alltagsstruktur-Planer für Erwachsene",
+  "vorbild": [
+   "Inflow",
+   "ADHD in Adults"
+  ],
+  "land": "USA/international",
+  "problem": "Tagesstruktur, Erinnerungen und Aufgaben bei ADHS im Erwachsenenalltag organisieren",
+  "modell": "Freemium, Abo",
+  "beleg": "ADHD in Adults: ca. 28K Downloads Google Play (AppBrain); Inflow: ca. 20K $ Umsatz (Schätzung, schwach)",
+  "url": "https://www.appbrain.com/app/adhd-in-adults/com.ingenium.adhdpatientapp",
+  "de_anker": "ADHS-Diagnoseweg und Wartezeiten bei Psychotherapie, Rezept- und Verordnungsfristen, Schwerbehinderungsantrag-Checkliste",
+  "de_hinweis": "Gratis-Hilfe: Krankenkassen-Kurse teils, ADHS-Selbsthilfegruppen. ChatGPT: ja für Tagesplanung, nein für individuelle Struktur über Wochen. Nicht klar genug, daher nicht weggelassen",
+  "quelle": "04_beschwerden",
+  "id": "adhs-alltagsstruktur-planer-fur-erwachsene"
+ },
+ {
+  "name": "Migräne-Tagebuch mit Auslöser- und Arztbericht",
+  "vorbild": [
+   "Migraine Buddy",
+   "Migraine Tracker & Relief"
+  ],
+  "land": "USA/UK",
+  "problem": "Attacken, Auslöser und Medikamente dokumentieren und für Arzttermine aufbereiten",
+  "modell": "Freemium, Abo (ca. 8,99 $/Monat)",
+  "beleg": "Migraine Buddy: Eigenangabe 4 Mio. Nutzer (schwach); Migraine Tracker: In-App-Abo, Umsatz nicht öffentlich (schwach)",
+  "url": "https://apps.apple.com/app/id6758421337",
+  "de_anker": "Migräne-Attest und Arztbericht-Vorlage, Schmerzmittel-Regeln in DE (Medikamentenübergebrauch)",
+  "de_hinweis": "DiGA M-sense Migräne vorhanden (Kenntnis, nicht geprüft). Gratis-Hilfe: Kopfschmerzkalender bei Krankenkasse und Neurologen. ChatGPT: ja für Tagebuchvorlage, Auswertung nein",
+  "quelle": "04_beschwerden",
+  "id": "migrane-tagebuch-mit-ausloser-und"
+ },
+ {
+  "name": "Allergie- und Unverträglichkeits-Begleiter für Lebensmittel",
+  "vorbild": [
+   "Symptly"
+  ],
+  "land": "international",
+  "problem": "Auslöser-Lebensmittel erfassen und sichere Alternativen im Einkauf finden",
+  "modell": "Abo",
+  "beleg": "TrustMRR-Eintrag widersprüchlich (MRR 74K $ vs. Gesamtumsatz 1,65 Mio. $), nur schwach verwertbar (schwach)",
+  "url": "https://trustmrr.com/startup/symptly",
+  "de_anker": "Deutsche Allergenkennzeichnung (14 Allergene), Produktdaten aus DE-Supermärkten, Kita-/Schulverpflegung",
+  "de_hinweis": "Gratis-Hilfe: Allergieberatung der Krankenkasse, Verbraucherzentrale. ChatGPT: teilweise (Allergenlisten ja, Produktprüfung im Laden nein)",
+  "quelle": "04_beschwerden",
+  "id": "allergie-und-unvertraglichkeits-begleiter-fur"
+ },
+ {
+  "name": "Glutenfrei-Einkaufs-Scanner für Zöliakie",
+  "vorbild": [
+   "Fig"
+  ],
+  "land": "USA",
+  "problem": "Im Laden glutenfreie Produkte erkennen, inklusive Kreuzkontaminationshinweisen",
+  "modell": "Gratis mit In-App-Käufen",
+  "beleg": "Fig-Schätzung ca. 80-100K $/Monat (Drittanbieter, schwach); Glutenfrei-Funktion laut Store-Listing",
+  "url": "https://apps.apple.com/app/id1564434726",
+  "de_anker": "Deutsches Glutenfrei-Kennzeichen (Ähre), Zöliakie-Produktlisten, Lebensmittelrecht zu Gluten",
+  "de_hinweis": "Gratis-Hilfe: Deutsche Zöliakie-Gesellschaft, Produktlisten kostenlos. ChatGPT: teilweise (Zutatenprüfung ja, Kreuzkontamination nein). Gratis-Hilfe ist klar, daher Kandidat schwach",
+  "quelle": "04_beschwerden",
+  "id": "glutenfrei-einkaufs-scanner-fur-zoliakie"
+ },
+ {
+  "name": "Neurodermitis-Trigger-Tagebuch mit Pflege-Log",
+  "vorbild": [
+   "Bearable"
+  ],
+  "land": "international (Store-Daten)",
+  "problem": "Schub-Auslöser, Hautpflege und Juckreiz über Wochen dokumentieren",
+  "modell": "Freemium, Abo",
+  "beleg": "Bearable-Downloads (wie oben, schwach für dieses Thema)",
+  "url": "https://apps.apple.com/app/id1482581097",
+  "de_anker": "Deutsche Hautpflege-Produkte und Rezept-Erstattung für Salben, Hautarzt-Wartezeiten",
+  "de_hinweis": "Gratis-Hilfe: Hautarzt-Vorlage, Krankenkassen-Info. ChatGPT: ja für Tagebuchvorlage, Auswertung teilweise. Gratis-Hilfe ist teils klar, daher schwacher Kandidat",
+  "quelle": "04_beschwerden",
+  "id": "neurodermitis-trigger-tagebuch-mit-pflege"
+ },
+ {
+  "name": "Wechseljahre-Symptom-Tagebuch mit Arzt-Export",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Hitzewallungen, Schlaf und Stimmung über Monate dokumentieren",
+  "modell": "Abo",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Deutsche Hormontherapie-Beratung und Kostenübernahme durch Krankenkasse",
+  "de_hinweis": "Unbekannt. Gratis-Hilfe: Frauenärztin, Krankenkassen-Info. ChatGPT: ja für Tagebuchvorlage",
+  "quelle": "04_beschwerden",
+  "id": "wechseljahre-symptom-tagebuch-mit-arzt"
+ },
+ {
+  "name": "Long-Covid-Belastungs-Tagebuch (Pacing)",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Aktivität und Erschöpfung tageweise erfassen, um Überlastung zu vermeiden",
+  "modell": "Abo",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Deutsche Long-Covid-Versorgung, Post-Vac-Ambulanzen, Reha-Antrag-Fristen",
+  "de_hinweis": "Unbekannt. Gratis-Hilfe: Long-Covid-Ambulanzen, Selbsthilfe. ChatGPT: ja für Pacing-Erklärung, nein für Verlaufsauswertung",
+  "quelle": "04_beschwerden",
+  "id": "long-covid-belastungs-tagebuch"
+ },
+ {
+  "name": "Tinnitus-Lautstärke-Tagebuch",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Ohrgeräusch-Lautstärke und Auslöser über den Tag protokollieren",
+  "modell": "Einmalkauf oder Abo",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Deutsche Hörgeräte-Erstattung, HNO-Termine, Tinnitus-DiGA-Antrag",
+  "de_hinweis": "DiGA Kalmeda vorhanden (Kenntnis, nicht geprüft). Gratis-Hilfe: HNO-Arzt, Krankenkasse. ChatGPT: ja für Tagebuch, nein für Auswertung. Gratis-Hilfe klar, daher schwach",
+  "quelle": "04_beschwerden",
+  "id": "tinnitus-lautstarke-tagebuch"
+ },
+ {
+  "name": "Schilddrüsen-Laborwert-Tracker für Hashimoto",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "TSH-, fT3- und fT4-Werte mit Medikation und Symptomen über Zeit auswerten",
+  "modell": "Abo",
+  "beleg": "kein Vorbild gefunden",
+  "url": "",
+  "de_anker": "Deutsche Laborwert-Einheiten und Referenzbereiche, Laborberichte von Hausarzt",
+  "de_hinweis": "Unbekannt. Gratis-Hilfe: Laborwert-Erklärung über Hausarzt. ChatGPT: ja für Werte-Erklärung, Auswertung ohne Verlauf unzuverlässig",
+  "quelle": "04_beschwerden",
+  "id": "schilddrusen-laborwert-tracker-fur-hashimoto"
+ }
+]
