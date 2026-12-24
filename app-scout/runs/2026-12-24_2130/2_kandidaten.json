@@ -1,0 +1,229 @@
+[
+ {
+  "name": "Polizei-Auswahl mündlich KI-Training",
+  "vorbild": [
+   "PolicePay / Tazio OAC Pack (UK)",
+   "GreetAI Police Constable (UK)"
+  ],
+  "land": "UK",
+  "problem": "Mündliches Auswahlverfahren mit Fallfragen; Antworten im STAR-Stil üben und bewerten lassen",
+  "modell": "UK: OAC Pack £29,99 für 90 Tage; Gratis-Stufe mit Tageslimit",
+  "beleg": "Preise belegt (Anbieterseite); Nutzerzahlen nicht gefunden (schwach)",
+  "url": "https://www.policepay.co.uk/candidates/oac/tazio-police-assessment/",
+  "de_anker": "Polizei-Auswahlverfahren mündlich (Bund/Länder), feste Termine",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "01_karriere",
+  "id": "polizei-auswahl-mundlich-ki-training"
+ },
+ {
+  "name": "Vorstellungsgespräch Ausbildung KI-Sprachtraining",
+  "vorbild": [
+   "InterviewAI",
+   "Rehearsy",
+   "Mockvora"
+  ],
+  "land": "international (Play-Store-Apps)",
+  "problem": "Bewerbungsgespräch für Ausbildungsplatz mündlich üben, Antworten per Sprache bewertet bekommen",
+  "modell": "Rehearsy: kostenloses Wochen-Interview plus Bezahlstufe (Preis nicht genannt)",
+  "beleg": "InterviewAI 100K+ Play-Installs; Mock Interviewer AI ca. 500k $ Umsatz/Jahr 2023 (Latka-Schätzung, schwach)",
+  "url": "https://play.google.com/store/apps/details?id=me.interviewai.app",
+  "de_anker": "Vorstellungsgespräch Ausbildung / Azubi-Auswahl bei Betrieben und IHK-Berufen",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "01_karriere",
+  "id": "vorstellungsgesprach-ausbildung-ki-sprachtraining"
+ },
+ {
+  "name": "Gehaltsverhandlung KI-Coach",
+  "vorbild": [
+   "Haggle",
+   "PayBoost",
+   "TopCV Salary Negotiation Coach"
+  ],
+  "land": "international",
+  "problem": "Gehaltsgespräch vorbereiten, Gegenargumente und Skript per KI üben",
+  "modell": "Haggle Pro €9,99/Monat oder €59,99/Jahr; TopCV $19/Monat",
+  "beleg": "Preise belegt (App-Store/Anbieter); Nutzerzahlen nicht gefunden (schwach)",
+  "url": "https://apps.apple.com/ba/app/haggle-ai-negotiation-coach/id6761693793",
+  "de_anker": "Gehaltsgespräch im öffentlichen Dienst (TVöD-Stufen, Eingruppierung)",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "01_karriere",
+  "id": "gehaltsverhandlung-ki-coach"
+ },
+ {
+  "name": "Kenntnisprüfung Pflege Vorbereitung",
+  "vorbild": [
+   "NursePlus (BorderPlus)"
+  ],
+  "land": "unklar",
+  "problem": "Kenntnisprüfung für ausländische Pflegekräfte: Pflegesituationen und mündlichen Teil üben",
+  "modell": "unbekannt",
+  "beleg": "Store-Eigenangabe '100+ Simulationen' (schwach)",
+  "url": "https://play.google.com/store/apps/details?id=com.borderplus.companion&hl=en",
+  "de_anker": "Anerkennung Pflege, Kenntnisprüfung (Blog: 2-4 Pflegesituationen plus mündlich 45-60 Min, schwach)",
+  "de_hinweis": "Oncademy Care, Klinikfuchs (nicht Kenntnisprüfung-spezifisch) (schwach)",
+  "quelle": "01_karriere",
+  "id": "kenntnisprufung-pflege-vorbereitung"
+ },
+ {
+  "name": "Probelehre Video-Feedback Referendariat",
+  "vorbild": [
+   "VideoAnalyse Uni Bayreuth (Vortragskompetenz, kein Lehrprobenangebot)"
+  ],
+  "land": "DE",
+  "problem": "Probelehre aufnehmen und Feedback zu Vortrag und Zeitverlauf erhalten",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild mit Traktion gefunden (schwach)",
+  "url": "https://www.zhl.uni-bayreuth.de/de/termine/261209_KI-Lernprozess-VideoAnalyse/index.html",
+  "de_anker": "Probelehre im Referendariat; Videos zeigen Schüler, Datenschutz und Landesregeln",
+  "de_hinweis": "Refmeister, Klett (KI für Stundenentwürfe, Text statt Video) (schwach)",
+  "quelle": "01_karriere",
+  "id": "probelehre-video-feedback-referendariat"
+ },
+ {
+  "name": "Praktische Fahrprüfung Vorbereitung KI",
+  "vorbild": [
+   "Führerschein.live (KI-Tutor, Prüfungssimulation)"
+  ],
+  "land": "DE",
+  "problem": "Vorbereitung auf die Führerscheinprüfung mit Simulation; Quelle nennt vor allem Theorie",
+  "modell": "unbekannt",
+  "beleg": "Partner-Fahrschulen laut Anbieter, keine Zahlen (schwach)",
+  "url": "https://fuehrerschein.live/",
+  "de_anker": "Praktische Fahrprüfung TÜV/DEKRA, Wartezeit bis zum Prüfungstermin",
+  "de_hinweis": "Theorie24, ClickClickDrive, FahrFit (Theorie-Apps, Praxis nicht abgedeckt)",
+  "quelle": "01_karriere",
+  "id": "praktische-fahrprufung-vorbereitung-ki"
+ },
+ {
+  "name": "Trauzeugen-Hochzeitsrede-Generator",
+  "vorbild": [
+   "Wedding Speech AI",
+   "Best Man Speech Generator AI"
+  ],
+  "land": "USA",
+  "problem": "Trauzeugenrede für festen Hochzeitstermin schreiben und vorbereiten",
+  "modell": "Abo 0,99 $/Monat oder 4,99 $/Jahr (Wedding Speech AI, Anbieterangabe)",
+  "beleg": "5 aktive Abos laut TrustMRR-Listing seit 01/2026 (schwach)",
+  "url": "https://trustmrr.com/startup/wedding-speech-ai",
+  "de_anker": "Trauzeuge als Redner beim Hochzeitsempfang, Rede auf Deutsch mit Familienbezug",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "02_privat",
+  "id": "trauzeugen-hochzeitsrede-generator"
+ },
+ {
+  "name": "Trauerrede-Vorbereitung mit Bewertung",
+  "vorbild": [],
+  "land": "unbekannt",
+  "problem": "Trauerrede kurzfristig schreiben, bevor der Trauerfeier-Termin steht",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden (schwach)",
+  "url": "keine",
+  "de_anker": "Trauerfeier meist 1-2 Wochen nach dem Todesfall, Termin liegt beim Bestatter fest",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "02_privat",
+  "id": "trauerrede-vorbereitung-mit-bewertung"
+ },
+ {
+  "name": "Exposé- und Fotobewertung Verkauf ohne Makler",
+  "vorbild": [
+   "Roomify",
+   "Picsart Listing Agent"
+  ],
+  "land": "USA",
+  "problem": "Exposé und Fotos für Hausverkauf ohne Makler aufbereiten und bewerten lassen",
+  "modell": "Roomify 49 $ pro Inserat (Anbieterangabe)",
+  "beleg": "keine Nutzerzahlen gefunden, nur Anbieterangaben (schwach)",
+  "url": "https://apps.apple.com/app/id6783567068",
+  "de_anker": "Energieausweis und Exposé-Pflichtangaben beim Hausverkauf",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "02_privat",
+  "id": "expose-und-fotobewertung-verkauf-ohne"
+ },
+ {
+  "name": "Wohnungsbewerbung mit KI-Check",
+  "vorbild": [
+   "Rentberry AI",
+   "Aigentless",
+   "TenancyApplication"
+  ],
+  "land": "USA",
+  "problem": "Mietbewerbung mit Selbstauskunft und Unterlagen vor Besichtigung vorbereiten",
+  "modell": "unbekannt",
+  "beleg": "keine Nutzerzahlen gefunden; Rentberry schätzt Annahmechance (Anbieterangabe) (schwach)",
+  "url": "https://apps.apple.com/app/id6748026018",
+  "de_anker": "Mieterselbstauskunft plus Schufa-Auskunft in der Bewerbungsmappe",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "02_privat",
+  "id": "wohnungsbewerbung-mit-ki-check"
+ },
+ {
+  "name": "Privatkauf Auto Besichtigungs-Checkliste",
+  "vorbild": [
+   "Checklist Used Cars",
+   "CarCheck - Useful Checklists"
+  ],
+  "land": "USA",
+  "problem": "Besichtigung eines Gebrauchtwagens privat prüfen, bevor Geld fließt",
+  "modell": "Checklist Used Cars 3,99 $ (App Store)",
+  "beleg": "keine Downloadzahlen; wenige Bewertungen (schwach)",
+  "url": "https://apps.apple.com/us/app/id966490915",
+  "de_anker": "HU-Bericht und Fahrzeugbrief bei Privatkauf ohne Gewährleistung",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "02_privat",
+  "id": "privatkauf-auto-besichtigungs-checkliste"
+ },
+ {
+  "name": "Scheidung Fristen- und Aufgaben-Checkliste",
+  "vorbild": [
+   "Getrennt – Gemeinsam"
+  ],
+  "land": "Deutschland",
+  "problem": "Trennungsjahr und Scheidungsfristen organisieren, ohne Rechtsberatung",
+  "modell": "kostenlos (Landes-App Bayern)",
+  "beleg": "Traktion unbekannt, nur Pressemitteilung von 2020 (schwach)",
+  "url": "https://www.bayern.de/pdf/printpdf.php?id=48883",
+  "de_anker": "Trennungsjahr vor Scheidungsantrag, Antrag oft ca. 8 Wochen vor Ablauf gestellt",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "02_privat",
+  "id": "scheidung-fristen-und-aufgaben-checkliste"
+ },
+ {
+  "name": "Elterngespräch-Vorbereitung Lehrer",
+  "vorbild": [],
+  "land": "Deutschland",
+  "problem": "Elterngespräch mit Lehrkraft vorbereiten, Themen und Ziele sortieren",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden, nur Ratgeber (schwach)",
+  "url": "https://koalendar.com/de/blog/elternsprechtage",
+  "de_anker": "Elternsprechtag mit fester Terminvergabe im Schuljahr",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "02_privat",
+  "id": "elterngesprach-vorbereitung-lehrer"
+ },
+ {
+  "name": "Reha-Antrag Schritt für Schritt",
+  "vorbild": [],
+  "land": "Deutschland",
+  "problem": "Reha-Antrag bei der Rentenversicherung vollständig vorbereiten, mit Fristen",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden; DRV bietet Online-Antrag mit Zwischenspeicherung (schwach)",
+  "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Reha/Reha-Antragstellung/reha-antragstellung_node",
+  "de_anker": "Widerspruch gegen Reha-Bescheid nur innerhalb eines Monats",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "02_privat",
+  "id": "reha-antrag-schritt-fur-schritt"
+ },
+ {
+  "name": "Hausabnahme-Mängelprüfung mit Angebotsvergleich",
+  "vorbild": [],
+  "land": "Deutschland",
+  "problem": "Mängel bei Hausabnahme erfassen, rügen und Handwerkerangebote vergleichen",
+  "modell": "unbekannt",
+  "beleg": "kein Vorbild gefunden; nur PDF-Checklisten und Foren, App-Treffer nur für Firmen (schwach)",
+  "url": "https://www.postbank.de/dam/postbank/pdf/privatkunden/Checkliste-Baumaengel.pdf",
+  "de_anker": "Mängel nicht rechtzeitig schriftlich gerügt gelten oft als genehmigt",
+  "de_hinweis": "unbekannt (nicht gesucht)",
+  "quelle": "02_privat",
+  "id": "hausabnahme-mangelprufung-mit-angebotsvergleich"
+ }
+]
